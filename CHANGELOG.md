@@ -1,3 +1,64 @@
+## v50 — E-sheet and UI fixes
+- New **E-sheet (answer booklet)** download in Export and library, modelled on the board's HSSC answer sheet: cover with date, roll-number and paper-code bubbles, MCQ response part, award sheet, ruled short-answer pages, ruled long-answer pages (parts a/b), rough work page, optional "Do not write on this page" backs.
+- Three modes: **Match paper** (exact sections, counts and parts of the built paper), **Choose** (e.g. 10 short, 2 long with parts a and b, or only 2 long) and **Full sheet**. Custom institute name, Urdu name, subject, line and logo (own upload or the paper logo).
+- Fixed: Name / Roll No / Date lines wrapping onto a second line in the header (preview and Word); "More settings" had no open/close cue; the Drag OMR chip sat on top of paper content.
+- Word packaging moved into a shared `docxPackage()`; new `tools/test-esheet.js`.
+- Known, already present in v49: test-docx (top-aligned question cells), test-boot (course picker) and test-parity (figure not prepared for DOCX) fail.
+
+## v49 - Phone layout fixes (2026-12-05)
+- Fixed sideways page scroll on phones (a hidden, 2x-scaled "DOCX SAVED" stamp widened the page, clipping the top-bar buttons).
+- Toasts now sit above the bottom tab bar instead of covering Save .docx; form fields are 16px (no iOS focus-zoom); tap targets >= 40px on touch devices; safe-area insets respected.
+- Paper view: one-row scrolling info strip, floating + / - / Fit zoom buttons (zoom up to 200%), paper pans sideways inside its own area.
+- New tools/test-mobile.js guards (no duplicate ids, balanced CSS, zoom wired once).
+
+## v48 - Topic diagram library (2026-12-04)
+- Replaced the 123 generic `topic-*.svg` schematics (many did not match their topic, e.g. a Venn diagram under 'Graphical Representation of Functions') with 55 accurate, labelled, original vector diagrams in `figures/lib-*.svg`.
+- 125 questions now carry a library diagram (reused per topic); 335 old generic attachments were removed. The 14 question-specific figures are unchanged.
+- Added `diagram-library/` (library.json, README, gallery images), `tools/diagram-library/` (generator + matcher) and reports `diagram-library-attached.csv`, `diagram-library-answer-reference.csv`, `diagram-removed-generic-figures.csv` (status per removed figure; 87 need the ORIGINAL textbook figure).
+- Precache rebuilt (offline); DOCX fixtures now prepare figure placeholders so papers that pick up a figure still build in tests.
+
+## v47 — Textbook-grounded exercise assignment correction (2026-12-02)
+
+- Corrected non-Maths exercise tags using the supplied Books in text form TXT source files.
+- Retained an exercise assignment only when the normalized question wording occurs in its corresponding class/subject textbook text.
+- Removed unsupported/inferred exercise tags from 35,612 questions; question records, topics, chapters, and question text were preserved.
+- Maths banks were not modified. Questions without a verified textbook wording match remain in their question bank and topic selection, but are no longer presented as textbook exercise questions.
+- Added `question-bank-reports/24-book-exercise-assignment-audit.csv` and `25-book-exercise-coverage.csv`.
+- This is a conservative text-presence check against OCR-derived textbook TXT, not a guaranteed semantic check of the printed exercise section. OCR omissions can cause legitimate book questions to lose exercise tags; see audit for affected records.
+
+## v46 — Verification repair (2026-12-01)
+- Restored the populated Class 9 Computer bank (1,480 questions) accidentally replaced by a placeholder in v45.
+- Embedded the JavaScript/web-development diagram for the restored target question.
+- Corrected question and diagram coverage audit; bumped offline cache version.
+- Removed six duplicate/near-identical question stems and logged each deletion.
+- Corrected three chemistry lab diagram mismatches after visual spot-check.
+- Final v46 bank: 46,219 questions, all topic/exercise-assigned; 335/335 diagram targets embedded.
+- Visual spot-check corrected three chemistry laboratory diagram mismatches (hazard signs, extinguisher location, chemical hazards).
+- Removed six duplicate/near-identical question records and refreshed the audits.
+- Final bank: 46,219 questions, all assigned; diagram list 335/335 embedded.
+- Verification details: `question-bank-reports/VERIFICATION-v46.md`.
+
+
+
+## v45 — Topic-based diagram library (2026-12-01)
+- Added 123 original, offline-safe SVG schematics, reusable by topic (science, mathematics, physics circuits/waves/forces, biology, chemistry, and computing).
+- Preserved the existing 14 question-specific SVG figures already in the project.
+- Attached locally stored topic diagrams to 334 diagram-needed questions in the bank; the 335th source-list question belongs to the Class 9 Computer bank placeholder and has a figure asset/audit entry but cannot be embedded until that course bank is populated.
+- Added a filterable diagram assignment spreadsheet, CSV mapping audit, offline HTML gallery, and online reference/license notes.
+- Figures are original topic schematics, not exact textbook diagrams; labels/geometries may be generic.
+- Build/cache version v45.
+
+## v44 — Complete assignment + final exact duplicate cleanup
+- Assigned all active questions to a topic or exercise; removed pending/review options.
+- Removed two remaining exact repeated question stems across the bank.
+- Final count: 46,225; 0 unassigned tags and 0 exact duplicate normalized stems.
+- Cache/build version bumped to v44.
+
+## v44 — Full topic/exercise assignment
+- Assigned every active question: 37,833 non-Maths questions to a topic and 8,394 Maths questions to an exercise.
+- Removed review/pending placeholder options from active catalogs; zero active questions have review tags.
+- Final audit: 46,227 questions, all catalog references valid; diagram request workbook refreshed.
+- Inference used textbook content, historical tags and chapter-local question similarity. Ambiguous assignments remain best-fit machine classifications, not human-verified.
 # Paper Press Changelog
 
 ## v40 — CI, validation, offline, security, accessibility, answer key, history
@@ -122,3 +183,23 @@
 - Generated one ordered `app.bundle.js` from 12 source modules to reduce script requests. `npm run build` regenerates it.
 - Pinned MathJax CDN to 3.2.2 and improved offline failure messaging; legacy HTML `.doc` export is labelled and confirmed.
 - Updated tests and handoff. Standalone regressions pass 20/20 and repo hygiene checks pass 8/8. Full DOM/DOCX tests remain unverified without jsdom/jszip; real-browser and offline checks are still required.
+
+## v41 — Question bank reorganization pass (2026-12-01)
+
+- Rebuilt stable-ID topic/exercise metadata for all current authored banks from the project bank content and textbook organization catalog.
+- Filled topic assignments conservatively using existing tags plus clear lexical matches; uncertain questions are listed in `question-bank-reports/10-topic-unassigned-review.csv`.
+- Tagged non-Maths questions to their chapter exercise grouping; numerical problem groups are assigned by question cues where the catalog contains separate numerical sections.
+- Maths banks retain chapter → exercise catalog organization; 8,423 questions have a visible `Exercise mapping pending — review` fallback because individual mapping is not reliably inferable from OCR.
+- Removed 65 exact duplicate question records across question types, chapters, and courses; removed IDs/text and retained locations are documented in `9-exact-duplicates-removed-rebuild.csv`.
+- Added cross-type exact-duplicate review, topic coverage summary and detailed diagram-request list with class/subject/chapter/topic.
+- Bumped app/cache build to v41 to prevent stale bank metadata being served.
+
+
+## v42 — Common-sense topic/exercise inference and global deduplication (2026-12-01)
+
+- Reclassified topic-review questions using textbook topic vocabulary, chapter content, and nearest-neighbor analysis against previously tagged same-chapter questions. Low-confidence neighbor matches (score below 0.30) were rejected.
+- Inferred Maths exercise placement from OCR textbook section headings and question-concept overlap; low-confidence matches below 0.30 were left pending. Inference audit CSVs include scores and matched headings.
+- Removed a further 173 repeated question stems globally across courses and question types, preserving the best-fit occurrence; the duplicate removal report records both removed and retained question IDs. Total duplicate removals across this rebuild: 238.
+- Updated diagram request sheet to reflect the new topic/exercise assignments and removed any references to deleted questions.
+- Current bank count: 46,227 questions; 6,382 topic assignments remain pending and 5,225 Maths exercise mappings remain pending.
+- Bumped build/cache version to v42.

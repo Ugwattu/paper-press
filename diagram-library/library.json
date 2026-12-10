@@ -1,0 +1,903 @@
+[
+ {
+  "id": "series-circuit",
+  "file": "lib-physics-series-circuit.svg",
+  "title": "Resistors in Series",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Circuit with a battery and three resistors R1, R2 and R3 connected one after another in a single loop, with the same current I through each.",
+  "keywords": [
+   "series",
+   "resistors in series",
+   "combination of resistance",
+   "equivalent resistance"
+  ]
+ },
+ {
+  "id": "parallel-circuit",
+  "file": "lib-physics-parallel-circuit.svg",
+  "title": "Resistors in Parallel",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Circuit with a battery connected to three resistors R1, R2 and R3 in separate parallel branches, each having the same potential difference.",
+  "keywords": [
+   "parallel",
+   "resistors in parallel",
+   "combination of resistance",
+   "equivalent resistance"
+  ]
+ },
+ {
+  "id": "potential-divider",
+  "file": "lib-physics-potential-divider.svg",
+  "title": "Potential Divider",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Two resistors R1 and R2 in series across a battery; the output voltage Vout is taken across R2.",
+  "keywords": [
+   "potential divider",
+   "voltage divider",
+   "divider"
+  ]
+ },
+ {
+  "id": "rc-charge-discharge",
+  "file": "lib-physics-rc-charge-discharge.svg",
+  "title": "RC Circuit: Charging and Discharging a Capacitor",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "An RC circuit with battery, switch, resistor and capacitor, and graphs of charge against time showing exponential charging towards V0 and exponential discharging, with time constant RC marked.",
+  "keywords": [
+   "rc circuit",
+   "time constant",
+   "charging and discharging",
+   "capacitor"
+  ]
+ },
+ {
+  "id": "ac-waveform",
+  "file": "lib-physics-ac-waveform.svg",
+  "title": "Alternating Voltage (Sinusoidal AC)",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Sine wave of voltage against time with peak value V0, negative peak, rms value of 0.707 V0, and one period T marked.",
+  "keywords": [
+   "ac waveform",
+   "alternating current",
+   "rms",
+   "peak value",
+   "instantaneous",
+   "sinusoidal",
+   "frequency",
+   "period"
+  ]
+ },
+ {
+  "id": "ac-phasors-r-c-l",
+  "file": "lib-physics-ac-phasors-r-c-l.svg",
+  "title": "Phasor Diagrams for R, C and L",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Three phasor diagrams: for a resistor current is in phase with voltage; for a capacitor the current leads the voltage by 90 degrees; for an inductor the current lags the voltage by 90 degrees.",
+  "keywords": [
+   "phasor",
+   "phase difference",
+   "phase of ac",
+   "purely resistive",
+   "purely capacitive",
+   "purely inductive",
+   "ac through a capacitor",
+   "ac through inductor",
+   "ac through a resistor",
+   "leads",
+   "lags"
+  ]
+ },
+ {
+  "id": "impedance-triangle",
+  "file": "lib-physics-impedance-triangle.svg",
+  "title": "Impedance Triangle for a Series RLC / RL / RC Circuit",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Right-angled impedance triangle with resistance R along the base, net reactance XL minus XC as the height, impedance Z as the hypotenuse and phase angle phi.",
+  "keywords": [
+   "impedance",
+   "rl series",
+   "rc series",
+   "rlc",
+   "reactance",
+   "z ="
+  ]
+ },
+ {
+  "id": "half-wave-rectifier",
+  "file": "lib-physics-half-wave-rectifier.svg",
+  "title": "Half-Wave Rectifier",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "AC source in series with a diode and load resistor, with the output waveform showing only the positive half cycles.",
+  "keywords": [
+   "rectif",
+   "half wave",
+   "diode",
+   "half-wave",
+   "rectifier"
+  ]
+ },
+ {
+  "id": "logic-gate-symbols",
+  "file": "lib-physics-logic-gate-symbols.svg",
+  "title": "Logic Gate Symbols",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Standard symbols for AND, OR, NOT, NAND, NOR and XOR logic gates with two inputs (one for NOT) and one output each.",
+  "keywords": [
+   "logic gate",
+   "gate",
+   "and gate",
+   "or gate",
+   "not gate",
+   "nand",
+   "nor",
+   "xor",
+   "truth table"
+  ]
+ },
+ {
+  "id": "free-body-diagram",
+  "file": "lib-physics-free-body-diagram.svg",
+  "title": "Free-Body Diagram of a Block",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "A block on a horizontal surface with arrows for weight down, normal reaction up, applied force to the right and friction to the left.",
+  "keywords": [
+   "free body",
+   "free-body",
+   "forces on",
+   "weight",
+   "normal reaction",
+   "friction"
+  ]
+ },
+ {
+  "id": "bar-magnet-field",
+  "file": "lib-physics-bar-magnet-field.svg",
+  "title": "Magnetic Field Lines of a Bar Magnet",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Bar magnet with S pole on the left and N pole on the right and closed curved field lines emerging from N and entering S.",
+  "keywords": [
+   "bar magnet",
+   "magnetic field",
+   "field lines",
+   "lines of force",
+   "compass",
+   "magnetic lines"
+  ]
+ },
+ {
+  "id": "charged-particle-in-magnetic-field",
+  "file": "lib-physics-charged-particle-in-magnetic-field.svg",
+  "title": "Charged Particle in a Uniform Magnetic Field",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "A positively charged particle moving perpendicular to a magnetic field directed into the page follows a circular path; the magnetic force F = qvB points towards the centre.",
+  "keywords": [
+   "charged particle",
+   "magnetic field",
+   "circular path",
+   "motion of a charged particle",
+   "electron",
+   "lorentz"
+  ]
+ },
+ {
+  "id": "electric-field-opposite-charges",
+  "file": "lib-physics-electric-field-opposite-charges.svg",
+  "title": "Electric Field Lines: Two Opposite Charges",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Field lines of an electric dipole running from the positive charge on the left to the negative charge on the right.",
+  "keywords": [
+   "electric field lines",
+   "opposite charges",
+   "dipole",
+   "field around two",
+   "electric field"
+  ]
+ },
+ {
+  "id": "reflection-of-light",
+  "file": "lib-physics-reflection-of-light.svg",
+  "title": "Reflection of Light at a Plane Mirror",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Incident ray, reflected ray and normal at a plane mirror, with angle of incidence i and angle of reflection r measured from the normal.",
+  "keywords": [
+   "reflection of light",
+   "normal",
+   "angle of incidence",
+   "angle of reflection",
+   "plane mirror",
+   "law of reflection"
+  ]
+ },
+ {
+  "id": "convex-lens-ray-diagram",
+  "file": "lib-physics-convex-lens-ray-diagram.svg",
+  "title": "Image Formation by a Convex Lens",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Ray diagram for a convex lens with object beyond 2F producing a real inverted image on the other side.",
+  "keywords": [
+   "convex lens",
+   "ray diagram",
+   "image formation",
+   "converging lens",
+   "lens",
+   "focal"
+  ]
+ },
+ {
+  "id": "transverse-wave",
+  "file": "lib-physics-transverse-wave.svg",
+  "title": "Transverse Wave: Amplitude and Wavelength",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "A transverse wave with crest, trough, amplitude a and wavelength lambda labelled.",
+  "keywords": [
+   "transverse wave",
+   "wavelength",
+   "amplitude",
+   "crest",
+   "trough",
+   "wave"
+  ]
+ },
+ {
+  "id": "wheatstone-bridge",
+  "file": "lib-physics-wheatstone-bridge.svg",
+  "title": "Wheatstone Bridge",
+  "subject": "physics",
+  "variant": "concept",
+  "alt": "Four resistors P, Q, R and S arranged in a diamond with a battery across one diagonal and a galvanometer across the other.",
+  "keywords": [
+   "wheatstone",
+   "bridge circuit"
+  ]
+ },
+ {
+  "id": "exothermic-energy-profile",
+  "file": "lib-chemistry-exothermic-energy-profile.svg",
+  "title": "Energy Profile: Exothermic Reaction",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Energy profile with products lower than reactants, activation energy Ea as the barrier and a negative enthalpy change.",
+  "keywords": [
+   "exothermic",
+   "energy profile",
+   "activation energy",
+   "enthalpy change",
+   "reaction profile",
+   "energy level diagram",
+   "enthalpy diagram"
+  ]
+ },
+ {
+  "id": "endothermic-energy-profile",
+  "file": "lib-chemistry-endothermic-energy-profile.svg",
+  "title": "Energy Profile: Endothermic Reaction",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Energy profile with products higher than reactants, activation energy Ea as the barrier and a positive enthalpy change.",
+  "keywords": [
+   "endothermic",
+   "energy profile",
+   "activation energy",
+   "enthalpy change",
+   "reaction profile",
+   "energy level diagram"
+  ]
+ },
+ {
+  "id": "catalyst-energy-profile",
+  "file": "lib-chemistry-catalyst-energy-profile.svg",
+  "title": "Effect of a Catalyst on Activation Energy",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Two energy profiles for the same reaction; the catalysed pathway has a lower activation energy peak but the same reactant and product energies.",
+  "keywords": [
+   "catalyst",
+   "catalysis",
+   "lower activation energy",
+   "activation energy",
+   "alternative pathway"
+  ]
+ },
+ {
+  "id": "maxwell-boltzmann-distribution",
+  "file": "lib-chemistry-maxwell-boltzmann-distribution.svg",
+  "title": "Maxwell–Boltzmann Distribution",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Distribution of molecular energies at two temperatures with an activation energy line; at the higher temperature the curve is flatter and shifted right so more molecules exceed Ea.",
+  "keywords": [
+   "maxwell",
+   "boltzmann",
+   "distribution of energies",
+   "rate of reaction",
+   "temperature on rate"
+  ]
+ },
+ {
+  "id": "daniell-cell",
+  "file": "lib-chemistry-daniell-cell.svg",
+  "title": "Daniell Cell (Zn–Cu Galvanic Cell)",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Galvanic cell with zinc electrode in zinc sulphate, copper electrode in copper sulphate, a salt bridge between the half-cells and a voltmeter in the external circuit; electrons flow from zinc to copper.",
+  "keywords": [
+   "daniell",
+   "galvanic cell",
+   "electrochemical cell",
+   "voltaic cell",
+   "salt bridge",
+   "zinc copper cell",
+   "anode",
+   "cathode"
+  ]
+ },
+ {
+  "id": "electrolytic-cell",
+  "file": "lib-chemistry-electrolytic-cell.svg",
+  "title": "Electrolytic Cell",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Two inert electrodes dipping in an electrolyte connected to a battery; the cathode connected to the negative terminal gives reduction and the anode connected to the positive terminal gives oxidation.",
+  "keywords": [
+   "electrolysis",
+   "electrolytic cell",
+   "electrolyte",
+   "anode",
+   "cathode",
+   "electrode"
+  ]
+ },
+ {
+  "id": "simple-distillation-apparatus",
+  "file": "lib-chemistry-simple-distillation-apparatus.svg",
+  "title": "Simple Distillation Apparatus",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Flask of mixture on a heat source with thermometer in the still head, a sloping Liebig condenser with water entering at the lower end and leaving at the upper end, and a receiver collecting the distillate.",
+  "keywords": [
+   "distillation",
+   "simple distillation",
+   "condenser",
+   "distil",
+   "apparatus",
+   "separation"
+  ]
+ },
+ {
+  "id": "s-and-p-orbital-shapes",
+  "file": "lib-chemistry-s-and-p-orbital-shapes.svg",
+  "title": "Shapes of s and p Orbitals",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "A spherical s orbital and the three dumbbell-shaped p orbitals aligned along perpendicular axes.",
+  "keywords": [
+   "orbital",
+   "s orbital",
+   "p orbital",
+   "shape of orbital",
+   "atomic orbital",
+   "shapes of"
+  ]
+ },
+ {
+  "id": "hazard-warning-symbols",
+  "file": "lib-chemistry-hazard-warning-symbols.svg",
+  "title": "Laboratory Hazard Symbols",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Six hazard pictograms in red-bordered diamonds: flammable flame, corrosive tube dripping on a surface, toxic skull and crossbones, oxidising flame over a circle, explosive burst and harmful or irritant exclamation mark.",
+  "keywords": [
+   "hazard",
+   "hazard symbol",
+   "warning sign",
+   "safety symbol",
+   "laboratory safety",
+   "lab safety",
+   "precaution"
+  ]
+ },
+ {
+  "id": "bohr-atom-model",
+  "file": "lib-chemistry-bohr-atom-model.svg",
+  "title": "Bohr Model of an Atom",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Nucleus with three concentric electron shells K, L and M holding 2, 8 and 8 electrons.",
+  "keywords": [
+   "bohr",
+   "shell",
+   "electron configuration",
+   "atomic structure",
+   "atom",
+   "energy levels",
+   "electronic arrangement"
+  ]
+ },
+ {
+  "id": "molecular-orbital-diagram-h2",
+  "file": "lib-chemistry-molecular-orbital-diagram-h2.svg",
+  "title": "Molecular Orbital Diagram of H₂",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Molecular orbital energy-level diagram for hydrogen: two 1s atomic orbitals combine to give a lower-energy bonding sigma orbital holding both electrons and a higher-energy antibonding sigma-star orbital left empty.",
+  "keywords": [
+   "molecular orbital",
+   "bonding and antibonding",
+   "mo diagram",
+   "sigma",
+   "bond order"
+  ]
+ },
+ {
+  "id": "heating-curve",
+  "file": "lib-chemistry-heating-curve.svg",
+  "title": "Heating Curve of a Pure Substance",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Temperature against heat added showing solid warming, a flat melting plateau, liquid warming, a flat boiling plateau and gas warming.",
+  "keywords": [
+   "heating curve",
+   "melting point",
+   "boiling point",
+   "change of state",
+   "states of matter",
+   "cooling curve",
+   "latent heat"
+  ]
+ },
+ {
+  "id": "charles-law-graph",
+  "file": "lib-chemistry-charles-law-graph.svg",
+  "title": "Charles’ Law: Volume against Temperature",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Straight-line graph of gas volume against temperature in degrees Celsius that extrapolates to zero volume at minus 273 degrees Celsius.",
+  "keywords": [
+   "charles",
+   "volume and temperature",
+   "absolute zero",
+   "gas laws",
+   "-273"
+  ]
+ },
+ {
+  "id": "two-step-energy-profile",
+  "file": "lib-chemistry-two-step-energy-profile.svg",
+  "title": "Energy Profile of a Two-Step Reaction",
+  "subject": "chemistry",
+  "variant": "concept",
+  "alt": "Energy profile with two peaks and an intermediate in between, reactants on the left and lower-energy products on the right.",
+  "keywords": [
+   "intermediate",
+   "rate determining",
+   "two step",
+   "transition state",
+   "mechanism",
+   "multi-step"
+  ]
+ },
+ {
+  "id": "neuron-labelled",
+  "file": "lib-biology-neuron-labelled.svg",
+  "title": "Structure of a Motor Neuron",
+  "subject": "biology",
+  "variant": "labelled",
+  "alt": "A neuron with dendrites, cell body containing a nucleus, axon hillock, long axon wrapped in myelin sheath segments separated by nodes of Ranvier, and axon terminals.",
+  "keywords": [
+   "neuron",
+   "nerve cell",
+   "myelin",
+   "node of ranvier",
+   "axon",
+   "dendrite",
+   "motor neuron",
+   "sensory neuron",
+   "structure of a neuron"
+  ]
+ },
+ {
+  "id": "neuron-lettered",
+  "file": "lib-biology-neuron-lettered.svg",
+  "title": "Neuron: Identify and Label the Parts (A–G)",
+  "subject": "biology",
+  "variant": "lettered",
+  "alt": "Unlabelled neuron with seven parts marked by letters A to G for students to name.",
+  "keywords": [
+   "neuron",
+   "nerve cell",
+   "myelin",
+   "node of ranvier",
+   "axon",
+   "dendrite",
+   "motor neuron",
+   "sensory neuron",
+   "structure of a neuron"
+  ]
+ },
+ {
+  "id": "mitochondrion-labelled",
+  "file": "lib-biology-mitochondrion-labelled.svg",
+  "title": "Structure of a Mitochondrion",
+  "subject": "biology",
+  "variant": "labelled",
+  "alt": "Mitochondrion showing outer membrane, inner membrane folded into cristae, matrix, intermembrane space, circular mitochondrial DNA and ribosomes.",
+  "keywords": [
+   "mitochondri",
+   "cristae",
+   "matrix",
+   "inner membrane",
+   "powerhouse",
+   "organelle"
+  ]
+ },
+ {
+  "id": "mitochondrion-lettered",
+  "file": "lib-biology-mitochondrion-lettered.svg",
+  "title": "Mitochondrion: Name Structures A–G",
+  "subject": "biology",
+  "variant": "lettered",
+  "alt": "Unlabelled mitochondrion with seven structures marked by letters A to G.",
+  "keywords": [
+   "mitochondri",
+   "cristae",
+   "matrix",
+   "inner membrane",
+   "powerhouse",
+   "organelle"
+  ]
+ },
+ {
+  "id": "animal-cell-labelled",
+  "file": "lib-biology-animal-cell-labelled.svg",
+  "title": "Animal Cell",
+  "subject": "biology",
+  "variant": "labelled",
+  "alt": "Animal cell showing cell membrane, nucleus with nucleolus, mitochondria, rough endoplasmic reticulum, Golgi body, lysosome, centrioles and ribosomes.",
+  "keywords": [
+   "animal cell",
+   "cell diagram",
+   "parts of the cell",
+   "cell membrane",
+   "nucleus",
+   "organelle",
+   "eukaryotic cell",
+   "structure of a cell",
+   "cell structure"
+  ]
+ },
+ {
+  "id": "animal-cell-lettered",
+  "file": "lib-biology-animal-cell-lettered.svg",
+  "title": "Animal Cell: Label the Parts",
+  "subject": "biology",
+  "variant": "lettered",
+  "alt": "Unlabelled animal cell with parts marked by letters.",
+  "keywords": [
+   "animal cell",
+   "cell diagram",
+   "parts of the cell",
+   "cell membrane",
+   "nucleus",
+   "organelle",
+   "eukaryotic cell",
+   "structure of a cell",
+   "cell structure"
+  ]
+ },
+ {
+  "id": "plant-cell-labelled",
+  "file": "lib-biology-plant-cell-labelled.svg",
+  "title": "Plant Cell",
+  "subject": "biology",
+  "variant": "labelled",
+  "alt": "Plant cell with a rigid cell wall, cell membrane, nucleus, large central vacuole, chloroplasts, mitochondrion and cytoplasm.",
+  "keywords": [
+   "plant cell",
+   "cell wall",
+   "chloroplast",
+   "vacuole",
+   "cell diagram",
+   "parts of the cell",
+   "structure of a cell"
+  ]
+ },
+ {
+  "id": "plant-cell-lettered",
+  "file": "lib-biology-plant-cell-lettered.svg",
+  "title": "Plant Cell: Label the Parts",
+  "subject": "biology",
+  "variant": "lettered",
+  "alt": "Unlabelled plant cell with parts marked by letters.",
+  "keywords": [
+   "plant cell",
+   "cell wall",
+   "chloroplast",
+   "vacuole",
+   "cell diagram",
+   "parts of the cell",
+   "structure of a cell"
+  ]
+ },
+ {
+  "id": "heart-labelled",
+  "file": "lib-biology-heart-labelled.svg",
+  "title": "Structure of the Human Heart",
+  "subject": "biology",
+  "variant": "labelled",
+  "alt": "Schematic of the human heart in front view with right atrium and ventricle in blue and left atrium and ventricle in red, with vena cava, pulmonary artery and aorta.",
+  "keywords": [
+   "heart",
+   "cardiac",
+   "chambers of the heart",
+   "atrium",
+   "ventricle",
+   "blood circulatory",
+   "circulatory system",
+   "structure of the heart",
+   "blood flow"
+  ]
+ },
+ {
+  "id": "heart-lettered",
+  "file": "lib-biology-heart-lettered.svg",
+  "title": "Human Heart: Label the Parts",
+  "subject": "biology",
+  "variant": "lettered",
+  "alt": "Unlabelled schematic heart with seven parts marked by letters.",
+  "keywords": [
+   "heart",
+   "cardiac",
+   "chambers of the heart",
+   "atrium",
+   "ventricle",
+   "blood circulatory",
+   "circulatory system",
+   "structure of the heart",
+   "blood flow"
+  ]
+ },
+ {
+  "id": "action-potential",
+  "file": "lib-biology-action-potential.svg",
+  "title": "Action Potential of a Neuron",
+  "subject": "biology",
+  "variant": "labelled",
+  "alt": "Graph of membrane potential against time showing resting potential at minus 70 millivolts, threshold at minus 55, rapid depolarisation to plus 40, repolarisation, a hyperpolarisation undershoot and return to resting potential.",
+  "keywords": [
+   "action potential",
+   "hyperpolarization",
+   "hyperpolarisation",
+   "depolarization",
+   "depolarisation",
+   "repolarization",
+   "resting potential",
+   "nerve impulse",
+   "threshold"
+  ]
+ },
+ {
+  "id": "use-case-online-banking",
+  "file": "lib-computer-use-case-online-banking.svg",
+  "title": "Use Case Diagram: Online Banking System",
+  "subject": "computer",
+  "variant": "labelled",
+  "alt": "Use case diagram with actors Customer and Bank Staff outside a system boundary and use cases Login, View balance, Transfer funds, Pay bills, View statement and Manage accounts inside it, joined by association lines.",
+  "keywords": [
+   "use case",
+   "online banking",
+   "actor",
+   "use-case"
+  ]
+ },
+ {
+  "id": "sequence-food-delivery",
+  "file": "lib-computer-sequence-food-delivery.svg",
+  "title": "Sequence Diagram: Placing a Food Order",
+  "subject": "computer",
+  "variant": "labelled",
+  "alt": "Sequence diagram with Customer, Food App, Restaurant, Payment and Rider lifelines: the customer browses and places an order, the app takes payment, sends the order to the restaurant, assigns a rider and the rider delivers the food.",
+  "keywords": [
+   "sequence diagram",
+   "food delivery",
+   "placing an order",
+   "lifeline",
+   "sequence"
+  ]
+ },
+ {
+  "id": "waterfall-model",
+  "file": "lib-computer-waterfall-model.svg",
+  "title": "Waterfall Model of Software Development",
+  "subject": "computer",
+  "variant": "labelled",
+  "alt": "Six stages Requirements, Design, Implementation, Testing, Deployment and Maintenance arranged as a descending staircase, each stage flowing into the next.",
+  "keywords": [
+   "waterfall",
+   "sdlc",
+   "software development life cycle",
+   "stages of sdlc",
+   "software development"
+  ]
+ },
+ {
+  "id": "flowchart-symbols",
+  "file": "lib-computer-flowchart-symbols.svg",
+  "title": "Flowchart Symbols",
+  "subject": "computer",
+  "variant": "labelled",
+  "alt": "Standard flowchart symbols: oval terminator, parallelogram input/output, rectangle process, diamond decision, circle connector and an arrowed flow line.",
+  "keywords": [
+   "flowchart",
+   "flow chart",
+   "symbols",
+   "algorithm",
+   "decision",
+   "terminator"
+  ]
+ },
+ {
+  "id": "activity-diagram",
+  "file": "lib-computer-activity-diagram.svg",
+  "title": "Activity Diagram: Processing an Order",
+  "subject": "computer",
+  "variant": "labelled",
+  "alt": "Activity diagram with start node, action Receive order, a decision on stock availability leading to Pack items or Notify customer, merging into an end node.",
+  "keywords": [
+   "activity diagram",
+   "activity-diagram",
+   "workflow",
+   "uml"
+  ]
+ },
+ {
+  "id": "stack-and-queue",
+  "file": "lib-computer-stack-and-queue.svg",
+  "title": "Stack and Queue",
+  "subject": "computer",
+  "variant": "labelled",
+  "alt": "A stack with push and pop at the top following last-in first-out, and a queue with enqueue at the rear and dequeue at the front following first-in first-out.",
+  "keywords": [
+   "stack",
+   "queue",
+   "lifo",
+   "fifo",
+   "push",
+   "pop",
+   "enqueue",
+   "dequeue",
+   "data structure"
+  ]
+ },
+ {
+  "id": "binary-tree",
+  "file": "lib-computer-binary-tree.svg",
+  "title": "Tree Data Structure",
+  "subject": "computer",
+  "variant": "labelled",
+  "alt": "A tree with a root node, two children and four leaf nodes at the bottom level.",
+  "keywords": [
+   "tree",
+   "binary tree",
+   "root",
+   "leaf",
+   "node",
+   "hierarchical"
+  ]
+ },
+ {
+  "id": "venn-two-sets",
+  "file": "lib-maths-venn-two-sets.svg",
+  "title": "Venn Diagram: Two Sets",
+  "subject": "maths",
+  "variant": "labelled",
+  "alt": "Venn diagram of two overlapping sets A and B inside a universal set U with regions A only, intersection A and B, B only and the outside region.",
+  "keywords": [
+   "venn diagram",
+   "venn",
+   "union",
+   "intersection",
+   "sets a and b",
+   "set operations"
+  ]
+ },
+ {
+  "id": "venn-three-sets",
+  "file": "lib-maths-venn-three-sets.svg",
+  "title": "Venn Diagram: Three Sets",
+  "subject": "maths",
+  "variant": "labelled",
+  "alt": "Venn diagram of three overlapping sets A, B and C inside a universal set U, showing pairwise intersections and the triple intersection.",
+  "keywords": [
+   "three sets",
+   "venn diagram",
+   "a ∩ b ∩ c",
+   "de morgan",
+   "distributive law of sets"
+  ]
+ },
+ {
+  "id": "right-triangle-trigonometry",
+  "file": "lib-maths-right-triangle-trigonometry.svg",
+  "title": "Right-Angled Triangle and Trigonometric Ratios",
+  "subject": "maths",
+  "variant": "labelled",
+  "alt": "Right-angled triangle with angle theta, the side adjacent to theta, the side opposite theta and the hypotenuse labelled.",
+  "keywords": [
+   "trigonometric ratio",
+   "sin",
+   "cos",
+   "tan",
+   "right angled triangle",
+   "right-angled",
+   "adjacent",
+   "opposite",
+   "hypotenuse"
+  ]
+ },
+ {
+  "id": "circle-parts",
+  "file": "lib-maths-circle-parts.svg",
+  "title": "Parts of a Circle",
+  "subject": "maths",
+  "variant": "labelled",
+  "alt": "Circle with centre O showing a radius, diameter, chord, arc and a tangent line touching the circle.",
+  "keywords": [
+   "chord",
+   "radius",
+   "diameter",
+   "tangent",
+   "arc",
+   "circle",
+   "segment",
+   "sector",
+   "parts of a circle"
+  ]
+ },
+ {
+  "id": "inscribed-angle-theorem",
+  "file": "lib-maths-inscribed-angle-theorem.svg",
+  "title": "Angle at the Centre and at the Circumference",
+  "subject": "maths",
+  "variant": "labelled",
+  "alt": "Circle with centre O and points A, B and C; angle AOB at the centre equals twice angle ACB at the circumference standing on the same arc AB.",
+  "keywords": [
+   "angle at the centre",
+   "inscribed angle",
+   "angle at the circumference",
+   "circle theorem",
+   "angle in a semicircle",
+   "central angle"
+  ]
+ },
+ {
+  "id": "argand-diagram",
+  "file": "lib-maths-argand-diagram.svg",
+  "title": "Argand Diagram",
+  "subject": "maths",
+  "variant": "labelled",
+  "alt": "Complex plane with real and imaginary axes and the complex number z = a + bi plotted as a vector with modulus |z| and argument theta.",
+  "keywords": [
+   "argand",
+   "complex plane",
+   "modulus",
+   "argument",
+   "complex number"
+  ]
+ }
+]

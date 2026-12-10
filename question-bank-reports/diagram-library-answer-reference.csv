@@ -1,0 +1,29 @@
+﻿bank,questionId,type,diagram_for_answer_key,question
+10-biology.json,q-f5f18c9e6bfaad,long,heart,Explain the structure of the heart with a diagram.
+10-biology.json,q-140f5470bb7324,long,neuron,Describe the structure of a neuron and support your answer with a labelled diagram.
+10-biology.json,q-c184b27018ab26,long,neuron,Describe the structure of a neuron and support your answer with a labeled diagram.
+10-chemistry.json,q-f8ce422a439751,long,heating-curve,Draw heating curve for the physical changes water undergoes with change in temperature.
+10-chemistry.json,q-cf2648ed877ed6,long,daniell-cell,Explain galvanic cell with the help of diagram and provide its chemical reactions.
+10-physics.json,q-c7299f5b4b6808,short,reflection-of-light,Draw a labelled diagram of reflection of light.
+10-physics.json,q-936a5e0dfeb14c,long,electric-field-opposite-charges,"What are electric field lines? Draw electric field patterns: (a) Around a point charge, (b) Around a Charges C"
+10-physics.json,q-9fd4d00c157ac5,short,logic-gate-symbols,What is NOT operation and NOT gate? Draw its symbol and truth table.
+10-physics.json,q-82af37549c6907,short,logic-gate-symbols,What is NOR gate? Draw its symbol.
+10-physics.json,q-de14a01fccb70d,short,logic-gate-symbols,What is NAND Gate? Write its truth table and symbol.
+10-physics.json,q-72e20e36c33dae,short,logic-gate-symbols,Draw truth table and symbol of AND gate.
+10-physics.json,q-949ca9435f622e,short,logic-gate-symbols,"Define OR gate and give its symbol, truth table and circuit diagram."
+11-chemistry.json,q-cb049e1b9f1f63,long,molecular-orbital-diagram-h2,Draw the molecular orbital diagrams of the following molecules. Calculate their bond orders. (i) H₂  (ii) He₂ 
+11-chemistry.json,q-3b273944113341,long,simple-distillation-apparatus,Explain the process of simple distillation with an example and labeled diagram. Describe how it separates a so
+11-computer.json,q-edd923aebce9bb,long,use-case-online-banking,"Consider an online banking system. Create a Use Case Diagram to show the interactions between customers, bank "
+11-computer.json,q-11d471ace651ec,long,sequence-food-delivery,You are developing a food delivery application. Create a Sequence Diagram to show the process of placing an or
+11-maths.json,q-10d74cac357e4c,short,argand-diagram,Find the square root of complex number 5 + 12i and also represent the square root on an Argand diagram.
+11-maths.json,q-45fab17f8f625c,long,argand-diagram,Find the square root of $13 - 20\sqrt{3}$ and represent it on an Argand diagram
+11-physics.json,q-0827185cb0a150,long,wheatstone-bridge,What is a Wheatstone bridge? Explain its working with the help of a diagram.
+11-physics.json,q-ca921482094410,long,wheatstone-bridge,What is a Wheatstone bridge? Explain it with the help of a diagram.
+12-physics.json,q-e943dfc51b08a4,short,impedance-triangle,Draw the vector impedance diagram and state the expression for total impedance in a series RC circuit.
+12-physics.json,q-c0325b27d4ec72,short,impedance-triangle,Draw the impedance triangle for an RC-series circuit and label the angles.
+9-chemistry.json,q-9284dc1c8f1be6,short,exothermic-energy-profile,Draw the reaction profiles for two exothermic reactions one of which moves faster than the other.
+9-computer.json,q-60032c4630c0aa,long,flowchart-symbols,Describe flowchart symbols and draw a flowchart to find the largest of three numbers.
+9-maths.json,q-e9d49faa00fcea,long,venn-two-sets,"Consider the universal set U = {x: x is multiple of 2 and 0 < x ≤ 30 }, A = { x: x is a multiple of 6 } and B "
+9-maths.json,q-4c52225e46c9cb,long,venn-two-sets,"Verify De Morgan's Laws for these sets. Draw Venn diagram. U = { a, b, c, d, e, f, g, h, i, j }, A = { a, b, c"
+9-maths.json,q-c23641b5d58012,long,venn-two-sets,"In a secondary school with 125 students participate in at least one of the following sports: cricket, football"
+9-physics.json,q-74937cac4c4f77,long,bar-magnet-field,What is magnetic field? How can you draw a magnetic field pattern around a bar magnet?

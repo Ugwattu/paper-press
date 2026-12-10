@@ -25,7 +25,7 @@ const tw=pt=>Math.round(pt*20),emu=pt=>Math.round(pt*12700);
 const FIGURE_CACHE=new Map(),MATH_CACHE=new Map();let figureDrawingId=200000,mathDrawingId=400000;
 function mathKey(t){return(t.display?'D|':'I|')+t.tex;}
 function richTokenRuns(t,o){
- o=o||{};if(t.type==='br')return '<w:r><w:br/></w:r>';
+ o=o||{};if(t.type==='br')return o.ur?'<w:r><w:rPr><w:rtl/><w:lang w:bidi="ur-PK"/></w:rPr><w:br/></w:r>':'<w:r><w:br/></w:r>';
  if(t.type==='isotope')return run(t.mass,Object.assign({},o,{sup:true}))+run(t.atomic,Object.assign({},o,{sub:true}))+run(t.element,o);
  if(t.type==='math')return mathImageRun(t,o);
  return run(t.text,Object.assign({},o,{b:!!o.b||!!t.b,i:!!o.i||!!t.i,sup:!!t.sup,sub:!!t.sub}));
@@ -160,7 +160,7 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false){
  const hasM=sheetKind!=='subjective'&&built.mcq.length>0,hasS=sheetKind!=='objective'&&built.short.some(p=>p.items.length>0),hasL=sheetKind!=='objective'&&built.long.length>0,PR=['I','II','III'],PU=['اول','دوم','سوم'];let partNo=0;
  const omrPos=sheetKind==='single'?s.omrPos:(s.omrPos==='front'?'front':'end');
  const mcqEn=`Q. No. 1: Choose the Best option and fill the Bubble.  (${built.mcq.length} × ${s.mcqMark} = ${mk.mcq})`;
- let QE=qEdges(s,bi,mcqEn),GM=mkGrid(QE.mcq,CW,true),GT=mkGrid(QE.two,CW,true),grid6=GM.cols,grid4=GT.cols;
+ let QE=qEdges(s,bi,mcqEn,(built.mcq||[]).map(m=>[m.en,m.ur]),'mcq'),GM=mkGrid(QE.mcq,CW,true),GT=mkGrid(QE.two,CW,true),grid6=GM.cols,grid4=GT.cols;
  const CWX=(G,a,b)=>{const n=G.sp(a,b),o={w:G.w(a,b)};if(n>1)o.span=n;return o;},VA='top',SA='top';
  const shd=s.shade?'E9E4D6':null,zeb=i=>s.zebra&&i%2===1?'F7F4EA':null;
  const Bx=[];const push=x=>Bx.push(x),spacer=pt=>push(para('',{exact:Math.max(1,pt||4)}));
@@ -209,13 +209,16 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false){
     return tc(txtP(c.t,{b:s.bHeader}),Object.assign(o,{bd:c.k==='line'?{t:false,l:false,b:true,r:false}:none,valign:'bottom'}));}));});
   return tbl(G.cols,trs,{borders:false,pad:s.pad+3});};
  const infoTblTable=()=>{const f=[];
-  if(s.showName)f.push('Name: ____________________________');
-  if(s.showRoll)f.push('Roll No: ____________________');
-  if(s.showSection)f.push('Section: '+(s.sectionVal.trim()?s.sectionVal:'____________'));
-  if(s.showDate!==false)f.push('Date: '+(s.date.trim()?s.date:'________________'));
+  /* underscore fill is sized to the cell so "Name: ____" never wraps onto a second line */
+  if(s.showName)f.push(['Name: ',28]);
+  if(s.showRoll)f.push(['Roll No: ',20]);
+  if(s.showSection)f.push(['Section: ',s.sectionVal.trim()?s.sectionVal:12,s.sectionVal.trim()?0:12]);
+  if(s.showDate!==false)f.push(['Date: ',s.date.trim()?s.date:16,s.date.trim()?0:16]);
   if(!f.length)return'';const n=f.length,g=[];let acc=0;
   for(let i=0;i<n;i++){const w=i===n-1?CW-acc:Math.round(CW/n);g.push(w);acc+=w;}
-  return tbl(g,[tr(f.map((t,i)=>tc(txtP(t,{b:s.bHeader}),{w:g[i]})))],{borders:!s.hideLines});};
+  const fit=(lab,w)=>{const sz=s.enSize,room=w/20-14-lab.length*sz*.62;return '_'.repeat(Math.max(4,Math.floor(room/(sz*.5))));};
+  const texts=f.map((x,i)=>typeof x[1]==='string'&&x[2]===0?x[0]+x[1]:x[0]+fit(x[0],g[i]));
+  return tbl(g,[tr(texts.map((t,i)=>tc(txtP(t,{b:s.bHeader}),{w:g[i]})))],{borders:!s.hideLines});};
  const infoTbl=()=>{if(s.infoStyle&&s.infoStyle!=='table'){const r=infoSpec(s);return r.length?infoSpecDocx(r):'';}return infoTblTable();};
  if(s.infoPos==='top'){spacer(4);push(infoTbl());}
  spacer(5);
@@ -251,7 +254,7 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
  {const rows=[insRow(GM,mcqEn,'سوال نمبر 1: درست جواب کا انتخاب کریں۔ اور ببل بھریں۔')];
   built.mcq.forEach((m,i)=>{const S=SN[m._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GM,a,b),{shd:z},o||{}));
    const cells=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA})];
-   if(bi){cells.push(cell(QE.nw,QE.B1,richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));cells.push(cell(QE.B1,QE.R,richTxtP(m.ur,{ur:true,b:s.bStem})));cells.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   if(bi){cells.push(cell(QE.nw,QE.rb[i],richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));cells.push(cell(QE.rb[i],QE.R,richTxtP(m.ur,{ur:true,b:s.bStem})));cells.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
    else cells.push(cell(QE.nw,100,richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));
    rows.push(tr(cells));
    const optBody=k=>{const o=m.o[k];if(!o)return'';let body=para(richRuns('ABCD'[k]+'. '+o[0],{}));if(bi&&o[1])body+=para(richRuns('  '+o[1],{ur:true}),{bidi:true});body+=figureParagraph(m.of&&m.of[k],m.oa&&m.oa[k],105);return body;};
@@ -268,10 +271,10 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
   const en=all?`Q. No. ${p.q}: Answer ALL ${NE[p.items.length]} (${p.items.length}) short questions.  (${p.items.length} × ${s.shortMark} = ${p.items.length*s.shortMark})`
    :`Q. No. ${p.q}: Write short answers to any ${NE[p.attempt]} (${p.attempt}) questions.  (${p.attempt} × ${s.shortMark} = ${p.attempt*s.shortMark})`;
   const ur=all?`سوال نمبر ${p.q}: تمام ${NU[p.items.length]} مختصر سوالات کے جوابات دیں۔`:`سوال نمبر ${p.q}: کوئی سے ${NU[p.attempt]} مختصر سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,en);GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
+  QE=qEdges(s,bi,en,p.items.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
   p.items.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
-   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.B2:100,richTxtP(q.en,{b:s.bShort})+figureParagraph(q.figure,q.figureAlt,190))];
-   if(bi){c.push(cell(QE.B2,QE.R,richTxtP(q.ur,{ur:true,b:s.bShort})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,richTxtP(q.en,{b:s.bShort})+figureParagraph(q.figure,q.figureAlt,190))];
+   if(bi){c.push(cell(QE.rb[i],QE.R,richTxtP(q.ur,{ur:true,b:s.bShort})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
    rows.push(tr(c));});
   push(tbl(g,rows,{borders:!s.hideLines}));spacer(6);});}
  if(s.omr&&hasM&&omrPos==='mid'){omrBlock();spacer(5);}
@@ -280,35 +283,39 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
  if(built.longMode==='groups'){
   built.longGroups.forEach(g=>{
    const qs=g.questions,lo=qs[0]?.no||first,hi=qs[qs.length-1]?.no||lo;
-   const en=`${g.name}: Q. No. ${lo}${hi!==lo?' to '+hi:''}. Attempt any ${g.attempt} of ${qs.length} detailed questions. Each question carries ${g.marksEach} marks. (${g.attempt} × ${g.marksEach} = ${g.totalMarks})`;
-   const ur=`${g.name}: سوال نمبر ${lo} تا ${hi} میں سے کوئی سے ${NU[g.attempt]||g.attempt} سوالات حل کریں۔ ہر سوال ${g.marksEach} نمبر کا ہے۔`;
-   QE=qEdges(s,bi,en);GT=mkGrid(QE.two,CW,true);const grid=GT.cols,rows=[insRow(GT,en,ur)];
+   const en=`Attempt any ${g.attempt} of ${qs.length} detailed questions. Each question carries ${g.marksEach} marks. (${g.attempt} × ${g.marksEach} = ${g.totalMarks})`;
+   const ur=`کوئی سے ${NU[g.attempt]||g.attempt} سوالات حل کریں۔ ہر سوال ${g.marksEach} نمبر کا ہے۔`;
+   QE=qEdges(s,bi,en,qs.map(q=>[q.parts.map(pt=>pt.en).join(' '),q.parts.map(pt=>pt.ur).join(' ')]));GT=mkGrid(QE.two,CW,true);const grid=GT.cols,rows=[insRow(GT,en,ur)];
    qs.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
     const enBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{b:s.bLong})+richTxtP(pt.en,{b:s.bLong})+figureParagraph(pt.figure,pt.figureAlt,185)+txtP(`Chapter ${pt.ch} · ${pt.marks} marks`,{sz:s.enSize-2})).join('');
     const urBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{ur:true,b:s.bLong})+richTxtP(pt.ur,{ur:true,b:s.bLong})+txtP(`باب ${pt.ch} · ${pt.marks} نمبر`,{ur:true,sz:s.enSize-2})).join('');
-    const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.B2:100,enBody)];
-    if(bi){c.push(cell(QE.B2,QE.R,urBody));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+    const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,enBody)];
+    if(bi){c.push(cell(QE.rb[i],QE.R,urBody));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
     rows.push(tr(c));
    });
-   push(txtP(g.name,{b:s.bLong,align:'center',after:1}));push(tbl(grid,rows,{borders:!s.hideLines}));spacer(5);
+   push(tbl(grid,rows,{borders:!s.hideLines}));spacer(5);
   });
  }else{
   const allL=s.longAttempt>=built.long.length;
-  const en=allL?`Q. No. ${first}${built.long.length>1?' to '+last:''}: Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
-   :`Q. No. ${first}${built.long.length>1?' to '+last:''}: Attempt any ${NE[s.longAttempt]} (${s.longAttempt}) detailed questions.  (${s.longAttempt} × ${s.longMark} = ${mk.long})`;
-  const ur=allL?`سوال نمبر ${first} تا ${last}: تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`سوال نمبر ${first} تا ${last}: کوئی سے ${NU[s.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,en);GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
+  const en=allL?`Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
+   :`Attempt any ${NE[s.longAttempt]} (${s.longAttempt}) detailed questions.  (${s.longAttempt} × ${s.longMark} = ${mk.long})`;
+  const ur=allL?`تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`کوئی سے ${NU[s.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
+  QE=qEdges(s,bi,en,built.long.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
   built.long.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
-   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.B2:100,richTxtP(q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
-   if(bi){c.push(cell(QE.B2,QE.R,richTxtP(q.ur,{ur:true,b:s.bLong})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,richTxtP(q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
+   if(bi){c.push(cell(QE.rb[i],QE.R,richTxtP(q.ur,{ur:true,b:s.bLong})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
    rows.push(tr(c));});
   push(tbl(g,rows,{borders:!s.hideLines}));
  }
  }
  if(s.omr&&hasM&&omrPos==='end'){spacer(5);omrBlock();}
  if(s.infoPos==='bottom'){spacer(6);push(infoTbl());}
+ return docxPackage(Bx.join(''),s,W,H,M,raw);
+}
+/* Shared .docx packaging: wraps body XML in the section, styles, settings, rels and content-types parts. Used by the paper and the e-sheet. */
+function docxPackage(bodyXml,s,W,H,M,raw){
  const sect=`<w:sectPr><w:pgSz w:w="${W}" w:h="${H}"/><w:pgMar w:top="${M}" w:right="${M}" w:bottom="${M}" w:left="${M}" w:header="0" w:footer="0" w:gutter="0"/><w:cols w:space="720"/><w:docGrid w:linePitch="360"/></w:sectPr>`;
- const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${Bx.join('')}${sect}</w:body></w:document>`;
+ const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${bodyXml}${sect}</w:body></w:document>`;
  const styles=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="${X(s.enFont)}" w:hAnsi="${X(s.enFont)}" w:cs="${X(s.enFont)}"/><w:sz w:val="${Math.round(s.enSize*2)}"/><w:szCs w:val="${Math.round(s.enSize*2)}"/><w:lang w:val="en-US" w:bidi="ur-PK"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="0" w:line="${Math.round(s.lineH*240)}" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:qFormat/></w:style></w:styles>`;
  const settings=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:settings xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:zoom w:percent="100"/><w:defaultTabStop w:val="720"/><w:compat><w:compatSetting w:name="compatibilityMode" w:uri="http://schemas.microsoft.com/office/word" w:val="15"/></w:compat></w:settings>`;
  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Target="settings.xml"/>${media.map(m=>`<Relationship Id="${m.rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="${m.href}"/>`).join('')}</Relationships>`;
@@ -318,6 +325,6 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
  const core=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>${X(s.title)} — ${X(B().subject)} ${state.grade}</dc:title><dc:subject>${X(s.subject)}</dc:subject><dc:creator>Paper Press</dc:creator><dcterms:created xsi:type="dcterms:W3CDTF">${now}</dcterms:created></cp:coreProperties>`;
  const app=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Application>Paper Press</Application><Company>${X(s.institute)}</Company></Properties>`;
  const _files=[{name:'[Content_Types].xml',data:ct},{name:'_rels/.rels',data:rootRels},{name:'docProps/core.xml',data:core},{name:'docProps/app.xml',data:app},{name:'word/document.xml',data:doc},{name:'word/_rels/document.xml.rels',data:rels},{name:'word/styles.xml',data:styles},{name:'word/settings.xml',data:settings}].concat(media.map(m=>({name:m.name,data:m.data})));
-  return raw?_files:zipStore(_files);
+ return raw?_files:zipStore(_files);
 }
 

@@ -1,0 +1,846 @@
+﻿course,type,match,removed_text,kept_text
+9-biology,short,exact,Define molecular biology or biochemistry.,Define molecular biology or biochemistry.
+9-biology,short,exact,What is the mode of a data set?,What is the mode of a data set?
+9-biology,short,near 0.99,Define a cell.,Define Cell.
+9-biology,long,exact,Science is a collaborative field in which scientists work together to share knowledge. Pro,Science is a collaborative field in which scientists work together to share knowledge. Pro
+9-biology,long,exact,Describe the concept of division of labour and how it applies in multicellular organisms. ,Describe the concept of division of labour and how it applies in multicellular organisms. 
+9-biology,long,exact,Describe the significance of mitosis.,Describe the significance of mitosis.
+9-biology,long,exact,Explain ATP as a molecule that is the chief energy currency of all cells.,Explain ATP as a molecule that is the chief energy currency of all cells.
+9-biology,long,near 0.96,What are the basic steps a scientist adopts in order to solve scientific problems?,What are the basic steps a scientist adopts in order to solve a scientific problem?
+9-biology,long,near 0.97,Explain the levels of organization in multicellular organism. How does each level contribu,"Explain the level of organization in multicellular organism, How does each level contribut"
+9-biology,long,near 0.96,Explain the functions of various plant organs.,Explain the function of various plant organs.
+9-chemistry,mcq,exact,Normally rain water is weakly acidic because of:,Normally rain water is weakly acidic because of:
+9-chemistry,mcq,exact,Which metal affects the aquatic life by clogging fish gills?,Which metal affects the aquatic life by clogging fish gills?
+9-chemistry,mcq,exact,Buildings are being damaged by acid rain because it attacks:,Buildings are being damaged by acid rain because it attacks:
+9-chemistry,short,exact,Why do different compounds have different solubilities in water at a particular temperatur,Why do different compounds have different solubilities in water at a particular temperatur
+9-chemistry,short,exact,Why was it necessary for chemists to compare the masses of different atoms?,Why was it necessary for chemists to compare the masses of different atoms?
+9-chemistry,short,exact,What is the relationship between empirical formula and molecular formula?,What is the relationship between empirical formula and molecular formula?
+9-chemistry,short,exact,What are reactants and products in a chemical equation?,What are reactants and products in a chemical equation?
+9-chemistry,short,exact,What is acid rain?,What is acid rain?
+9-chemistry,short,exact,How does acid rain increase the acidity of soil?,How does acid rain increase the acidity of Soil?
+9-chemistry,short,exact,Define transition elements.,Define transition elements.
+9-chemistry,short,exact,Why are metals good conductors of heat and electricity?,Why are metals good conductors of heat and electricity?
+9-chemistry,short,exact,What is acid rain?,What is acid rain?
+9-chemistry,short,exact,How does acid rain increase the acidity of soil?,How does acid rain increase the acidity of Soil?
+9-chemistry,short,exact,Why does acid rain damage buildings?,Why does acid rain damage buildings?
+9-chemistry,short,exact,How is aquatic life affected by acid rain?,How is aquatic life affected by acid rain?
+9-chemistry,short,exact,Why are plants dying day by day? Comment.,Why are plants dying day by day? Comment.
+9-chemistry,short,exact,What is toxic chemical? Give example.,What is toxic chemical? Give example.
+9-chemistry,short,exact,Can energy be transferred in a form other than heat during a chemical reaction?,Can energy be transferred in a form other than heat during a chemical reaction?
+9-chemistry,short,exact,Why it is not possible to calculate the enthalpy of a system?,Why it is not possible to calculate the enthalpy of a system?
+9-chemistry,short,exact,What is glycolysis?,What is glycolysis?
+9-chemistry,short,near 0.97,Why are elements so different from one another?,Why are elements different from one another?
+9-chemistry,short,near 1.00,How is dynamic equilibrium established?,How dynamic equilibrium is established?
+9-chemistry,short,near 1.00,How aquatic life is affected by acid rain?,How is aquatic life affected by acid rain?
+9-chemistry,short,near 1.00,What is relationship between group number and charge of ions from right to left?,What is relationship between group number and charge of ions from left to right?
+9-chemistry,short,near 0.96,How can sulphur dioxide emissions be reduced?,How emission of Sulphur dioxide can be reduced?
+9-chemistry,short,near 1.00,Can a measurement be accurate but not precise? Explain with an example.,Can a measurement be precise but not accurate? Explain with an example.
+9-chemistry,short,near 0.99,What is the role of enzymes is glycolysis?,What is the role of enzymes in glycolysis?
+9-chemistry,long,exact,How does the theory of atomic structure explain the ionization of atoms by a radioactive i,How does the theory of atomic structure explain the ionization of atoms by a radioactive i
+9-chemistry,long,exact,How many blocks of elements are present in the periodic table? Are these blocks helpful in,How many blocks of elements are present in the periodic table? Are these blocks helpful in
+9-chemistry,long,exact,How do taking measurements in SI units ensure safety and reliability?,How do taking measurements in SI units ensure safety and reliability?
+9-chemistry,long,exact,Explain the importance of warning signs and symbols to avoid any accident in the lab.,Explain the importance of warning signs and symbols to avoid any accident in the lab.
+9-chemistry,long,near 0.99,Compare properties of ionic and covalent compounds.,Compare the properties of ionic and covalent compounds.
+9-chemistry,long,near 0.95,Explain Arrhenius concept of acids and bases?,Explain Arrhenius concept of acids and bases.
+9-computer,mcq,exact,What is the decimal equivalent of the binary number 1010?,What is the decimal equivalent of the binary number 1010?
+9-computer,mcq,exact,Which number system was used in early computing systems like PDP-8?,Which number system was used in early computing systems like PDP-8?
+9-computer,mcq,exact,Which protocol does the Transport Layer use to ensure reliable data transfer?,Which protocol does the Transport Layer use to ensure reliable data transfer?
+9-computer,mcq,exact,Which of the following is the correct binary equivalent of the octal number 157?,Which of the following is the correct binary equivalent of the octal number 157?
+9-computer,mcq,exact,How does web development help in problem-solving?,How does web development help in problem-solving?
+9-computer,mcq,exact,How many binary digits (bits) are represented by a single octal digit?,How many binary digits (bits) are represented by a single octal digit?
+9-computer,mcq,exact,Why is web development important for entrepreneurs?,Why is web development important for entrepreneurs?
+9-computer,mcq,exact,In which system is the number 1A represented?,In which system is the number 1A represented?
+9-computer,short,exact,Differentiate between system software and application software.,Differentiate between system software and application software.
+9-computer,short,exact,Define Unicode.,Define Unicode.
+9-computer,short,exact,How do digital technologies help entrepreneurs reach a global audience?,How do digital technologies help entrepreneurs reach a global audience?
+9-computer,short,exact,Why is it important to identify market needs when generating a business idea?,Why is it important to identify market needs when generating a business idea?
+9-computer,short,near 0.99,Define System.,Define a system.
+9-computer,long,exact,Explain the Von Neumann architecture of a computer.,Explain the Von Neumann Architecture of a computer.
+9-computer,long,exact,Describe the different data backup methods.,Describe the different data backup methods.
+9-computer,long,exact,Explore all steps related to Generating Business Idea.,Explore all steps related to Generating Business Idea.
+9-computer,long,near 0.98,What is meant by protocols in data communication? Explain its different types.,What is meant by protocols in data communication. Explain its different types.
+9-maths,mcq,exact,A ∩ B = B ∩ A is known as,A ∪ B = B ∪ A is known as
+9-maths,mcq,exact,A ∪ (B ∪ C) = (A ∪ B) ∪ C is known as,A ∩ (B ∩ C) = (A ∩ B) ∩ C is known as
+9-maths,short,exact,"Let U = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 }, A = { 2, 4, 6, 8, 10 }, and C = { 1, 3, 5, 7, 9","Let U = { 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 }, A = { 2, 4, 6, 8, 10 }, and C = { 1, 3, 5, 7, 9"
+9-maths,short,exact,"Using the Venn diagrams, if necessary, find the single sets equal to the following.
+A ∪ U","Using the Venn diagrams, if necessary, find the single sets equal to the following.
+A ∩ U"
+9-maths,short,exact,"If A = { 1, 2, 3 }, B = { 4, 5, 6 } then find
+A ∩ B","If A = { 1, 2, 3 }, B = { 4, 5, 6 } then find
+A ∪ B"
+9-maths,short,exact,Define sets.,Define sets.
+9-maths,short,exact,"Factorize the expression.
+a4 + 64b4","Factorize the expression.
+a4 + 64b4"
+9-maths,short,exact,"Factorize
+x2 + 9x + 14","Factorize:
+x2 + 9x + 14"
+9-maths,short,exact,"Factorize
+2x2 + 17x + 26","Factorize:
+2x2 + 17x + 26"
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cos θ.","For the right-angle triangle, find the trigonometric ratio cos θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio tan θ.","For the right-angle triangle, find the trigonometric ratio tan θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio sec θ.","For the right-angle triangle, find the trigonometric ratio sec θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cosec θ.","For the right-angle triangle, find the trigonometric ratio cosec θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cot Ï•.","For the right-angle triangle, find the trigonometric ratio cot Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio tan Ï•.","For the right-angle triangle, find the trigonometric ratio tan Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cosec Ï•.","For the right-angle triangle, find the trigonometric ratio cosec Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cos Ï•.","For the right-angle triangle, find the trigonometric ratio cos Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio sin θ.","For the right-angle triangle, find the trigonometric ratio sin θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cos θ.","For the right-angle triangle, find the trigonometric ratio cos θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio tan θ.","For the right-angle triangle, find the trigonometric ratio tan θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio sec θ.","For the right-angle triangle, find the trigonometric ratio sec θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cosec θ.","For the right-angle triangle, find the trigonometric ratio cosec θ."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cot Ï•.","For the right-angle triangle, find the trigonometric ratio cot Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio tan Ï•.","For the right-angle triangle, find the trigonometric ratio tan Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cosec Ï•.","For the right-angle triangle, find the trigonometric ratio cosec Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio sec Ï•.","For the right-angle triangle, find the trigonometric ratio sec Ï•."
+9-maths,short,exact,"For the right-angle triangle, find the trigonometric ratio cos Ï•.","For the right-angle triangle, find the trigonometric ratio cos Ï•."
+9-maths,short,exact,"Find the value of the trigonometric ratio without using the calculator.
+sec 300","Find the value of the trigonometric ratio without using the calculator.
+sec 300"
+9-maths,short,exact,"Find the values of x, y and z from the right angle triangle.","Find the values of x, y and z from the right angle triangle."
+9-maths,short,exact,"Find the values of x, y and z from the right angle triangle.","Find the values of x, y and z from the right angle triangle."
+9-maths,short,exact,"Find the values of x, y and z from the right angle triangle.","Find the values of x, y and z from the right angle triangle."
+9-maths,short,exact,"Find the distance between the two given points.
+A \left (-\sqrt{5},-\frac{1}{3}\right ) , ","Find the distance between the two given points.
+A \left (-\sqrt{5},-\frac{1}{3}\right ) , "
+9-maths,short,exact,"Write the converse, inverse, and contrapositive of the conditionals:
+~p → ~q","Write the converse, inverse, and contrapositive of the conditionals:
+~p → q"
+9-maths,short,exact,"Write the converse, inverse, and contrapositive of the conditionals:
+~q → p","Write the converse, inverse, and contrapositive of the conditionals:
+q → p"
+9-maths,short,exact,"Construct the Table
+p ∨ q","Construct the Table
+p ∧ q"
+9-maths,short,exact,"Construct the table
+p → q","Construct the Table
+p ∧ q"
+9-maths,short,exact,Find the unknown value in the following.,Find the unknown value in the following.
+9-maths,short,exact,Find the unknown value in the following.,Find the unknown value in the following.
+9-maths,short,exact,Find the unknown value in the following.,Find the unknown value in the following.
+9-maths,short,exact,Find the unknown in the figure:,Find the unknown in the figure:
+9-maths,short,exact,Find the unknown in the figure:,Find the unknown in the figure:
+9-maths,short,exact,Find the unknown in the figure:,Find the unknown in the figure:
+9-maths,short,exact,Find the unknown in the figure:,Find the unknown in the figure:
+9-maths,short,exact,Find the unknown volume in the following similar solids:,Find the unknown volume in the following similar solids:
+9-maths,short,exact,Find the measure of each interior angle of a regular pentagon.,Find the measure of each interior angle of a regular pentagon.
+9-maths,short,exact,What is the plural of locus?,What is the plural of locus?
+9-maths,short,exact,Define median.,Define Median.
+9-maths,short,exact,Define median.,Define Median.
+9-maths,short,exact,Define Mode.,Define mode.
+9-maths,short,exact,Define relative frequency.,Define relative frequency.
+9-maths,short,exact,Define expected frequency.,Define expected frequency.
+9-maths,short,exact,Define sample point.,Define sample point.
+9-maths,short,exact,What is linear function?,What is linear function?
+9-maths,short,near 0.98,"Identify the following as a rational or irrational number.
+π","Identify the following as a rational or irrational number.
+e"
+9-maths,short,near 0.93,"Name the property used:
+If ac < bc and c < 0 then a > b","Name the property used:
+If ac < bc and c > 0 then a < b"
+9-maths,short,near 0.97,"Rationalize the denominator.
+\frac{3}{\sqrt{5}-\sqrt{3}}","Rationalize the denominator of:
+\frac{3}{\sqrt{5}-\sqrt{3}}"
+9-maths,short,near 1.00,"If x = 3 + \sqrt{8} then find the value of:
+x - \frac{1}{x}","If x = 3 + \sqrt{8} then find the value of:
+x + \frac{1}{x}"
+9-maths,short,near 0.97,"If a = \frac{3}{2} , b = \frac{5}{3} and c = \frac{7}{5}, then verify that
+(a + b)c = ac +","If a = \frac{3}{2} , b = \frac{5}{3} and c = \frac{7}{5}, then verify that
+a(b + c) = ab +"
+9-maths,short,near 0.99,Write the general form of logarithm?,Write general form of logarithm?
+9-maths,short,near 0.98,"Write two proper subsets of the following set.
+Z","Write two proper subsets of the following set.
+N"
+9-maths,short,near 0.98,"Write two proper subsets of the following set.
+Q","Write two proper subsets of the following set.
+N"
+9-maths,short,near 0.98,"Write two proper subsets of the following set.
+R","Write two proper subsets of the following set.
+N"
+9-maths,short,near 0.99,"What is the number of elements of the power set of the following set.
+{ a, { b, c } }","What is the number of elements of the power set of the following set.
+{ }"
+9-maths,short,near 0.98,"Write down the power set of the following set.
+{ Ø }","Write down the power set of the following set.
+{ +, -, ×, ÷ }"
+9-maths,short,near 0.98,"Write down the power set of the following set.
+{ a, { b, c } }","Write down the power set of the following set.
+{ +, -, ×, ÷ }"
+9-maths,short,near 0.97,Consider the adjacent Venn diagram representing the students enrolled in different courses,Consider the adjacent Venn diagram representing the students enrolled in different courses
+9-maths,short,near 0.96,Consider the adjacent Venn diagram representing the students enrolled in different courses,Consider the adjacent Venn diagram representing the students enrolled in different courses
+9-maths,short,near 1.00,"If U = { 1, 2, 3,..., 20 } and A = { 1, 3, 5,..., 19 }, verify the following:
+A ∩ U = A","If U = { 1, 2, 3,..., 20 } and A = { 1, 3, 5,..., 19 }, verify the following:
+A ∪ A' = ∪"
+9-maths,short,near 0.98,"If U = { 1, 2, 3,..., 20 } and A = { 1, 3, 5,..., 19 }, verify the following:
+A ∩ A' = Φ","If U = { 1, 2, 3,..., 20 } and A = { 1, 3, 5,..., 19 }, verify the following:
+A ∪ A' = ∪"
+9-maths,short,near 0.99,"Let A = { 2, 4, 6, 8, 10 }, B = { 1, 2, 3, 4, 5 } then find
+A - B","Let A = { 2, 4, 6, 8, 10 }, B = { 1, 2, 3, 4, 5 } then find
+A ∪ B"
+9-maths,short,near 1.00,"Using the Venn diagrams, if necessary, find the single sets equal to the following.
+A ∩ U","Using the Venn diagrams, if necessary, find the single sets equal to the following.
+A'"
+9-maths,short,near 0.99,"Using the Venn diagrams, if necessary, find the single sets equal to the following.
+A ∪ Ø","Using the Venn diagrams, if necessary, find the single sets equal to the following.
+A'"
+9-maths,short,near 0.98,"Using the Venn diagrams, if necessary, find the single sets equal to the following.
+Ø ∩ Ø","Using the Venn diagrams, if necessary, find the single sets equal to the following.
+A'"
+9-maths,short,near 1.00,"Use Venn diagrams to verify the following:
+(A - B)' ∩ B = B","Use Venn diagrams to verify the following:
+A - B = A ∪ B'"
+9-maths,short,near 1.00,"From suitable properties of union and intersection, deduce the following results.
+A ∪ ( A ","From suitable properties of union and intersection, deduce the following results.
+A ∩ ( A "
+9-maths,short,near 0.96,"Out of the 180 students who appeared in the annual examination, 120 passed the math test, ","Out of the 180 students who appeared in the annual examination, 120 passed the math test, "
+9-maths,short,near 0.97,"Out of the 180 students who appeared in the annual examination, 120 passed the math test, ","Out of the 180 students who appeared in the annual examination, 120 passed the math test, "
+9-maths,short,near 1.00,Write distributive property of intersection over union?,Write distributive property of union over intersection?
+9-maths,short,near 0.99,"Factorize:
+x2 - 6x + 8","Factorize:
+x2 + 6x + 8"
+9-maths,short,near 0.98,"Represent to number line.
+x ≤ 1",Represent x < 1 to number line.
+9-maths,short,near 0.97,"For the right-angle triangle, find the trigonometric ratio sin θ.","For the right-angle triangle, find the trigonometric ratio sin θ"
+9-maths,short,near 0.96,"For the right-angle triangle, find the trigonometric ratio cos Ï•.","For the right-angle triangle, find the trigonometric ratio cos θ."
+9-maths,short,near 0.96,"For the right-angle triangle, find the trigonometric ratio tan Ï•.","For the right-angle triangle, find the trigonometric ratio tan θ."
+9-maths,short,near 0.96,"For the right-angle triangle, find the trigonometric ratio sec Ï•.","For the right-angle triangle, find the trigonometric ratio sec θ."
+9-maths,short,near 0.97,"For the right-angle triangle, find the trigonometric ratio cosec Ï•.","For the right-angle triangle, find the trigonometric ratio cosec θ."
+9-maths,short,near 1.00,For the right-angle triangle ABC find the trigonometric ratio for which m∠A = Ï• and m∠C =,For the right-angle triangle ABC find the trigonometric ratio for which m∠A = Ï• and m∠C =
+9-maths,short,near 1.00,For the right-angle triangle ABC find the trigonometric ratio for which m∠A = Ï• and m∠C =,For the right-angle triangle ABC find the trigonometric ratio for which m∠A = Ï• and m∠C =
+9-maths,short,near 1.00,For the right-angle triangle ABC find the trigonometric ratio for which m∠A = Ï• and m∠C =,For the right-angle triangle ABC find the trigonometric ratio for which m∠A = Ï• and m∠C =
+9-maths,short,near 1.00,"Fill in the blank.
+sin 600 = sin (900 - 300) = ______________","Fill in the blank.
+sin 300 = sin ( 900 - 600) = ______________"
+9-maths,short,near 1.00,"Fill in the blank.
+cos 600 = cos (900 - 300) = ______________","Fill in the blank.
+cos 300 = cos ( 900 - 600) = ______________"
+9-maths,short,near 1.00,"Fill in the blank.
+tan 600 = tan ( 900 - 300) = ______________","Fill in the blank.
+tan 300 = tan ( 900 - 600) = ______________"
+9-maths,short,near 0.99,"Describe the location in the plane of the point P(x, y), for which
+x = 0","Describe the location in the plane of the point P(x, y), for which
+x > 0"
+9-maths,short,near 0.99,"Describe the location in the plane of the point P(x, y), for which
+y = 0","Describe the location in the plane of the point P(x, y), for which
+x > 0"
+9-maths,short,near 1.00,"Describe the location in the plane of the point P(x, y), for which
+y > 0","Describe the location in the plane of the point P(x, y), for which
+x > 0"
+9-maths,short,near 1.00,"Describe the location in the plane of the point P(x, y), for which
+x > 0, y ≤ 0","Describe the location in the plane of the point P(x, y), for which
+x > 0, y > 0"
+9-maths,short,near 0.97,"Describe the location in the plane of the point P(x, y), for which
+y = 0, x = 0","Describe the location in the plane of the point P(x, y), for which
+x > 0, y > 0"
+9-maths,short,near 1.00,"Show that points are collinear.
+A (-3, 6), B (3, 2), C (6, 0)","Show that the points are collinear.
+A(-3, 6), B(3, 2), C(6, 0)"
+9-maths,short,near 0.98,Find the equation of straight line if it is perpendicular to a line with slope-6 and its y,Find an equation of the straight line if it is perpendicular to a line slope-6 and its y-i
+9-maths,short,near 0.98,"Find the equation of line through the points
+(-2, 1), (6, -4)","Find an equation of line through the points
+(-2, 1), B(6, -4)"
+9-maths,short,near 0.97,"All points P(x, y) with a > 0, y < 0 locate in which quadrant?","All points P(x, y) with x < 0, y > 0 locate is which quadrant?"
+9-maths,short,near 1.00,"Write the converse, inverse, and contrapositive of the conditionals:
+q → p","Write the converse, inverse, and contrapositive of the conditionals:
+~p → q"
+9-maths,short,near 1.00,"Write the truth table of the following:
+~(~q ∨ ~p)","Write the truth table of the following:
+~(p ∨ ~q)"
+9-maths,short,near 0.99,"Write the truth table of the following:
+(p ∨ q) ↔ (p ∧ q)","Write the truth table of the following:
+~(p ∨ ~q)"
+9-maths,short,near 0.98,"What is meant by ""↔""?",What is meant by ~P?
+9-maths,short,near 1.00,"Construct the table
+q → p","Construct the Table
+p ∧ q"
+9-maths,short,near 1.00,The perimeter of a regular octagon is 48 cm. Another octagon has sides that are 1.2 times ,The perimeter of a regular octagon is 48 cm. Another octagon has sides that are 1.2 times 
+9-maths,short,near 0.97,Ten boys work on a petrol pump station. They get weekly wages as follows: Wages (in Rs.): ,Ten boys work on a petrol pump station. They get weekly wages as follows: Wages (in Rs.): 
+9-maths,short,near 0.96,"The monthly attendance of 10 students for their lunch in the hostel is recorded as: 21, 15","The monthly attendance of 10 students for their lunch in the hostel is recorded as: 21, 15"
+9-maths,short,near 1.00,"Let A, B and C are three missiles and they are fired at a target. If the probabilities of ","Let A, B and C are three missiles and they are fired at a target. If the probabilities of "
+9-maths,short,near 1.00,"Let A, B and C are three missiles and they are fired at a target. If the probabilities of ","Let A, B and C are three missiles and they are fired at a target. If the probabilities of "
+9-maths,short,near 0.97,A bag contains 5 blue balls and 8 green balls. Find the probability of selecting at random,A bag contains 5 blue balls and 8 green balls. Find the probability of selecting at random
+9-maths,short,near 0.96,A bag contains 5 blue balls and 8 green balls. Find the probability of selecting at random,A bag contains 5 blue balls and 8 green balls. Find the probability of selecting at random
+9-maths,short,near 0.96,"One alphabet is selected at random from the word ""MATHEMATICS"". Find the probability of ge","One alphabet is selected at random from the word ""MATHEMATICS"". Find the probability of ge"
+9-maths,short,near 1.00,"Find the relative frequency of given data.
+X 2 3 4 5 6 7 8
+f 3 5 6 9 10 8 2","Find the relative frequency of the given data.
+X 2 3 4 5 6 7 8
+f 3 5 6 9 10 8 2"
+9-maths,short,near 0.99,"Find the average number of times getting 1 to 6, when a fair dice is rolled 300 times.","Find the average number of times getting 1 or 6, when a fair dice is rolled 300 times."
+9-maths,short,near 0.98,"An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele","An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele"
+9-maths,short,near 0.98,"An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele","An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele"
+9-maths,short,near 0.97,"An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele","An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele"
+9-maths,short,near 0.99,"An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele","An urn contains 10 red balls, 5 green balls and 8 blue balls. Find the probability of sele"
+9-maths,short,near 0.96,Three coins are tossed together. What is the probability of getting not exactly two heads,Three coins are tossed together. What is the probability of getting exactly three heads
+9-maths,long,exact,Consider the sets P = { x: x is a prime number and 0 < x ≤ 20 } and Q = { x: x is a diviso,Consider the sets P = { x: x is a prime number and 0 < x ≤ 20 } and Q = { x: x is a diviso
+9-maths,long,exact,Find the unknown side and angle of the triangle.,Find the unknown side and angle of the triangle.
+9-maths,long,exact,Calculate the value of 'x,Calculate the value of 'x'
+9-maths,long,exact,"Prove that for any two non-empty sets A and B,
+(A ∩ B)' = A' ∪ B'","Prove that for any two non-empty sets A and B,
+(A ∪ B)' = A' ∩ B'"
+9-maths,long,exact,Find the value of x in the figure:,Find the value of x in the figure:
+9-maths,long,exact,Find the value of x in the figure:,Find the value of x in the figure:
+9-maths,long,exact,Find the missing value in the similar solid.,Find the missing value in the similar solid.
+9-maths,long,exact,Find the missing value in the similar solid.,Find the missing value in the similar solid.
+9-maths,long,exact,Find the missing value in the similar solid.,Find the missing value in the similar solid.
+9-maths,long,near 1.00,"If x = 3 + \sqrt{8} then find the value of:
+x^{2} - \frac{1}{x^{2}}","If x = 3 + \sqrt{8} then find the value of:
+x^{2} + \frac{1}{x^{2}}"
+9-maths,long,near 0.99,A survey of 130 customers in a shopping mall was conducted in which they were asked about ,A survey of 130 customers in a shopping mall was conducted in which they were asked about 
+9-maths,long,near 0.98,A survey of 130 customers in a shopping mall was conducted in which they were asked about ,A survey of 130 customers in a shopping mall was conducted in which they were asked about 
+9-maths,long,near 0.95,"Let, U = { x: x is an integer and 0 < x ≤ 150 }, G = { x: x = 2m for integer m and 0 ≤ m ≤","Let, U = { x: x is an integer and 0 < x ≤ 150 }, G = { x: x = 2m for integer m and 0 ≤ m ≤"
+9-maths,long,near 0.99,"A shopping mall has 150 employees labelled 1 to 150, representing the Universal set U. The","A shopping mall has 150 employees labelled 1 to 150, representing the Universal set U. The"
+9-maths,long,near 0.97,A survey was conducted in which 130 people were asked about their favourite foods. The sur,A survey was conducted in which 130 people were asked about their favourite foods. The sur
+9-maths,long,near 0.97,A survey was conducted in which 130 people were asked about their favourite foods. The sur,A survey was conducted in which 130 people were asked about their favourite foods. The sur
+9-maths,long,near 0.96,A survey was conducted in which 130 people were asked about their favourite foods. The sur,A survey was conducted in which 130 people were asked about their favourite foods. The sur
+9-maths,long,near 0.99,"Verify the properties for the sets A, B and C given below. Distributivity of intersection ","Verify the properties for the sets A, B and C given below. Distributivity of Union over in"
+9-maths,long,near 1.00,"Verify the properties for the sets A, B and C given below. Distributivity of intersection ","Verify the properties for the sets A, B and C given below. Distributivity of Union over in"
+9-maths,long,near 0.98,"Verify the properties for the sets A, B and C given below. Distributivity of Union over in","Verify the properties for the sets A, B and C given below. Distributivity of intersection "
+9-maths,long,near 0.99,"In a software house of a city with 300 software developers, a survey was conducted to dete","In a software house of a city with 300 software developers, a survey was conducted to dete"
+9-maths,long,near 0.99,"In a software house of a city with 300 software developers, a survey was conducted to dete","In a software house of a city with 300 software developers, a survey was conducted to dete"
+9-maths,long,near 0.98,"In a software house of a city with 300 software developers, a survey was conducted to dete","In a software house of a city with 300 software developers, a survey was conducted to dete"
+9-maths,long,near 0.96,"Find HCF by division method.
+6x3 - 17x2 - 5x + 6, 6x3 - 5x2 - 3x + 2","Find HCF by using division method.
+6x3 - 17x2 - 5x + 6, 6x3 - 5x2 - 3x + 2"
+9-maths,long,near 0.96,"Find the square root of the polynomial by division method.
+4x4 - 28x3 + 37x2 + 42x + 9","Find the square root of the polynomials by division method.
+4x4 - 28x3 + 37x2 + 42x + 9"
+9-maths,long,near 0.97,"Find the square root of the polynomial by division method.
+121x4 - 198x3 - 183x2 + 216x + ","Find the square root of the polynomials by division method.
+121x4 - 198x3 - 183x2 + 216x +"
+9-maths,long,near 0.97,"Find the square root of the polynomial by division method.
+x4 - 10x3y + 27x2y2 - 10xy3 + y","Find the square root of the polynomials by division method.
+x4 - 10x3y + 27x2y2 - 10xy3 + "
+9-maths,long,near 0.96,"Find the square root of the polynomial by division method.
+4x4 - 12x3 + 37x2 - 42x + 49","Find the square root of the polynomials by division method.
+4x4 - 12x3 + 37x2 - 42x + 49"
+9-maths,long,near 1.00,"Evaluate:
+sin 600 cos 300 - cos 600 sin 300","Evaluate:
+sin 600 cos 300 + cos 600 sin 300"
+9-maths,long,near 1.00,"Evaluate:
+cos 600 cos 300 + sin 600 sin 300","Evaluate:
+sin 600 cos 300 + cos 600 sin 300"
+9-maths,long,near 0.97,The length of perpendicular from the origin to a line is 5 units and the inclination of th,The length of perpendicular from the origin to a line in 5 units and the inclination of th
+9-maths,long,near 0.97,"Two partners, Mr. Aslam and Mrs. Kalsoom run a company. In the following data the weekly w","Two partners, Mr. Aslam and Mrs. Kalsoom run a company. In the following data the weekly w"
+9-maths,long,near 0.98,"Two partners, Mr. Aslam and Mrs. Kalsoom run a company. In the following data the weekly w","Two partners, Mr. Aslam and Mrs. Kalsoom run a company. In the following data the weekly w"
+9-physics,mcq,exact,The energy possessed by a body by virtue of its position is:,The energy possessed by a body by virtue of its position is:
+9-physics,mcq,exact,What is the process of removing magnetism from a material?,What is the process of removing magnetism from a material?
+9-physics,mcq,exact,The SI unit of power is:,The SI unit of power is:
+9-physics,short,exact,What does the area under a speed-time graph represent?,What does the area under a speed-time graph represent?
+9-physics,short,exact,Define inertia.,Define inertia.
+9-physics,short,exact,State newton’s second law of motion.,State Newton's Second law of motion.
+9-physics,short,exact,State newton’s third law of motion.,State Newton's third law of motion.
+9-physics,short,exact,What is friction?,What is friction?
+9-physics,short,exact,Define atmospheric pressure.,Define atmospheric pressure.
+9-physics,short,exact,Define quantum mechanics.,Define quantum mechanics.
+9-physics,short,exact,List the main steps of scientific method.,List the main steps of scientific method.
+9-physics,short,exact,Distinguish between a theory and a law of physics.,Distinguish between a theory and a law of physics.
+9-physics,short,exact,What is the basis of laser technology?,What is the basis of laser technology?
+9-physics,short,near 1.00,The figure given below shows the distance-time graph for the travel of cyclist. Find the v,The figure given below shows the distance-time graph for the travel of a cyclist. Find the
+9-physics,short,near 1.00,What does the area under a speed-time graph represent?,What does the area under speed-time graph represent?
+9-physics,short,near 1.00,Can displacement be zero while distance is not zero?,Can distance be zero while displacement is not zero?
+9-physics,short,near 0.98,How will you measure the volume if the object is lighter than liquid?,How will you measure the volume of the object is lighter than the liquid?
+9-physics,short,near 0.99,What is the strength of a magnetic field?,What is strength of magnetic field?
+9-physics,short,near 0.98,What is an electromagnet?,What is Electromagnet?
+9-physics,short,near 1.00,What is permanent magnet?,What is a permanent magnet?
+9-physics,long,exact,Describe the method for taking reading with vernier calipers.,Describe the method for taking reading with vernier calipers.
+9-physics,long,exact,What is terminal velocity? Explain.,What is Terminal Velocity? Explain.
+9-physics,long,exact,State and explain the principle of conservation of momentum.,State and explain the principle of conservation of momentum.
+9-physics,long,exact,State and explain Newton's third Law of Motion.,State and explain Newton's third law of motion.
+9-physics,long,exact,Define Kinetic Energy and derive its relation.,Define kinetic energy and derive its relation.
+9-physics,long,exact,State and explain Hooke's law.,State and explain Hooke's law.
+9-physics,long,exact,"Differentiate between paramagnetic, diamagnetic and ferromagnetic materials with reference","Differentiate between paramagnetic, diamagnetic and ferromagnetic materials with reference"
+9-physics,long,exact,"Differentiate the terms science, technology and engineering with examples.","Differentiate the terms, science, technology and engineering with examples."
+9-physics,long,exact,What is scientific method? Describe its main steps with examples.,What is scientific method? Describe its main steps with examples.
+9-physics,long,near 0.99,A bullet of mass m₁ is fired by a gun of m₂. Find the velocity of the gun in terms of velo,A bullet of mass m₁ is fired by a gun of mass m₂. Find the velocity of the gun in terms of
+9-physics,long,near 1.00,Explain the kinetic molecular theory of matter.,Explain kinetic molecular theory of matter.
+10-biology,mcq,exact,Darwin's finches on the Galapagos Islands are an example of:,Darwin's finches on the Galapagos Islands are an example of:
+10-biology,mcq,exact,Speciation begins when:,Speciation begins when:
+10-biology,mcq,exact,Allopatric speciation occurs mainly due to:,Allopatric speciation occurs mainly due to:
+10-biology,mcq,exact,Which of the following may cause sympatric speciation?,Which of the following may cause sympatric speciation?
+10-biology,mcq,exact,Which is an example of a geographical barrier in allopatric speciation?,Which is an example of a geographical barrier in allopatric speciation?
+10-biology,mcq,exact,Sympatric speciation occurs when:,Sympatric speciation occurs when:
+10-biology,short,exact,State the role of salivary glands in digestion.,State the role of salivary glands in digestion.
+10-biology,short,exact,What do you know about the dorsal root and the ventral root of spinal cord?,What do you know about the dorsal root and the ventral root of spinal cord?
+10-biology,short,near 1.00,What are carcinogens? Name any two carcinogens present in the cigarettes.,What are carcinogens? Name any two carcinogens present in cigarettes.
+10-biology,short,near 1.00,Enlist the main parts of human urinary system.,Enlist the main parts of the human urinary system.
+10-biology,short,near 0.99,Name the major parts of the nephron.,Name the major parts of a nephron.
+10-biology,long,exact,Describe the absorption of food in small intestine.,Describe the absorption of food in small intestine.
+10-biology,long,exact,Write a short note on the major parts of the human air passageway.,Write a short note on the major parts of the human air passageway.
+10-biology,long,exact,"Describe the functions and locations of the bronchus, trachea and alveoli.","Describe the functions and locations of the bronchus, trachea, and alveoli."
+10-biology,long,exact,Explain the structure of the heart with a diagram.,Explain the structure of the heart with a diagram.
+10-biology,long,exact,Explain the harmful effects of smoking related to heart diseases.,Explain the harmful effects of smoking related to heart diseases.
+10-biology,long,exact,Describe the process of pressure filtration and re-absorption in kidneys.,Describe the process of pressure filtration and re-absorption in kidneys.
+10-biology,long,exact,"Write a comprehensive note on kidney stones describing the causes, symptoms and treatments","Write a comprehensive note on kidney stones describing the causes, symptoms and treatments"
+10-biology,long,exact,Write down the symptoms and causes of kidney failure.,Write down the symptoms and causes of kidney failure.
+10-biology,long,exact,Describe the role of hormones in male sexual development.,Describe the role of hormones in male sexual development.
+10-biology,long,exact,Describe the role of hormones in female sexual development.,Describe the role of hormones in female sexual development.
+10-biology,long,exact,Explain AIDS as an example of sexually transmitted diseases.,Explain AIDS as an example of sexually transmitted diseases.
+10-biology,long,exact,Write a note on the structure and composition of chromosome.,Write a note on the structure and composition of chromosome.
+10-biology,long,exact,Describe how DNA and RNA take part in the synthesis of a protein.,Describe how DNA and RNA take part in the synthesis of a protein.
+10-biology,long,exact,Describe Mendel's experiment on two-character inheritance and state the law he proposed.,Describe Mendel's experiment on two-character inheritance and state the law he proposed.
+10-biology,long,exact,How do genes control the traits and characteristics of an organism?,How do genes control the traits and characteristics of an organism?
+10-biology,long,exact,Explain the role of yeast in the production of bread and ethanol.,Explain the role of yeast in the production of bread and ethanol.
+10-biology,long,exact,Describe the advantages of gene editing.,Describe the advantages of gene editing.
+10-biology,long,exact,Describe the roles of T-cells and B-cells in immunity.,Describe the roles of T-cells and B-cells in immunity.
+10-biology,long,exact,Write a note on blood clotting.,Write a note on blood clotting.
+10-biology,long,exact,Write a note on the observations Darwin made during his voyage.,Write a note on the observations Darwin made during his voyage.
+10-biology,long,exact,Explain the theory of evolution by natural selection.,Explain the theory of evolution by natural selection.
+10-biology,long,exact,Justify how fossil record provides an evidence of evolution.,Justify how fossil record provides an evidence of evolution.
+10-biology,long,exact,What are vestigial structures? Explain how they provide evidence of evolution.,What are vestigial structures? Explain how they provide evidence of evolution.
+10-biology,long,near 0.97,Explain the structure and function of stomach.,Explain the structure and functions of stomach.
+10-biology,long,near 0.95,Explain how blood transports materials throughout the human body?,Explain how blood transports materials throughout the human body.
+10-biology,long,near 0.99,"Compare the structure and function of artery, a vein and a capillary.","Compare the structure and function of an artery, a vein and a capillary."
+10-biology,long,near 1.00,Describe a structure of a nephron and draw a labelled diagram.,Describe the structure of a nephron and draw a labelled diagram.
+10-biology,long,near 1.00,What is tubular secretion? How it helps in removing wastes from the blood?,What is tubular secretion? How it helps in removing wastes from blood?
+10-biology,long,near 0.97,What are the differences and similarities among the three types of neurons.,What are the differences and similarities among the three types of neurons?
+10-biology,long,near 1.00,What is meant by reflex action? Describe an example of reflex action and identify reflex a,What is meant by reflex action? Describe an example of reflex action and identify the refl
+10-biology,long,near 1.00,State the hormones of pituitary gland and write their functions.,State the hormones of the pituitary gland and write their functions.
+10-biology,long,near 1.00,Describe the functions of the major parts of the male reproductive system.,Describe the functions of the major parts of male reproductive system.
+10-biology,long,near 0.94,Explain with examples that medical biotechnology has advanced health care in diabetes and ,Explain with examples that medical biotechnology has advanced healthcare in diabetes and c
+10-biology,long,near 0.99,Write a note an homologous structures as an evidence of evolution.,Write a note on homologous structures as an evidence of evolution.
+10-chemistry,mcq,exact,Ionic compounds usually exist as:,Ionic compounds usually exist as:
+10-chemistry,short,exact,Differentiate between evaporation and boiling.,Differentiate between evaporation and boiling.
+10-chemistry,short,exact,What is sublimation printing?,What is Sublimation Printing?
+10-chemistry,short,exact,Why must lead (II) chloride be heated before electrolysis?,Why must lead (II) chloride be heated before electrolysis?
+10-chemistry,short,exact,How does concentration affect the rate of reaction?,How does concentration affect the rate of reaction?
+10-chemistry,short,exact,Define activation energy.,Define activation energy.
+10-chemistry,short,exact,What is a crystal lattice?,What is a crystal lattice?
+10-chemistry,short,exact,How is nitrogen obtained from air?,How is nitrogen obtained from air?
+10-chemistry,short,exact,Why is dissolved oxygen considered an indicator of water quality?,Why is dissolved oxygen considered an indicator of water quality?
+10-chemistry,short,exact,Deduce the monomer from the following addition polymers.,Deduce the monomer from the following addition polymers.
+10-chemistry,short,exact,Why do plastics cause environmental problems?,Why do plastics cause environmental problems?
+10-chemistry,short,near 0.96,Why does the temperature of water remain constant during boiling?,Why does temperature remain constant during boiling?
+10-chemistry,short,near 0.96,How hydrogen gas is produced from methane?,How is hydrogen produced from methane?
+10-chemistry,short,near 0.99,Why do members of a homologous series have similar chemical properties?,Why the members of a homologous series have similar chemical properties?
+10-chemistry,short,near 0.98,Difference between glucose and fructose?,What is the difference between glucose and fructose?
+10-chemistry,short,near 0.99,Write down the sources of Vitamin D? Which diseases are caused by its deficiency?,Write down the sources of Vitamin A? Which diseases are caused by its deficiency?
+10-chemistry,long,exact,Draw heating curve for the physical changes water undergoes with change in temperature.,Draw heating curve for the physical changes water undergoes with change in temperature.
+10-chemistry,long,exact,Describe the main points of the collision theory of reaction rate.,Describe the main points of the collision theory of reaction rate.
+10-chemistry,long,exact,Write briefly about the role enzymes play in our body as biological catalysts.,Write briefly about the role enzymes play in our body as biological catalysts.
+10-chemistry,long,exact,How does chemical kinetics play an important role in the food industry?,How does chemical kinetics play an important role in the food industry?
+10-chemistry,long,exact,Explain the methods of preparation of two soluble salts.,Explain the methods of preparation of two soluble salts.
+10-chemistry,long,exact,Explain the formation of sodium chloride crystal?,Explain the formation of sodium chloride crystal?
+10-chemistry,long,exact,Explain the production of ammonia on industrial scale.,Explain the production of ammonia on industrial scale.
+10-chemistry,long,exact,Explain the formation and properties of acidic and basic oxides.,Explain the formation and properties of acidic and basic oxides.
+10-chemistry,long,exact,Differentiate between first and second group metals based on their reactivities with oxyge,Differentiate between first and second group metals based on their reactivities with oxyge
+10-chemistry,long,exact,Describe the role of oxides of nitrogen in the formation of PAN and the acid rain.,Describe the role of oxides of nitrogen in the formation of PAN and the acid rain.
+10-chemistry,long,exact,How domestic water supply can be made fit for drinking?,How domestic water supply can be made fit for drinking?
+10-chemistry,long,exact,How can you avoid the negative effects of pollutants present in water?,How can you avoid the negative effects of pollutants present in water?
+10-chemistry,long,exact,"What are the main functions of nitrogenous, phosphatic and potassium fertilizers?","What are the main functions of nitrogenous, phosphatic and potassium fertilizers?"
+10-chemistry,long,exact,Explain structural formula giving examples.,Explain structural formula giving examples.
+10-chemistry,long,exact,Which properties of petroleum fractions change with their boiling points?,Which properties of petroleum fractions change with their boiling points?
+10-chemistry,long,exact,Which properties of petroleum fractions change with their boiling points?,Which properties of petroleum fractions change with their boiling points?
+10-chemistry,long,exact,Describe the applications of ethanol in pharmaceutical and cosmetic industries?,Describe the applications of ethanol in pharmaceutical and cosmetic industries?
+10-chemistry,long,exact,Differentiate between addition and condensation polymerizations.,Differentiate between addition and condensation polymerizations.
+10-chemistry,long,exact,Describe the effects of synthetic polymers on the environment.,Describe the effects of synthetic polymers on the environment.
+10-chemistry,long,near 0.96,Describe which salts are soluble in water and which are insoluble?,Describe which salts are soluble in water and which are insoluble.
+10-chemistry,long,near 0.94,Describe the contact process for the production of sulphuric acid?,Describe the contact process for the production of sulphuric acid.
+10-chemistry,long,near 0.96,What are fertilizers? Mention the essential qualities of a good fertilizer?,What are fertilizers? Mention the essential qualities of a good fertilizer.
+10-chemistry,long,near 0.96,Give a comparison of fermentation reaction and catalytic hydration of ethene for the prepa,Give a comparison of fermentation reaction and catalytic hydration of ethene for the prepa
+10-chemistry,long,near 0.94,Describe the preparation of ethanol by fermentation process?,Describe the preparation of ethanol by fermentation process.
+10-chemistry,long,near 0.96,Explain fermentation reaction which is used to prepare acetic acid on commercial scale?,Explain fermentation reaction which is used to prepare acetic acid on commercial scale.
+10-chemistry,long,near 0.95,Describe the role of synthetic polymers in the textile industry?,Describe the role of synthetic polymers in the textile industry.
+10-chemistry,long,near 0.94,Describe the effects of synthetic polymers on the environment?,Describe the effects of synthetic polymers on the environment.
+10-computer,mcq,exact,Mobile phones collect which types of data automatically?,Mobile phones collect which types of data automatically?
+10-computer,mcq,exact,Data is the most important part of AI because:,Data is the most important part of AI because:
+10-computer,mcq,exact,What is bias in AI?,What is bias in AI?
+10-computer,mcq,exact,Why is fairness important in AI?,Why is fairness important in AI?
+10-computer,mcq,exact,Which of the following is an example of Natural Language Processing (NLP)?,Which of the following is an example of Natural Language Processing (NLP)?
+10-computer,mcq,exact,What type of data helps AI make better decisions?,What type of data helps AI make better decisions?
+10-computer,mcq,exact,Which tool uses AI to understand human voice?,Which tool uses AI to understand human voice?
+10-computer,mcq,exact,An AI trained with poor-quality data can:,An AI trained with poor-quality data can:
+10-computer,mcq,exact,What is a challenge of using AI?,What is a challenge of using AI?
+10-computer,mcq,exact,AI learns better with both types of data:,AI learns better with both types of data:
+10-computer,mcq,exact,What type of data helps AI make better decisions?,What type of data helps AI make better decisions?
+10-computer,mcq,exact,Which law specifically protects the personal data of children under 13?,Which law specifically protects the personal data of children under 13?
+10-computer,mcq,exact,Quantity of data in AI refers to:,Quantity of data in AI refers to:
+10-computer,mcq,exact,What is the role of robots in factories?,What is the role of robots in factories?
+10-computer,mcq,exact,Quality of data means:,Quality of data means:
+10-computer,mcq,exact,What was the amount of the fine imposed on Google and YouTube in 2019 for breaking COPPA r,What was the amount of the fine imposed on Google and YouTube in 2019 for breaking COPPA r
+10-computer,mcq,exact,Automatic data collection means:,Automatic data collection means:
+10-computer,mcq,exact,"What is right, fair, and honest in business is called:","What is right, fair, and honest in business is called:"
+10-computer,mcq,exact,A Conflict of Interest can lead to:,A Conflict of Interest can lead to:
+10-computer,short,exact,Why is virtual memory slower than RAM?,Why is virtual memory slower than RAM?
+10-computer,short,exact,Define Confusion matrix.,Define confusion matrix.
+10-computer,short,exact,What is the difference between AI and ML?,What is the difference between AI and ML?
+10-computer,short,exact,What kind of data is used in unsupervised learning?,What kind of data is used in unsupervised learning?
+10-computer,short,exact,How is AI used in daily life?,How is AI used in daily life?
+10-computer,short,exact,How do recommendation systems work?,How do recommendation systems work?
+10-computer,short,exact,What is meant by bias in AI systems?,What is meant by bias in AI systems?
+10-maths,short,exact,"If z = 5 - 2i, then verify that
+|z| = |- z|","If z = 5 - 2i, then verify that
+|z| = |- z|"
+10-maths,short,exact,"Simplify:
+(3 - 4i) (5 - 6i)","Simplify:
+(3 - 4i) (5 - 6i)"
+10-maths,short,exact,What is the standard form of a quadratic equation?,What is the standard form of a quadratic equation?
+10-maths,short,exact,"Name the quadrant which point lie.
+(4, 3)","Name the quadrant which point lie.
+(4, 3)"
+10-maths,short,exact,Name the tail and tip of the vector.,Name the tail and tip of the vector.
+10-maths,short,exact,Name the tail and tip of the vector.,Name the tail and tip of the vector.
+10-maths,short,exact,Name the tail and tip of the vector.,Name the tail and tip of the vector.
+10-maths,short,exact,Name the tail and tip of the vector.,Name the tail and tip of the vector.
+10-maths,short,exact,Name the tail and tip of the vector.,Name the tail and tip of the vector.
+10-maths,short,exact,Find the bearing of point P.,Find the bearing of point P.
+10-maths,short,exact,Find the bearing of point P.,Find the bearing of point P.
+10-maths,short,exact,Find the bearing of point P.,Find the bearing of point P.
+10-maths,short,near 1.00,"If z1 = 2 + 5i,  z2 = 1 − 3i and z3 = 2 + i, then verify
+z1 z2 = z2 z1","If z1 = 2 + 5i,  z2 = 1 − 3i and z3 = 2 + i, then verify
+z1 + z2 = z2 + z1"
+10-maths,short,near 1.00,"If z = 5 - 2i , then verify that
+|z| = |\overline{z}|","If z = 5 - 2i , then verify that
+\overline{z} = z"
+10-maths,short,near 0.96,"Make 'd' as the subject of the formula:
+S = 2a + (n - 1) d","Make 'a' the subject of the formula
+S = 2a + (n - 1)d"
+10-maths,short,near 1.00,"If A = \begin{bmatrix}3&8&2\\5&3&1\\6&0&7\\ \end{bmatrix} , B = \begin{bmatrix}4&1&-2\\3&0","If A = \begin{bmatrix}3&8&2\\5&3&1\\6&0&7\\ \end{bmatrix} , B = \begin{bmatrix}4&1&-2\\3&0"
+10-maths,short,near 1.00,"If A = \begin{bmatrix}5&9\\4&8\\ \end{bmatrix}, B = \begin{bmatrix}3&6\\2&1\\ \end{bmatrix","If A = \begin{bmatrix}5&9\\4&8\\ \end{bmatrix}, B = \begin{bmatrix}3&6\\2&1\\ \end{bmatrix"
+10-maths,short,near 1.00,"If A = \begin{bmatrix}2&4\\1&5\\ \end{bmatrix}, B = \begin{bmatrix}3&4&1\\5&2&7\\ \end{bma","If A = \begin{bmatrix}2&4\\1&5\\ \end{bmatrix}, B = \begin{bmatrix}3&4&1\\5&2&7\\ \end{bma"
+10-maths,short,near 1.00,"If X = \begin{bmatrix}1&-1\\-2&2\\ \end{bmatrix}, Y = \begin{bmatrix}1&2\\3&4\\ \end{bmatr","If X = \begin{bmatrix}1&-1\\-2&2\\ \end{bmatrix}, Y = \begin{bmatrix}1&2\\3&4\\ \end{bmatr"
+10-maths,short,near 0.98,"If X = \begin{bmatrix}1&-1\\-2&2\\ \end{bmatrix}, Y = \begin{bmatrix}1&2\\3&4\\ \end{bmatr","If X = \begin{bmatrix}1&-1\\-2&2\\ \end{bmatrix}, Y = \begin{bmatrix}1&2\\3&4\\ \end{bmatr"
+10-maths,short,near 1.00,If A = \begin{bmatrix}6&-2\\0&3\\ \end{bmatrix} and B = \begin{bmatrix}8&-1\\3&0\\ \end{bm,If A = \begin{bmatrix}6&-2\\0&3\\ \end{bmatrix} and B = \begin{bmatrix}8&-1\\3&0\\ \end{bm
+10-maths,short,near 0.98,"If A = \begin{bmatrix}a&b\\c&d\\ \end{bmatrix}, B = \begin{bmatrix}l&m\\n&p\\ \end{bmatrix","If A = \begin{bmatrix}a&b\\c&d\\ \end{bmatrix}, B = \begin{bmatrix}l&m\\n&p\\ \end{bmatrix"
+10-maths,short,near 0.98,"If A = \begin{bmatrix}2&0\\5&-3\\ \end{bmatrix}, B = \begin{bmatrix}-2\\1\end{bmatrix} the","If A = \begin{bmatrix}2&0\\5&-3\\ \end{bmatrix}, B = \begin{bmatrix}-2\\1\end{bmatrix} the"
+10-maths,short,near 0.97,"If A = \begin{bmatrix}4&2\\7&6\\ \end{bmatrix}, B = \begin{bmatrix}5&5\\8&8\\ \end{bmatrix","If A = \begin{bmatrix}4&2\\7&6\\ \end{bmatrix}, B = \begin{bmatrix}5&5\\8&8\\ \end{bmatrix"
+10-maths,short,near 0.97,"If A = \begin{bmatrix}7&3\\2&1\\ \end{bmatrix}, B = \begin{bmatrix}5&3\\2&4\\ \end{bmatrix","If A = \begin{bmatrix}7&3\\2&1\\ \end{bmatrix}, B = \begin{bmatrix}5&3\\2&4\\ \end{bmatrix"
+10-maths,short,near 0.98,"If A = \begin{bmatrix}7&3\\2&1\\ \end{bmatrix}, B = \begin{bmatrix}5&3\\2&4\\ \end{bmatrix","If A = \begin{bmatrix}7&3\\2&1\\ \end{bmatrix}, B = \begin{bmatrix}5&3\\2&4\\ \end{bmatrix"
+10-maths,short,near 0.98,"If A = \begin{bmatrix}7&3\\2&1\\ \end{bmatrix}, B = \begin{bmatrix}5&3\\2&4\\ \end{bmatrix","If A = \begin{bmatrix}7&3\\2&1\\ \end{bmatrix}, B = \begin{bmatrix}5&3\\2&4\\ \end{bmatrix"
+10-maths,short,near 0.99,"If f(x) = 2x + 5, g (x) = 3x - 2, then find
+f(x) - g (x)","If f(x) = 2x + 5, g (x) = 3x - 2, then find
+f(x) + g (x)"
+10-maths,short,near 1.00,"If f(x) = x + 2, g(x) = 2x + 4, then find
+g(x). f(x)","If f(x) = x + 2, g(x) = 2x + 4, then find
+f(x). g(x)"
+10-maths,short,near 1.00,"Solve and express the solution on number line:
+|2x + 1| = 7","Solve and express the solution on number line:
+|7 - 2x| = 1"
+10-maths,short,near 0.99,"If f(x) = 25 - x2 and g(x) = 5 + x, then find
+f(x) - g(x)","If f(x) = 25 - x2 and g(x) = 5 + x, then find
+f(x) + g(x)"
+10-maths,short,near 0.98,"If f(x) = 25 - x2 and g(x) = 5 + x, then find
+f(x). g(x)","If f(x) = 25 - x2 and g(x) = 5 + x, then find
+f(x) + g(x)"
+10-maths,short,near 1.00,"Plot the point on the coordinate plane.
+B(-3, 3)","Plot the point on the coordinate plane.
+A(3, -3)"
+10-maths,short,near 1.00,"If a = 7i - 3j and b = i + 5j, then find the vectors.
+b - a","If a = 7i - 3j and b = i + 5j, then find the vectors.
+a + b"
+10-maths,short,near 1.00,"If a = 6i - j, b = i + 5j and c = 3i + 5j, then find the magnitude of the vectors.
+c - b -","If a = 6i - j, b = i + 5j and c = 3i + 5j, then find the magnitude of the vectors.
+b - c"
+10-maths,short,near 0.96,"Without using a calculator, here are the exact value for the trigonometric function.
+cot 1","Without using a calculator, here are the exact value for the trigonometric function.
+sin 1"
+10-maths,short,near 0.96,"Without using a calculator, here are the exact value for the trigonometric function.
+sin 1","Without using a calculator, here are the exact value for the trigonometric function.
+cot 1"
+10-maths,short,near 0.96,"Without using a calculator, here are the exact value for the trigonometric function.
+cos 1","Without using a calculator, here are the exact value for the trigonometric function.
+tan 1"
+10-maths,short,near 0.96,"Without using a calculator, here are the exact value for the trigonometric function.
+sec 1","Without using a calculator, here are the exact value for the trigonometric function.
+sin 1"
+10-maths,short,near 0.96,"Without using a calculator, here are the exact value for the trigonometric function.
+cot 1","Without using a calculator, here are the exact value for the trigonometric function.
+sin 1"
+10-maths,short,near 1.00,"Find variance.
+\sumx = 45 , \sumx2 = 421 , n = 5","Find the variance.
+\sumx = 45, \sumx2 = 421, n = 5"
+10-maths,short,near 1.00,"Find standard deviation.
+\sumx = 45 , \sumx2 = 421 , n = 5","Find the standard deviation.
+\sumx = 45, \sumx2 = 421, n = 5"
+10-maths,short,near 0.96,"A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ba","A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ba"
+10-maths,short,near 0.99,"A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ba","A bag contains 4 red balls, 5 white balls, 6 green balls and 3 black balls. Ali draws a ba"
+10-maths,short,near 0.96,If A is an event of a random experiment such that P(A) : P\left (\overline{A}\right ) = 17,If A is an event of a random experiment such that P(A) : P\left (\overline{A}\right ) = 17
+10-maths,long,exact,Find the angles x and y in the following figure.,Find the angles x and y in the following figure.
+10-maths,long,exact,Find the angles x and y in the following figure.,Find the angles x and y in the following figure.
+10-maths,long,near 0.97,"Verify statement, using A = \begin{bmatrix}5&1\\-1&4\\ \end{bmatrix} , B = \begin{bmatrix}","Verify statement, using A = \begin{bmatrix}5&1\\-1&4\\ \end{bmatrix} , B = \begin{bmatrix}"
+10-maths,long,near 0.99,"If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix","If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix"
+10-maths,long,near 0.98,"If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix","If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix"
+10-maths,long,near 0.97,"If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix","If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix"
+10-maths,long,near 0.99,"If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix","If A = \begin{bmatrix}2&3\\4&5\\ \end{bmatrix}, B = \begin{bmatrix}5&6\\2&1\\ \end{bmatrix"
+10-maths,long,near 1.00,"The functions f and g are defined such that f(x) = 4x + 2 and g(x) = 6x - 18. Find x
+f-1 (","The functions f and g are defined such that f(x) = 4x + 2 and g(x) = 6x - 18. Find
+f-1 (x)"
+10-maths,long,near 0.97,"The table given below shows the daily wages of workers in a textile mill, grouped into six","The table given below shows the daily wages of workers in a textile mill, grouped into six"
+10-maths,long,near 0.97,The daily wages of 40 workers in a factory are grouped as follows: Find the variance of th,The daily wages of 40 workers in a factory are grouped as follows: Find the mean of the da
+10-physics,mcq,exact,According to Coulomb's law what happens to the attraction of two oppositely charged object,"According to Coulomb's law, what happens to the attraction of two oppositely charged objec"
+10-physics,short,exact,What is global warming?,What is global warming?
+10-physics,short,near 0.99,What is the greenhouse effect?,What is greenhouse effect?
+10-physics,short,near 0.96,What is difference between direct current and alternating current?,What is the main difference between direct current and alternating current?
+10-physics,long,exact,What are transverse and longitudinal waves? Explain each with the help of diagrams and exa,What are transverse and longitudinal waves? Explain each with the help of diagrams and exa
+10-physics,long,exact,Define the terms critical angle and total internal reflection. Explain the conditions requ,Define the terms critical angle and total internal reflection. Explain the conditions requ
+10-physics,long,exact,What is meant by accumulation of charges or static electricity? Discuss its consequences.,What is meant by accumulation of charges or static electricity? Discuss its consequences.
+10-physics,long,exact,Discuss the theory behind the Earth's magnetic field and the role of the Earth's molten co,Discuss the theory behind the Earth's magnetic field and the role of the Earth's molten co
+10-physics,long,exact,How does the scattering of sunlight cause the sky to appear blue during the day and red at,How does the scattering of sunlight cause the sky to appear blue during the day and red at
+10-physics,long,exact,How can a burglar alarm be designed using a NAND gate and an LDR? Explain.,How can a burglar alarm be designed using a NAND gate and an LDR? Explain.
+10-physics,long,exact,Describe the process of nuclear fusion in the Sun and explain how it generates energy.,Describe the process of nuclear fusion in the Sun and explain how it generates energy.
+10-physics,long,exact,Explain the role of convection in the formation and strengthening of cyclones.,Explain the role of convection in the formation and strengthening of cyclones.
+10-physics,long,near 0.98,Discuss the role of the greenhouse effect in regulating Earth's temperature. What are the ,Discuss the role of the greenhouse effect in regulating Earth's temperature. What are the 
+10-physics,long,near 0.96,Explain how carbon dating uses carbon-14 to estimate the age of artifacts. Discuss its rel,Explain how carbon dating uses carbon-14 to estimate the age of artifacts. Discuss its rel
+11-biology,mcq,exact,Which enzyme transfers a phosphate group from ATP to glucose?,Which enzyme transfers a phosphate group from ATP to glucose?
+11-biology,mcq,exact,What reaction do isomerases catalyse?,What reaction do isomerases catalyse?
+11-biology,mcq,exact,What are enzymes made up of?,What are enzymes made up of?
+11-biology,mcq,exact,Which enzyme is an example of a lyase?,Which enzyme is an example of a lyase?
+11-biology,mcq,exact,How do enzymes speed up chemical reactions?,How do enzymes speed up chemical reactions?
+11-biology,mcq,exact,What are enzymes made up of?,What are enzymes made up of?
+11-biology,mcq,exact,Hydrolase enzymes catalyse which type of reaction?,Hydrolase enzymes catalyse which type of reaction?
+11-biology,mcq,exact,Which class of enzymes catalyses oxidation and reduction reactions?,Which class of enzymes catalyses oxidation and reduction reactions?
+11-biology,mcq,exact,What is the function of transferase enzymes?,What is the function of transferase enzymes?
+11-biology,mcq,exact,Ligases catalyse which type of reaction?,Ligases catalyse which type of reaction?
+11-biology,short,exact,Which kingdom is characterized by organisms with chitin in their cell walls and that are m,Which kingdom is characterized by organisms with chitin in their cell walls and that are m
+11-biology,short,exact,How do cells grow?,How do cells grow?
+11-biology,short,exact,What is facilitated diffusion?,What is facilitated diffusion?
+11-biology,short,exact,What are enzymes and how do they function in chemical reactions?,What are enzymes and how do they function in chemical reactions?
+11-biology,short,exact,Do all cells have the same set of enzymes? Why or why not?,Do all cells have the same set of enzymes? Why or why not?
+11-biology,short,exact,What are enzymes and how do they function in chemical reactions?,What are enzymes and how do they function in chemical reactions?
+11-biology,short,exact,Do all cells have the same set of enzymes? Why or why not?,Do all cells have the same set of enzymes? Why or why not?
+11-biology,short,exact,Where do light-independent reactions occur in the chloroplast?,Where do light-independent reactions occur in the chloroplast?
+11-biology,short,exact,What is water potential?,What is water potential?
+11-biology,short,near 0.98,What are mesosomes and their functions?,What are mesosomes? What are their functions?
+11-biology,short,near 0.97,"What type of chlorophyll-a does Photosystem II contain, and what light does it absorb best","What type of chlorophyll-a does Photosystem I contain, and what light does it absorb best?"
+11-biology,long,exact,"Describe the main characteristics of the kingdoms Protoctista, Fungi, Plantae, and Animali","Describe the main characteristics of the kingdoms Protoctista, Fungi, Plantae, and Animali"
+11-biology,long,exact,Explain the structure of bacterium flagellum.,Explain the structure of bacterium flagellum.
+11-biology,long,exact,Explain the double helical structure of DNA as proposed by Watson and Crick.,Explain the double helical structure of DNA as proposed by Watson and Crick.
+11-biology,long,near 0.97,Define the term normal flora. State the benefit which we get from normal bacterial flora.,Define the term normal flora. State the benefits which we get from normal bacterial flora.
+11-biology,long,near 0.96,"Describe the properties and role of acylglyceroles, phospholipids, terpenes and waxes.","Describe the properties and roles of acylglycerols, phospholipids, terpenes and waxes."
+11-biology,long,near 0.99,Define conjugated molecules and describe the role of common conjugated molecules.,Define conjugated molecules and describe the roles of common conjugated molecules.
+11-chemistry,mcq,exact,Sulfur can act as which one of the following,Sulfur can act as which one of the following
+11-chemistry,mcq,exact,What is the primary function of nitrification in the nitrogen cycle,What is the primary function of nitrification in the nitrogen cycle
+11-chemistry,mcq,exact,Which of the following atoms show more than one (variable) oxidation states?,Which of the following atoms show more than one (variable) oxidation states?
+11-chemistry,mcq,exact,Which layer of the atmosphere contains the ozone layer?,Which layer of the atmosphere contains the ozone layer
+11-chemistry,mcq,exact,Identify the change to which Le-Chatelier's principle does not address in reversible react,Identify the change to which Le-Chatelier's principle does not address in reversible react
+11-chemistry,mcq,exact,The effect of temperature on equilibrium was studied by,The effect of temperature on equilibrium was studied by
+11-chemistry,mcq,exact,Which principle is used to predict the effect of changes on the equilibrium of a reaction,Which principle is used to predict the effect of changes on the equilibrium of a reaction
+11-chemistry,mcq,exact,A cell in which non-spontaneous reaction is carried out with help of electric current is c,A cell in which non-spontaneous reaction is carried out with help of electric current is c
+11-chemistry,mcq,exact,Which one is thermally most stable oxidation state of sulfur,Which one is thermally most stable oxidation state of sulfur
+11-chemistry,mcq,exact,Which one of the following compounds contains sulfur in its +6 oxidation state,Which one of the following compounds contains sulfur in its +6 oxidation state
+11-chemistry,mcq,exact,"If stress is applied to a system at equilibrium, system acts in such a way as to nullify t","If stress is applied to a system at equilibrium, system acts in such a way as to nullify t"
+11-chemistry,mcq,exact,How many electrons are present in the valence shell of sulfur,How many electrons are present in the valence shell of sulfur
+11-chemistry,short,exact,Why is first electron affinity negative?,Why is first electron affinity negative?
+11-chemistry,short,exact,What is Avogadro’s number?,What is Avogadro’s number?
+11-chemistry,short,exact,How many molecules are there in 1 mole of water?,How many molecules are there in 1 mole of water?
+11-chemistry,short,exact,Why can gases be compressed easily?,Why can gases be compressed easily?
+11-chemistry,short,exact,What is the Joule-Thomson effect?,What is the Joule-Thomson effect?
+11-chemistry,short,exact,What is the enthalpy of solution of NH₄Cl?,What is the enthalpy of solution of NH₄Cl?
+11-chemistry,short,exact,What is activation energy?,What is activation energy?
+11-chemistry,short,exact,What is activation energy?,What is activation energy?
+11-chemistry,short,exact,What does a zero-order reaction mean?,What does a zero-order reaction mean?
+11-chemistry,short,exact,What happens to the equilibrium position if the concentration of products is increased?,What happens to the equilibrium position if the concentration of products is increased?
+11-chemistry,short,exact,What is a catalyst?,What is a catalyst?
+11-chemistry,short,exact,What is dynamic equilibrium?,What is dynamic equilibrium?
+11-chemistry,short,exact,What are the standard conditions for measuring E°?,What are the standard conditions for measuring E°?
+11-chemistry,short,exact,Define reduction with an example.,Define reduction with an example.
+11-chemistry,short,exact,What is meant by bond dissociation energy?,What is meant by bond dissociation energy?
+11-chemistry,short,exact,What is the function of a catalytic converter?,What is the function of a catalytic converter?
+11-chemistry,short,exact,Name three social groups that are vulnerable to air pollution.,Name three social groups that are vulnerable to air pollution.
+11-chemistry,short,near 0.98,Why is stoichiometry important in vaccine preparation?,How is stoichiometry important in vaccine preparation?
+11-chemistry,short,near 0.99,How does activation energy affect the rate of a reaction?,How does activation energy affect reaction rate?
+11-chemistry,short,near 0.96,What is the difference between average rate and instantaneous rate of reaction?,What is the difference between instantaneous and average rate?
+11-chemistry,short,near 0.99,What is meant by the position of equilibrium?,What is meant by position of equilibrium?
+11-chemistry,short,near 1.00,What is disproportionation reaction? Give an example.,What is a disproportionation reaction? Give an example.
+11-chemistry,short,near 0.98,Write down names of the following compound according to IUPAC system: CH₂ ═ CH ─ CH ═ CH₂,Write down names of the following compound according to IUPAC system: CH₂ ═ CH ─ CH₂ ─ CH₃
+11-chemistry,short,near 0.96,How sulfur react with halogens?,How does sulfur react with halogens?
+11-chemistry,short,near 1.00,Why is there need to crystallize a crude product?,Why is there a need to crystallize a crude product?
+11-chemistry,short,near 1.00,What is the function of a fluted filter paper?,What is the function of fluted filter paper?
+11-chemistry,short,near 1.00,What is the function of fractionating column during fractional distillation?,What is function of fractionating column during fractional distillation?
+11-computer,mcq,exact,What is the main goal of research ethics?,What is the main goal of research ethics?
+11-computer,mcq,exact,Which of the following is a principle of research ethics?,Which of the following is a principle of research ethics?
+11-computer,mcq,exact,What is the principle of integrity in research ethics?,What is the principle of integrity in research ethics?
+11-computer,mcq,exact,What is the main purpose of maintaining confidentiality in research?,What is the main purpose of maintaining confidentiality in research?
+11-computer,mcq,exact,What should researchers do before involving participants in a study?,What should researchers do before involving participants in a study?
+11-computer,short,exact,Explain what software development is and describe the purpose of the Software Development ,Explain what software development is and describe the purpose of the Software Development 
+11-computer,short,exact,What does virtualization allow?,What does virtualization allow?
+11-computer,short,exact,How does blockchain help in tracking products?,How does blockchain help in tracking products?
+11-computer,short,exact,What are the benefits of using blockchain for supply chain tracking?,What are the benefits of using blockchain for supply chain tracking?
+11-computer,short,exact,What does the decentralized nature of blockchain mean for tracking products?,What does the decentralized nature of blockchain mean for tracking products?
+11-computer,short,exact,How does blockchain improve financial transactions?,How does blockchain improve financial transactions?
+11-computer,short,exact,"What is encryption in blockchain, and why is it important for security?","What is encryption in blockchain, and why is it important for security?"
+11-computer,short,exact,How does decentralization contribute to data security in blockchain?,How does decentralization contribute to data security in blockchain?
+11-computer,short,exact,"What is edge computing, and how does it benefit cloud computing?","What is edge computing, and how does it benefit cloud computing?"
+11-computer,short,exact,What is a serverless architecture?,What is a serverless architecture?
+11-computer,short,exact,How does serverless computing reduce operational complexity for developers?,How does serverless computing reduce operational complexity for developers?
+11-computer,short,exact,What is market segmentation?,What is market segmentation?
+11-computer,short,near 0.96,What does the + = operator do in Python?,What does the = = operator do in Python?
+11-computer,short,near 0.96,What is a list of Python?,What is a list in Python?
+11-maths,mcq,exact,"For a matrix \begin{bmatrix}0&3&2\\5&1&-8\\5&1&-8 \\ \end{bmatrix}, determinant = :","For a matrix \begin{bmatrix}0&3&2\\5&1&-8\\5&1&-8 \\ \end{bmatrix}, determinant = :"
+11-maths,short,exact,Express the complex number 1 + i\sqrt{3} in polar form.,Express the complex number 1 + i\sqrt{3} in polar form.
+11-maths,short,exact,Express the complex number in polar form: \frac{3+4i}{4+3i},Express the complex number in polar form: \frac{3+4i}{4+3i}
+11-maths,short,exact,"If A = \begin{bmatrix}0&-1&2\\3&2&1\\-1&0&4 \\ \end{bmatrix}, B = \begin{bmatrix}2&1&-1\\1","If A = \begin{bmatrix}0&-1&2\\3&2&1\\-1&0&4 \\ \end{bmatrix}, B = \begin{bmatrix}2&1&-1\\1"
+11-maths,short,near 0.99,If z1 = 2 + 7i and z2 = -5 + 3i then evaluate |2z1 - 4z2|.,"If z1 = 2 + 7i and z2 = -5 + 3i, then evaluate |2z1 - 4z2|"
+11-maths,short,near 0.99,"If z1 = (4 , 2) and z2 = (3 , 1) , then find \frac{z_{1}}{z_{2}}.","If z1 = (4 , 2) and z2 = (3 , -1) , then find \frac{z_{1}}{z_{2}}."
+11-maths,short,near 0.98,Find the square root of complex number 5 + 12i and also represent the square roots on an A,Find the square root of complex number 5 + 12i and also represent the square root on an Ar
+11-maths,short,near 1.00,"Given f(x) = x3 - 2x2 + 4x -1, find f(1 + x)","Given f(x) = x3 - 2x2 + 4x -1, find f(1)"
+11-maths,short,near 1.00,"Show that the function f (x) = x + 1, where domain and co-domain are all real numbers, is ","Show that the function f(x) = x + 1, where the domain and co-domain are all real numbers, "
+11-maths,short,near 0.98,"Find \frac{f\left (a+h\right )-f\left (a\right )}{h} and simplify where, f(x) = tan x","Find \frac{f\left (a+h\right )-f\left (a\right )}{h} and simplify where, f(x) = sin x"
+11-maths,short,near 1.00,Find the domain and range of the function g defined below. g(x) = |x - 5|,Find the domain and range of the function g defined below. g(x) = 5 - x
+11-maths,short,near 1.00,"If A and B are square matrices of the same order, then explain why in general; (A - B)2 ≠ ","If A and B are square matrices of the same order, then explain why in general; (A + B)2 ≠ "
+11-maths,short,near 1.00,"If A = \begin{bmatrix}-1&2&3\\1&0&2\\-3&5&3 \\ \end{bmatrix}, then find A - At","If A = \begin{bmatrix}-1&2&3\\1&0&2\\-3&5&3 \\ \end{bmatrix}, then find A + At"
+11-maths,short,near 0.95,"If A = \begin{bmatrix}-1&2&3\\1&0&2\\-3&5&3 \\ \end{bmatrix}, then find AAt","If A = \begin{bmatrix}-1&2&3\\1&0&2\\-3&5&3 \\ \end{bmatrix}, then find A + At"
+11-maths,short,near 0.99,"If A = \begin{bmatrix}-1&2&3\\1&0&2\\-3&5&3 \\ \end{bmatrix}, then find (At)t","If A = \begin{bmatrix}-1&2&3\\1&0&2\\-3&5&3 \\ \end{bmatrix}, then find A + At"
+11-maths,short,near 0.95,"If a, b, c, d are in G.P., prove that: a2 + b2, b2 + c2, c2 + d2 are in G.P","If a, b, c, d are in G.P., prove that: a2 − b2, b2 − c2, c2 − d2 are in G.P."
+11-maths,short,near 0.96,"Solve graphically: sin x = x, x ∈ [0, π]","Solve graphically: sin x = cos x, x ∈ [0, π]"
+11-maths,short,near 0.94,Evaluate: \displaystyle \lim_{x \to +\infty } \frac{2-3x}{\sqrt{3+4x^{2}}},Evaluate \displaystyle \lim_{x \to -\infty } \frac{2-3x}{\sqrt{3+4x^{2}}}
+11-maths,short,near 1.00,"If u = 2i - j + k and v = 4i + 2j - k, find by determinant formula u × v","If u = 2i - j + k and v = 4i + 2j - k, find by determinant formula u × u"
+11-maths,short,near 1.00,"If u = 2i - j + k and v = 4i + 2j - k, find by determinant formula v × u","If u = 2i - j + k and v = 4i + 2j - k, find by determinant formula u × u"
+11-maths,short,near 0.96,"Use the definition of cross product, for any vectors u, v, w and scalar k, prove that u × ","Use the definition of cross product, for any vectors u, v, w and scalar k, prove that u × "
+11-maths,long,exact,"If z1 and z2 are two complex numbers, show that: Arg(z1z2) = Arg z1 + Arg z2","If z1 and z2 are two complex numbers, show that: Arg(z1z2) = Arg(z1) + Arg(z2)"
+11-maths,long,exact,The factory’s cost function is given as: C(x) = \left\{\begin{matrix}10x+500&if&x\leq100\\,The factory’s cost function is given as: C(x) = \left\{\begin{matrix}10x+500&if&x\leq100\\
+11-maths,long,near 1.00,If z1 = 9\left (cos\frac{5\pi }{4}+isin\frac{5\pi }{4}\right ) and z2 = 5\left (cos\frac{\,If z1 = 9\left (cos\frac{5\pi }{4}+isin\frac{5\pi }{4}\right ) and z2 = 5\left (cos\frac{\
+11-maths,long,near 0.98,If z1 = 9\left (cos\frac{5\pi }{4}+isin\frac{5\pi }{4}\right ) and z2 = 5\left (cos\frac{\,If z1 = 9\left (cos\frac{5\pi }{4}+isin\frac{5\pi }{4}\right ) and z2 = 5\left (cos\frac{\
+11-maths,long,near 1.00,If z1 = 7\left (cos\frac{23\pi }{12}+isin\frac{23\pi }{12}\right ) and z2 = 11\left (cos\f,If z1 = 7\left (cos\frac{23\pi }{12}+isin\frac{23\pi }{12}\right ) and z2 = 11\left (cos\f
+11-maths,long,near 1.00,If z1 = 7\left (cos\frac{23\pi }{12}+isin\frac{23\pi }{12}\right ) and z2 = 11\left (cos\f,If z1 = 7\left (cos\frac{23\pi }{12}+isin\frac{23\pi }{12}\right ) and z2 = 11\left (cos\f
+11-maths,long,near 0.98,"A building’s height over time is modeled by H(t) = 100 + 20t, which is in meters, and t is","A building’s height over time is modeled by H(t) = 100 + 20t, which is in meters, and t is"
+11-maths,long,near 0.99,"If A = \begin{bmatrix}i&2i\\1&-u \\ \end{bmatrix}, B = \begin{bmatrix}-i&1\\2i&1 \\ \end{b","If A = \begin{bmatrix}i&2i\\1&-u \\ \end{bmatrix}, B = \begin{bmatrix}-i&1\\2i&1 \\ \end{b"
+11-maths,long,near 1.00,"If cos α = -\frac{7}{25 } , tan β = \frac{12}{5 }, the terminal side of the angle of measu","If cos α = -\frac{7}{25 } , tan β = \frac{12}{5 }, the terminal side of the angle of measu"
+11-maths,long,near 1.00,Prove that: sin (α + 450 ) = \frac{1}{\sqrt{2}} (cos α - sin α),Prove that: sin (450 + α) = \frac{1}{\sqrt{2}} (sin α + cos α)
+11-maths,long,near 0.99,If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi},If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi}
+11-maths,long,near 0.99,If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi},If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi}
+11-maths,long,near 1.00,If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi},If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi}
+11-maths,long,near 0.99,If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi},If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi}
+11-maths,long,near 0.99,If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi},If sin α = -\frac{8}{17 } and cos β = -\frac{4}{5 } where < α < 2π and π < β < \frac{3\pi}
+11-maths,long,near 1.00,Prove that cos ⁡(α + β) = cos ⁡α cos ⁡β − sin⁡ α sin ⁡β,Prove that: cos (α − β) = cos α cos β + sin α sin β
+11-maths,long,near 0.98,Prove that: sin (α + β) = sin α cos β + cos α sin β,Prove that: cos (α − β) = cos α cos β + sin α sin β
+11-maths,long,near 0.98,Prove that: sin (α - β) = sin α cos β + cos α sin β,Prove that: cos (α − β) = cos α cos β + sin α sin β
+11-maths,long,near 0.99,Prove that in any triangle ABC: c = a cos B + b cos A,Prove that in any triangle ABC: b = c cos A + a cos C
+11-physics,mcq,exact,What does the cross product measure?,What does the cross product measure?
+11-physics,mcq,exact,How is the scalar product defined?,How is the scalar product defined?
+11-physics,mcq,exact,The diameter of a steel ball is measured using a Vernier callipers and its reading is show,The diameter of a steel ball is measured using a Vernier callipers and its reading is show
+11-physics,short,exact,Why does a projectile follow a curved path?,Why does a projectile follow a curved path?
+11-physics,short,exact,How do vertical and horizontal motions differ in projectile motion?,How do vertical and horizontal motions differ in projectile motion?
+11-physics,short,exact,An alpha particle moves in a straight line through a velocity selector. If E = 300 N/C and,An alpha particle moves in a straight line through a velocity selector. If E = 300 N/C and
+11-physics,short,exact,How can we apply conservation laws to verify a nuclear decay equation?,How can we apply conservation laws to verify a nuclear decay equation?
+11-physics,short,near 0.99,How does loading a tuning fork affect its sound?,How does the loading of a tuning fork affect its sound?
+11-physics,short,near 0.98,How do Malus experiment confirm light polarization?,How does Malus’s experiment confirm light polarization?
+11-physics,short,near 0.97,Why do the refracted and reflected rays become perpendicular at Brewsters angle?,Why do the reflected and refracted rays become perpendicular at Brewster’s angle?
+11-physics,short,near 0.97,How does Brewsters law help in understanding light behavior at boundaries?,How does Brewster’s law help in understanding light behavior at boundaries?
+11-physics,long,exact,Explain with examples the writing of physical quantities into their dimensions. Write its ,Explain with examples the writing of physical quantities into their dimensions. Write its 
+11-physics,long,exact,Check the homogeneity of the relation: where v is the speed of transverse wave on a stretc,Check the homogeneity of the relation: where v is the speed of transverse wave on a stretc
+11-physics,long,exact,Define and explain scalar product. Write down its important characteristics.,Define and explain scalar product. Write down its important characteristics.
+11-physics,long,exact,Define and explain vector product of two vectors. Discuss important characteristics of vec,Define and explain vector product of two vectors. Discuss important characteristics of vec
+11-physics,long,exact,Derive three equations of motion by graphical method.,Derive three equations of motion by graphical method.
+11-physics,long,exact,What is projectile motion? Explain.,What is projectile motion? Explain.
+11-physics,long,exact,What are artificial satellites? Calculate the minimum time period necessary to put a satel,What are artificial satellites? Calculate the minimum time period necessary to put a satel
+11-physics,long,exact,Write a note on artificial gravity. Derive an expression for frequency with which the spac,Write a note on artificial gravity. Derive an expression for frequency with which the spac
+11-physics,long,exact,Define moment of inertia. Prove that torque acting on rotating rigid body is equal to the ,Define moment of inertia. Prove that torque acting on rotating rigid body is equal to the 
+11-physics,long,exact,Define conservative field. Show that gravitational field is conservative in nature.,Define conservative field. Show that gravitational field is conservative in nature.
+11-physics,long,exact,What is meant by absolute P.E.? Derive an expression for absolute P.E.,What is meant by absolute P.E.? Derive an expression for absolute P.E.
+11-physics,long,exact,State and explain work-energy theorem in a resistive medium.,State and explain work-energy theorem in a resistive medium.
+11-physics,long,exact,State and prove Bernoulli’s equation.,State and prove Bernoulli’s equation.
+11-physics,long,exact,Give some practical applications of Bernoulli’s equation.,Give some practical applications of Bernoulli’s equation.
+11-physics,long,exact,Explain the term superfluidity.,Explain the term superfluidity.
+11-physics,long,exact,State and explain various gas laws.,State and explain various gas laws.
+11-physics,long,exact,Explain first law of thermodynamics in detail. Give an example in support of your explanat,Explain first law of thermodynamics in detail. Give an example in support of your explanat
+11-physics,long,exact,What is Carnot engine? Describe Carnot cycle. State Carnot theorem and derive an expressio,What is Carnot engine? Describe Carnot cycle. State Carnot theorem and derive an expressio
+11-physics,long,exact,What is a refrigerator? Explain its working. Derive an expression for its co-efficient of ,What is a refrigerator? Explain its working. Derive an expression for its co-efficient of 
+11-physics,long,exact,What do you understand by progressive waves? Discuss the intensity of progressive waves.,What do you understand by progressive waves? Discuss the intensity of progressive waves.
+11-physics,long,exact,What is a polaroid? Explain two main applications of polarization.,What is a polaroid? Explain two main applications of polarization.
+11-physics,long,exact,How can polarized light be obtained by the method of reflection? Explain.,How can polarized light be obtained by the method of reflection? Explain.
+11-physics,long,exact,State Malus’s law. Explain the intensity formula.,State Malus’s law. Explain the intensity formula.
+11-physics,long,exact,What is meant by optical activity? Discuss it.,What is meant by optical activity? Discuss it.
+11-physics,long,exact,What is an interferometer? Describe the basic LIGO interferometer in detail.,What is an interferometer? Describe the basic LIGO interferometer in detail.
+11-physics,long,exact,Explain the electric potential and prove that electric field intensity is equal to the neg,Explain the electric potential and prove that electric field intensity is equal to the neg
+11-physics,long,exact,State and explain Kirchhoff’s rules.,State and explain Kirchhoff’s rules.
+11-physics,long,exact,What is a potentiometer? Describe its working.,What is a potentiometer? Describe its working.
+11-physics,long,exact,Find an expression for the force exerted on a current-carrying conductor placed in a unifo,Find an expression for the force exerted on a current-carrying conductor placed in a unifo
+11-physics,long,exact,Distinguish between magnetic flux and flux density. How are they related?,Distinguish between magnetic flux and flux density. How are they related?
+11-physics,long,exact,Determine the force acting on a charged particle moving through a uniform magnetic field.,Determine the force acting on a charged particle moving through a uniform magnetic field.
+11-physics,long,exact,What is a velocity selector? Explain its working.,What is a velocity selector? Explain its working.
+11-physics,long,exact,State and explain Faraday’s law and Lenz’s law. Also describe factors affecting the induce,State and explain Faraday’s law and Lenz’s law. Also describe factors affecting the induce
+11-physics,long,exact,Explain how ferrofluids work?,Explain how ferrofluids work?
+11-physics,long,exact,Describe four fundamental forces in nature.,Describe four fundamental forces in nature.
+11-physics,long,exact,Explain the phenomenon of pair annihilation with an example. Explain the utility of its pr,Explain the phenomenon of pair annihilation with an example. Explain the utility of its pr
+11-physics,long,exact,Explain the law of conservation of energy and momentum in electron-positron pair annihilat,Explain the law of conservation of energy and momentum in electron-positron pair annihilat
+11-physics,long,exact,Elaborate the phenomenon of beta-positive decay and beta-negative decay with examples.,Elaborate the phenomenon of beta-positive decay and beta-negative decay with examples.
+11-physics,long,exact,Describe the classification of elementary particles.,Describe the classification of elementary particles.
+11-physics,long,exact,Describe protons and neutrons in terms of their quark composition.,Describe protons and neutrons in terms of their quark composition.
+11-physics,long,near 0.98,Derive the following expressions for projectile motion: (i) time of flight (ii) height att,Derive the following expressions for projectile motion: (i) time of flight (ii) height att
+11-physics,long,near 0.97,Explain an inelastic collision in two dimensions.,Explain an inelastic collision in one and two dimensions.
+11-physics,long,near 0.98,What is meant by angular momentum? Explain the law of conservation of angular momentum wit,What is meant by angular momentum? Explain the law of conservation of angular momentum wit
+11-physics,long,near 0.99,Define K.E. Derive an expression for the same.,Define K.E. and derive an expression for the same.
+11-physics,long,near 1.00,How work is done by a: (i) constant force (ii) variable force?,How is work done by: (i) constant force (ii) variable force?
+11-physics,long,near 1.00,Define terminal velocity of a body and show that terminal velocity is directly proportiona,Define terminal velocity of a body and show that terminal velocity is directly proportiona
+11-physics,long,near 0.95,State and explain the principle of superposition of waves. Apply this principle to elabora,State and explain the principle of superposition of waves. Apply this principle to elabora
+11-physics,long,near 1.00,What are standing waves? Illustrate a detailed experiment that demonstrates standing waves,What are standing waves? Illustrate a detailed experiment that demonstrates the standing w
+11-physics,long,near 0.97,Define and exemplify diffraction of waves. Describe this phenomenon using a ripple tank ex,Define and exemplify diffraction of waves. Describe this phenomenon by ripple tank experim
+11-physics,long,near 1.00,"What is meant by the term ""beats""? Prove that the number of beats per second is equal to t",What is meant by the term beats? Prove that number of beats per second is equal to the dif
+11-physics,long,near 1.00,"Keeping in mind “Doppler effect”, analyze the following cases: (a) When a source of sound ","Keeping in mind “Doppler effect”, analyze the following cases: (a) when source of sound mo"
+11-physics,long,near 0.96,What is meant by the “frame of reference”? Distinguish between inertial frame of reference,What is meant by “the frame of reference”? Distinguish between inertial frame of reference
+12-biology,mcq,exact,The basic functional unit of ecology is:,The basic functional unit of ecology is:
+12-biology,mcq,exact,Gastrin is the hormone which is produced by the:,Gastrin is the hormone which is produced by the:
+12-biology,mcq,exact,Which one is incorrect by gastrin hormone:,Which one is incorrect by gastrin hormone:
+12-biology,mcq,exact,"When bacteria in soil oxidize ammonia or ammonium ions, this is called:","When bacteria in soil oxidize ammonia or ammonium ions, this is called:"
+12-biology,mcq,exact,Gastrin is a hormone produced by:,Gastrin is a hormone produced by:
+12-biology,short,exact,What is gene linkage?,What is gene linkage?
+12-biology,short,exact,Differentiate between Gene and allele.,Differentiate between Gene and allele.
+12-biology,short,exact,What is Recombinant DNA Technology?,What is Recombinant DNA Technology?
+12-biology,long,near 0.96,Describe the neurosecretory role of the hypothalamus.,Explain the neurosecretory role of hypothalamus.
+12-chemistry,short,exact,"Classify the following compounds as an aliphatic, alicyclic or aromatic.","Classify the following compounds as an aliphatic, alicyclic or aromatic."
+12-chemistry,short,exact,"Classify the following compounds as an aliphatic, alicyclic or aromatic.","Classify the following compounds as an aliphatic, alicyclic or aromatic."
+12-chemistry,short,exact,Write molecular formula for the compound represented by the following bond-line structure:,Write molecular formula for the compound represented by the following bond-line structure:
+12-chemistry,short,exact,Give names to following arenes:,Give names to following arenes:
+12-chemistry,short,exact,Give names to following arenes:,Give names to following arenes:
+12-chemistry,short,exact,"Which ones of these are 1o, 2o and 3o alcohols?","Which ones of these are 1o, 2o and 3o alcohols?"
+12-chemistry,short,exact,A factory accidentally spills acetonitrile (CH₃CN) into a river. Environmental engineers a,A factory accidentally spills acetonitrile (CH₃CN) into a river. Environmental engineers a
+12-chemistry,short,exact,Identify the type of polymerisation and monomers forming the polymer sections.,Identify the type of polymerisation and monomers forming the polymer sections.
+12-chemistry,short,exact,Identify the type of polymerisation and monomers forming the polymer sections.,Identify the type of polymerisation and monomers forming the polymer sections.
+12-chemistry,short,near 0.99,Which type of electronic transitions requires least energy in UV/VIS spectroscopy? n → σ*,Which type of electronic transitions requires least energy in UV/VIS spectroscopy? i)σ → σ
+12-chemistry,short,near 0.99,Which type of electronic transitions requires least energy in UV/VIS spectroscopy? n → π*,Which type of electronic transitions requires least energy in UV/VIS spectroscopy? π → π*
+12-chemistry,long,exact,Explain the Thermal decomposition of carbonates and nitrates of Group 2 elements. Give rea,Explain the thermal decomposition of carbonates and nitrates of Group 2 elements. Give rea
+12-chemistry,long,exact,Explain the solubility of sulphates and hydroxides of Group 2 elements and discuss the tre,"Explain the solubility of sulphates and hydroxides of Group 2 elements, and discuss the tr"
+12-chemistry,long,exact,Explain the process of extraction of Mg through Dow’s method.,Explain the process of extraction of Mg through Dow's method.
+12-chemistry,long,exact,Describe the effects of heavy metals and pesticides on the human body.,Describe the effects of heavy metals and pesticides on the human body.
+12-chemistry,long,near 0.97,How will you carry out the following conversions? c) CH₃ – CH₂ – CH₂ – Cl ⟶ CH₃ – CH = CH₂,"How will you carry out the following conversions? a) CH₃ – CH₃ ⟶ CH₃ –COOH, b) CH₂ = CH₂ ⟶"
+12-computer,short,exact,What is a computer network?,What is a computer network?
+12-computer,short,exact,What is network architecture?,What is network architecture?
+12-computer,short,exact,What is the OSI model?,What is the OSI Model?
+12-computer,short,exact,What is a Local Area Network (LAN)?,What is a Local Area Network (LAN)?
+12-computer,short,exact,What is an algorithm?,What is an algorithm?
+12-computer,short,exact,What is a proposition?,What is a proposition?
+12-computer,short,exact,What is propositional satisfiability?,What is propositional satisfiability?
+12-computer,short,exact,What is Object-Oriented Programming (OOP)?,What is Object-Oriented Programming (OOP)?
+12-computer,short,exact,What is machine learning?,What is machine learning?
+12-computer,short,exact,What is model evaluation?,What is model evaluation?
+12-computer,short,exact,What is data science?,What is data science?
+12-computer,short,exact,What is machine learning?,What is machine learning?
+12-computer,short,exact,What is hypothesis testing?,What is hypothesis testing?
+12-computer,short,exact,What is a hypothesis?,What is a hypothesis?
+12-computer,short,exact,What is a research question?,What is a research question?
+12-computer,short,exact,What is a test statistic?,What is a test statistic?
+12-computer,short,exact,What are emerging technologies?,What are emerging technologies?
+12-computer,short,exact,How does Blockchain ensure security and transparency in transactions?,How does Blockchain ensure security and transparency in transactions?
+12-computer,short,exact,What is GDPR?,What is GDPR?
+12-computer,short,exact,How can downloading suspicious software affect a computer?,How can downloading suspicious software affect a computer?
+12-computer,short,near 0.97,What is a predicate in predicate logic?,What is predicate logic?
+12-computer,short,near 0.96,What is a GUI and why is it important in application development?,Why is GUI important in application development?
+12-computer,short,near 0.98,What is a critical region?,What is the critical region?
+12-computer,long,exact,"Define network topology. Explain bus, star, ring and mesh topologies with advantages and d","Define network topology. Explain bus, star, ring and mesh topologies with advantages and d"
+12-computer,long,exact,Describe the main networking devices used in a computer network and explain their function,Describe the main networking devices used in a computer network and explain their function
+12-computer,long,exact,"Explain IP addressing. Describe IPv4, IPv6, the default gateway and subnetting.","Explain Ip addressing. Describe IPv4, IPv6, the default gateway, and subnetting."
+12-computer,long,exact,Describe how IoT devices collect and communicate data for automation. How is IoT improving,Describe how IoT devices collect and communicate data for automation. How is IoT improving
+12-maths,short,exact,Evaluate: \int(3x + 3x + x3) dx,Evaluate: \int(3x + 3x + x3) dx
+12-maths,short,exact,Given the function f (x) satisfy the condition: f (x + 2) = f (x). Evaluate \int_{-1}^{5} ,Given the function f (x) satisfy the condition: f (x + 2) = f (x). Evaluate \int_{-1}^{5} 
+12-maths,short,near 0.97,Sketch the graph of the function using the method of factorization. f (x) = x2 + 2x + 1,Sketch the graph of the function using the method of factorization. f (x) = − 2 (x − 1) (x
+12-maths,short,near 0.98,If the supply function for a particular commodity is 25 p = (x+10)2 and the market price i,If the supply function for a particular commodity is 25 p = (x+10)2 and the market price i
+12-maths,short,near 0.98,If the demand function for a particular commodity is p=100−2x and the market price is pe =,If the demand function for a particular commodity is p=100−2x and the market price is pe =
+12-maths,long,exact,Find the function whose graph are shown in the figure.,Find the function whose graph are shown in the figure.
+12-maths,long,near 0.98,"Using the Second Derivative Test, find local extreme values of the function: f (x) = (x2 −","Using the Second Derivative Test, find local extreme values of the function: f (x) = x2 − "
+12-maths,long,near 0.97,Find the integrals: \int \frac{tan^{3}x}{sec^{4}x+tan^{4}x} dx,Evaluate the integrals : \int \frac{tan^{3}x}{sec^{4}x+tan^{4}x} dx
+12-maths,long,near 0.99,Find the volume of the solid obtained by rotating the region bounded by the given curves a,Find the volume of the solid obtained by rotating the region bounded by the given curves a
+12-maths,long,near 0.97,Find the general solution of the differential equation: y dx + x dy = 0,Find the general solution of the differential equation: x sin x dx + In y dy = 0
+12-maths,long,near 1.00,Solve the trigonometric equation: sin x + sin 3x + sin 5x + sin 7x = 0,Solve the trigonometric equation: sin 3x − sin 5x + sin 7x = 0
+12-maths,long,near 0.99,In the problem involves a vector-valued function representing the particle's position in t,In the problem involves a vector-valued function representing the particle's position in t
+12-physics,mcq,exact,A star with larger radius can have the same luminosity as a smaller star if it is:,A star with larger radius can have the same luminosity as a smaller star if it is:
+12-physics,mcq,exact,"At fixed temperature, if luminosity becomes nine times, radius becomes:","At fixed temperature, if luminosity becomes nine times, radius becomes:"
+12-physics,mcq,exact,Radius derived from Stefan-Boltzmann law is:,Radius derived from Stefan-Boltzmann law is:
+12-physics,mcq,exact,"To determine stellar radius from luminosity and temperature, the required law is:","To determine stellar radius from luminosity and temperature, the required law is:"
+12-physics,mcq,exact,"At fixed luminosity, if stellar temperature doubles, its radius becomes:","At fixed luminosity, if stellar temperature doubles, its radius becomes:"
+12-physics,mcq,exact,"To estimate radius from observations, temperature is first obtained using:","To estimate radius from observations, temperature is first obtained using:"
+12-physics,short,exact,Why does a capacitor block direct current (DC) while allowing alternating current (AC) to ,Why does a capacitor block Direct Current (DC) while allowing Alternating Current (AC) to 
+12-physics,short,exact,State Bohr’s principle of complementarity.,State Bohr's Principle of Complementarity.
+12-physics,short,exact,Why is the mass of a nucleus always less than the sum of the masses of its individual nucl,Why is the mass of a nucleus always less than the sum of the masses of its individual nucl

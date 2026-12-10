@@ -13,7 +13,7 @@ const expected = {
   '10-chemistry':{ marks:60, mcq:12, shorts:[5,5,5], longAttempt:2, longCount:3, partMarks:'5+4', chapters:13, excluded:[] },
   '10-biology':  { marks:60, mcq:12, shorts:[5,5,5], longAttempt:2, longCount:3, partMarks:'5+4', chapters:10, excluded:[] },
   '11-physics':  { marks:85, mcq:17, shorts:[8,8,6], longAttempt:3, longCount:5, partMarks:'5+3', chapters:12, excluded:[] },
-  '11-chemistry':{ marks:85, mcq:17, shorts:[8,8,6], longAttempt:3, longCount:5, partMarks:'4+4', chapters:14, excluded:[] },
+  '11-chemistry':{ marks:85, mcq:17, shorts:[8,8,6], longAttempt:3, longCount:5, partMarks:'4+4', chapters:16, excluded:[15,16] },
   '11-biology':  { marks:85, mcq:17, shorts:[8,8,6], longAttempt:3, longCount:5, partMarks:'4+4', chapters:12, excluded:[7] },
   '12-physics':  { marks:85, mcq:17, shorts:[8,8,6], longAttempt:3, longCount:5, partMarks:'5+3', chapters:9, excluded:[] },
   '12-chemistry':{ marks:85, mcq:17, shorts:[8,8,6], longAttempt:3, longCount:5, partMarks:'4+4', chapters:17, excluded:[] },
@@ -45,7 +45,8 @@ for (const [id, want] of Object.entries(expected)) {
   const marksEach = groups[0].questions[0].parts.reduce((n, part) => n + part.marks, 0);
   check(id + ' has the official total marks after part-weighting', pattern.totalMarks===want.marks && groups[0].totalMarks===want.longAttempt*marksEach);
   check(id + ' records the complete chapter-number set and exclusions', eq(chapters, Array.from({length:want.chapters},(_,i)=>chapters[0]+i)) && eq(excluded.sort((a,b)=>a-b),want.excluded.slice().sort((a,b)=>a-b)) && eq(active.slice().sort((a,b)=>a-b),chapters.filter(n=>!want.excluded.includes(n)).sort((a,b)=>a-b)));
-  check(id + ' keeps science question content empty for authoring', source.chapters.every(c => !(c.mcq||[]).length && !(c.short||[]).length && !(c.long||[]).length));
+  const importedQuestions = source.chapters.flatMap(c => ['mcq','short','long'].flatMap(k => c[k] || []));
+  check(id + ' retains imported science questions with stable IDs', importedQuestions.length > 0 && importedQuestions.every(q => typeof q.id === 'string' && q.id.startsWith('q-')));
   check(id + ' uses verified chapter titles rather than generic placeholders', source.chapters.every(c => !/^Chapter \d+$/.test(c.name)));
   check(id + ' has the correct course language', source.language === (Number(source.class)>=11?'english':'bilingual'));
   check(id + ' has the intended part marks', groups[0].questions.every(q=>q.parts.map(p=>p.marks).join('+')===want.partMarks));

@@ -1,0 +1,37 @@
+id	chapter	question	A	B	C	D	answer
+q-ab28493de3b477	1	Which type of software acts as a bridge between hardware and user applications?	Application software	System software	Utility software	Operating system	
+q-b4b3cca1fe0002	1	Why is the octal number system not commonly used in modern computers?	Because it is too complex	Because it is not efficient for processing large numbers	Because it is not compatible with the binary system	Because it is not a standard system	
+q-2bc293be0a5697	1	What is the binary equivalent of 3:45 PM in the Clock Time Conversion activity?	1111111111	1111101101	111000111	110111101	
+q-04881d97ade835	1	Which of the following values is NOT expressed in hexadecimal?	Minimum Age to Cast Vote	Length of the Indus River	Total Districts in Pakistan	Height of K2	
+q-376de3c9814b32	1	Which of the following is the correct binary equivalent of the octal number 157?	1010101	1011111	1111111	1110000	
+q-693c35fe6ce90a	1	What is the binary equivalent of the decimal number 510?	101₂	100₂	111₂	1001₂	
+q-83f8c6d33029e2	1	Which of the following conversions is incorrect?	1010 (binary) = 10 (decimal)	111 (binary)=7 (decimal)	12 (octal)=10 (decimal)	100 (binary)=4 (decimal)	
+q-c7dfd7d0bc926c	1	Which conversion is incorrect?	Decimal 10 to Binary is 1010	Decimal 8 to Octal is 10	Decimal 16 to Hexadecimal is 10	Decimal 5 to Binary is 101	
+q-042cc54f2e402a	1	What is the purpose of the Von Neumann computer architecture?	To create a more efficient system for processing information.	To define the structure and function of a digital computer.	To improve the speed and performance of data transfer.	To develop a new type of computer based on Artificial Intelligence.	
+q-3efaa89d32ef27	1	What is the key characteristic that differentiates a simple system from a complex system?	The number of components involved	The level of interaction between components	The ability to adapt to changes	The clarity of objectives	
+q-93e99abb9ac47f	1	What is the primary reason why computer systems are often targets for cyber-attacks?	Weakness and security breaches	Poor system performance	Lack of user awareness	Outdated software	
+q-79897c3e4c4e7b	2	Which of the following is NOT a standard Boolean algebra theorem?	Idempotent Law	Distributive Law	Associative Law	Commutative Law of Addition	
+q-8368e6af24da9d	2	What is the primary purpose of troubleshooting?	To identify the problem and find a quick solution	To maintain the smooth operation of system	To prevent potential damage to equipment	All of the above	
+q-667aa08e84b976	2	Which of the following steps in troubleshooting can be considered the most crucial?	Identify Problem	Establish a Theory of Probable Cause	Test the Theory to Determine the Cause	Establish a Plan of Action to Resolve the Problem	
+q-c37617c5c03683	3	The purpose of an Ethernet cable in a home network is:	To connect a modem to a router.	To connect a router to a computer.	To connect a computer to a printer.	All of the above	
+q-0903816e31b0e1	3	_________ have become a crucial part of our everyday lives.	Computer	Games	Sensors	Robotics	
+q-5eed3107c53eac	3	In a Star topology, what is the connection point for all network devices?	Router	Switch	Hub	Modem	
+q-e6ff7ebffc5843	3	Which of the following is NOT an example of a system?	A car	A human body	A single cell	A computer network	
+q-e24071b382c483	3	The key advantage of a Star topology is:	Easy to set up	High bandwidth	High security	Fault tolerance	
+q-2390de006edf8e	3	What analogy is used in the text to explain the role of the Data Link Layer?	Traffic lights at intersections	A highway	A bridge	A car	
+q-aeb269ed1b937d	3	Which device is used to simulate the central switch in a Star topology model?	Paper cups	Strings	Paper clips	None of the above	
+q-f5a0ae0b028d36	3	The main advantage of data communication through networks is:	It eliminates the need for physical connection between devices.	It allows people in different locations to collaborate easily.	It improves the speed of data transfer.	It ensures the security of data being transmitted.	
+q-f1a7848a52ce9a	4	Which of the following best describes the purpose of "problem simplification" in problem-solving?	Breaking down a complex problem into smaller, more manageable sub-problems.	Finding the simplest solution to a problem, regardless of its effectiveness.	Ignoring irrelevant details to focus on the core of the problem.	Using a flowchart to visualize the steps involved in solving a problem.	
+q-80618a629262dc	4	Which of the following real-life scenarios best represents the concept of abstraction?	A chef reading an entire recipe book before making a single dish	A person following step-by-step instructions to prepare tea without knowing the chemistry behind it	A programmer writing code with all the hardware details included	A student memorizing an entire textbook instead of understanding key concepts	
+q-52a455e425c87f	5	If a web developer wants to style all <p> elements with a yellow background and blue text, which is the most efficient way?	Add the style attribute in each <p> element	Write an inline style within every <p>	Use an internal CSS <style> section targeting <p>	Link to an external CSS file containing p { background-color: yellow; color: blue; }	
+q-cb4f492294bb57	6	According to interdisciplinary nature how does computer science contribute to data science?	By analyzing data	By applying these insights to real problems	By statistical analysis	By handling and organizing data	
+q-a35c1df705669d	6	Benefits of collaborative tools is:	Restore files	Version control	Resume work	Automatics backups	
+q-951159f81707ce	6	Distortions that affect the accuracy of the data.	Errors	Outliers	Biases	None of these	
+q-407845fd331099	6	Which of the following statements best describes the essence of data?	Data is a collection of facts that exist independently of its interpretation.	Data is only useful if it's organized and processed into information.	Data can be used to generate useful information by analyzing raw facts.	Data is simply numerical information, while information is more nuanced.	
+q-d1214cf804ad64	6	Quantitative data can be measured using instruments or tools:	Numerical	Measurable	Countable	Arithmetical	
+q-857d289d93312f	7	What is the primary purpose of using AI techniques in machine learning models?	To improve accuracy	To enhance interpretability	To reduce computational complexity	All of the above	
+q-92c7a0cfdd46f0	7	In 2020, there were over ______ IoT devices in use worldwide.	15 Billion	20 Billion	25 Billion	30 Billion	
+q-daa5244cd01bb2	8	What should you do to protect your account?	Always use strong password	Always use simple password	Keep your password public	Change your password regularly	
+q-7872a4a5541fbc	9	Which of the following is NOT a technique for identifying market needs?	Surveys and Questionnaires	Market Research	Observation	Brainstorming	
+q-1fecb4c6edc297	9	The primary purpose of creating a business plan is:	To attract investors	To outline strategies for growth	To study market trends	To implement digital marketing strategies	
+q-4f533dc8889790	9	Walt Disney started his company in his uncle's garage. How does this example illustrate an important entrepreneurial characteristic?	It shows the importance of inheriting businesses	It highlights that successful entrepreneurs avoid risks	It demonstrates that entrepreneurship often begins with small-scale innovation and risk-taking	It proves that only entertainment companies can be successful entrepreneurs	

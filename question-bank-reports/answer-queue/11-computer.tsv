@@ -1,0 +1,670 @@
+id	chapter	question	A	B	C	D	answer
+q-614808b791b724	1	The meaning of “peer-reviewed” article:	Edited by a single expert	Published in a magazine	Reviewed by other experts in the field	Freely available online	
+q-7aec8c142b9055	1	Why is the development phase important in SDLC?	It sets project deadlines	It decides the team budget	It creates the actual working software	It checks user feedback	
+q-14117625deb4c0	1	What does software development primarily involve?	Hardware design	Writing and testing code	Data entry	Circuit making	
+q-bea70fa12272a2	1	Why are non-functional requirements important?	They define business goals	They describe hardware costs	They ensure the system meets quality standards	They are optional in software projects	
+q-d2e8c5da159fd5	1	What is the primary purpose of a code editor in software development?	To convert high-level programming languages into machine language	To write and edit code in different programming languages	To test the functionality of the software	To manage version control of the software	
+q-51218868bac2dd	1	What is an attribute in a class diagram?	An action performed by the system	A characteristic or feature of a class	A separate system	A step in the process	
+q-af825083c2002c	1	One limitation of Agile is:	It doesn’t allow changes in requirements	It is hard to manage in large projects	It doesn’t include testing	It uses no planning	
+q-19dfa876606d6e	1	How do interpreters and compilers differ?	Interpreters translate code line-by-line, while compilers translate the entire code at once	Compilers translate code line-by-line, while interpreters translate the entire code at once	Interpreters are used for compiled languages, while compilers are used for interpreted languages	There is no difference between interpreters and compilers	
+q-2d1c7bdf4150a0	1	Spyware is mainly used to:	Boost battery life	Watch your activity secretly	Increase internet speed	Update your software	
+q-bfefb592df476a	1	What is the main purpose of graphical representation in software systems?	To confuse developers	To create more complex systems	To simplify understanding and communication	To replace documentation	
+q-baabd9eb6fb502	1	Which factor does NOT affect the cost estimation of a software project?	Development Team	Project Duration	Quality Assurance	Internet Speed	
+q-b455560da135a5	1	What is an iteration or sprint in Agile?	A single long development phase	A short development cycle with focused goals	A testing tool	A type of programming language	
+q-bb70393c2e549c	1	How do UML diagrams assist developers during the development stage?	By visualizing system structure and relationships	By managing the project budget	By writing the software code	By designing the user interface	
+q-c4a6225c898f00	1	Antivirus software is used to:	Send emails	Block websites	Protect against harmful software	Manage passwords	
+q-3071702043a61a	1	What is the Singleton Pattern primarily used for?	Creating multiple instances of a class	Ensuring only one instance of a class exists	Creating a family of objects	Notifying observers about changes	
+q-33c41226e13afe	1	What is a software development methodology?	A type of programming language	A structured approach to managing software projects	A testing tool	A data storage method	
+q-32ca99b3b2928c	1	What is the primary goal of regression testing?	To check if new changes break the existing functionality	To test the performance of the software	To validate user requirements	To check if the software meets design specifications	
+q-0747268da9e818	1	What does System Testing evaluate?	The interaction between different modules	The overall functionality, performance, and security of the software	The correctness of individual functions	The software's readliness for release	
+q-f99499f97955ff	1	What is the first action in the sequence diagram example?	Closing the box	Putting items inside	Opening the box	Labelling the box	
+q-58189dfc4c7f36	1	What does software piracy involve?	Sharing licensed software	Creating your own software	Using software without a license	Updating old software	
+q-e822859cfcf1be	1	What do use case diagrams help developers with during the planning phase?	Estimating salaries	Planning tasks and designing test cases	Purchasing hardware	Hiring managers	
+q-efd4ec3d9781a5	1	Factor that does not influence cost estimation of a software project:	Scope of the project	Technology stack	Number of meetings held	Operational costs	
+q-92bf43f6d1d45f	1	What do activity diagrams mainly represent?	Cost estimation	Flow of activities in a process	Class structures	User login methods	
+q-88cc46dac770c9	1	The purpose of SDLC is to:	Reduce computer memory	Make software open-source	Deliver high-quality software on time and within budget	Make hardware faster	
+q-2be379c29645eb	1	What is the last step shown in the restaurant activity diagram example?	Order placement	Food preparation	Order delivery	Customer feedback	
+q-303f86cac5edd3	1	What does a software process model provide?	Software licenses	Visual design of user interfaces	A roadmap for how software is developed	Hardware support	
+q-902272e090c396	1	Which activity involves asking users about their expectations?	Observation	Coding	Interviews and surveys	Maintenance	
+q-417fe28bbce745	1	Which of these is a phishing attempt?	A text from a friend	A message asking you to update software	A fake email pretending to be your bank	A password reset you requested	
+q-21adcb420ef665	1	What does a class diagram mainly show?	The timeline of a project	The structure and relationships of classes in a system	How to run software tests	The user’s experience	
+q-e4dfa0c312faf0	1	What does system reliability refer to?	How fast the system processes requests	How often the system is available and running	The number of users who like the system	The color of the user interface	
+q-fd5fd1a4e2de18	1	What is the focus of the design phase in SDLC?	Writing code	Flowchart	Test plan	Planning how the software will work and look	
+q-08c2b71b32580b	1	What guides the programmers during the development phase?	Marketing plan	Design specifications	Testing report	System feedback	
+q-9b79279ca916e7	1	Which of the following is an example of a software development framework?	Google Chrome	Windows	Django	Excel	
+q-a31ab79eae6a0a	1	A software framework helps developers by:	Avoiding user input	Creating electricity	Reusing code and speeding up development	Slowing down the process	
+q-4cf4addeaa46b3	1	Software development model involving short cycles or sprints:	Waterfall Model	Agile Methodology	Lean Software Development	Scrum	
+q-80f61654aaa414	1	Primary purpose of the Software Development Life Cycle (SDLC) is to:	design websites	deliver high-quality software within time and cost estimates	manage database systems	create hardware components	
+q-9c24b48472fcd7	1	The purpose of Use Case Diagrams is to:	document the system’s architecture	identify and document the system’s functional requirements	illustrate the database schema	define the system’s user interface design	
+q-1e9dae19345b01	1	What is one of the main uses of UML in the planning phase?	Writing the code	Mapping out system requirements and design	Estimating project costs	Final testing	
+q-82016d1c672983	1	What is a limitation of the Waterfall Model?	Too flexible	Doesn’t require planning	Difficult to go back to previous phases	No testing is done	
+q-c1068338d52732	1	Software maintenance may include:	Creating login systems	Conducting surveys	Performance improvements and bug fixes	Writing new installation programs	
+q-778eeb11638ba8	1	Which of the following is NOT a step in identifying use cases?	Identifying actors	Validating use cases	Coding the system	Defining user goals	
+q-f917d63797157f	1	What does “Pair Programming” mean in Agile?	Writing programs in pairs of languages	One developer writes code while another reviews it live	Programming for two software products	Coding with two monitors	
+q-b9b946d69f7dce	1	Which of the following is an example of a non-functional requirement?	The system must allow users to search books	The system must store user data	The system must support up to 1000 users at once	The system must print receipts	
+q-9fa91f83608bd6	1	Which debugging technique involves adding statements in code to check the values of variables?	Unit Testing	Print Statements	Regression Testing	Error Messages	
+q-28384b29f63f28	1	How do print statements help in debugging?	By displaying variable values during program execution	By automatically fixing errors in the code	By removing all bugs from the software	By compiling the code faster	
+q-875e6f07471be3	1	Which of the following is a benefit of using software process models?	Increases randomness in coding	Reduces predictability	Helps manage risks and improve planning	Avoids teamwork	
+q-1cbdcba1b1b09e	1	What does the user do after opening a box?	Close the box immediately	Label the box	Put toys/books/clothes inside	Clean the box	
+q-d053c86badb172	1	Non-functional requirements focus on:	What the system should do	How the system performs tasks	Number of users using the system	None of the above	
+q-0cef987638ed84	1	Which of the following is an example of spam?	A secure bank email	A software update	An unwanted message offering a product	A message from a friend	
+q-360fe48b4044d0	1	A type of requirement specifying system performance:	Functional Requirements	Non-Functional Requirements	Technical Requirements	Operational Requirements	
+q-1e51599be6d565	1	Why are activity diagrams useful?	To estimate project costs	To model the logic of complex operations	To create website designs	To manage employee records	
+q-92deca21a74b81	1	Which Agile practice helps detect code problems early?	Pair Programming	Manual Testing	Continuous Integration	Waterfall Modeling	
+q-7843d98687584f	1	What is the first step shown in the restaurant activity diagram example?	Food preparation	Order delivery	Order placement	Billing	
+q-7346039bff0af0	1	Which of the following is NOT part of maintenance?	Fixing bugs	Upgrading software	Gathering initial requirements	Adapting to new technologies	
+q-28087393cc738e	1	Which one is NOT a benefit of using a software process model?	Quality control	Faster planning	Code encryption	Efficient development	
+q-911ef1f5cc3247	1	Which of the following is an example of observation during requirement gathering?	Watching users work with the current system	Conducting a survey	Writing user manuals	Holding a team meeting	
+q-95af60366f5d82	1	What is the Waterfall Model?	A programming language	A testing method	A step-by-step software development model	A type of software	
+q-a97d2d76bb286e	1	During which phase is the actual software built?	Planning	Execution	Risk Assessment	Cost Estimation	
+q-35c5d1c15d4315	1	Why are structured methodologies useful in software development?	They allow skipping testing	They improve organization and reduce wasted effort	They focus only on design	They increase cost	
+q-f3429f0741bfb6	1	What is the role of debuggers in software development?	To convert code into machine language	To help developers find and fix errors in the code	To edit code and add new features	To compile the source code into executable code	
+q-8e25ae89c318a6	1	What does compiling or interpreting a program do?	Deletes the code	Converts code into machine language	Displays graphics	Designs websites	
+q-fb73bd37350edc	1	Maintenance happens:	Before coding	Only during testing	After deployment	During requirement gathering	
+q-719384e1c6c557	1	What is the main benefit of using design patterns in software development?	Increased complexity	Reduced code reusability	Better communication among developers	Higher software cost	
+q-e9de6bdf9ad67b	1	Which of the following is an example of identifying a pattern in data?	Choosing a store name	Seeing that most customers buy on weekends	Posting on social media	Painting the shop	
+q-624722d669a207	1	What is the main goal of the maintenance phase?	Designing the user interface	Keeping the software updated and functional	Writing new requirements	Testing the code	
+q-9e04deb2ce4653	1	How do design patterns help in communication among developers?	By creating complex and confusing code	By making it harder to understand the system	By discouraging team collaboration	By providing a shared vocabulary and standardized solutions	
+q-b14b7d168ea1ed	1	What does architecture planning help with?	Software pricing	Software advertisements	Organizing components and their interactions	Adding multimedia elements	
+q-af3124d54c5656	1	What is the first step in risk management?	Analysing risks	Monitoring and reviewing risks	Identifying risks	Developing code	
+q-06db12bdd20517	1	Functional requirements are used to describe:	How fast the software should run	The specific tasks the software must perform	The cost of the software	The physical layout of hardware	
+q-372a6f42fbf322	1	What is the main benefit of setting project timelines?	It reduces the project cost	It ensures timely completion of the project	It eliminates the need for risk management	It guarantees no bugs in the software	
+q-7eb4a9bf5b9f5d	1	What is the main goal of Agile methodology?	To complete the whole project at once	To work without any testing	To deliver small parts of software quickly and get feedback	To avoid customer involvement	
+q-92f892c68d7858	1	Which IDE is popular for.NET and C++ development?	PyCharm	Visual Studio	Sublime Text	NetBeans	
+q-a48286fd0f7867	1	Which of the following is NOT a phase in the Waterfall Model?	Design	Hacking	Deployment	Testing	
+q-c94d8fb4508207	1	What is the main role of the Observer Pattern?	Selecting the right algorithm for a task	Ensuring only one instance of a class	Notifying multiple components about changes	Creating objects in a uniform way	
+q-acf7ed4ea53a28	1	Which of the following best describes comprehensive project planning?	Only focusing on coding tasks	Ignoring cost estimation	Planning all aspects of the project before starting	Developing the project without a timeline	
+q-767e52a41143fb	1	Where can an activity diagram be used according to the example?	School admission system	Restaurant management system	Hospital billing system	Banking system only	
+q-5b551038f76948	1	Which platform is primarily used for open-source projects?	GitHub	Bitbucket	Gitpod	Repl.it	
+q-9357f98d99a03a	1	Which phase of the Waterfall Model comes after design?	Requirements	Maintenance	Implementation	Deployment	
+q-cd67a190ba3a79	1	Which of the following is an example of an online computing platform?	Visual Studio	PyCharm	Gitpod	Eclipse	
+q-de0b31df56fc3b	1	What is the purpose of code reviews in debugging?	To spot potential errors and suggest improvements	To compile the software more efficiently	To write code automatically	To check for compatibility with other systems	
+q-d4df369a9cf5c8	1	Which of the following is NOT true about algorithms?	They ensure consistency in problem-solving	They provide step-by-step instructions	They eliminate the need for testing solutions	They are essential for software development	
+q-af98ea053a3d0c	1	What does debugging help a software developer do?	Write more code	Find and fix errors in the software	Increase the software’s memory usage	Test the software for bugs	
+q-4ca968beca1f2f	1	What is the main benefit of using an IDE?	It only provides a text editor for coding	It integrates various development tools into one platform to streamline development	It is used for debugging only	It compiles the code into machine language	
+q-7a61c8ea5b0dd0	1	Which of the following is a tool commonly used for debugging?	Text editor	Debugger	Compiler	Database	
+q-6b5e1910abefcf	1	What does UML help with in the planning phase of a project?	Running the software	Designing and understanding system requirements	Completing the code	Finalizing the deployment	
+q-184150f4f3a5f1	1	Who can benefit from UML diagrams in communication?	Only developers	Only stakeholders	Both technical and non-technical team members	Only system administrators	
+q-8798340ee20426	1	In the room example, what does the ‘Room’ represent?	An attribute	A method	The overall system	A specialized box	
+q-ee98c5e773163a	1	Crucial aspect of comprehensive project planning:	Understanding the project scope and tasks	Deciding the project’s colour scheme	Hiring a large development team	Ignoring potential risks	
+q-72bd3624d47d69	1	Which of the following is NOT a step in the debugging process?	Identifying bugs	Fixing bugs	Ignoring bugs	Monitoring the program’s behaviour	
+q-bc550295d19315	1	In a use case diagram, who interacts with the system?	Customers and developers	Customers only	Developers only	Managers only	
+q-15c1adfab9f1ed	1	The role of framework in the context of SDLC is:	write code from scratch	provide a structured foundation with predefined components and architectures	manage hardware	perform manual testing	
+q-5ef53a2300e9fb	1	Which type of testing checks how different parts of the code work together?	Unit Testing	Integration Testing	Functional Testing	Regression Testing	
+q-d791dbea75fd54	1	What is the goal of requirement gathering in SDLC?	To test the final product	To understand user needs	To design the system interface	To write code	
+q-82beca6dc807e2	1	Why are sequence diagrams useful?	They show project costs	They describe system structure	They help understand the timing and flow of interactions	They replace all testing activities	
+q-a656a0025ea4cc	1	What type of errors are checked during Integration Testing?	Errors in the individual components	Interface errors and data flow between modules	Overall system performance	Bugs in user interfaces	
+q-df163ec2878ada	1	What is the last step in the sequence described?	Lock the box	Re-open the box	Close the box	Move the box	
+q-4a21a7441ca18b	1	What happens during the coding phase of software development?	Requirements are gathered	Software is tested	Programmers write code based on design	The system is marketed	
+q-3ab0478c25bf6f	1	What will the following code output? class Dog: def __init__(self, name, age): self.name = name self.age = age def speak(self): return f"{self.name} says Woof!" dog1 = Dog("Buddy", 3) print(dog1.speak())	Buddy says Woof!	Buddy says Meow!	The code will cause an error	Nothing will be printed	
+q-b50072e5f0899e	1	What is the main focus of integration Testing?	Testing individual components in isolation	Checking the interaction between different components	Evaluating the overall security of of the system	Ensuring that the software meets user expectations	
+q-875e382dabe601	1	Which of the following benefits does design patterns NOT provide?	Flexibility in design	Easier onboarding for new developers	Making the code harder to maintain	Improved system scalability	
+q-eb0f0d646519ad	1	What is done during document review in the requirement gathering phase?	Creating flowcharts	Reading existing reports and manuals	Drawing system diagrams	Writing new code	
+q-9e423ad04cea02	1	What is a key benefit of using source code repositories for version control?	It makes it impossible to change the code once it is committed	It helps in tracking code changes and facilitates collaboration	It only allows one developer to work on the code at a time	It eliminates the need for backups	
+q-1b9b15ebad294c	1	Which of the following best describes a programming language?	A way to manage software licenses	A tool to design interfaces only	A language used to write instructions for computers	A system for writing reports	
+q-bb776e4e38946e	1	Why is using UML during communication important?	It helps write the software	It makes complex designs easier to understand for everyone	It simplifies the coding process	It saves time during testing	
+q-5bbee7099f4f22	1	Which design pattern allows you to abstract the creation of objects?	Singleton Pattern	Observer Pattern	Factory Pattern	Strategy Pattern	
+q-f76a8fcd9cb353	1	Why is maintenance important?	To redesign the software from scratch	To keep the software working over time	To remove all features	To test new hardware	
+q-6b39b199e917cf	1	What is one way design patterns reduce code complexity?	By making the code less organized	By providing standardized solutions that simplify system structure	By increasing the number of components	By removing all comments and documentation	
+q-1e078553e9dcc4	1	How do IDEs improve developer productivity?	By providing a single interface for writing, testing, and debugging code	By compiling code into machine language faster	By offering limited debugging features	By eliminating the need for version control systems	
+q-bb6cee34ec3151	1	What do ‘ToyBox,’ ‘BookBox,’ and ‘ClothesBox’ represent in the class diagram example?	Different systems	Specialized instances of a class	Separate projects	Development tools	
+q-fb61f2f4229b37	1	What can happen if a user breaks community rules on platforms like Facebook?	They are promoted	Their account is terminated	They get bonus features	They are given admin access	
+q-032bd4cc78556e	1	Which of the following is created to show the step-by-step process of a program?	Database	Flowchart	Test plan	Source code	
+q-c2b3fd2d8af651	1	What will the following code print?	["Banana", "Apple", "Mango"]	["Apple", "Banana", "Mango"]	["Mango", "Apple", "Banana"]	["Mango", "Banana", "Apple"]	
+q-2305954aa4496c	1	Which of the following is a result of applying design patterns to a software system?	The system becomes more difficult to understand	The system becomes flexible and easier to maintain	The system loses its scalability	The code is less reusable	
+q-e2562ee3a1e4cb	1	Which of the following is NOT a stage of the Software Development Life Cycle?	Testing	Cooking	Coding	Design	
+q-17fc0cc851086a	1	What is the primary purpose of source code repositories?	To store software documentation	To track changes and manage versions of code	To compile code into machine language	To run code on remote servers	
+q-5175724768e4f6	1	Why is requirement specification important in the design phase?	To reduce the number of team members	To keep users away from the software	To ensure every part of the software has a clear purpose	To design colorful backgrounds	
+q-ca4f4ce5e00a24	1	Why typically conducts Acceptance Testing?	Developers	End-users or clients	Testers in the development team	System administrators	
+q-5f2c705f1f6e6f	1	What is the purpose of writing code in software development?	To decorate the software	To test the software	To give the computer instructions	To create user manuals	
+q-13effce54c6003	1	What are mockups used for in software design?	To test user performance	To design database connections	To show the program’s user interface	To write back-end code	
+q-0f151017441437	1	Why is the Waterfall Model good for small projects?	It is very flexible	Requirements don’t usually change	It skips testing	It works only online	
+q-b867e054a023fc	1	What is the main difference between online and offline computing platforms?	Online platforms require internet access, while offline platforms do not	Offline platforms require internet access, while online platforms do not	Online platforms are only for writing code, while offline platforms are for debugging	There is no difference between online and offline platforms	
+q-7d55efa0cd9245	1	What do sequence diagrams mainly show?	How much time a project takes	How objects interact step-by-step	How a user logs into a system	How to set project goals	
+q-076422435cf1ac	1	Which design pattern is useful for creating products that follow a common interface?	Observer Pattern	Singleton Pattern	Factory Pattern	Strategy Pattern	
+q-2d78cdc5dd07fa	2	Which of the following is an example of an if statement in Python?	if x > 10:	if (x > 10) {	if x > 10: return	if x > 10 ->	
+q-0f28fb1c81e54b	2	What can happen if the condition in a while loop is always true?	The program will stop working	The loop will run indefinitely, leading to an infinite loop	The loop will print an error message	The loop will break automatically	
+q-207eb0837829a0	2	Which of the following will return False when comparing 10 and 5?	10 > 5	10 == 5	10!= 5	10 >= 5	
+q-81333c7c259319	2	What will be the result of the expression 3 + 2 * 4 in Python?	20	14	11	10	
+q-cdff93b3fd6f2c	2	What is the main purpose of the += operator in Python?	Assign a value	Add the right value to the left and assign the result	Divide the left value by the right	Subtract the right value from the left	
+q-f793b22b397901	2	Which of the following statements is true about the if-else statement in Python?	The else block is mandatory	The else block runs only when the condition is true	The if-else statement allows for two code blocks, one for true and one for false conditions	The else block runs only when the condition is false	
+q-298b777794e8d8	2	Which of the following is true about graphs?	They always have a root	They must follow a hierarchy	They can represent complex relationships	They have no edges	
+q-72ca8b9ac9ac88	2	An action needed during Python installation to run from the command line easily:	Uncheck "Add Python to PATH"	Choose a different IDE	Check "Add Python to PATH"	Install only the IDE	
+q-3f9db187fc896d	2	The operator used for exponentiation in Python is:	*	**	//	/	
+q-e9088c3636885f	2	Which of the following is a correct statement about the while loop?	The loop condition is checked after each iteration	The while loop will always run at least once	The loop runs until the condition becomes false	All of the above	
+q-d0b2dc0560a4f0	2	Which Python data structure can be used to create a stack?	Set	List	Dictionary	Tuple	
+q-318e6418d4097f	2	What is the result of the expression 10 - 4 * 2?	8	6	12	4	
+q-d95ba9830546d1	2	How can multiple objects be created from the same class in Python?	By using the new keyword	By calling the class as a function with different arguments	By using inheritance	Multiple objects cannot be created from the same class	
+q-acc5c5c8f72017	2	What will be the output of the following code? a = 5; a += 5; print(a)	10	5	7	15	
+q-fc7e067aafa426	2	How do you call a function in Python?	By using the function name and passing parameters within parentheses	By calling execute function_name()	By using the function keyword	By using the call keyword	
+q-417c9f20de87fe	2	Which of the following is used to execute code after handling exceptions, regardless of whether an exception occurred or not?	else	finally	try	except	
+q-70695b904b0300	2	What is the purpose of the import statement in Python?	To create a new function	To define a variable	To include external libraries or modules in your program	To define a class	
+q-a801897f601e83	2	Which statement is correct about the if-elif-else structure?	It allows multiple conditions to be checked sequentially	It can only check one condition	It does not have an else block	None of the above	
+q-df1d75d93dbe07	2	What keyword is used to define a function in Python?	function	def	func	define	
+q-c28345ffd4f891	2	What will happen if if __name__ == "__main__" is not used in a script?	The script will always execute regardless of how it’s imported	The script will not execute if imported as a module	The script will not run at all	The script will raise an error when executed	
+q-8924a9f2fd4e5b	2	Which of the following operators is used to find the remainder of a division in Python?	/	*	//	%	
+q-03af3cf595b157	2	What is the difference between a list and a tuple in Python?	Tuples can store only integers, while lists can store any data type	Lists are mutable, tuples are immutable	Tuples are mutable, lists are immutable	Lists can store only strings, while tuples can store any data type	
+q-f383bd37261849	2	What does the elif statement do in an if-elif-else structure?	It runs only if all previous conditions are false	It checks additional conditions if the previous conditions are false	It executes the code when the first condition is true	None of the above	
+q-d14722e929b479	2	Which debugger is used primarily for C and C++ programming?	Visual Studio Debugger	GDB (GNU Debugger)	Python Debugger	IntelliJ Debugger	
+q-e3275436441834	2	Which of the following is used to define a class in Python?	function	def	class	object	
+q-a36d6eb1a349b8	2	How can the for loop be used to iterate over a string in Python?	By specifying each character of the string in a list	By using the string directly in the loop	By converting the string to a tuple	The for loop cannot iterate over a string	
+q-ba43e4f2c80ad8	2	What will the following code output? my_tuple = (1, 2, 3, "Hello", 4.5) print(len(my_tuple))	4	5	6	None of these	
+q-513bc8455b856c	2	What does the > operator do in Python?	Checks if the first value is less than the second	Checks if the first value is greater than the second	Checks if the values are equal	Checks if the values are not equal	
+q-5ad1fdeac66a9a	2	What is an IDE in programming?	A type of computer hardware	A tool to make writing and testing code easier	A special programming language	A data analysis tool	
+q-2afdde42a760d5	2	What does the if statement do in Python?	Executes code based on conditions	Repeats a block of code	Defines functions	Creates variables	
+q-86d4c12687380b	2	Which operator in Python performs floor division?	/	//	*	%	
+q-7b926d6b6a8ece	2	What is the correct way to define a variable in Python?	17 = age	age = 17	17: age	int age = 17	
+q-190a15ebc47ec2	2	Which of the following will execute when the condition in an if statement is true?	The block of code inside the if statement	The block of code inside the else statement	The loop	None of the above	
+q-4d6041d0d70b15	2	Which of the following assignment operators is used to perform exponentiation?	*=	+=	**=	/=	
+q-e012e6d0026355	2	What will the following code output? try num = int(input("Enter a number: ")) result = 10 / num except ValueError: print("Invalid input!") except ZeroDivisionError: print("Cannot divide by zero!") else: print(f"Result: {result}")	“Invalid input!” if the user enters a non-integer	“Cannot divide by zero!” if the user enters 0	“Result: X” where X is the result of the division if no error occurs	All of the above	
+q-033af0fba6256f	2	Which of the following statements is correct about the and logical operator?	It returns True if both conditions are False	It returns True if at least one condition is True	It returns True only if both conditions are True	It returns False if both conditions are True	
+q-69f59b82919049	2	What is the role of __name__ == "__main__" in the following code? if __name__ == "__main__": main()	It checks if the script is being executed directly or imported as a module	It allows functions to be defined in the script	It defines the name of the script	It ensures that the main() function is always called	
+q-8dfcf36d905605	2	What does the -= operator do in Python?	Adds the right value to the left value	Subtracts the right value from the left value	Multiplies the left value by the right value	Divides the left value by the right value	
+q-73809a0bf8602b	2	Which data types can a for loop iterate over in Python?	Lists	Strings	Tuples	All of the above	
+q-370cf35188b180	2	What do you call the result generated after processing the input?	Input	Code	Command	Output	
+q-899312b48e6096	2	What is the first step in writing a computer program?	Execute the code	Write the code	Debug the program	Install libraries	
+q-531adab7829a00	2	Which of the following is an example of a method for a box?	Books	Clothes	Open	Toy	
+q-144dbf44cee352	2	What does the print() function do in Python?	Calculates numbers	Displays output on the screen	Stores data in memory	Deletes files	
+q-193a3b80be91d7	2	What does negative indexing in Python allow you to do?	Access elements from the beginning of a sequence	Access elements from the middle of a sequence	Access elements from the end of a sequence	It is not allowed in Python	
+q-927ccf54010ff9	2	Which of the following is NOT a valid compound assignment operator in Python?	+=	*=	<<=	/=	
+q-972c76db7c9943	2	Which of the following is a valid Python variable name?	2nd_name	name_2	for	@name	
+q-6bb625d01cd870	2	What is the output of the following code?	["Mango", "Apple", "Banana", "Pineapple"]	["Orange", "Apple", "Banana", "Pineapple"]	["Mango", "Banana", "Pineapple"]	["Orange", "Apple", "Pineapple"]	
+q-dbf7f92cc96f8b	2	What happens when a function is invoked in Python?	The function’s code is executed with the given arguments	The function is defined again in the program	A new variable is created for the function	The function’s code is ignored until the program ends	
+q-e6a41f82cf5fa8	2	Which of the following is true about the if-elif-else statement?	The else block is optional	It checks conditions in a sequential manner, one at a time	The elif block is executed if the previous conditions are true	All of the above	
+q-ad9c9f97ab6f7a	2	Which operator is used for exponentiation in Python?	*	**	/	%	
+q-cd8fe50a3de070	2	Which debugging tool allows stepping through code and inspecting variables in Python?	pdb	unittest	logging	print	
+q-456ea70a64f547	2	Which of the following is the correct syntax for the short-hand if-else statement in Python?	action_if_true if condition else action_if_false	if condition action_if_true else action_if_false	if condition then action_if_true else action_if_false	action_if_true else condition if action_if_false	
+q-cdbad9046f7abc	2	What will happen if all conditions in an if-elif-else statement are false?	The program will stop	The code in the else block will run	The program will produce an error	The first condition will run	
+q-26221020bc3557	2	What will be the output of the following code: x = True; y = False; print(x and y)?	true	false	none of these	Error	
+q-bee8a75593bb77	2	What will happen if an error occurs inside the try block but there is no except block to handle it?	The program will continue executing	The program will stop execution and raise an error message	The program will display a warning message	The error will be automatically fixed	
+q-cc736111bf386e	2	Which of the following is an immutable data structure in Python?	List	Dictionary	Tuple	Set	
+q-271a5fb3f61a2c	2	What will happen if the condition in an if statement is false?	The code inside the if statement will execute	The code inside the else statement will execute	The code will stop running	Nothing happens	
+q-92f8528d9f47b8	2	What does the try block do in Python?	It hides exceptions if any occur	It checks for errors in the code	It defines cleanup actions to be performed	It tries the code that might raise an exception	
+q-85b4d9b086456b	2	What happens if the condition in an if-else statement is false?	The code in the if block executes	The code in the else block executes	The program stops	Both blocks execute	
+q-978e33dfc589ff	2	What will be the result of 5 <= 8 in Python?	False	True	None	Error	
+q-4f4fdfa72d16b6	2	What will the following code output? with open("example.txt", "w") as file: file.write("First line.") with open("example.txt", "a") as file: file.write("$\nSecond line.")$	First line	Second line	First line.$\nSecond line$	First line.$\n$	
+q-2e2a9ae42eb5ca	2	What is the purpose of the open ( ) function in Python?	To read data from a file	To close a file	To open a file for reading, writing, or appending	To delete a file	
+q-866460c9914b96	2	What is the role of a class in Object-Oriented Programming?	It is used to represent an object in the program	It is a blueprint that defines the properties and behaviors of an object	It is used to execute the program	It is used to store data in a program	
+q-b4e7e255c6e6bd	2	How is a single-line comment written in Python?	// comment	/* comment */	# comment	// comment //	
+q-1d87b7edd05e5f	2	What does the else block in an if-else statement do?	Executes code when the condition is true	Executes code when the condition is false	Executes code regardless of the condition	None of the above	
+q-9b85e765636f66	2	The purpose of the in keyword used with a Python list:	Adds an item to the list	Removes an item from the list	Checks if an item exists in the list	Returns the length of the list	
+q-88afb70d83627d	2	How do you generate a random number between 1 and 10 using the random library?	random.random (1, 10)	random.randint (1, 10)	random.number (1, 10)	random.generate (1, 10)	
+q-54da78c37d68ec	2	A valid variable name in Python is:	variable1	1variable	variable-name	variable name	
+q-24032ad7d638c0	2	Boolean operator used to exclude a term from search results:	OR	AND	NOT	NEITHER	
+q-9ed150b9f8b21a	2	Python is best known for its:	Complex syntax	Hard learning curve	Simple and easy-to-read structure	Hardware management	
+q-64dd7bab95faf7	2	What symbol is used to start a multi-line comment in Python?	Double quotes " "	Triple quotes """	Forward slash /	Curly braces { }	
+q-ade91e5cae7bdc	2	What is a Python module?	A function that performs operations	A data structure used for organizing variables	A file containing Python code and related functions	A type of variable	
+q-0b5fec0441d2ef	2	Which of the following is an example of a code editor?	GDB	VS Code	GCC	Python Interpreter	
+q-4f7d3da1902296	2	Which of the following best represents a leaf node?	Node with one child	Node with multiple children	Node without children	Node with a parent only	
+q-87048f1f76f14c	2	What happens when no argument is passed to a function with default parameters?	The function raises an error	The function uses the default values for the parameters	The function cannot be called	The function ignores the parameters	
+q-a7058cdb933321	2	What will the following code print? numbers = [1, 2, 3, 4, 5, 6] slice = numbers[1:5] extra_numbers = [6, 7] combined = slice + extra_numbers print(combined)	[1, 2, 3, 4, 5, 6, 7]	[2, 3, 4, 6, 7]	[1, 2, 3, 6, 7]	[6, 1, 2, 3, 4]	
+q-ef1afc93d322f2	2	The Output of the following code is: temperature, humidity, wind_speed = 25, 60, 15 print ("Hot and humid" if temperature > 30 and humidity > 50 else "Warm and breezy" if temperature = = 25 and wind_speed > 10 else "Cool and dry" if temperature < 20 and humidity < 30 else "Moderate")	Hot	Warm	Cool	Nothing	
+q-78afccd727c0c6	2	Where can you download Python officially?	www.google.com	www.python.org	www.github.com	www.stackoverflow.com	
+q-b470b88c131e35	2	Which of the following is a correct way to import the random library?	include random	import random	random.import	use random	
+q-db035a8909bf67	2	Which of the following IDEs is primarily used for Python development?	Visual Studio	Eclipse	PyCharm	IntelliJ IDEA	
+q-efbbe8418f0d28	2	In the expression 2 ** 3 * 4, which operation is performed first?	Exponentiation	Multiplication	Parentheses	Addition	
+q-35a592419ee6d4	2	What is modular programming?	A method of dividing a program into small independent functions	A technique for organizing code in a single script	Dividing a program into smaller, reusable pieces (modules)	A method to make the code complex and harder to maintain	
+q-94dfdca1171088	2	What happens if you don’t add Python to the PATH during installation?	Python will not install	You can’t run Python from the command line	Python will run automatically	The computer will crash	
+q-8738f7340fdd4c	2	How do you call a function from a module inside a package?	ecommerce.products.list_products ( )	products.list_products ( )	from ecommerce import products	import list_products from ecommerce.products	
+q-0668e2b339c81c	2	Which of the following is a correct structure for a Python package?	ecommerce/ containing products.py, customers.py, and orders.py	products.py containing ecommerce/	A single.py file named ecommerce.py	ecommerce.py containing all the code	
+q-03cbfd8703dd57	2	What is the main use of a for loop in Python?	To repeat a block of code based on a condition	To iterate over a sequence and execute code for each item	To execute code only once	To perform logical operations	
+q-66c58857a2092f	2	The operation used to combine two lists in Python:	combine ( )	concat ( )	+	merge ( )	
+q-de47965415fa6d	2	If x = True and y = False, what will be the result of x or y?	True	False	None of these	Error	
+q-43163c48cfb7f0	2	True statement about the height of a tree:	Number of edges from the root to the deepest node	Number of nodes from the root to the deepest node	Number of children of the root node	Always equal to the number of nodes in the tree	
+q-3bf0bddb9a250a	2	What does the with statement do when working with files in Python?	It ensures that the file is closed automatically after its block finishes executing	It opens the file in write mode	It appends content to the file	It reads content from the file	
+q-913c9b2656768e	2	What is the result of 15 // 4 in Python?	3	3.75	4	3.0	
+q-b1cb17c0f34d46	2	Which of the following will be evaluated first in the expression (3 + 2) * 4?	Addition	Multiplication	Parentheses	Subtraction	
+q-f8a77fa9d3f8af	2	What does the remove ( ) method do in Python lists?	It removes all occurrences of an item	It removes the first occurrence of the specified item	It removes an item by its index	It clears the entire list	
+q-0e41baa574fe80	2	A loop used to iterate over a collection such as lists is:	while	for	do-while	repeat	
+q-01bc0e493c0da0	2	What is an object in Object-Oriented Programming?	A variable that stores the class definition	A specific instance of a class created from the blueprint	A method that performs operations on data	A function that defines how a class behaves	
+q-6dd63030bce2c2	2	Which of the following is used to convert a user input into an integer in Python?	float ( )	int ( )	str ( )	list ( )	
+q-6f92a3b6205ab2	2	What does the input ( ) function do in Python?	Displays a message on the screen	Takes input from the user and returns it as a string	Executes the code	Converts input data into an integer	
+q-a30e5980000a74	2	Which module in Python is commonly used for unit testing?	pdb	unittest	pytest	logging	
+q-27619c4095fa05	2	What does organizing code into packages help with?	Writing code faster	Managing large projects by keeping the code organized	Running code on multiple machines	Automatically fixing bugs	
+q-5be35674d4f8ea	2	How do you display a message in Python?	display ("Hello!")	print ("Hello!")	show ("Hello!")	output ("Hello!")	
+q-ff27c053f9c030	2	What will be the output of 5 ** 2 in Python?	5	25	10	50	
+q-cd615cab2fbc22	2	Which function from the random library generates a random integer within a specified range?	random.choice ( )	random.randint ( )	random.random ( )	random.shuffle ( )	
+q-c267531861bb07	2	In Python, which data structure can be used to simulate a queue?	Tuple	List	Set	Dictionary	
+q-0dd2e8f0b00664	2	Which of the following is a correct way to output text in Python?	display("Hello")	echo "Hello"	print("Hello")	show("Hello")	
+q-dc38076fcb56d5	2	Can default parameters be used with non-default parameters in Python?	No, only non-default parameters can be used	Yes, but all default parameters must appear after non-default ones	Yes, but non-default parameters must come last	No, default parameters cannot be used at all	
+q-b33f0f6915bde5	2	A keyword used to define a function in Python.	define	function	def	func	
+q-7b2dee346d644c	2	What happens when the condition in a while loop becomes false?	The loop continues running	The loop stops and the program moves to the next line of code	The program produces an error	The loop restarts from the beginning	
+q-cdccc8f7089f93	2	What is a Python library?	A function that generates random numbers	A pre-written collection of code that provides useful functions and tools	A type of variable in Python	A way to store data in a program	
+q-b377141bd6a776	2	How do you access the second item in a list in Python?	list[0]	list[1]	list[-1]	list[2]	
+q-e9541f7caf04e5	2	Which comparison operator checks for inequality in Python?	==	!=	>	<=	
+q-a3193a186dffad	2	Which of the following logical operators returns True if at least one condition is True?	and	or	not	none of these	
+q-662ca658c0f375	2	In the following code, what will be printed?	Hot day	Cool day	Error	None of the above	
+q-e841b0d8ad83e9	2	Why is the main ( ) function used in Python?	To define the entry point of the program	To define the function that gets executed when the program is imported	To initialize variables in the program	It is not required in Python programs	
+q-a86292c55dc241	2	Which of the following is the correct syntax for a for loop?	for variable: sequence { code }	for variable in sequence:	for sequence in variable:	for each element in sequence:	
+q-acbd683d68c328	3	Which of the following best describes Linear Search?	It divides the list into halves and searches each half	It checks each item one by one in the list	It requires the list to be sorted	It uses logarithmic time complexity	
+q-e478cdc4bcb6f7	3	What is the main advantage of Divide and Conquer?	Uses more memory	Makes the problem harder	Breaks a problem into smaller problems to solve it faster	Combines unrelated problems	
+q-c1f0eacb9277b4	3	What is true about NP-Hard problems?	They are easy to solve	They have no solution	They are at least as hard as the hardest NP problems	They can always be solved in polynomial time	
+q-3ecdcabe034fb0	3	What is a real-world application of BFS?	Sorting data	Finding the shortest path in road networks	Multiplying matrices	Searching for an item in a list	
+q-0e1a7f5bcbf68f	3	If one NP-Complete problem is solved quickly, what happens?	Nothing changes	All problems become harder	All NP problems can be solved quickly	NP-Hard problems become easier	
+q-e83eeffc7cea8c	3	What does the index in a list represent?	The size of the list	The type of data stored	The position of an element in the list	The number of times an element appears	
+q-9ecd53eab18e86	3	The Generate and Test algorithm is most effective when:	The problem has unlimited solutions	The solution must be estimated	The number of possible solutions is small	The problem is abstract	
+q-400a8903301ba7	3	Why is Bubble Sort not recommended for large datasets?	It uses too much memory	It requires sorting the list multiple times	It has a high time complexity of O(n²)	It only works with small lists	
+q-ce0d79da4326c7	3	In a well-defined problem, which of the following is usually unclear?	The process	The input	The output	None of the above	
+q-621c222426ce32	3	The meaning of NP in computational complexity is:	Non-deterministic Polynomial time	Negative Polynomial time	Non-trivial Polynomial time	Numerical Polynomial time	
+q-578b74ca144fce	3	Which of the following is true about Selection Sort?	It is always the fastest sorting algorithm	It is easy to understand and implement but not efficient for large datasets	It sorts the list in only one pass	It works well with large datasets but not with small ones	
+q-9afd357d2e234b	3	What is the first step in Divide and Conquer?	Combine	Conquer	Divide	Merge	
+q-e9b47310ad5e2e	3	Which Big O notation represents the fastest performance?	O(n²)	O(n)	O(1)	O(log n)	
+q-9a90fcd9f42a16	3	What is an example of an O(log n) algorithm?	Linear search	Sorting	Binary search	Multiplication	
+q-5a48631ecf506b	3	Time complexity of Depth-First Search (DFS) in a graph is:	O(n log n)	O(V)	O(V + E)	O(n)	
+q-97400c6bb15d95	3	What is required for a problem to be suitable for Dynamic Programming?	Unique subproblems only	Overlapping subproblems and optimal substructure	Random inputs	No repeated steps	
+q-7cc90309969834	3	Which operation is used to add an item to a queue?	Push	Pop	Enqueue	Append	
+q-ea31785b63dc89	3	What type of problem involves finding the best solution from a set of options?	Search problem	Optimization problem	Counting problem	Decision problem	
+q-c98a342cc46d5a	3	What are the three essential parts of a computational problem?	Variables, loops, conditionals	Input, process, output	Code, function, class	Logic, loop, module	
+q-c71e570bf5d73d	3	What is the result of using sort() on a list?	It reverses the order of the list	It removes the last item from the list	It sorts the list in ascending order	It sorts the list in descending order	
+q-721536870054f0	3	What does the process part of a computational problem refer to?	Final output	The user interface	A set of steps or rules	Program errors	
+q-afff0aba785e54	3	What is the first step in solving a computational problem?	Output	Coding	Testing	Input	
+q-bba90e3a421b55	3	What does Bubble Sort repeatedly compare in the list?	Adjacent elements	The first and last elements	The smallest and largest elements	Non-adjacent elements	
+q-9d5dd6610a7249	3	The statement that applies to unsolvable problems:	They can be solved in polynomial time	They cannot be solved by any algorithm	They are always in NP class	They require exponential time to solve	
+q-ef6025806b442b	3	Which data structure does BFS use to keep track of nodes that need to be explored?	Stack	Queue	Array	List	
+q-d20111f1aebc93	3	In a balanced tree, what is true about its branches?	One side is always taller	Both branches are of exactly equal height	Both sides have nearly the same height	It has no leaf nodes	
+q-2a2782e1cfa49e	3	What does Selection Sort repeatedly do?	Swaps the largest element with the first element	Finds the smallest element in the unsorted section and swaps it	Sorts by comparing elements in pairs	Sorts the list using a divide and conquer approach	
+q-980ed0893f2e3e	3	What is the result of a pop operation on a stack containing [“A”, “B”, “C”]?	Removes “A”	Removes “B”	Removes “C”	Adds “D”	
+q-15a0f7b0985c14	3	Why is Selection Sort not recommended for large datasets?	It is too complex to implement	It uses too much memory	Its time complexity is O(n²), making it inefficient for large lists	It cannot handle lists with duplicate values	
+q-420be1c68dad1c	3	Which method adds an item to the end of the list in Python?	insert ( )	append ( )	extend ( )	remove ( )	
+q-a87b06fd6715c5	3	Which function is used to insert an element at a specific index in a list?	add ( )	insert ( )	append ( )	push ( )	
+q-8a5eea25d9b6d2	3	What is unique about Class NP problems?	They can’t be solved at all	Their solutions are impossible to verify	Solutions can be verified quickly	They never have solutions	
+q-d1a8dca8d7f025	3	In Dynamic Programming, what technique is commonly used to store results?	Stacks	Queues	Tables or arrays	Functions	
+q-17171f36e8d081	3	Which step comes first in the Divide and Conquer approach?	Combine	Conquer	Divide	Sort	
+q-ecb09fb205e006	3	Which of the following properties does a Python list have?	Fixed size	Random order	Dynamic size	Cannot remove items	
+q-bb34ad64da0481	3	What can improve the efficiency of the Generate and Test method?	Random guessing	Heuristics	Repetition	Complex code	
+q-de21045cccf6d3	3	Which of the following is true about the time complexity of Bubble Sort?	O(n)	O(n²)	O(log n)	O(1)	
+q-6e1e0a366c47f3	3	Search algorithm more efficient for large datasets:	Bubble Sort	Merge Sort	Selection Sort	Quick Sort	
+q-ae83466901abd9	3	What does a line graph mainly show?	Categories	Distribution of values	Changes over time	Outliers	
+q-cce79b50f191fb	3	When is Linear Search more effective than Binary Search?	When the list is sorted	When the list is very small or unsorted	When the list is large	When speed is critical	
+q-ce023905d0867e	3	What is the index of the first element in a Python list?	-1	0	1	Depends on the list	
+q-5761135e6c607b	3	What does the Strategy Pattern allow in terms of algorithm selection?	Selecting algorithms statically at compile-time	Allowing runtime selection of algorithms	Fixing one algorithm for the whole system	Creating algorithms dynamically	
+q-37a286b66d6d70	3	An algorithm that sorts data by stepping through the list and swapping adjacent elements if needed is:	Selection Sort	Quick Sort	Bubble Sort	Merge Sort	
+q-831ec659eef9e6	3	What is the main advantage of BFS over Depth-First Search (DFS)?	BFS is faster than DFS	BFS finds the shortest path in an unweighted graph	BFS uses less memory than DFS	BFS explores nodes in a random order	
+q-5f4f4eb2027561	3	What is the key advantage of Bubble Sort?	It is very fast for large datasets	It’s simple to understand and implement	It sorts the list in a single pass	It sorts data without comparing elements	
+q-bb3a96347054ea	3	What defines a solvable problem?	It can only be solved manually	It takes infinite time to solve	It can be solved using a finite algorithm	It has no input or output	
+q-2eef39c61eace8	3	Which problem is considered ill-defined?	Finding the largest number in a list	Checking if a number is divisible by 2	Reducing poverty in Pakistan	Calculating the area of a rectangle	
+q-5c487ab68c4bee	3	Which of the following describes how a stack operates?	FIFO	LIFO	Random Access	Ordered Set	
+q-67d3e1cca65b65	3	Which function is used to remove the first occurrence of an item from a list by value?	delete ( )	pop ( )	erase ( )	remove ( )	
+q-8de90d4e20a3ef	3	Which of the following is an example of Divide and Conquer?	Linear Search	Merge Sort	Insertion Sort	Bubble Sort	
+q-5e65fd93316e33	3	What happens during a dequeue operation?	An item is added to the end	An item is removed from the front	An item is inserted at a specific index	All items are removed	
+q-f3d9f70747e030	3	Which sorting algorithm is based on Divide and Conquer?	Bubble Sort	Selection Sort	Merge Sort	Insertion Sort	
+q-6220deb8fd5b8a	3	What principle does a queue follow?	LIFO	FIFO	Random Access	Priority-Based	
+q-b67c8d174307fc	3	What does iteration mean?	The process of solving problems alone	Repeating something to make it better	Working without feedback	Sharing resources only	
+q-129b41378d9c3a	3	Complexity class representing problems solvable efficiently by a deterministic algorithm:	NP	NP - hard	NP - complete	P	
+q-c27636040672fb	3	What is Class P in computational complexity?	Problems that take forever to solve	Problems that are unsolvable	Problems that can be solved efficiently	Problems with no inputs	
+q-a2195d28e7a84b	3	Which of the following is an example of a decision problem?	Finding the shortest path	Counting the number of vowels in a text	Checking if a number is prime	Searching for a contact in a list	
+q-bee225a9383cc4	3	Which of the following is not typically a queue operation?	Enqueue	Dequeue	Peek	Sort	
+q-d0791d279575d6	3	Backtracking is most similar to which real-world activity?	Writing a story	Solving a math problem	Exploring a maze	Watching a movie	
+q-6bc9149ecb17ac	3	Which time complexity is worse for large inputs?	O(1)	O(log n)	O(n²)	O(n)	
+q-ee3e78b2a476df	3	Which of the following is an example of a solvable problem?	Predicting the weather perfectly	Calculating the GCD of two numbers	Determining the outcome of any program	Understanding emotions from code	
+q-5c8334b719ab8c	3	What makes the Halting Problem unsolvable?	It requires too much memory	It’s too easy	No algorithm can solve it for all input cases	It has no input	
+q-376376a4844808	3	What happens in Bubble Sort if a pair of elements is in the wrong order?	They are skipped	They are swapped	They are sorted automatically	The algorithm stops	
+q-3052de5b45be40	3	What does the pop ( ) function do in a list?	Inserts an element	Removes the last item	Removes an item at a specific index	Adds a list inside another list	
+q-e25894cc0f3586	3	What happens after all sub-problems are solved in Divide and Conquer?	They are ignored	They are deleted	They are combined to form the final solution	They are sorted again	
+q-6e7c521f1f2a39	3	Which of the following is an example of an NP-Hard problem?	Knapsack Problem	Traveling Salesman Problem	Sorting a list	Finding the shortest path	
+q-c8d36ce2e42aaa	3	Backtracking is useful in which kind of problems?	Problems with only one possible answer	Problems with many possible combinations	Problems with no solution	Problems that are already solved	
+q-3b1162fdeeb150	3	Which of the following best describes an algorithm?	A random guess	A list of inputs	A sequence of steps to solve a problem	A data type	
+q-d57e6fe9af0c40	3	A function used to generate a sequence of numbers:	Generates a list of numbers	Creates a sequence of numbers	Calculates the sum of numbers	Prints a range of numbers	
+q-ec3dfd79c07646	3	What happens after solving the sub-problems in Divide and Conquer?	We ignore them	We sort them again	We combine their results	We multiply them	
+q-af39e4d12949b8	3	What does the “N” in NP stand for?	Normal	Non-stop	Nondeterministic	Number	
+q-707b09896cb591	3	A scenario where Dynamic Programming proves most useful:	Problems without overlapping subproblems	Problems solved by making local choices	Problems with overlapping subproblems and optimal substructure	Problems divided into independent subproblems	
+q-6c1af12ccb891f	3	Which traversal method is used when deleting a file system?	Pre-order	In-order	Post-order	Level-order	
+q-d84b10a8002ef2	3	What is the main idea behind Backtracking?	Try once and stop	Try every option without going back	Try an option, and if it fails, undo and try another	Guess the solution randomly	
+q-089fb69af94ab7	3	Divide and Conquer works best when sub-problems are:	Completely unrelated	Random	Independent and similar in nature	Too small to solve	
+q-5d744521678134	3	Which of the following problems is best solved using Backtracking?	Sorting numbers	Searching in a sorted list	Solving a Sudoku puzzle	Calculating average	
+q-c83e8f635deaa0	3	The operation used to add an item to a queue:	Dequeue	Peek	Enqueue	Remove	
+q-ea7b76342919a0	3	What does Backtracking do when it hits a dead end in a problem?	Stops completely	Jumps to the final answer	Goes back to the last choice and tries another	Ignores the mistake	
+q-df566b3c53b5b4	3	What happens after each swap in Selection Sort?	The algorithm stops	The boundary between sorted and unsorted sections moves forward	The entire list is checked again	The algorithm rechecks already sorted elements	
+q-cdc90779786251	3	Divide and Conquer is most useful when the sub-problems are:	Different and random	Very easy	Similar and can be solved independently	Too complex to divide	
+q-ed1e9800c9ac6e	3	The function used to add an item at the end of a list in Python:	insert ( )	append ( )	remove ( )	pop ( )	
+q-2f76054752d0b7	3	Which of the following is an example of a Class P problem?	Finding the best move in chess	Solving a maze blindly	Sorting a list of numbers	Predicting future weather	
+q-4cb7581a5f9841	3	In which scenario would Binary Search NOT work?	When the list is sorted	When the list is unsorted	When the list is very large	When the target element is not in the list	
+q-df7d2dea59c792	3	Who proved the Halting Problem to be unsolvable?	Charles Babbage	Ada Lovelace	Alan Turing	Bill Gates	
+q-df407503d55cb3	3	What are the main steps in the Generate and Test algorithm?	Search and retrieve	Generate and test	Code and run	Compile and execute	
+q-4d8eb7866df08c	3	What does the push operation do in a stack?	Removes an item	Sorts the stack	Adds an item to the top	Adds an item at the bottom	
+q-3e9d9f78b51d98	3	Which example best illustrates a Class NP problem?	Adding two numbers	Solving a Sudoku puzzle	Typing a document	Printing a file	
+q-9b799210b89f75	3	Which of the following methods removes an item from the list?	pop ( )	append ( )	sort ( )	insert ( )	
+q-41335f84117d7d	3	What is the goal in the Knapsack Problem?	Maximize the number of items	Minimize the weight	Maximize the value without exceeding weight	Fill the bag completely	
+q-348647583de83c	3	Which of the following is NOT true about solvable problems?	They have clearly defined input and output	They require infinite time to solve	They can be solved using an algorithm	They are well-structured	
+q-6856bff6438ec8	3	What is the main advantage of Binary Search over Linear Search?	Binary Search is simpler to implement	Binary Search has a better time complexity, O(log n)	Binary Search works for unsorted lists	Binary Search checks each element in the list	
+q-e7fcc355b9b93b	3	Which of the following problems is a classic example of using Dynamic Programming?	Sorting a list	Finding prime numbers	Calculating Fibonacci numbers	Drawing a graph	
+q-30ecee961e2769	3	An algorithm with a time complexity of O(n log n):	Bubble Sort	Binary Search	Merge Sort	Insertion Sort	
+q-deb3e9db666093	3	Best description of time xomplexity:	Amount of memory an algorithm needs	Time taken as a function of input size	Efficiency as input size grows	Upper bound of space requirements	
+q-d36985ca3982ac	3	What does O(n) mean in Big O notation?	Constant time	Time grows linearly with input	Time doubles with input	Time stays the same	
+q-989fc89b4a4d32	3	The characteristic of a well-defined problem is:	Ambiguous goals and unclear requirements	Vague processes and inputs	Clear goals, inputs, processes, and outputs	Undefined solutions	
+q-114fba9679fa1f	3	What is special about NP-Complete problems?	They are impossible to solve	They are easy to check and the hardest in NP	They are not part of NP	They always run in constant time	
+q-a711f1953bc45d	3	What kind of problems are best suited for Divide and Conquer?	Problems with no repetition	Problems that cannot be broken	Problems that can be divided into smaller, similar problems	Problems with only one solution	
+q-2eea0271c3f313	3	An operation that removes an item from the top of the stack:	Push	Pop	Peek	Add	
+q-e1a518c5698385	3	What best defines an algorithm?	A computer program	A type of software	A step-by-step method for solving a problem	A mathematical formula	
+q-1850b266d75567	3	What happens if Dynamic Programming is not used in problems with repeating subproblems?	The solution is faster	The solution becomes inaccurate	Time is wasted on recalculations	Memory is saved	
+q-600a9de6a368b0	3	What does BFS explore in a graph?	Nodes one by one	Nodes level by level	Nodes randomly	Only leaf nodes	
+q-b18fc99e1a546e	3	What does Dynamic Programming store to avoid redundant work?	Inputs	Errors	Results of subproblems	Full solutions only	
+q-daa6c780234f84	4	Which node is at the top of a tree structure?	Leaf	Branch	Root	Node with a parent only	
+q-5a3edf14679f62	4	Which data structure has a root node and follows a hierarchy?	Graph	Queue	Stack	Tree	
+q-35feb72dd74aee	4	Lists are helpful in implementing which of the following?	Arrays only	Graphs only	Stack and Queue	None of the above	
+q-74441cdc2de53e	5	What is the first step in building a statistical model?	Collecting data	Choosing an algorithm	Defining the problem	Training the model	
+q-3a116debf185bd	5	If a die is rolled, what is the probability of rolling a 3?	1/6	1/4	1/2	1/8	
+q-aa84efb7c053ac	5	The activity involved in experimental design in data science:	Creating visualizations	Collecting and analyzing data systematically	Writing code for machine learning	Building databases	
+q-65004c48ace86d	5	Surveys help businesses collect what type of data?	Emotional data	Visual data	Numerical and preference data	Random data	
+q-8743168ff627ad	5	What type of chart would best show changes in sales over time?	Line graph	Pie chart	Scatterplot	Boxplot	
+q-941798719646cc	5	Which chart is used to explore the relationship between two variables?	Histogram	Line graph	Scatterplot	Bar chart	
+q-689f44506f7bb5	5	The option not considered a benefit of data visualization.	Identifying trends and patterns	Communicate insights efficiently	Making data more complex	Summarizing large dataset	
+q-4b7b3089ff9d5a	5	Which mode is used to add new data at the end of an existing file without overwriting its contents?	“w”	“w+”	“a”	“rb”	
+q-4b274411c64528	5	In a linear regression model, what is the role of the intercept (β₀)?	It shows how much X changes with Y	It is the error value	It represents the starting value of Y when X is zero	It removes outliers	
+q-4fb1e964d3ce79	5	Why should we label the axes in a chart?	To make the chart colorful	To decorate the page	To make the chart easier to read and understand	To hide the data	
+q-9c0affcc7b168c	5	In probability, what is the term for the number of favorable outcomes divided by the total number of outcomes?	Mode	Mean	Probability	Variance	
+q-9d6fd8d0cafc6c	5	A scenario where a graph data structure is most suitable:	Managing a to-do list	Modelling a line of customers in a store	Representing connections in a social network	All of the above	
+q-0cc71ae8c08c0a	5	What is the primary advantage of using surveys?	They provide detailed individual feedback	They allow for structured and efficient data collection from a large group	They are only used for scientific research	They do not require any statistical analysis	
+q-66e1df4558f968	5	An example of a real-world application of statistical models:	Predicting house prices	Creating social media posts	Designing websites	Writing essays	
+q-7f91283db0e93b	5	If the variance is low, what does it tell us about the data?	Data is highly scattered	Data values are close to the mean	Data has no pattern	Data is incorrect	
+q-21351ebfad1e63	5	An example of a basic statistical model:	Linear Regression	Neural Networks	Decision Trees	Support Vector Machines	
+q-79a016692a0b81	5	What does the probability of an event measure?	The likelihood of an event happening	The total number of outcomes	The most likely outcome	The sum of all outcomes	
+q-9992c36f9044d3	5	What is the main purpose of an experiment in data collection?	To observe behavior	To test cause-and-effect relationships	To collect responses to questions	To gather data in natural settings	
+q-88f52a3f7b1914	5	What is a risk of removing missing data entries?	Faster results	Losing important information	Better average scores	Making the dataset longer	
+q-b6f3b84e4a106c	5	In a graph representing a social network, what do the vertices represent?	Friend requests	People	Messages	Posts	
+q-14d281ccc37859	5	What is Amazon Web Services (AWS) Lambda used for?	Managing servers	Running code without managing servers	Encrypting data	Monitoring internet traffic	
+q-c8a58499b366d3	5	What is the main use of data visualization?	Writing long reports	Showing data through text	Representing data visually for better understanding	Encrypting data	
+q-6c9b8f6e3aadb3	5	What happens if someone tries to alter data in a blockchain network?	The data is updated automatically	The alteration is ignored	The attempt is rejected	It deletes all the records	
+q-e9642e3f94143e	5	What is the function of edges in a tree?	Store data	Connect nodes	Delete nodes	Sort data	
+q-ce10b1eca1290d	5	Which measure of central tendency is best used with a skewed dataset?	Mode	Median	Mean	None of the above	
+q-7d1ea4abe95d08	5	Why is it useful to compare variances between datasets?	To find the average	To see which set has more values	To understand the consistency of data	To eliminate data	
+q-7997c00ba3887d	5	What is one purpose of the Personal Data Protection Bill in Pakistan?	To charge fees on data	To make data public	To let users access or correct their data	To store passwords	
+q-b3616b5073cbbf	5	What is the role of a digital signature in blockchain?	To make the data readable by anyone	To ensure that the data comes from a legitimate source and hasn’t been altered	To encrypt the data	To store the data in a centralized system	
+q-65fe1df431a939	5	Which right allows users to ask for their personal data to be deleted?	Right to complain	Right to withdraw consent	Right to share	Right to comment	
+q-c35073f874a228	5	Which of the following is an example of a probability-based decision?	Predicting the weather	Deciding the best time to wake up	Choosing what to eat for lunch	Deciding whether to go for a walk	
+q-365b0436afc062	5	What does a boxplot show?	Only the average value	Only total scores	Data distribution, median, and outliers	Categories and labels	
+q-91b88622c063d5	5	What does standard deviation measure?	The average value of the data	The spread of data around the mean	The number of data points	The median of the data	
+q-c1a49b7ccd7243	5	Which of the following methods is best for studying behaviors in natural settings without interference?	Surveys	Experiments	Observations	Questionnaires	
+q-7f2e9c99782593	5	What does a vertex in a graph represent?	A line	A connection	A point or entity	A direction	
+q-c7d3895ed16451	5	Why do we evaluate a model after training it?	To delete wrong data	To change variables	To test its accuracy on new data	To find the independent variable	
+q-5d1ee4e629297b	5	A commonly used tool for creating data visualizations:	MS Excel	Python (Matplotlib)	Tableau	All of the above	
+q-7ca270b5899547	5	What type of error will the following code raise? try: x = 10 / 0 except ZeroDivisionError: print("You cannot divide by zero!")	Zero Division Error	Value Error	File Not Found Error	Index Error	
+q-976bf245a6926e	5	Why is organizing data important in preparation?	It makes it harder to read	It helps identify errors	It helps store more data	It reduces memory usage	
+q-f4473fb0bb7c29	5	The purpose of a distributed ledger in blockchain:	Central authority management	Secure and transparent data sharing among multiple participants	Fewer participants required	Data visibility only to central authority	
+q-a1301984e43390	5	When is it acceptable to remove rows with missing data?	When all the data is missing	When only a few entries are missing	When the data is complete	When the values are zero	
+q-35f33636782de5	5	Which measure of central tendency is most affected by extreme values (outliers)?	Mode	Median	Mean	All of the above	
+q-6c0669008035d4	5	What does selecting the data mean in Excel or Google Sheets?	Choosing the colors	Printing the file	Highlighting the data cells to be used in the chart	Uploading images	
+q-8a3c61a9ff7ac6	5	What happens when a file is opened in write mode ("w")?	The file is created if it doesn’t exist	The file is overwritten if it already contains data	The content of the file is appended	Both a and b	
+q-e8f7ac4c9afb59	5	If the standard deviation of a dataset is 0, what does it imply?	All data points are the same	There is high variability in the data	The mean is zero	The dataset contains negative values	
+q-a00f1a698aaffb	5	What happens if data is not cleaned properly?	Results become more accurate	Analysis takes less time	Analysis results can be misleading	Data becomes more organized	
+q-34ef21183bea4b	5	What can be used to estimate missing values during data preparation?	Copying from the internet	Interpolation techniques	Deleting the data	Asking classmates	
+q-ad70106613a49b	5	Which of these best represents a security requirement?	System supports different themes	User data must be encrypted and access-controlled	System must display reports	System must allow password reset	
+q-a11c5faad03b92	5	What is the key characteristic of an experiment?	It only collects qualitative data	It involves manipulating variables to test their effects	It only collects responses through surveys	It requires minimal control of the research environment	
+q-7ddbfba339e352	5	What is the main purpose of using Excel and Google Sheets for visualization?	Writing essays	Drawing pictures	Creating data charts and graphs	Editing videos	
+q-885df2e299f521	5	What is imputation in data handling?	Deleting all data	Estimating and filling missing values	Collecting new surveys	Sorting the data alphabetically	
+q-9b60c349601c7f	5	The meaning of "K" in K-Means Clustering.	Number of features in the bataset	Number of clusters to be formed	Number of iterations required for convergence	Number of data points in the dataset	
+q-1e798c6d66e3d0	5	In the Class A example, what is the calculated variance?	454	62.8	54.8	12.56	
+q-e28e83c8814432	5	What does variance measure?	Central value	Total number of values	Spread of data from the mean	Frequency of values	
+q-c826371b7037dd	5	Which of the following is an example of SaaS?	Amazon EC2	Google App Engine	Microsoft Office 365	Microsoft Azure Virtual Machine	
+q-fd6399ddebbf5c	5	Which of the following is true about standard deviation?	It is always smaller than the variance	It is the square root of the variance	It is calculated by adding the squared deviations	It cannot be negative	
+q-f99472fe83b862	5	What does a slope (β₁) of 40 mean in a linear regression model?	You lose 40 rupees for each customer	Your earnings increase by 40 rupees per customer	40 is the minimum value of Y	40 is the error rate	
+q-317ddb14a746a6	5	What is the first step in creating a chart?	Printing the spreadsheet	Entering your data	Choosing the colors	Writing a summary	
+q-8215ac102eddd9	5	In a P2P network, how do computers share data?	Through one central computer	Through a mobile phone	Directly with each other	Through social media	
+q-61a32a649a7f08	5	What is the main goal of data preparation?	To delete all unnecessary data	To ensure data is formatted, clean, and ready for analysis	Analysis results can be misleading	Data becomes more organized	
+q-05b0ad83d3ff75	5	In an undirected graph, if A is connected to B, then:	You can only go from A to B	You can only go from B to A	You can go both ways	You can’t move	
+q-31b429a5cda91e	5	In which type of graph is BFS particularly useful for finding the shortest path?	Weighted graph	Unweighted graph	Directed graph	Cyclic graph	
+q-64db632c331fda	5	What is the probability of getting tails when flipping a fair coin?	0	1	1/2	1/4	
+q-2565b8b97f9a56	5	What is the mean of a dataset?	The middle value	The most frequent value	The sum of all values divided by the number of values	The difference between the highest and lowest values	
+q-bc105b4ce4482e	5	Which of the following describes the mode?	The average of all numbers	The most frequently occurring value	The middle value in a dataset	The difference between the highest and lowest values	
+q-e89b5b688e2ae1	5	Which of the following is NOT a part of data cleaning?	Fixing missing values	Repeating data entries	Removing duplicates	Correcting wrong data	
+q-eb632ae216fbe8	5	Which term describes how many connections a vertex has?	Height	Level	Degree	Weight	
+q-fe99b5720db80f	5	A primary goal of K-Means Clustering:	To classify data into predefined categories	To group data into clusters based on similarity	To predict continuous outcomes	To reduce the dimensionality of data	
+q-59169f24c86b24	5	The meaning of the slope in a linear regression model:	The intercept of the model	The change in the dependent variable for a unit change in the independent variable	The error term	The mean of the data	
+q-f9012a774f2652	5	Which chart is best for comparing sales of different products?	Line Graph	Bar Chart	Boxplot	Scatterplot	
+q-df840762952338	5	What is a real-world example of a graph?	A stack of books	A family tree	A railway network	A table of data	
+q-6e7b75b5fdb473	5	What is the output of the comparison 10 >= 5?	True	False	Error	None	
+q-8f51292f025e82	5	What will the following code output?	Hello Student!	Hello Ali!	Error	Hello None!	
+q-04e6a53b58f308	5	Which data collection method involves asking a predefined set of questions?	Observation	Experiment	Survey	Interview	
+q-4083779f2d957e	5	Which graph allows movement in only one direction between two nodes?	Undirected graph	Weighted graph	Circular graph	Directed graph	
+q-2052001a231863	5	What are the components of a graph?	Roots and branches	Nodes and files	Vertices and edges	Parents and children	
+q-fa4eb288c732f4	6	Which cloud model includes both development tools and infrastructure?	IaaS	SaaS	PaaS	None of the above	
+q-a8788fc301facc	6	If the class average is 87, what method is being used to assign that score to a missing value?	Flagging	Removal	Imputation	Rejection	
+q-e415126340f512	6	Which of the following helps deliver website content faster using cloud technology?	Google Docs	Cloudflare	YouTube	Facebook	
+q-339774f6b5fff0	6	What does blockchain ensure about the product’s journey in the supply chain?	It can be altered easily	It can be traced and cannot be changed	It is stored in one central location	It requires middlemen for verification	
+q-db6dc50f590d10	6	What does scalability allow in cloud computing?	Fix broken hardware	Change operating systems	Add or remove resources as needed	Buy new computers	
+q-cde54d16782aa1	6	How does encryption help with data security in blockchain?	It allows anyone to read the data	It changes the data into a secret code that only authorized users can read	It prevents data from being stored on the network	It makes data easy to alter	
+q-791ca910257633	6	Which of the following is a core principle of blockchain?	Central control	Transparency	Decentralization	Hidden data	
+q-587ee24c151c79	6	Which cloud service type allows the most user control over the system?	SaaS	PaaS	IaaS	All of the above	
+q-9753dc5a07067e	6	Which feature of blockchain makes cheating or lying difficult?	Fast internet	Transparency	Colorful graphics	High cost	
+q-a7d8593b67ba2c	6	Who controls the blockchain data?	A central manager	The government	Everyone in the network	A single computer	
+q-e4db7004acfded	6	A cloud service offering a platform for developing, running, and managing applications without managing infrastructure:	Infrastructure as a Service (IaaS)	Platform as a Service (PaaS)	Software as a Service (SaaS)	Data as a Service (DaaS)	
+q-0c0e1228f947b8	6	A cloud deployment model combining public and private cloud features:	Public Cloud	Hybrid Cloud	Community Cloud	Multi-Cloud	
+q-170ba2c8905a86	6	Which of the following is recorded on the blockchain in the supply chain?	Only the final customer’s details	All transactions between suppliers, manufacturers, and customers	Only the raw material suppliers	None of the above	
+q-058be892202238	6	What does flagging a missing value help with?	Replacing the value automatically	Hiding the data from view	Making analysts aware of incomplete information	Removing incorrect records	
+q-ec3b623fe6cee7	6	Which wireless technology offers faster internet and better performance for devices?	3G	Bluetooth	5G	Wi-Fi	
+q-d6efd2f5682459	6	What does a weight on an edge usually represent?	Age	Direction	Value like distance or cost	You can’t move	
+q-1fdeb569c298ce	6	Which of the following is NOT a benefit of cloud computing?	Access from anywhere	Pay only for what you use	No internet needed	Quick access to more storage	
+q-b1998e1f220330	6	Which of the following helps protect data in the cloud?	Sharing passwords	Strong authentication and encryption	Turning off firewalls	Using public Wi-Fi without VPN	
+q-6cac22c646633b	6	What is the purpose of compliance in cloud computing?	To create social media accounts	To meet legal and data privacy rules	To reduce software updates	To increase entertainment features	
+q-16a554b4b17eed	6	The primary advantage of serverless architectures.	Cost savings	Constant server management	Increased hardware needs	Manual scaling	
+q-1b27237f319514	6	Who manages the software updates in SaaS?	The user	The cloud provider	Internet service providers	Computer shops	
+q-9ea2ca07a0ed22	6	What is the key feature of a hybrid cloud?	It is used only by one organization	It is always free	It combines public and private clouds	It does not use the internet	
+q-e774501619a554	6	Which term describes the ability to add more cloud resources during high traffic?	On-demand	Virtualization	Scalability	Decentralization	
+q-e3882026b1f004	6	How does blockchain help in healthcare?	By treating patients	By replacing doctors	By securely storing patient records	Offline marketing system	
+q-07349b2e40be33	6	What does Blockchain help secure?	Internet connection	Mobile games	Information sharing	Data speed	
+q-48a20599edd059	6	What is a major risk when using cloud storage?	Slow internet speed	Data loss or hacking	Bad screen resolution	Printer issues	
+q-d9b43bf59df0b6	6	The main benefit of edge computing:	Lower cost	Reduced latency	Increased complexity	Enhanced security	
+q-f232af773babd7	6	What is the purpose of the blockchain protocol?	To send emails	To store video files	To define how blockchain works and stays secure	To design websites	
+q-46b823970a11b7	6	Which cloud platform offers tools for AI and machine learning?	Canva	Cloudflare	Google Cloud AI	GitHub	
+q-b0ff056125f846	6	Which of the following is an example of cloud computing?	Siri	Bitcoin	Google Drive	Thermostat	
+q-7cdbed6a81ef18	6	How does cloud computing help with data loss?	By making physical backups only	By increasing computer speed	By storing data online so it’s not lost if a local device fails	By printing all data regularly	
+q-aa7e9877e7678e	6	Which of the following is a platform that supports smart contracts?	WhatsApp	Ethereum	Facebook	Google Docs	
+q-20d7a83f1f1f70	6	Which of the following is a common use of blockchain technology?	Sending emails	Playing games	Tracking products in supply chains	Editing documents	
+q-1299574bcee6c6	6	Why is blockchain useful for cryptocurrencies?	It hides all transactions	It allows sending money without needing a bank	It prints physical money	It only works offline	
+q-5a8d2ab476d6e1	6	What is the primary benefit of edge computing?	Reducing the cost of cloud services	Bringing data processing closer to the source to reduce latency	Increasing the centralization of data	Allowing more data storage	
+q-890097a04aa736	6	Which of the following services provides cloud storage?	Microsoft Word	Dropbox	Photoshop	VLC Media Player	
+q-fdca5f3a23d20e	6	What benefit does blockchain bring to voting systems?	Faster games	Secure and transparent vote counting	More advertisements	Free internet	
+q-da3104de2f4850	6	Why do developers prefer serverless architectures?	Because they can ignore all server management tasks	Because they allow developers to control the entire infrastructure	Because they provide unlimited storage space	Because they require constant monitoring	
+q-72228a2085a700	6	Why should cloud usage be monitored regularly?	To install games	To reduce storage space	To control costs and performance	To avoid paying for the internet	
+q-4339d564d7fade	6	Which of the following is an example of a public cloud provider?	A bank’s internal cloud	Amazon Web Services (AWS)	A government’s private server	A local school’s computer lab	
+q-12f2d0f277924b	6	How does blockchain contribute to supply chain transparency?	By keeping data private	By recording transactions on a centralized ledger	By allowing all transactions to be publicly visible and unchangeable	By enabling intermediaries to verify transactions	
+q-d88babeb115013	6	Which model allows sharing data and apps between public and private clouds?	Public Cloud	Private Cloud	Hybrid Cloud	Offline Cloud	
+q-a103d78c1a035d	6	In which field is edge computing particularly useful?	Online shopping	Autonomous vehicles	Cloud storage	Email services	
+q-4056c571f6b732	6	What happens when a new transaction is made in blockchain?	Only one copy is updated	All copies of the notebook are updated	Data is erased	Information is hidden	
+q-1772522ff488be	6	What kind of system does blockchain create in the supply chain?	Secret system	Gaming system	Transparent and traceable system	Offline marketing system	
+q-29a91695f30af4	6	What happens after a transaction is added to a blockchain?	It is hidden from users	It can be deleted anytime	It becomes part of an unchangeable record	It is sent to a central server	
+q-30c0968631e311	6	Which technology connects everyday objects like fridges and cars to the internet?	AR	IoT	VR	AI	
+q-969b6048eefa3a	6	What is the main advantage of a public cloud?	Lower cost	Easy public access	Higher security and control	Less maintenance	
+q-553b5b8049462b	6	What is one benefit of cloud web hosting?	Less internet usage	Free domain names	Websites can run without a server	Websites can be hosted and accessed globally	
+q-cc3a479d67b7d4	6	What does on-demand access mean in cloud computing?	Buying a new laptop	Waiting weeks for service setup	Instantly using cloud resources when needed	Downloading files from social media	
+q-f62646f5bf3844	6	What is one challenge of smart contracts?	Too much paperwork	They need banks to run	Code must be error-free	They are only used offline	
+q-14ad325479ffbc	6	What do cryptocurrencies allow people to do?	Print digital money	Play online games	Send money without a bank	Create advertisements	
+q-21909a851bafe6	6	What does blockchain technology do for financial transactions?	Makes them slower and more expensive	Reduces the need for middlemen and lowers transaction costs	Makes them more complicated	Removes the need for security	
+q-399cca0eb47667	6	Which technology makes cryptocurrencies safe and transparent?	Artificial Intelligence	Blockchain	Wi-Fi	Data Mining	
+q-75115a14795347	6	What is a smart contract?	A handwritten legal contract	A paper signed by two people	A computer program that runs an agreement automatically	A password to unlock a phone	
+q-5db42b8174e36a	6	What does a serverless architecture eliminate the need for?	Internet access	Data encryption	Server management and provisioning	Cloud storage	
+q-ca2545e752c846	6	What is the main idea behind blockchain?	Sharing songs online	Centralizing all data in one place	Secure and shared record-keeping	Saving passwords on a website	
+q-46985cce5a14db	6	What does a node do in a blockchain network?	Deletes old blocks	Manages user passwords	Validates and stores transactions	Creates internet connections	
+q-686d27f0bb7480	6	A feature introduced in Blockchain 2.0 beyond cryptocurrency:	Enhanced mining techniques	Decentralized applications and smart contracts	Better graphics	Faster internet speeds	
+q-ce7937afb19666	6	What is a key feature of blockchain in tracking products?	Transactions are reversible	Data is centralized	Transactions are publicly visible and tamper-proof	It hides transaction details	
+q-cc99c4ad7fc906	6	What is cloud computing mainly used for?	Buying new hardware	Accessing computing services over the internet	Printing documents	Making phone calls	
+q-44b540d8726e7c	6	The service model enabling application deployment without server management:	Infrastructure as a Service (IaaS)	Platform as a Service (PaaS)	Software as a Service (SaaS)	Serverless Architecture	
+q-8005963c1a575d	6	Which cloud model is shared by many organizations and managed by a third party?	Private Cloud	Public Cloud	Hybrid Cloud	Multi-Cloud	
+q-949b2fa0108505	6	What is a benefit of having blockchain in the supply chain system?	It allows anyone to change transaction details	It ensures fraud prevention and product authenticity	It makes products more expensive	It increases the number of intermediaries in the process	
+q-0b9325dfd307e5	6	What keeps the data secure in a blockchain?	Antivirus software	Firewalls	Cryptography	Video monitoring	
+q-588f8591be4c35	6	A cloud deployment model with resources shared among multiple organizations with common concerns:	Public Cloud	Private Cloud	Community Cloud	Hybrid Cloud	
+q-c2e2b5ff461272	6	The advantage of using a distributed ledger in blockchain technology:	Centralized control for quick decision-making	Easy alteration of transactions history	Enhanced transparency and security through decentralized verification	Lower computational requirements	
+q-fd3745eeed5101	6	Which technology allows computers to perform tasks like humans?	Blockchain	Artificial Intelligence (AI)	5G	Cloud Computing	
+q-86f8c1eff3b64c	6	What does PaaS mainly help with?	Browsing websites	Developing and deploying applications	Sending emails	Watching videos	
+q-f758439a570e13	6	What is the benefit of virtualization in cloud computing?	Slows down performance	Reduces internet speed	Allows one machine to run multiple virtual systems	Only works with large data centers	
+q-7cef4a18f90ba3	7	How can educational programs help close the digital divide?	By teaching people how to use digital tools	By reducing internet speed	By banning technology in schools	By giving free internet service to everyone	
+q-ee3cf10c8dda4b	7	Which tool helps to block unwanted emails?	Firewall	Spam filter	Cookie manager	Phishing alert	
+q-5c98f9acd33795	7	What is a major issue related to the increased use of computing systems?	Limited access to digital tools	Data breaches and privacy concerns	Lack of new technologies	Decreased internet usage	
+q-8cb027f388f725	7	What is one way to reduce the digital divide?	Increase mobile games	Teach digital skills	Ban social media	Limit internet use	
+q-c8347c0bb9a7bd	7	What does responsible data sharing mean?	Sharing personal information with anyone	Only sharing personal details on trusted and secure websites	Giving out personal information without checking the website	Ignoring privacy settings	
+q-e3f2989ea075db	7	The reason for understanding bias during information evaluation:	Ignoring other viewpoints	Recognizing the source’s credibility	Validating all sources equally	Widening technology gaps	
+q-8f76d8de43edb4	7	What is one key benefit of Terms of Use for users?	More advertisements	Right to change the service rules	Protection of their rights	Free upgrades	
+q-5999ee716fa7df	7	Cookies are files that:	Slow down your computer	Save your progress in games	Remember website details and preferences	Delete viruses	
+q-a4b45bbe1e9871	7	What does the digital divide cause in Pakistan?	Equal access to technology for everyone	Better internet speeds in rural areas	Unequal access to education and job opportunities	Universal access to e-commerce	
+q-a2962fe7942d92	7	Which initiative can the government take to bridge the digital divide?	Raising internet prices	Building internet infrastructure in underserved areas	Increasing taxes	Limiting technology access	
+q-567eb1a2143843	7	Who creates the Terms of Use for a website or app?	The user	The government	The service provider	The internet company	
+q-c7fc87d430a6b6	7	What is the main purpose of Terms of Use?	To make websites look professional	To provide advertisements	To set rules and responsibilities for users and service providers	To increase website traffic	
+q-66b9446954d6b3	7	Which clause explains how a company will use your personal data?	User Obligations	Privacy and Data Use	Termination of Service	Intellectual Property	
+q-3af4262e0fb149	7	The threat involving user redirection to fake websites:	Phishing	Spam	Spyware	Pharming	
+q-9d4cc917fc9976	7	What does a food delivery app like Foodpanda include in its Terms of Use?	Cooking recipes	Delivery driver contact numbers	Rules for late or wrong orders	List of restaurants only	
+q-49a3950b201bff	7	How can public-private partnerships help in bridging the digital divide?	By reducing the internet speed	By banning technology use	By making technology more expensive	By making technology more affordable	
+q-bc3cd959a31018	7	Which of the following helps avoid confusion between users and providers?	Long emails	Discounts	Clear and transparent terms	Social media posts	
+q-75b813b5668f41	7	Which is a major economic reason for the digital divide?	Internet speed	Lack of knowledge	High cost of devices and internet	Urban traffic	
+q-6cff720bc61a65	7	Option typically included in common Terms of Use clauses:	User obligations	Privacy and data use	Product advertising	Termination of service	
+q-2343e37d973e7f	7	What is a legal consequence of violating Terms of Use?	Getting a discount	Receiving bonus points	Being banned or sued	Gaining admin rights	
+q-f3bab052077d15	7	What must a user do before using an app or website?	Call customer support	Agree to the Terms of Use	Watch a tutorial	Pay a fee	
+q-37b1c7253ba5c9	7	Why are privacy and security threats dangerous?	They help websites load faster	They protect your personal data	They help sell more ads	They can steal your personal data	
+q-179b0b70cc24c5	7	Why do businesses include legal rules in their Terms of Use?	To entertain users	To avoid legal issues	To send promotions	To limit services	
+q-5ccba322becdd3	7	What do ride-sharing apps like Careem require from users according to their Terms of Use?	Use multiple accounts	Share the app on social media	Provide a valid phone number	Make cash-only payments	
+q-be7e8bb77f4d40	7	The type of harmful software that secretly monitors user activity:	Spam	Cookies	Spyware	Pharming	
+q-8e884c2214cf3d	7	Phishing is an attack that tries to:	Speed up the internet	Steal personal information	Block websites	Install software	
+q-12c81dcf43f101	7	Which clause limits how much the company is responsible if things go wrong?	User Obligations	Termination of Service	Limitations of Liability	Privacy Policy	
+q-b9901157c8288b	7	What might a Pakistani online education platform forbid in its Terms of Use?	Logging in after 10 PM	Sharing course content without permission	Watching videos offline	Downloading free notes	
+q-6748455d0bd12a	7	What economic problem can the digital divide cause?	Fewer toys in markets	High prices for food	Difficulty finding digital jobs	Lack of shopping malls	
+q-30b49ce4f6d039	7	Which of the following might be included in the Terms of Use for an online store?	Gaming instructions	Music playlists	Return and delivery policies	TV schedules	
+q-00bc6a6e8b3417	7	Which social movement benefited from computing technology?	#MeToo	Civil Rights Movement	Green Revolution	Women’s Suffrage	
+q-6a963be5f7cbde	7	What does the term “digital divide” mean?	Using digital clocks	Difference in access to technology	Dividing websites into groups	Using mobile phones only	
+q-97346965c65558	7	What does cookie management help with?	Making websites faster	Controlling which websites store data on your computer	Sending cookies to others	Creating emails	
+q-7fa9a36e2ef39c	7	Why do rural areas often face digital divide issues?	Too many computers	Better schools	Weak or no internet infrastructure	More social media users	
+q-d007f55ae53fab	7	The purpose of the “Limitations of Liability” clause in Terms of Use:	Ensures full company responsibility	Limits company’s liability	Provides user rights for damages	Guarantees constant service availability	
+q-4059909d9d26ee	7	What can happen if you fall for a phishing scam?	Your personal information could be stolen	You get free services	You receive a bonus	Your internet speed increases	
+q-b198b953db93da	7	Why should Terms of Use be written in simple and clear language?	To make it fun	To hide fees	To confuse the user	To ensure fairness and transparency	
+q-9e672a379e914f	8	What is an example of designing accessible digital content?	Using complex fonts for decoration	Including descriptions for images	Ignoring the needs of users with disabilities	Making content only available on mobile devices	
+q-c648d1c124c784	8	Which type of online research focuses on finding detailed information for education?	General Information Research	Market Research	Academic Research	Health Research	
+q-f36bc798fce38e	8	The impact of the digital divide on education:	Improves learning for all	No educational impact	Creates inequality in digital resource access	Replaces traditional teaching methods	
+q-cc29d27bbfc91a	8	How are academic journals different from other online sources?	They contain expert opinions only	They are peer-reviewed and provide trustworthy, scholarly information	They are written for entertainment purposes	They are not available online	
+q-1ee56518a862b8	8	The practice connected with using information:	Copying content without permission	Respecting copyright and avoiding plagiarism	Spreading unverified news	Using unverified information	
+q-cba60f46d90691	8	Why is it important to evaluate the sources of information online?	To find the fastest information	To make sure the information is accurate and trustworthy	To watch videos only	To find the cheapest products	
+q-90966945540c27	8	The behavior considered responsible digital conduct.	Using secure websites	Spreading false info online	Respecting online privacy	Reporting suspicious activity	
+q-61ce42399415ed	8	Which of the following tools can help you stay organized during online research?	Digital folders and note-taking apps	Watching videos only	Playing online games	Listening to podcasts	
+q-e1920161aed951	8	What is the main purpose of maintaining confidentiality in research?	To ensure that participants’ personal information is shared widely	To protect participants’ personal information and keep it private	To make the research easier to conduct	To promote misinformation	
+q-09934a13581068	8	How did COVID-19 make the digital divide more visible?	Schools gave free tablets	Online classes highlighted lack of access	All students stopped studying	Everyone had internet	
+q-2e11a202ba3766	8	Which of the following is an example of using technology in digital literacy?	Writing a report using word processing software	Browsing through a dictionary	Reading a newspaper	Watching television	
+q-513718a07a4464	8	What is the purpose of the “Intellectual Property Rights” clause?	To protect user reviews	To allow copying of articles	To protect company content like logos and articles	To delete user data	
+q-ea6f83fcb2a5ed	8	What is an example of a source used in academic research?	Social media posts	News websites	Scholarly articles and research papers	YouTube videos	
+q-b60d6fd0c2b20b	8	What does responsible digital behavior include?	Sharing personal information freely	Only sharing personal details on trusted and secure websites	Giving out personal information without checking the website	Ignoring privacy settings	
+q-52d530975e7f99	8	What is the main purpose of online research?	To gather random facts	To find accurate, reliable, and current information	To search for images only	To play educational games	
+q-f873b0ab389744	8	Importance of being specific when formulating a research question:	To ensure it covers a wide range of topics	To clearly define what you want to find and avoid vagueness	To include as much information as possible	To make the research more generalizable	
+q-8039cfb00eecbc	8	What health issue does the digital divide cause?	Reduced availability of hospitals	Lack of health information and telemedicine access	More physical health	Increased medical staff	
+q-1a24b08fed7999	8	An essential component of ethical research:	Collecting data regardless of participant privacy	Avoiding plagiarism and giving proper credit	Publishing only positive results	Ignoring consent if research is important	
+q-3d31bc33d69820	8	What is one effect of the digital divide on education?	More homework	Less interest in school	Unequal learning opportunities	Too many school supplies	
+q-25c3f252a5d0f5	8	The research ethics principle focused on honesty in reporting findings:	Confidentiality	Integrity	Informed Consent	Avoiding Bias	
+q-a896ef6eb61d57	8	What is the principle of integrity in research ethics?	Misrepresenting research data	Being honest and transparent in reporting findings	Making the research look impressive	Ignoring participant consent	
+q-8a44973ea48172	8	The essential skill for evaluating online sources:	Guessing the source’s credibility	Knowing the content creator’s name	Checking if content is from a trusted entity	Reading the content multiple times	
+q-1dc2afba67bded	8	What is digital literacy?	The ability to use digital tools to create online videos	The ability to use digital tools to find, understand, create, and share information	The ability to send emails	The ability to play online games	
+q-07cf885259b0ee	8	Why is it important to verify emails asking for personal information?	To ensure the email is from a trusted source	To respond as quickly as possible	To share your information freely	To ignore the message	
+q-529b4b2a7d87c9	8	What is the main goal of cybersecurity awareness?	To make computers faster	To protect personal information from online threats	To improve website design	To create new apps	
+q-e3548d05407b90	8	Way for a company to protect a trade secret:	Register it with the IPO	Apply for a trademark	Keep it confidential and use legal agreements	Publish it in a journal	
+q-17acf112c0b51e	8	What is the main goal of research ethics?	To make the research more complex	To ensure research is fair, honest, and respectful	To get the research published faster	To hide personal information of researchers	
+q-bbf843eebf9734	8	Which area in Pakistan is most affected by lack of government access?	Urban cities	Shopping centers	Rural areas	Airports	
+q-97f8d7c97e3038	8	What is the primary concern regarding misinformation on social media?	It promotes useful health information	It spreads quickly and causes confusion	It encourages international travel	It boosts social media platform users	
+q-e86f05db2081c8	8	Which of the following is a principle of research ethics?	Avoid informed consent	Falsify data to make research results more interesting	Keep participants’ information confidential	Ignore participants’ feedback	
+q-3200a476a78cb8	8	What is an example of a strong password?	“12345”	“password”	“MySecureP@ssw0rd!”	“qwerty”	
+q-b3656316505f5e	8	The possible social impact of computing systems:	Spread of misinformation	Improved information accessibility	Heightened privacy concerns	Widened technology gap	
+q-c21249d7711d36	8	The key component of digital literacy:	Writing poetry	Understanding agricultural methods	Using digital tools effectively	Practicing public speaking	
+q-7c5748b252eb6d	8	How can you tell a website is safe and real?	It loads quickly	It asks for your password	It has “https://” and a padlock icon	It has lots of ads	
+q-2b049911f6d7f0	8	Which of the following is protected by copyright?	An invention	A company logo	A novel or music composition	A product design	
+q-3f019e147abd9e	8	Which of the following is an example of evaluating sources when doing online research?	Looking at the source of information and checking if it is reliable	Using only one source to gather information	Ignoring the author of the information	Searching for random websites	
+q-d986c8ab673a9a	8	The option falls outside the category of intellectual property is:	Patents	Trademarks	Copyrights	Physical Properties	
+q-5db11a43e02b85	8	What does searching for information on the internet involve?	Using irrelevant keywords	Entering relevant keywords and refining search results	Asking questions on social media	Only looking at videos	
+q-3cbb3c14a7d9ce	8	What is important to do after finding useful resources online?	Close the tab and forget about them	Save, organize, and take notes on the resources	Share the resources with friends	Only look at the first search result	
+q-24a056c283665c	8	What is the main purpose of a trademark?	To protect a product’s appearance	To prevent copying of inventions	To identify and distinguish a brand’s products from others	To allow free usage of a company’s name	
+q-d9d8a15fd39cd0	8	What is one method to improve online research navigation?	Using general keywords	Using specific keywords and advanced search options	Searching for random topics	Only reading headlines	
+q-83272a60940445	8	What should researchers do before involving participants in a study?	Hide the purpose of the study from them	Ensure the study causes harm	Obtain informed consent from the participants	Share their personal details without permission	
+q-add1d907ba5e72	8	Which type of online research helps to verify if information is accurate?	Market Research	Fact-Checking Research	Academic Research	Health Research	
+q-49efa5bdc4e1c8	8	What does utilizing digital resources mean?	Using only books for research	Effectively using online tools and information to support learning and work	Watching videos online for entertainment	Using social media for communication	
+q-de5e20abbb0241	8	What is the benefit of getting user feedback?	It helps improve the design and usability of digital content	It allows you to ignore the needs of users	It makes the content harder to understand	It’s only useful for large companies	
+q-8e228956b74f35	8	Which of the following best defines intellectual property (IP)?	A product that is sold in stores	Legal rights protecting creations of the mind, like inventions and art	The process of marketing a product	The legal protection of company logos only	
+q-6b4362baf17830	8	What does a patent give to an inventor?	The right to sell their invention only in their country	The right to protect the visual design of their invention	The exclusive right to their invention and stop others from using it	The ability to distribute their invention for free	
+q-ec2e963a92861b	8	The key purpose of online libraries:	Providing access to entertainment	Offering a variety of academic resources	Promoting social media interaction	Selling digital books and materials	
+q-df88e53e625209	8	What does social participation mean in this context?	Playing games online	Talking to friends on the phone	Being active in society and democracy	Watching TV shows	
+q-7d76414586656d	9	Market segmentation helps businesses to:	Create random prices	Understand everyone in the same way	Serve different groups of customers better	Copy competitors	
+q-0250c3c009d814	9	Which of these is part of a marketing plan?	Deciding the shop name	Choosing where to promote your product	Making the product expensive	Closing the shop early	
+q-29ab3a0f752eb2	9	What is a prototype?	The final version of the product	A quick and simple version of the idea	The problem statement	A tool for testing the market	
+q-958e8abcd631ee	9	What should you do after giving a business pitch?	Leave the room	Ask for a job	Be ready to answer questions	Change your idea	
+q-731f8f224a9484	9	What is investment in business?	Spending money without expecting a return	Putting money into a business or project to make more money in the future	Borrowing money from a bank	Saving money for emergencies	
+q-17a927972fec18	9	Why is collaboration important for innovation?	It helps you think of better ideas by working with others	It slows down progress	It limits creativity	None of the above	
+q-6e0a5c778a55b7	9	A crucial skill for storytelling in business is:	Technical expertise	Emotional connection	Physical strength	High financial investment	
+q-944f53996d88c5	9	What might a business do with a product that is not performing well, based on data?	Promote it more	Keep it forever	Remove it and focus on better products	Lower its quality	
+q-2643167d24309a	9	What does it mean to “know your audience” when communicating?	To focus on your own feelings	To understand the people you are speaking to and adjust your message for them	To avoid speaking to anyone	To ignore the people you’re talking to	
+q-966b696c5da446	9	What is the first step of Design Thinking?	Ideate	Define	Test	Empathize	
+q-9e302a5ed986f3	9	What is the first step after collecting market research data?	Ignoring it	Storing it	Analyzing it	Selling it	
+q-d457c62b01fc77	9	Which of the following is an example of non-verbal communication?	Speaking clearly	Writing a letter	Using hand gestures	Asking questions	
+q-46701f0a00261c	9	In Design Thinking, which step comes after “Define”?	Test	Ideate	Prototype	Empathize	
+q-c4d91e3aa1fa74	9	What is creativity?	The ability to come up with new and original ideas	Always about creating something from scratch	Only used in making music	Only used in marketing	
+q-eb723d288c193e	9	Which group is more likely to face social barriers in accessing ICT?	Teenagers	Middle-aged professionals	Elderly people and women in some areas	Engineers	
+q-95d9bd27e92def	9	How can you show emotion during storytelling?	By ignoring the audience	By using only facts and figures	By using your voice, facial expressions, and body language to express feelings	By staying silent	
+q-078bca3bd0f175	9	Predictive analysis is based on:	Opinions	Random guesses	Historical data	Advertisements	
+q-309913a51e4819	9	Which is the first step in the Design Thinking process?	Prototype	Test	Define	Empathize	
+q-24e62a385882e0	9	What is an example of verbal communication?	Making eye contact	Writing an essay	Giving a speech	Gesturing with hands	
+q-87482c946c223d	9	Which section of the business plan explains what your business does and how it will succeed?	Executive Summary	Market Analysis	Business Description	Products or Services	
+q-925cf6d821dac8	9	Predictive analysis helps a business to:	Look back only at old data	Forget customer needs	Guess future demand based on past sales	Reduce marketing	
+q-fa01cb81c4896e	9	What is an example of collaboration in Pakistan?	A student working alone on a project	A community working together for a clean-up drive	A single person making all the decisions in a group	None of the above	
+q-f3809f0607b2d4	9	What makes your business idea unique?	That it costs more	That it copies others	That it offers something special or different	That it is very small	
+q-d8f55b785fad41	9	Why should a business remove a product that is underperforming?	To create confusion	To punish customers	To focus on better-selling items	To reduce staff	
+q-9d2a03234127a6	9	Why is good body language important during a presentation?	It makes the presentation longer	It makes you look funny	It helps you look confident and express your message better	It is not important	
+q-1e839350fe0cf2	9	Why is it important to collaborate when developing a business plan?	To reduce the amount of work for each team member	To limit the number of sections in the plan	To avoid finalizing a final version of the plan	To get feedback and improve the quality of the plan	
+q-9f34fda1ed3e6e	9	What is the purpose of the market analysis section in a business plan?	To list your competitors	To describe your business goals	To understand your customers’ needs and competitors	To provide a summary of your products	
+q-fb1acd800db6b8	9	A technique commonly used in Design Thinking is:	SWOT Analysis	Brainstorming	Lean manufacturing	Data mining	
+q-c2e233e34c3189	9	What happens in the “Test” step of Design Thinking?	You create a detailed version of your product	You ask users to try your prototype and give feedback	You define the problem clearly	You create a brainstorming session	
+q-d540f9d9befe21	9	What does industrial design protection apply to?	The function of a product	The aesthetic and visual aspects of a product	The ideas behind a product	The technical details of a product	
+q-84f3b6baef2c51	9	How can you improve your creativity?	By being curious and asking questions	By always following rules	By only working alone	None of the above	
+q-0430912e441d7f	9	What does communication involve?	Only speaking	Only writing	Sharing information, ideas, or feelings with others	Only body language	
+q-0634a41a46a907	9	What does Design Thinking focus on when solving business problems?	Only the product	Only the customer	The product and the customer’s experience	The cost of the product	
+q-7b2d713517ed21	9	Which of the following is a benefit of using digital tools to create a business plan?	They make the business plan less detailed	They help create a complete and professional business plan	They make it harder to save information	They limit your creativity	
+q-80ed79fcb25e88	9	What does market segmentation help a business do?	Reduce costs	Understand all customers the same way	Understand different customer needs	Increase staff	
+q-9145ffe47c1a25	9	If you are observing how customers choose pastries in a bakery, what type of research is this?	Quantitative	Statistical	Qualitative	Theoretical	
+q-3b79e392734ecc	9	Why is knowledge sharing important in teamwork?	It helps people work alone	It helps people understand new ideas and improve learning	It allows people to hide mistakes	It makes teamwork confusing	
+q-82094ade4531a2	9	Which of the following features do business plan tools like PlanGuru and Enloop include?	Free advertising for your business	Financial calculators and projections	Legal advice for your business	A website builder	
+q-491c47bdfd8db3	9	What is the main difference between revenue and profit?	Revenue is the money earned, profit is the money left after expenses	Revenue is the money left after expenses, profit is the money earned	Revenue and profit are the same	Revenue does not exist in business	
+q-9041867c264b05	9	What is the advantage of real-time feedback in business plan development?	It speeds up the process and ensures mistakes are corrected quickly	It prevents people from making changes to the plan	It allows the business plan to be written by only one person	It makes the plan less detailed	
+q-37edd591b47550	9	The first step in creating a business plan involves:	Financial forecasting	Market analysis	Defining the business idea	Setting sales targets	
+q-7d9d24b48d1fea	9	Which of these is an example of budgeting for a business?	Deciding how much to spend on marketing	Planning the number of workers needed	Creating a price for the product	All of the above	
+q-75f485c4b701ee	9	What is the main goal of a focus group?	To count how many people like a product	To advertise a product	To collect detailed opinions and suggestions	To sell products	
+q-8a8d7e74ded336	9	The purpose of collecting market insights is:	To set product prices	To understand customer needs and market trends	To calculate taxes	To manage inventory	
+q-c1b9a58a575dfe	9	How can visual aids like charts and graphs help in a business plan?	They make the plan more colorful	They help investors understand financial projections	They replace all the written content	They make the plan longer	
+q-0c6053e6de1037	9	How does an investment help a business?	By earning more money in the future	By creating savings for emergencies	By lowering expenses	By reducing the number of loans needed	
+q-80f91c0422822b	9	Why is collecting market insights important for a business?	To increase product prices	To understand customers and market trends	To avoid paying taxes	To hire more employees	
+q-3206432719001b	9	What is a common sales strategy in Ramadan in Pakistan?	Closing stores early	Giving discounts on food	Advertising winter clothes	Selling online only	
+q-ea6dd89547372d	9	What is the main purpose of storytelling?	To confuse the audience	To entertain only	To engage the audience and make complex ideas easier to understand	To waste time	
+q-ac91d517bbf56b	9	Which tool is commonly used for collaborative teamwork on a business plan?	Microsoft Word only	Google Drive	PowerPoint	Excel	
+q-8066b94e046a6c	9	What is the main goal of iteration?	To complete a task as quickly as possible	To improve a product or result by making changes based on feedback	To do everything by yourself	To finish the task without looking at it again	
+q-6e704cc2424f00	9	What kind of tasks can be done using collaborative tools in a business plan?	Watching a tutorial	Working on different sections of the plan at the same time	Reading business books	Selling the business	
+q-642b8cb65ef4f9	9	What is the purpose of prototyping in Design Thinking?	To create a final version of the product	To test ideas quickly and improve them	To sell the product	To evaluate customer satisfaction	
+q-5d9081087b7ba0	9	What is a key feature of collaborative tools like Google Drive or Dropbox Paper?	Only one person can edit the document at a time	Multiple people can work on the document simultaneously	They automatically create financial projections	They replace the need for feedback	
+q-ac9acb1a52f1f6	9	Which of these is an example of an expense for a business?	Revenue	Rent	Profit	Product sales	
+q-c993aa42384ce5	9	What is the purpose of listening in communication?	To ignore others	To understand the audience’s questions and improve the message	To make a speech longer	To distract the speaker	
+q-a6c3e9c10f5e6a	9	Which of the following is an example of a business solution for a store?	Changing store hours	Using software to track inventory	Offering discounts	Changing store colors	
+q-7085fd135573d0	9	The primary goal of entrepreneurship is:	To create new technologies	To solve problems and create value	To manage finances	To compete with larger corporations	
+q-859234035ae09f	9	Which of the following is a dependent variable in the fruit stall example?	Number of customers	Daily earnings	Average income	Grocery price	
+q-a3ded4e9d9bd28	9	What is the purpose of interest in a loan?	To reduce the amount borrowed	To add extra money to be paid when the loan is repaid	To cancel the loan	To increase the amount of savings	
+q-a986102769e247	9	How did mobile banking in Pakistan demonstrate innovation?	It made banking faster and easier for everyone, especially in rural areas	It is only available in large cities	It is only for rich people	It doesn’t help people in rural areas	
+q-6a866d49890874	9	What is one way to grow an online jewelry business?	Selling without showing the product	Avoiding social media	Using Instagram and offering wedding discounts	Ignoring customer feedback	
+q-0da480e604febc	9	How can a bakery use a survey before opening?	To order ingredients	To learn what baked goods people prefer	To open a second branch	To design a logo	
+q-a7220afadf123f	9	How can a business calculate its profit?	By subtracting expenses from revenue	By adding revenue and expenses	By ignoring expenses	By increasing revenue only	
+q-d91f9af449aca2	9	What kind of business is most likely to benefit from using business plan software like Enloop?	Any business that needs structured guidance and financial planning	Only large corporations	Businesses that don’t require financial projections	Non-profit organizations only	
+q-36939b2f16b872	9	Which of these is the first step in a business pitch?	Talking about prices	Starting with the problem	Showing the product	Writing a report	
+q-7248e780779c18	9	Which of these is NOT a marketing channel?	Television	Social media	Word-of-mouth	Sleeping	
+q-19aa546e873443	9	What is the main goal of a business pitch?	To write a long report	To explain a business idea clearly	To open a shop	To sell juice only	
+q-2ebfbd88868523	9	A successful business pitch should be:	Long and detailed	Clear and persuasive	Focused on personal achievements	Directed only at investors	
+q-0024f6d480f946	9	What is competitor analysis used for?	To guess your product cost	To write the news	To understand other businesses and improve your own	To increase employee pay	
+q-4aa11c8d308c47	9	Which of the following is NOT a focus of market research?	Customer preferences	Competitor analysis	Employee salaries	Market environment	
+q-62cd5493d9d3be	9	The goal of data-driven decisions is to:	Avoid customer feedback	Guess what might work	Make smart choices using information	Copy other businesses	
+q-9fdad7ffbd1db0	9	How can storytelling enhance a debate argument?	By making it less interesting	By connecting with the audience emotionally and making the argument relatable	By adding humor	By ignoring the main topic	
+q-bf576638a2cf4e	9	What is a business budget used for?	To decide which products to sell	To track personal income and savings	To plan and control business spending	To estimate the number of customers	
+q-3d765752b9d691	9	Which of the following is a benefit of quantitative research?	Understanding emotions	Finding personal stories	Finding trends and patterns in behaviour	Getting detailed opinions	
+q-4cfa58232dddb4	9	Which of the following is a method to collect feedback from many people at once?	Brainstorming session	Customer survey	Focus group	Role-play	
+q-d793a76fa381bd	9	Why is iteration important?	It helps you finish a task faster	It helps you improve your work by making changes based on feedback	It helps you collaborate with others	It focuses only on one part of a task	
+q-67f8e9b1c8b6c8	9	Why is it important to know your audience when pitching?	To use big words	To ignore their needs	To match your pitch to their interests	To talk only about yourself	
+q-3d3c46e1bbeb4a	9	Which of the following is an example of competitor analysis?	Checking your own sales	Visiting a bakery’s menu and customer reviews	Buying new ingredients	Painting the shop	
+q-bd7f1ee91a9570	9	What kind of question would be used in qualitative research?	How many cups of coffee do you drink each day?	What is your favourite colour?	Why do you prefer homemade bread over store-bought?	How much do you spend on lunch?	
+q-2711aa6657c466	9	Which of the following is a method of qualitative research?	Survey	Interview	Questionnaire	Poll	
+q-f6a21b0ef2e337	9	What is included in the financial plan of a business plan?	Details about your marketing strategies	Budget, funding needs, and expected income	List of competitors	Description of your target customers	
+q-5ed989d83695df	9	A key component of effective marketing is:	High pricing	Strong brand identity	Random advertising	Reducing production costs	
+q-78b47c76ef77f9	9	Which of the following is an example of using visual aids in storytelling?	Speaking too fast	Using pictures or diagrams to help explain the story	Reading from a script without emotion	Using complicated language	
+q-372f12acceedf8	9	Innovation in business focuses on:	Inventing new technologies	Improving existing products and processes	Reducing operational costs	Increasing production speed	
+q-3be2c7461d3392	9	Why is understanding the market important before selling a product?	To spend more money	To copy other brands	To know what customers want	To avoid selling	
+q-997daef9df3cec	9	What does business plan software like PlanGuru help with when starting a business?	Planning your office space	Creating detailed financial projections and market analysis	Running your business daily	Hiring employees	
+q-6401454b40b090	9	Which tool is better for understanding deep customer opinions and reasons?	Survey	Focus group	Price list	Advertisement	
+q-01553c44220e9f	9	Quantitative research collects what kind of data?	Opinions	Ideas	Numbers	Feelings	
+q-a36e89107689a3	9	What is the main purpose of market research?	To find academic papers	To understand market trends and customer behavior	To search for health tips	To gather fun facts	
+q-320fed83070877	9	What is an example of human-machine collaboration?	Using a calculator for simple math	Using a spreadsheet to analyze data for a group project	Writing a report by hand	Drawing pictures with a pen	
+q-f62f5aee68ef28	9	In the Ideate step, what should you focus on?	Finding the perfect solution immediately	Brainstorming many ideas without worrying about whether they are perfect	Testing the prototype	Defining the problem	
+q-ee64845a8150ee	9	A principle of Design Thinking is:	Focusing on profit	Human-centered approach	Minimizing risk	Emphasizing short-term gains	
+q-98567d3ecb8f4f	9	What is the main purpose of using software like PlanGuru or Enloop for creating a business plan?	To write the entire plan without any user input	To offer templates, financial tools, and guidance for creating a business plan	To replace all market research	To automatically start the business	
+q-98a23ebe78165a	9	Financial concepts for business help entrepreneurs to:	Avoid paying taxes	Manage resources and plan for growth	Increase spending	Compete with larger companies	

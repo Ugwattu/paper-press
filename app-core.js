@@ -8,7 +8,7 @@ function hydrate(courseId){
  for(const k in raw){const c=+k,r=raw[k];B.names[c]=r.n;
   B.mcq[c]=(r.m||[]).map((a,i)=>({id:a[22]||`legacy-${courseId}-c${c}-m${i}`,ch:c,en:a[0],ur:a[1],o:[[a[2],a[3]],[a[4],a[5]],[a[6],a[7]],[a[8],a[9]]],of:[a[14],a[16],a[18],a[20]],oa:[a[15],a[17],a[19],a[21]],a:a[10],ex:!!a[11],figure:a[12]||'',figureAlt:a[13]||'',content:(B.questionContent[c]&&B.questionContent[c].mcq&&B.questionContent[c].mcq[a[22]])||(B.questionContent[c]&&B.questionContent[c].mcq&&B.questionContent[c].mcq[i])||{topics:[],exercises:[]}}));
   B.short[c]=(r.s||[]).map((a,i)=>({id:a[5]||`legacy-${courseId}-c${c}-s${i}`,ch:c,en:a[0],ur:a[1],ex:!!a[2],figure:a[3]||'',figureAlt:a[4]||'',content:(B.questionContent[c]&&B.questionContent[c].short&&B.questionContent[c].short[a[5]])||(B.questionContent[c]&&B.questionContent[c].short&&B.questionContent[c].short[i])||{topics:[],exercises:[]}}));
-  B.long[c]=(r.l||[]).map((a,i)=>({id:a[6]||`legacy-${courseId}-c${c}-l${i}`,ch:c,en:a[0],ur:a[1],src:a[2]==='c'?'composed':'bank',ex:!!a[3],figure:a[4]||'',figureAlt:a[5]||'',content:(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[a[6]])||(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[i])||{topics:[],exercises:[]}}));}
+  B.long[c]=(r.l||[]).map((a,i)=>({id:a[6]||`legacy-${courseId}-c${c}-l${i}`,ch:c,en:a[0],ur:a[1],src:a[2]==='c'?'composed':'bank',ex:!!a[3],figure:a[4]||'',figureAlt:a[5]||'',part:a[7]||'',content:(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[a[6]])||(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[i])||{topics:[],exercises:[]}}));}
  B.hasQuestions=B.chapters.some(c=>(B.mcq[c]||[]).length||(B.short[c]||[]).length||(B.long[c]||[]).length);
  B.questionCount=B.chapters.reduce((n,c)=>n+(B.mcq[c]||[]).length+(B.short[c]||[]).length+(B.long[c]||[]).length,0);
  return B;
@@ -33,7 +33,7 @@ const SCOPES={
  header:{label:'Header, student fields & logo',keys:['institute','title','klass','subject','subjectUr','timeObj','timeSubj','sheetMode','date','sectionVal','showName','showRoll','showSection','showDate','infoPos','hdrStyle','infoStyle','footer','logo','logoName','logoH','logoPos']},
  type:{label:'Fonts, sizes & bold',keys:['enFont','enSize','urFont','urSize','lineH','pad','bHeader','bBar','bInstr','bNum','bStem','bShort','bLong']},
  omr:{label:'OMR layout & position',keys:['omr','omrRule','omrUrdu','omrPos','omrCols','bubSize','omrPad','omrAlign','omrWidth','omrGapT','omrGapB','omrNewPage','answerKey']},
- page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','insAuto','optMode','page','margin','shade','zebra','showUrdu']}
+ page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu']}
 };
 const ALLSC=Object.keys(SCOPES);
 const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:FIRST_BOOK.alpCh.slice(),contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
@@ -44,7 +44,7 @@ const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:F
  enFont:'Times New Roman',enSize:11,urFont:'Jameel Noori Nastaleeq',urSize:11,lineH:1.35,pad:4,
  bHeader:true,bBar:true,bInstr:true,bNum:true,bStem:true,bShort:false,bLong:false,
  omr:true,omrRule:true,omrUrdu:true,omrPos:'front',omrCols:4,bubSize:13,omrPad:4,omrAlign:'center',omrWidth:100,omrGapT:6,omrGapB:8,omrNewPage:false,
- hideLines:false,borderW:.75,numW:10,insSplit:58,insAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,
+ hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,
  showUrdu:true,showKey:false,answerKey:false,showTags:false,
  qTools:true,noDup:true,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
 const CFG_KEYS=new Set([].concat(...Object.values(SCOPES).map(s=>s.keys)));
@@ -103,7 +103,9 @@ function safeLatex(tex){
  if(/\\begin\s*\{\s*html\s*\}|<\/?[a-z][^>]*>/i.test(x))return false;
  return true;
 }
-function inlineTokens(value){
+function splitNl(a){const o=[];a.forEach(t=>{if(t.type==='text'&&t.text.includes('\n')){t.text.split('\n').forEach((p,i)=>{if(i)o.push({type:'br'});if(p)o.push({...t,text:p});});}else o.push(t);});return o;}
+function inlineTokens(value){return splitNl(inlineTokensRaw(value));}
+function inlineTokensRaw(value){
  const src=String(value==null?'':value),re=/(<\s*\/?\s*(?:sup|sub|b|strong|i|em)\s*>|<\s*br\s*\/?>|\^\{([^{}]{1,8})\}_\{([^{}]{1,8})\}([A-Z][a-z]?)|\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$(?:\\.|[^$\\\n])+?\$)/gi;
  const out=[],stack=[];let at=0,m;
  const style=()=>({b:stack.some(x=>x==='b'||x==='strong'),i:stack.some(x=>x==='i'||x==='em'),sup:stack.includes('sup'),sub:stack.includes('sub')});

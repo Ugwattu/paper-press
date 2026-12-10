@@ -23,7 +23,7 @@ check('custom scheme kept', s('customSchemes.map(x=>x.name)'), ['My Custom Schem
 check('preset kept', s('presets.map(x=>x.name)'), ['My Preset']);
 check('theme', dom.window.document.documentElement.dataset.theme, 'dark');
 check('logo kept', !!s('state.logo'), true);
-check('new options get defaults', s('[state.insAuto,state.hdrStyle,state.infoStyle]'), [true, 'classic', 'table']);
+check('new options get defaults', s('[state.qAuto,state.hdrStyle,state.infoStyle]'), [true, 'classic', 'table']);
 check('legacy free-text time removed', s('state.time'), undefined);
 check('legacy preset free-text time migrated away', s("presets[0].cfg.time"), undefined);
 check('legacy preset timing inherits course defaults', s('[presets[0].cfg.timeObj,presets[0].cfg.timeSubj]'), [0,0]);

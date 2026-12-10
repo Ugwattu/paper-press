@@ -1,0 +1,307 @@
+﻿course,type,source_number,problem,stem
+9-biology,mcq,179,two identical options,How does the centrosome contribute to mitosis?
+9-biology,mcq,332,two identical options,A scientist prints a research paper on humans and writes their scientific name. How should
+9-biology,mcq,427,two identical options,What is the role of the cuticle in gaseous exchange?
+9-biology,mcq,469,empty option,Which type of reproduction leads to no genetic variation in offspring?
+9-biology,mcq,1125,two identical options,Which of the following is the correct way for writing the scientific name of humans?
+9-biology,mcq,1188,empty option,A child with weak nails and hair may be deficient in which protein?
+9-chemistry,mcq,88,empty option,Double covalent bond is represented by:
+9-chemistry,mcq,272,two identical options,Mass number of hydrogen is:
+9-chemistry,mcq,405,empty option,Hydrogen bonding represented by:
+9-chemistry,mcq,472,empty option,Reversible reaction is represented by:
+9-chemistry,mcq,549,empty option,Coordinate covalent bond is represented by:
+9-chemistry,mcq,643,two identical options,Density of water is:
+9-chemistry,mcq,645,two identical options,Which symbol is used for kilogram in SI units?
+9-chemistry,mcq,714,two identical options,Avogadro’s number is presented by
+9-chemistry,mcq,926,two identical options,Unit for density is:
+9-chemistry,mcq,1078,empty option,Single covalent bond is represented by:
+9-computer,mcq,14,empty option,The tag used in HTML to define the main heading of a web page is:
+9-computer,mcq,26,not exactly 4 options,Which of the following is not a valid octal digit?
+9-computer,mcq,33,two identical options,"In Boolean algebra, what is the complement of A + B?"
+9-computer,mcq,40,empty option,Which of the following tag is not a correct HTML tag?
+9-computer,mcq,42,two identical options,"Which of the following is the correct syntax to display ""Welcome to My Website"" as a headi"
+9-computer,mcq,60,not exactly 4 options,Which of the following is not a valid octal digit?
+9-computer,mcq,125,two identical options,"In a binary tree, what is the maximum number of nodes at level 'n'?"
+9-computer,mcq,137,two identical options,Which of the following is the correct way to create an ordered list in HTML?
+9-computer,mcq,147,empty option,Which of the following tags is used to display tabular data in HTML?
+9-computer,mcq,180,empty option,The tag used to create an unordered list in HTML is:
+9-computer,mcq,212,empty option,Which HTML tag is used to create an unordered list?
+9-computer,mcq,234,not exactly 4 options,"In binary addition, what is the result of 1 + 1?"
+9-computer,mcq,247,two identical options,Which HTML code correctly creates a hyperlink to 'www.example.com'?
+9-computer,mcq,256,empty option,Which tag is used to define a paragraph in HTML?
+9-computer,mcq,279,empty option,Which HTML tag is used for defining headings?
+9-computer,mcq,312,empty option,HTML elements are used to group content together:
+9-computer,mcq,331,two identical options,Which of the following is the correct syntax for a CSS rule?
+9-computer,mcq,346,empty option,Which tag is used to display a horizontal line in HTML?
+9-computer,mcq,422,empty option,Which of the following tag is used to create a hyperlink in HTML?
+9-computer,mcq,436,two identical options,What is the result of adding the binary numbers 1011 and 1101?
+9-maths,mcq,3,two identical options,"If A(x₁, y₁), B(x₂, y₂) are two points, then the distance formula is:"
+9-maths,mcq,13,empty option,Tally mark is represented as:
+9-maths,mcq,30,two identical options,\frac{log_{a}x}{log_{a}b} = ______________ ___________ =\frac{log_{a}x}{log_{a}b}
+9-maths,mcq,51,empty option,The symbol ________ means and.
+9-maths,mcq,64,two identical options,For x < 1 which is sure?
+9-maths,mcq,84,empty option,Symbol of universal quantifiers is:
+9-maths,mcq,85,two identical options,"If we have ax + by + c = 0 and \left ( \frac{-c}{a},0 \right ),\left (0,\frac{-c}{b}\right"
+9-maths,mcq,102,two identical options,"There are no three positive integers a, b, c, n ∈ ℕ, whose n > 2 that satisfy the equation"
+9-maths,mcq,112,two identical options,(A ∩ B)c = _______________ . ______________ = (A\cap B)^{c}
+9-maths,mcq,140,empty option,The symbol ∪ means or.
+9-maths,mcq,146,two identical options,n (A ∩ C) + n (A ∩ B ∩ C) = ____________ ____________ = n (A ∩ C) + n (A ∩ B ∩ C)
+9-maths,mcq,153,not exactly 4 options,When n is even number then median \overline{X} is:
+9-maths,mcq,170,empty option,Symbol of Intersection of two sets is
+9-maths,mcq,192,empty option,The symbol used for membership of a set is:
+9-maths,mcq,200,two identical options,"""Complement of an event"" is written as:"
+9-maths,mcq,204,empty option,Symbol of Union set is.
+9-maths,mcq,206,two identical options,Inverse of P → q is written as:
+9-maths,mcq,238,two identical options,(A ∪ B)c = ______________ . ______________ =(A\cup B)^{c}
+9-maths,mcq,247,two identical options,Conjunction of two statements p and q is written as:
+9-maths,mcq,249,two identical options,Formula of expected frequency is:
+9-maths,mcq,251,two identical options,The subset of a set can also be stated as?
+9-maths,mcq,255,two identical options,Which of the following sentences describe deductive reasoning?
+9-maths,mcq,263,two identical options,If P is any statement its negation is as:
+9-maths,mcq,272,two identical options,Factorization of x² – 11x + 24 is:
+9-maths,mcq,281,empty option,\frac{22}{7} = ______ Q′ ′Q ______ = \frac{22}{7}
+9-maths,mcq,325,two identical options,Biconditional of P and q is written as:
+9-maths,mcq,344,empty option,Symbol of union is
+9-maths,mcq,352,two identical options,"If 7x + 4 < 6x + 6, then x belongs to the interval."
+9-maths,mcq,368,empty option,Mark every 5th tally mark as:
+9-maths,mcq,387,empty option,Symbol of similarity is:
+9-maths,mcq,393,two identical options,Linear equation is of the form:
+9-maths,mcq,411,empty option,"What is the symbol of ""less than or equal to"":"
+9-maths,mcq,417,two identical options,Contra positive of P → q is written as:
+9-maths,mcq,433,not exactly 4 options,The equation of a line in normal form is:
+9-maths,mcq,440,two identical options,Disjunction of P and q is written as:
+9-maths,mcq,469,two identical options,Contrapositive of q → p is:
+9-maths,mcq,481,empty option,Symbol is used for existential quantities:
+9-maths,mcq,490,two identical options,Median is denoted by:
+9-maths,mcq,495,two identical options,Arithmetic mean is denoted by:
+9-maths,mcq,506,empty option,"Which symbol stands for ""such that"":"
+9-maths,mcq,519,empty option,"What is the symbol of ""greater than or equal to"":"
+9-maths,mcq,523,empty option,"The symbol used for ""does not member of a set"" is:"
+9-maths,mcq,530,empty option,For x > 1 which is correct:
+9-maths,mcq,533,two identical options,Factors of 3x² – 4x – 4 is:
+9-maths,mcq,536,not exactly 4 options,"If A, B are two points then AB for:"
+9-maths,mcq,587,two identical options,(x² – \sqrt{2}xy + y²)(x² + \sqrt{2}xy + y²) = _______________ _______________ = (x² – \sq
+9-maths,mcq,596,two identical options,The square root of x2 - 6x + 9 is:
+9-maths,mcq,603,empty option,The symbol of empty set is:
+9-maths,mcq,605,empty option,(a - b)2 ___________ a² – b² which of the following is the best answer:
+9-maths,mcq,626,empty option,"What is the symbol of ""less than"":"
+9-maths,mcq,630,two identical options,Mode is denoted by:
+9-maths,mcq,655,empty option,"What is the symbol of ""greater than"":"
+9-maths,mcq,671,empty option,Which of them is the symbols used by Egyptians for 10?
+9-physics,mcq,347,two identical options,A 10N force stretches a spring by 0.1m. what is spring constant k?
+9-physics,mcq,476,two identical options,What is the formula for pressure in a liquid?
+9-physics,mcq,530,two identical options,The formula of distance is:
+9-physics,mcq,629,two identical options,At sea level atmospheric pressure is:
+10-chemistry,mcq,185,not exactly 4 options,The sum of oxidation numbers in a neutral compound is always:
+10-chemistry,mcq,342,empty option,"When writing formulas with more than one polyatomic ion, the ion is placed in:"
+10-chemistry,mcq,376,two identical options,Formula of acetaldehyde is:
+10-chemistry,mcq,560,two identical options,What is the correct formula of calcium nitrate?
+10-chemistry,mcq,680,two identical options,What is the correct formula of calcium nitrate?
+10-chemistry,mcq,1202,two identical options,Molecular mass of polymers measure in unit:
+10-computer,mcq,76,empty option,Which brackets are used to create a list?
+10-computer,mcq,217,two identical options,"What is the output of the below code? age = 25; print ("" Age: "", age)"
+10-computer,mcq,243,empty option,In Python logical-or represented by:
+10-computer,mcq,476,empty option,Which symbol is used for comments in Python?
+10-computer,mcq,520,two identical options,If incorrect indentation exist it may cause?
+10-computer,mcq,553,empty option,Which symbol is used for single-line comments in Python?
+10-computer,mcq,621,empty option,Which of the following is a Symbol of single line comments?
+10-computer,mcq,667,empty option,In Python logical-and operator represented by:
+10-computer,mcq,672,empty option,Which of the following is right associate?
+10-computer,mcq,692,two identical options,Which of the following is an assignment operator?
+10-computer,mcq,810,two identical options,Can NLP answer questions in multiple languages?
+10-maths,mcq,10,two identical options,"If an inequality contains the symbol < or >, then the solution in interval form is written"
+10-maths,mcq,24,two identical options,Which is the formula of area of a sector of a circle.
+10-maths,mcq,39,two identical options,If z = 8 - 3i then |z| =
+10-maths,mcq,66,two identical options,The discriminant of 2x² + 3x + 4 = 0 is:
+10-maths,mcq,78,two identical options,"If two sides of triangle represent vectors u and v in order, the third side represents:"
+10-maths,mcq,90,two identical options,∣x−10∣=0 its solution is:
+10-maths,mcq,143,two identical options,"If y = f(x), then f − 1(y) = x is called:"
+10-maths,mcq,159,not exactly 4 options,Which is not a diagonal matrix?
+10-maths,mcq,162,two identical options,"If an inequality contains the symbol ≤ or ≥, then the solution in interval form is written"
+10-maths,mcq,206,two identical options,"Which is correct inequality for ""The distance between x and 0 is at least 10 units."""
+10-maths,mcq,216,two identical options,x2 - 5x + 6 = 0 may be the associated equation for the inequality:
+10-maths,mcq,221,two identical options,− a < x < a is equivalent to:
+10-maths,mcq,249,not exactly 4 options,The additive identity of matrix A = \begin{bmatrix} 1& 2\\ 3& 5\\ \end{bmatrix} is
+10-maths,mcq,255,empty option,"For solution we use closed interval [a,b] when equation has sign:"
+10-maths,mcq,309,not exactly 4 options,The formula used to calculate variance of a grouped data:
+10-maths,mcq,338,empty option,Which matrices are conformable for addition?
+10-maths,mcq,359,two identical options,The complement event of E is:
+10-maths,mcq,365,two identical options,Which formula is correct for multiplication Law of probability of independent events A and
+10-maths,mcq,436,not exactly 4 options,Identify the unit matrix.
+10-maths,mcq,463,two identical options,If a is a non-zero vector then its unit vector is represented by:
+10-maths,mcq,487,empty option,Which of the following is not the symbol of inequality?
+10-maths,mcq,503,empty option,"For solution we use open interval (a,b) when the equation has sign:"
+10-maths,mcq,509,empty option,An inequality is an expression containing the symbol.
+10-maths,mcq,572,two identical options,Which is true for area of a triangle?
+10-maths,mcq,596,two identical options,What are the roots of (x − 5) (x + 7) = 0?
+10-maths,mcq,689,two identical options,"For any a and b, which of the following is true?"
+10-maths,mcq,729,two identical options,Intersection points of y = x - 1 and y = x + 1 is:
+10-maths,mcq,784,two identical options,"What is the domain of f -1(x) if the range of f(x) is [0, \infty)?"
+10-maths,mcq,792,two identical options,A square matrix A is symmetric if:
+10-maths,mcq,796,two identical options,Notation used to represent S.D is:
+10-maths,mcq,802,two identical options,− 5 ≤ x ≤ 5 is equivalent to:
+10-physics,mcq,381,two identical options,Specific heat of water is:
+10-physics,mcq,456,two identical options,The total voltage in a potential divider is equal to:
+10-physics,mcq,592,two identical options,Land breeze blows from:
+11-biology,mcq,91,not exactly 4 options,What is the water potential of pure water?
+11-biology,mcq,539,not exactly 4 options,What is the value of Ψw in pure water at atmospheric pressure?
+11-biology,mcq,661,two identical options,Which equation correctly expresses water potential?
+11-biology,mcq,832,two identical options,Sciatica is caused by compression of which nerve?
+11-biology,mcq,1051,two identical options,What is the minimum object size an electron microscope can clearly show?
+11-biology,mcq,1519,two identical options,What connects two grana in the chloroplast?
+11-biology,mcq,1645,two identical options,What is the resolution of an electron microscope?
+11-chemistry,mcq,71,two identical options,Which of the following electron configurations for p orbitals follows Hund's Rule
+11-chemistry,mcq,219,two identical options,Standard enthalpy change of formation of elements in standard states is:
+11-chemistry,mcq,290,two identical options,Which of the following is a free radical?
+11-chemistry,mcq,610,two identical options,Which one of the following species has highest bond order
+11-chemistry,mcq,767,two identical options,What type of hybridization do the carbon atoms in conjugated dienes exhibit
+11-chemistry,mcq,801,two identical options,"In Hess’s Law, enthalpy changes in a cycle satisfy the relation:"
+11-chemistry,mcq,872,not exactly 4 options,Value of s (spin quantum number) for clockwise spin is:
+11-chemistry,mcq,902,two identical options,What is formed when ethene reacts with bromine in halogenation
+11-chemistry,mcq,933,two identical options,Bond order is calculated using the formula:
+11-chemistry,mcq,1073,two identical options,What is the mass of a neutron?
+11-chemistry,mcq,1117,two identical options,How is mass number (A) related to atomic number (Z) and number of neutrons (n)
+11-chemistry,mcq,1194,two identical options,The reaction NO₂(g) + CO(g) → NO(g) + CO₂(g) occurs in two steps. What is the rate law equ
+11-chemistry,mcq,1213,two identical options,The enthalpy of solution can be expressed in terms of which of the following enthalpy chan
+11-chemistry,mcq,1552,two identical options,How can number of moles be calculated from mass?
+11-chemistry,mcq,1664,two identical options,Bond length between two atoms is the shortest
+11-chemistry,mcq,1672,two identical options,The number of moles is calculated using the formula:
+11-chemistry,mcq,1740,two identical options,Bond dissociation energy is denoted by:
+11-chemistry,mcq,1792,not exactly 4 options,What is the charge on a proton?
+11-chemistry,mcq,1863,empty option,Anti-bonding molecular orbitals are indicated by:
+11-chemistry,mcq,1932,two identical options,Which equation represents the number of neutrons?
+11-chemistry,mcq,1987,two identical options,"In the Fe²⁺/Fe and Cu²⁺/Cu cell, the voltage is:"
+11-chemistry,mcq,2386,two identical options,Entropy change of surroundings is calculated using:
+11-chemistry,mcq,2588,two identical options,What is the bond angle around each carbon atom in ethane
+11-chemistry,mcq,2675,two identical options,Conjugate base of H₂O is:
+11-chemistry,mcq,2726,two identical options,The formula for pOH is:
+11-computer,mcq,59,two identical options,Which of the following is the correct way to access the first element of a list named myLi
+11-computer,mcq,82,two identical options,"Output of the following piece of code is: age = 25 print(""Age: "", age)"
+11-computer,mcq,86,two identical options,What is one effect of the digital literacy gap?
+11-computer,mcq,145,two identical options,Which of the following is the correct syntax for a while loop?
+11-computer,mcq,186,two identical options,"What will be the output of the following code if executed directly? def main(): print(""Thi"
+11-computer,mcq,263,empty option,Which operation is used to concatenate two lists in Python?
+11-computer,mcq,359,two identical options,"What will the following code output? fruits = [""Apple"", ""Banana"", ""Cherry"", ""Date""] print("
+11-computer,mcq,419,two identical options,What does the slicing operation numbers[1:4] do?
+11-computer,mcq,482,empty option,Which operator has the highest precedence in Python?
+11-computer,mcq,611,two identical options,What will the following code output?
+11-computer,mcq,624,two identical options,What is the correct syntax for an if statement in Python?
+11-computer,mcq,633,empty option,What symbol is used to create a list in Python?
+11-computer,mcq,687,two identical options,Which of the following is a valid Python list?
+11-maths,mcq,11,two identical options,"In matrices, A.A.A.A.A...... n terms =:"
+11-maths,mcq,15,empty option,tan (00) =?
+11-maths,mcq,21,two identical options,Which formula is used to compute percentage error?
+11-maths,mcq,36,two identical options,"If P(x) is divided by x + a, then remainder:"
+11-maths,mcq,39,empty option,\frac{\underline{u}}{\left |\underline{u }\right |} = ____________ :
+11-maths,mcq,40,empty option,Range of cos x is:
+11-maths,mcq,47,two identical options,"If P(x) is divided by x − a, then remainder:"
+11-maths,mcq,49,empty option,Range of 2cos x is:
+11-maths,mcq,72,two identical options,The length of a room is 5 meters greater than its breadth. If the area of the room is 300 
+11-maths,mcq,74,empty option,k. k = ___________.
+11-maths,mcq,82,two identical options,"In matrices, A + A + A + A + A +...... n terms ="
+11-maths,mcq,98,empty option,Solution of |x2| = -9 is:
+11-maths,mcq,99,two identical options,The expansion of (1 + x)n for fractional or negative n is valid when:
+11-maths,mcq,104,two identical options,\frac{3x+5}{\left (x+1\right )\left (x+2\right )} = ______________.
+11-maths,mcq,110,empty option,Domain of y = \sqrt[3]{x-1}:
+11-maths,mcq,117,empty option,Range of y = -\frac{1}{2}\sqrt{x} :
+11-maths,mcq,155,empty option,i. i = _____________.
+11-maths,mcq,161,empty option,\sqrt{1-cos^{2}a} = __________
+11-maths,mcq,169,empty option,Domain of sin x is:
+11-maths,mcq,182,empty option,Domain of tan x is:
+11-maths,mcq,196,empty option,\displaystyle \lim_{x \to \propto} \frac{1}{x} = ___________ :
+11-maths,mcq,201,empty option,\displaystyle \lim_{x \to \propto } ex = ___________
+11-maths,mcq,208,empty option,Domain of cos x is:
+11-maths,mcq,212,empty option,Sum of G.P for infinite terms is:
+11-maths,mcq,213,two identical options,"If z = a + bi, then which statement is true?"
+11-maths,mcq,225,two identical options,The square root of complex number 1 + 0i is:
+11-maths,mcq,233,two identical options,What is sin ⁡(a + b) equal to?
+11-maths,mcq,255,empty option,\displaystyle \lim_{\theta \to 0} \frac{sin\theta }{\theta } = ____________
+11-maths,mcq,290,empty option,\displaystyle \lim_{\theta \to 0} \left ( \frac{1-cos\theta }{\theta } \right ) = ________
+11-maths,mcq,299,empty option,Domain of sec x is:
+11-maths,mcq,308,two identical options,\frac{3x^{2}+2x+1}{x^{3}-x } = _______________.
+11-maths,mcq,326,empty option,Range of tan x is:
+11-maths,mcq,338,empty option,Domain of y = \sqrt{3x} :
+11-maths,mcq,339,two identical options,[f(x) + g(x)]′ = __________:
+11-maths,mcq,357,empty option,For co-planar vectors u.(v × w) = ___________.
+11-maths,mcq,369,two identical options,Which of the following represents the factorial of a number n?
+11-maths,mcq,370,empty option,\displaystyle \lim_{t \to 0} \frac{L}{d^{2}} = ___________
+11-maths,mcq,407,empty option,\displaystyle \lim_{t \to \infty } \frac{A_{o}}{e^{kt}} = _____
+11-maths,mcq,414,empty option,j. k = ___________.
+11-maths,mcq,424,empty option,\displaystyle \lim_{t \to \infty } Ao e-kt = _____
+11-maths,mcq,451,empty option,\displaystyle \lim_{x \to-\propto } \left ( \frac{1}{x} \right ) = ___________
+11-maths,mcq,460,two identical options,"In a regression model, if error is –3, then percentage error is ______, if observed value "
+11-maths,mcq,471,two identical options,The conjugate of z = a + bi is:
+11-maths,mcq,484,empty option,Range of sin x is:
+11-maths,mcq,490,empty option,\displaystyle \lim_{x \to 1} \frac{x^{2}-1}{x^{2}-x } = ____________ .
+11-physics,mcq,2,two identical options,How are the equations of motion modified for free fall?
+11-physics,mcq,13,not exactly 4 options,What is an application of thermistors in automobiles?
+11-physics,mcq,67,empty option,The kinetic energy acquired by a mass ð‘š after travelling a fixed distance from rest und
+11-physics,mcq,100,two identical options,What is the formula for work when force and displacement are in the same direction?
+11-physics,mcq,183,two identical options,What is the electric charge of a proton?
+11-physics,mcq,214,not exactly 4 options,"If the angle between velocity and magnetic field is 90°, what is the sine of the angle?"
+11-physics,mcq,232,two identical options,"If a particle interacts strongly with the Higgs field, what will be its characteristic?"
+11-physics,mcq,237,two identical options,What is the formula for resultant displacement when two waves act on a particle?
+11-physics,mcq,278,not exactly 4 options,Why is intensity proportional to amplitude squared?
+11-physics,mcq,368,two identical options,What is the resultant displacement when y₁ = y₂ and waves are out of phase?
+11-physics,mcq,444,not exactly 4 options,Which wave type can exhibit diffraction?
+11-physics,mcq,452,not exactly 4 options,Which area of study would be affected by the Standard Model’s failure to explain gravity?
+11-physics,mcq,853,two identical options,How is the final velocity of a falling body downward calculated?
+11-physics,mcq,871,not exactly 4 options,What is the typical size of the magnetic particles in ferrofluid?
+11-physics,mcq,1011,not exactly 4 options,Power of a lamp is 6 W. How much energy does a lamp give out in 2 min?
+11-physics,mcq,1046,not exactly 4 options,The simple wave speed equation is represented by:
+11-physics,mcq,1085,two identical options,How is torque calculated?
+11-physics,mcq,1193,not exactly 4 options,Why is it necessary for the voltmeter to have high resistance?
+12-biology,mcq,135,two identical options,What is the formula to convert percentage into degrees for a pie chart?
+12-biology,mcq,205,two identical options,A wheat plant having AAbbCC genotype shows red grain color. Which of the following genotyp
+12-biology,mcq,340,not exactly 4 options,What is the standard deviation of a dataset where all values are the same?
+12-biology,mcq,557,not exactly 4 options,The gene for ABO blood group system in human is represented by symbol:
+12-biology,mcq,750,two identical options,"In pea plants, round and wrinkled seed shape is controlled by R and r alleles respectively"
+12-chemistry,mcq,119,not exactly 4 options,What is the overall charge of the complex [Fe(CN)₆] given that Fe is in +2 oxidation state
+12-chemistry,mcq,871,not exactly 4 options,"If a nucleus is lined up with the external magnetic field, it has which quantum number?"
+12-chemistry,mcq,905,two identical options,The formula for maximum number of optical isomers is:
+12-chemistry,mcq,911,not exactly 4 options,Which of the following is a reason why flu vaccines need to be updated every year?
+12-computer,mcq,14,empty option,Universal quantifier is represented by:
+12-computer,mcq,121,empty option,Existential quantifier is represented by:
+12-computer,mcq,552,empty option,The symbol for the universal quantifier is:
+12-maths,mcq,55,two identical options,What is the derivative of sin⁻¹\left ( \sqrt{x} \right ) w. r. t. x?
+12-maths,mcq,78,not exactly 4 options,What will be the derivative of f(x) = csc⁻¹\left ( \sqrt{x^{2}+1 } \right ) w. r. t. x?
+12-maths,mcq,79,two identical options,The exponential decay function is expressed by:
+12-maths,mcq,87,two identical options,The conjugate axis of \frac{x^2}{100}-\frac{y^2}{36}=1 has length:
+12-maths,mcq,144,two identical options,In which of the given intervals f(x) = x2 decreases?
+12-maths,mcq,259,two identical options,A real number a is called a root (zero) of a function f(x) if
+12-maths,mcq,277,not exactly 4 options,"On solving a trigonometric equation sin 2x =\sqrt{3 }cos x, x ∈[0, 2π] we get"
+12-maths,mcq,283,two identical options,"If F'(x) = f(x), then according to the Fundamental Theorem of Calculus:"
+12-maths,mcq,304,not exactly 4 options,Which of the following is the evaluated integral of \frac{e^{\sqrt{x}}}{\sqrt{x}} ?
+12-maths,mcq,339,two identical options,"If r(t) is the position vector of a particle, then the velocity vector is:"
+12-maths,mcq,343,two identical options,At which point is there a point of inflection for f(x) = x3?
+12-maths,mcq,391,two identical options,Newton-Raphson iteration formula is:
+12-maths,mcq,430,two identical options,"If the acceleration is a(t), the change in velocity from t = a to t = b"
+12-maths,mcq,454,two identical options,The acceleration vector of a particle is:
+12-maths,mcq,478,not exactly 4 options,What is the value of \sqrt{1-x^{2}}\frac{dy}{dx } (sin⁻¹x+cos⁻¹x)?
+12-maths,mcq,491,not exactly 4 options,"The particular solution of tan2 θ = 3, θ ∈[0, 2π] is:"
+12-maths,mcq,531,not exactly 4 options,"What results on solving cos2x = 0, x∈ [0, 2π]?"
+12-maths,mcq,544,two identical options,The speed of a particle is equal to:
+12-maths,mcq,578,two identical options,Area of region enclosed between the curve y = g(x) and the x-axis from x = a to x = b is
+12-maths,mcq,582,empty option,What results Sec-1(∞) - Sec-1(2)
+12-maths,mcq,612,two identical options,\int x(\sqrt{x}+1dx is equal to:
+12-maths,mcq,618,two identical options,Select the correct value of the integral \intx2 ln(1+x)dx?
+12-physics,mcq,114,two identical options,Distance covered during one vibration of an oscillating body in terms of amplitude A
+12-physics,mcq,156,two identical options,A quantity which indicates the state and direction of a vibrating body is known as:
+12-physics,mcq,247,two identical options,A body is executing the SHM. What fraction of its total energy will be kinetic energy when
+12-physics,mcq,323,two identical options,The dimension of angular frequency is:
+12-physics,mcq,364,two identical options,The value of peak to peak voltage is
+12-physics,mcq,419,two identical options,"Density of a gas, in terms of N, m and V, is:"
+12-physics,mcq,586,two identical options,The output voltage of an AC generator at time t = T/4 is given by
+12-physics,mcq,649,two identical options,"If N₀ nuclei are present initially, after n half-lives the number remaining is:"
+12-physics,mcq,693,two identical options,Time period of simple pendulum is
+12-physics,mcq,867,two identical options,The S.I unit of electric potential is
+12-physics,mcq,884,two identical options,Maximum velocity in SHM is
+12-physics,mcq,1007,two identical options,In Young's double slit experiment the position of bright fringe is given by
+12-physics,mcq,1089,two identical options,"If the initial phase is π/2, the displacement of SHM is:"
+12-physics,mcq,1167,two identical options,According to the uncertainty principle the mathematical relation between position and mome
+12-physics,mcq,1268,two identical options,The maximum photon energy in an X-ray tube is approximately equal to:
+12-physics,mcq,1307,two identical options,In Young's double slit experiment the position of dark fringe is given by
+12-physics,mcq,1330,two identical options,What is the work done on an electron by a potential difference of 100 volts?
+12-physics,mcq,1355,two identical options,The minimum value of charge on free particle is
+12-physics,mcq,1426,two identical options,A gas occupies 0.30 m3 under a pressure of 2.0 × 105 Pa at 400 K. Find the number of molec
+12-physics,mcq,1478,two identical options,When three fourth of the cycle of a vibrating body is completed then the phase of vibratio

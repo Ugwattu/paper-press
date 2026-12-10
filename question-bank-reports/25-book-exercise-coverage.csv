@@ -1,0 +1,17 @@
+﻿course,class,subject,total_questions,book_text_matched_exercise_questions,removed_inferred_exercise_tags,questions_without_textbook_exercise_match
+10-biology,10th,Biology,1224,106,1118,1118
+10-chemistry,10th,Chemistry,2722,294,2428,2428
+10-computer,10th,Computer Science & Entrepreneurship,1802,176,1626,1626
+10-physics,10th,Physics,1677,166,1511,1511
+11-biology,1st year,Biology,4212,117,4095,4095
+11-chemistry,1st year,Chemistry,5410,211,5199,5199
+11-computer,1st year,Computer Science & Entrepreneurship,1309,14,1295,1295
+11-physics,1st year,Physics,2747,67,2680,2680
+12-biology,2nd year,Biology,2095,167,1928,1928
+12-chemistry,2nd year,Chemistry,2148,207,1941,1941
+12-computer,2nd year,Computer Science & Entrepreneurship,1384,133,1251,1251
+12-physics,2nd year,Physics,2304,40,2264,2264
+9-biology,9th,Biology,2625,98,2527,2527
+9-chemistry,9th,Chemistry,2506,183,2323,2323
+9-computer,9th,Computer Science & Entrepreneurship,1480,70,1410,1410
+9-physics,9th,Physics,2184,168,2016,2016

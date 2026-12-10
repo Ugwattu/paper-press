@@ -51,3 +51,5 @@ body.dragging .dropzone span{opacity:1}
 .pp-math-block{display:block;text-align:center;margin:.35em auto;max-width:100%;overflow-x:auto;}
 .pp-math-source mjx-container{max-width:100%;}
 .pp-math-source mjx-container[display="true"]{margin:.25em auto;}
+/* v50 · the drag-OMR chip stays out of the way until the OMR block is hovered */
+.omrhandle{opacity:.5;transition:opacity .15s}.omrhandle:hover,.omrhandle:focus-visible,*:hover>.omrhandle{opacity:1}

@@ -1,0 +1,1164 @@
+﻿id	chapter	question	A	B	C	D	answer
+q-8b692685513dd8	1	How would you record a digital measurement to ensure clarity?	Use full digits	Add uncertainty	Use scientific notation	Round to whole	
+q-26776f56ebd154	1	The number of significant figures in the measured mass 2500.0 kg is:	Two	Three	Four	Five	
+q-c54d40eea197be	1	What device is used to measure the diameter of the wire?	Vernier calliper	Ruler	Screw gauge	Divider	
+q-9c268bcafcc24f	1	Why can numerical factors like 1/2 be ignored in dimensional analysis?	They are variable	They are dimensionless	They are zero	They cancel out	
+q-a5b5715eb8b466	1	How is time defined?	Directional measure	Fixed quantity	Ongoing sequence	Spatial dimension	
+q-75b077708755db	1	Which physical quantity depends on base quantities?	Length	Density	Time	Mass	
+q-07179b8657f5b8	1	Why do we add percentage uncertainties in multiplication?	They simplify decimals	It’s a fixed rule	They affect final value	To remove units	
+q-779dfede83ce9e	1	What happens to accuracy when fractional uncertainty increases?	Accuracy increases	Accuracy stays same	Accuracy decreases	Accuracy becomes irrelevant	
+q-5a780ce2d5febd	1	The least count of an instrument determines:	precision of a measurement	accuracy of a measurement	fractional uncertainty of a measurement	percentage uncertainty of a measurement	
+q-518f8ee979842a	1	What is the value of g in SI units?	8.5 m/s²	9.8 m/s²	10 m/s²	10 m/s	
+q-c52dcedfad77dc	1	Why should symbols not be plural?	For clarity	For math use	SI rule	Tradition	
+q-921aed639893b5	1	If the radius is squared in area formula, how is its uncertainty affected?	Doubles	Ignored	Becomes half	Stays same	
+q-b97d9c1b7905c3	1	What is the base unit for temperature?	Celsius	Fahrenheit	Kelvin	Joule	
+q-d9f86ef4348c61	1	What does a longer number of significant figures indicate?	Fewer decimals	Bigger number	Scientific error	Better instrument	
+q-3fd604383e95db	1	What is the percentage uncertainty in a radius r = 1.25 cm ± 0.01 cm?	1%	2%	0.8%	1.25%	
+q-0979a2cc65677f	1	Which physical quantity has dimensions [LT⁻¹]?	Acceleration	Speed	Power	Energy	
+q-63a094383829b0	1	What is the uncertainty if both ends are ±0.05 cm apart?	± 0.05 cm	± 0.10 cm	± 0.50 cm	± 1.00 cm	
+q-1d704daa5b408f	1	What is the least count of a typical Vernier Callipers?	0.1 cm	1 cm	0.01 cm	0.001 cm	
+q-511de435f3da1d	1	The diameter of a steel ball is measured using a Vernier callipers and its reading is shown in the figure. What is the diameter of the steel ball?	1.30 cm	1.39 cm	1.40 cm	1.31 cm	
+q-7ada2836241047	1	The figure shows the reading on a micrometer screw gauge used to measure diameter of a thin rod. One complete turn of the thimble is 0.50 mm and there are 50 lines on the circular scale. The diameter of the rod is:	3.67 mm	3.17 mm	4.20 mm	4.17 mm	
+q-3235a42eb31a4f	1	The answer to the following mathematical operation 24.4 m × 100 m / 5.0 m to the appropriate number of significant figures is:	4880 m	4900 m	4.88 × 10³ m	4.9 × 10³ m	
+q-dd706941888229	1	What confirms that an equation is dimensionally correct?	Same units	Equal dimensions on both sides	Use of SI units	Standard values	
+q-f14658fdf18c0f	1	If 12.678 is rounded to 3 significant figures, what is the result?	12.7	12.6	12.68	13.0	
+q-8faddaf30bf586	1	What is used to estimate the precision of a digital measurement?	Calibration	Full range	Last digit	Measurement mean	
+q-3a97b07b70a643	1	The number of significant figures of a measurement are defined as:	the number that reflect the accuracy of the observation in a measurement	these are the figures which are reasonably reliable	these are accurately known digits and the first doubtful digit of a measurement	all of the above	
+q-8d510e100b8cb5	1	Why use scientific notation?	Simplicity	Precision	Standard format	Long form	
+q-204755bee36c37	1	The length of a steel pipe is in between 0.7 m to 0.8 m. Identify from the following, the appropriate instrument to be used for an accuracy of 0.001 m.	A micrometer screw gauge	A metre rule	A ten metres measuring tape	A Vernier Callipers	
+q-61d41e0428e435	1	What is the unit of absolute uncertainty in a length of 25.5 cm measured by metre rule?	± 0.5 cm	± 0.1 cm	± 0.01 cm	± 1 cm	
+q-5b44fbd928be0e	1	What do derived quantities rely on?	Base quantities	Calculations	Time	Experiments	
+q-22b949623cd179	1	A student uses a tool with ±0.1 cm absolute uncertainty and records 12.5 cm. What is the percentage uncertainty?	0.1%	0.5%	1%	0.8%	
+q-9a6c11d4c7ffac	1	The answer to the mathematical division (45.2 + 6.0) in appropriate number of significant figures is:	7.5333	7.53	7.533	7.5	
+q-be2f1f90b54f95	1	Why is fuel mass significant for rockets?	Determines speed	Affects thrust	Increases weight	Reduces efficiency	
+q-4c7ff6b86d59dd	1	How many steps are involved in measuring a base quantity?	One	Three	Two	Four	
+q-b34a026f5b8b8f	1	Given speed v has [LT⁻¹], what is the dimension of s=1/2at?	[L²]	[T²]	[L]	[M]	
+q-04033a7ce716d3	1	How does the number of rectangles affect result accuracy?	Decreases it	Makes it constant	Improves it	Makes it negative	
+q-cadbb496f61f4d	1	What unit would be used for measuring land?	Bar	Watt	Hectare	Volt	
+q-d79d68ce934e02	1	What notation helps express 0.0035?	Scientific notation	Short form	Long form	Metric rule	
+q-0ff476a517248e	1	Why must one leave space between symbol and number?	Aesthetic	Readability	Formatting	SI convention	
+q-d3afd417d8280e	1	The answer to appropriate precision for the subtraction (1.126 – 0.97268) is:	0.15	0.153	0.1533	0.15332	
+q-8e0da6c5c66216	1	What physical quantity is used in calculating velocity?	Brightness	Heat	Time	Sound	
+q-7952e2f94abc47	1	How is accuracy usually expressed?	In digits	By percentage uncertainty	In absolute terms	By instrument name	
+q-a01acbd016ee94	1	What is mass measured in?	Meters	Seconds	Joules	Kilograms	
+q-de1642a6cc6056	1	What is used to measure the initial length of the wire?	Micrometer	Spirit level	Metre scale	Ruler	
+q-0f8e90ca75230d	1	Which is an example of a base quantity?	Velocity	Force	Acceleration	Mass	
+q-b3dc152513f204	1	Where is accurate measurement most useful?	Writing books	Performing experiments	Telling stories	Drawing shapes	
+q-de08a9d7f332d9	1	What is the term for the smallest measurable value of an instrument?	Least count	Calibration unit	Fluctuation scale	Measurement base	
+q-7d79d33faac715	1	A measuring tape has been graduated with a minimum scale division of 0.2 cm. The allowed reading using this tape may be:	80.5 cm	80.6 cm	80.65 cm	80.7 cm	
+q-8984f0e13654ff	1	Why does raising a measurement to a power increase its uncertainty?	It becomes inaccurate	More decimal places	It’s squared	Uncertainty multiplies	
+q-bdbe8e227660a6	1	The following figures are of the same Vernier callipers. Figure (1) shows the reading when the jaws are closed while Fig. (2) shows the reading when a solid cylinder is placed between the jaws. The length of the cylinder is:	3.26 cm	3.30 cm	3.34 cm	4.20 cm	
+q-e336d58867ebbf	1	What does accurate measurement lead to?	Confusion	Entertainment	Unknown data	Reliable results	
+q-dc22e3a5dfec61	1	Why can’t dimensional analysis determine if an equation is exactly correct?	Lacks theory	No variables	Ignores numerical constants	Requires mass	
+q-80cdf2596825fe	1	Which unit measures luminous intensity?	Candela	Lumen	Lux	Watt	
+q-a99a154cff360a	1	The ratio of the dimensions of force and energy is:	T	T⁻¹	L	L⁻¹	
+q-7cb0c9073ea055	1	Why is rounding used with significant figures?	Avoid misleading data	Reduce typing	Save memory	Hide mistakes	
+q-595c6b2e84bf13	1	Why are base quantities called independent?	They are easy	They have no use	Don’t depend on others	They have units	
+q-7f7f53408ec37e	1	What is the total percentage uncertainty if V = 3% and I = 7%?	5 %	7 %	10 %	21 %	
+q-2a7730c33c7605	1	Which of the following is a base dimension?	Pressure	Speed	Time	Work	
+q-1e38a8ce7d7d19	1	The sum 12 kg + 2.02 kg + 5.1 kg according to appropriate precision is:	19 kg	19.0 kg	19.1 kg	19.12 kg	
+q-65c2af9dffb8fb	1	What are the dimensions of acceleration a = △v / △t?	[L]	[T]	[LT⁻²]	[L⁻T⁻²]	
+q-bc2bf771ccb70d	1	What does higher precision imply about the measuring instrument?	Bigger divisions	Less range	Slower operation	Smaller least count	
+q-1b8b6b7381c0b3	1	Which instrument should be used to measure a 0.45 cm thick wire most accurately?	Metre rule	Screw gauge	Vernier callipers	Compass	
+q-45d7990f808637	1	How many significant figures are in 3.145?	Two	Three	Four	Five	
+q-a284791bea6adc	1	What does the absolute uncertainty equal for a metre rule graduated in millimetres?	1 cm	0.01 cm	0.1 cm	0.05 cm	
+q-0b7e3a69ed26ca	1	What is the fractional uncertainty formula?	Absolute/Measured	Measured/Absolute	Measured × Absolute	Measured + Absolute	
+q-19772b1adf5446	1	What is the least count reflected in significant figures?	Instrument precision	Measurement error	Type of scale	Unit type	
+q-ecc98138d90709	1	What is the total uncertainty in X = X2 - X1 if both have ± 0.1 cm uncertainty?	± 0.05 cm	± 0.1 cm	± 0.15 cm	± 0.2 cm	
+q-a0f6e94bd65533	1	What unit is used for volume in everyday life?	Mole	Tonne	Joule	Litre	
+q-765341640d4872	1	What is the best way to express accuracy when comparing two measurements?	Difference of values	Least count	Percentage uncertainty	Rounding off	
+q-5f06baea0a1cd1	1	Measurement of length requires what tool?	Clock	Thermometer	Measuring instrument	Digital screen	
+q-2e30ff4e10e5eb	1	What is the absolute uncertainty in 3.1 ± 0.1 g?	1.0 g	0.1 g	0.01 g	0.001 g	
+q-745ae939ef231c	1	A reading of 7.43 from a tool with ± 0.01 least count has how many significant figures?	Two	Three	Four	One	
+q-6c8d2b4375f1fe	1	Which instrument is best to measure quantities with dimension [L]?	Ammeter	Thermometer	Metre rule	Stopwatch	
+q-ec5337b218f1e5	1	What does the reading 23.5 ± 0.1 cm mean?	Length is exactly 23.5 cm	Random guess	Rounded average	Range between 23.4 cm and 23.6 cm	
+q-707888dc305fec	1	Why is R = 5.0 ± 0.05 ohm rounded to one significant figure in uncertainty?	Estimation only	Matching units	Simplifies data	Calculator default	
+q-67e38bc8e620b9	1	What is the dimension of force?	[LT²]	[ML²T]	[MT²]	[MLT⁻²]	
+q-870d35815b34b5	1	What does the uncertainty in the last digit imply?	High accuracy	Doubtful digit	Large error	Exact value	
+q-7fe515264d3461	1	The answer of the product (2.8773 × 1.6) to the appropriate number of significant figures is:	4.59568	4.595	4.6	4.59	
+q-98d18efae683c9	1	Why is the 25.5 cm reading more accurate than 0.45 cm, despite being less precise?	Has more digits	Uses a bigger tool	Has lower percentage uncertainty	Has more fractional uncertainty	
+q-13842d4cd8bd52	2	When is a vector represented in diagram?	When calculating speed	For visual clarity	Only in textbooks	To simplify definitions	
+q-8446c215c53ed0	2	What is the component of a vector?	Effective value	Total magnitude	Fixed direction	Scalar part	
+q-386eeaee9f3c73	2	What does the cross product measure?	Area of parallelogram	Total distance	Scalar magnitude	Linear displacement	
+q-28e8d52c82106a	2	What does a vector quantity include?	Only magnitude	Only direction	Magnitude and direction	Total distance	
+q-6879d92c496234	2	How would a ball behave after collision with an identical ball?	Stops completely	Swaps velocities	Bounces higher	Loses energy	
+q-3fad93f8fce4d6	2	Elastic collision involves:	loss of energy	gain of energy	no gain, no loss of energy	no relation between energy and elastic collision	
+q-ce1cf97828d11d	2	What defines the thrust produced by a rocket?	Mass of fuel	Velocity of gases	Fuel type	Rocket size	
+q-d50b52ef0a15e7	2	What is the nature of work as a physical quantity?	Vector quantity	Scalar quantity	Imaginary quantity	Derived quantity	
+q-2532484f83fc5e	2	What does momentum conservation apply to?	Inelastic collisions	Elastic collisions	Both types A & B	Neither type	
+q-7b445c14cebbf7	2	If maximum height of a projectile is equal to range, the angle of projection will be:	0°	30°	60°	76°	
+q-b775c27aa21dbc	2	What is the final velocity equation for inelastic collisions?	v₁ + v₂	(m₁v₁ + m₂v₂)/(m₁ + m₂)	m₁v₁ – m₂v₂	vf = 0	
+q-d399c2d0832c1d	2	What happens to kinetic energy in an inelastic collision?	Fully conserved	Partly lost	Doubles	Remains constant	
+q-ec98720012dc73	2	Why is momentum a vector quantity?	Has mass	Has direction	Depends on speed	Depends on time	
+q-35c247ee483bcc	2	If a cyclist travels 30 km, what is this?	Total distance	Vector quantity	Average speed	Directional measure	
+q-9e7a6362c86bf8	2	How is momentum expressed mathematically?	p = mv	p = m – v	p = m + v	p = m/v	
+q-c3c9da5cc8c026	2	Why is horizontal motion independent?	Due to gravity	No horizontal forces	Constant velocity	Air resistance	
+q-0de9edbfda0abd	2	What does the angle of collision affect?	Kinetic energy	Momentum components	Both A and B	No effect	
+q-d727859748074a	2	How does momentum change during acceleration?	Remains constant	Depends on force	Depends on speed	Depends on time	
+q-8fd30c7c9e6abc	2	What is the result of A × A?	A	Zero vector	Null value	Scalar product	
+q-0cddb69d28b65e	2	What is the role of high-pressure gas in rockets?	Provides lift	Increases drag	Reduces speed	Stabilizes rocket	
+q-a452f35e318fea	2	What type of collision occurs when two bodies stick together?	Elastic	Inelastic	Perfectly elastic	Super elastic	
+q-256ef728dabb99	2	The range of projectile is same for two angles which are mutually:	perpendicular	supplementary	complementary	270°	
+q-10dcc40bf0f679	2	Why is torque expressed as rF?	Simpler form	Scalar quantity	Shows turning force	Neglects mass	
+q-c8989bdd1b6174	2	Why do passengers see the ball drop straight down inside a moving train?	The train is accelerating	Air pressure is low	They share the ball’s horizontal velocity	Gravity acts sideways	
+q-18963c9bba3b10	2	What does a velocity-time graph represent?	Displacement over time	Acceleration over time	Velocity changes	Distance covered	
+q-a2c21c94a0002d	2	What are rectangular components?	Non-perpendicular vectors	Parallel vectors	Perpendicular components	Directional values	
+q-bef864dc6ba6aa	2	How can projectile motion be analyzed?	As one component	By vertical components	By horizontal and vertical	By speed only	
+q-1487098bfe64d9	2	An object is moved by force at 60° angle. Which component matters?	F sin 60°	F tan 60°	F cos 60°	F csc 60°	
+q-7ebcf146f174d6	2	The scalar product of two vectors is maximum if they are:	perpendicular	parallel	at 30°	at 45°	
+q-35298150b8df6a	2	What is the velocity of the target before collision?	Constant	Zero	Equal to projectile	Average of velocities	
+q-9891bc924e0fc0	2	What happens to the system’s kinetic energy after inelastic collision?	Increases	Decreases	Remains the same	Fluctuates	
+q-3f23c09f0e4116	2	What happens when two vectors are parallel in vector product?	Maximum area	Null product	Non-zero product	Directional magnitude	
+q-2be8ff76133511	2	How would you find the total magnitude of a vector given its components?	Add components	Use Pythagorean Theorem	Measure directly	Average the values	
+q-cf10f9a43321e8	2	What is the relationship between two colliding bodies’ masses?	Always equal	Independent	Affects velocity	No effect	
+q-696e58d622d22c	2	What is the momentum of the projectile before collision?	Zero	m1v1	m2v2	Combined mass	
+q-1b71171ffbe15c	2	Why is the first equation of motion useful?	To calculate distance	To find the final velocity	To determine acceleration	To assess time	
+q-1e44309ca3f46b	2	What does Newton’s second law relate to?	Energy conservation	Change in momentum	Kinetic energy	Mass acceleration	
+q-d67a4bd6e73b8c	2	How is projectile motion applied in sports?	Analyzing trajectories	Measuring distances	Calculating speeds	All of the above	
+q-81cd418995e6ed	2	What happens to the velocity of combined mass after inelastic collision?	Increases	Decreases	Remains unchanged	Becomes zero	
+q-843bb283812fa3	2	What is the equation for momentum conservation?	m₁v₁ + m₂v₂ = 0	m₁v₁ = m₂v₂	m₁v₁ + m₂v₂ = (m₁ + m₂)vf	m₁v₁ = m₁v₂	
+q-410a1dfa5dbf75	2	How are vectors graphically represented?	Dots	Lines	Arrows	Curves	
+q-0192028845a71e	2	What does the head of an arrow indicate?	Magnitude only	Direction of vector	Length of vector	Opposite direction	
+q-c66f2fbc29680a	2	How is horizontal distance calculated during projectile motion?	x = vt	x = gt²	x = v sin θ	x = v² / g	
+q-f606b6181d563e	2	What happens if wire is not kink-free?	Accurate results	False elongation	Less tension	Same results	
+q-b067b4c73fc392	2	A car (mass 1000 kg) at 20 m/s has KE:	20,000 J	400,000 J	200,000 J	10,000 J	
+q-8142dfb47e9f89	2	How is the scalar product defined?	AB sin θ	AB cos θ	A + B	A - B	
+q-8714b31d2d61ee	2	What happens to the kinetic energy of the combined mass after collision?	Increases	Decreases	Remains constant	Is halved	
+q-8d76f5b1f8e09c	2	SI unit of impulse is:	kg m s⁻²	N m	N s	N m²	
+q-f321cf4999a318	2	What defines a perfectly elastic collision?	Energy lost	Energy conserved	Friction involved	Heat generated	
+q-4ae5c4636d892e	2	How do relative velocities behave in elastic collisions?	Always increase	Change direction	Remain constant	Decrease	
+q-710f478c4c0e7c	2	What angle is used to resolve projectile motion?	90 degrees	45 degrees	Angle θ	180 degrees	
+q-d823d4ed460588	2	What does the vertical motion of a projectile accelerate under?	Air resistance	Force of gravity	Horizontal force	Magnetic force	
+q-4bc904adfcc868	2	What type of vectors have a null vector product?	Parallel vectors only	Antiparallel vectors only	Both Parallel Antiparallel vectors	Non-parallel vectors	
+q-c43d63208b6d6e	2	In a car accelerating from rest, what is measured?	Total distance	Speed only	Acceleration vector	Time duration	
+q-62945992a0a884	2	What happens as a rocket burns fuel?	Gains mass	Increases thrust	Decreases velocity	Slows down	
+q-17b032e00064c2	2	What is the final kinetic energy after an inelastic collision?	Combined kinetic energy	Zero	Depends on mass	Always higher	
+q-4a405ad253512f	2	What three variables are linked in the equations of motion?	Force, mass, acceleration	Velocity, position, time	Energy, speed, distance	None of these	
+q-a2f6148539dda7	2	What equation is used for free fall motion?	S = vt	S = 0.5gt²	S = at²	S = v²/a	
+q-240548a0fdb52a	2	What occurs to the momentum in equal mass collisions?	Remains constant	Changes direction	Doubles	Halves	
+q-f09d959d6622bf	2	What is the effect of a heavy ball on a light ball in a collision?	Light ball accelerates	Heavy ball stops	Light ball bounces forward	No effect	
+q-b9e3efc73ad9ba	2	How does an outside observer see the ball fall in a moving train?	As falling straight down	As rising upwards	Following a projectile path	Standing still	
+q-f2f4eb4ced062f	2	How do you write loop equations?	For each component	For each loop	Only for resistors	Randomly	
+q-21fb97af5be7a3	2	What is significant about a light ball colliding with a heavy ball?	Heavy ball moves	Light ball stops	Energy lost	Heavy ball rebounds	
+q-4c626d1c3d197a	2	What determines the resultant velocity of a projectile?	Horizontal motion only	Vertical motion only	Both horizontal and vertical	Only initial velocity	
+q-210ffbdcfcdae7	2	Which symbol replaces acceleration (a) in free-fall equations?	t	g	s	Displacement	
+q-2b528415f91c4f	2	The rate of change of momentum is:	force	impulse	acceleration	power	
+q-9ff73c93e76734	2	What type of acceleration is required for using the equations of motion?	Variable	Zero	Constant	All of these	
+q-e8097ef0f8bd0a	2	As rocket moves upward during its journey, then its acceleration goes on:	Increasing	decreasing	remains same, it moves with uniform velocity	zero	
+q-18896f82738b08	2	What do cars do during a collision?	Bounce off	Crumple and deform	Maintain speed	Fly apart	
+q-98c1636c23dbb7	2	The angle at which dot product becomes equal to cross product:	65°	45°	76°	30°	
+q-ea1cabe648b927	2	Why do we resolve vectors into components?	For simplicity	To find speed	To determine direction	For historical records	
+q-b35feec2c95745	2	How does air resistance influence projectile motion?	Increases range	Reduces height	Constant effect	No effect	
+q-c756eddc568671	2	Which of these is a scalar?	Displacement	Speed	Momentum	Force	
+q-2c42209a93a9ef	2	How are scalars characterized?	By direction	By magnitude only	By units used	By graphical representation	
+q-b9730baf865e1d	2	What happens when one rocket is discarded?	Decreases speed	Increases thrust	Reduces mass	Stops propulsion	
+q-f91ee4b9bae5d5	2	What does ‘g’ represent?	Gravity constant	Acceleration due to gravity	Force of gravity	Weight of object	
+q-d83a4a3410fb4d	2	Why do we distinguish scalars from vectors?	For calculation accuracy	To simplify concepts	To memorize definitions	For historical context	
+q-afd3b928e71c2a	2	Why does a rocket accelerate more as fuel burns?	Increased mass	Decreased mass	Constant velocity	External forces	
+q-2fa3cf62b255c4	2	What is the effect of mass on final velocity in inelastic collisions?	No effect	Directly proportional	Inversely proportional	Constant	
+q-36e143ac9cea67	2	The range of a projectile becomes half of maximum range at an angle of projection:	15°	250°	45°	75°	
+q-78cf7fbf1a5185	2	A ball is thrown upwards. What type of quantity is its velocity?	Scalar quantity	Vector quantity	Fixed measure	Non-directional	
+q-b5a547e7be0b24	2	The acceleration at the top of a trajectory of projectile is:	maximum	minimum	zero	g	
+q-f58b4264bd599a	2	How does thrust enable rocket movement?	Creates drag	Overcomes gravity	Stabilizes flight	Reduces speed	
+q-565375b7acc400	2	If an observer drops a ball in a bus moving at constant velocity, what will they see?	The ball curves backward	The ball moves sideways	The ball drops straight down	The ball floats	
+q-dcf8280ce20277	2	When does the target body gain velocity?	Perfectly inelastic	Elastic collision	Stationary	Slow impact	
+q-983ffb9b46bdbd	2	What is the initial vertical velocity of a projectile?	Equal to horizontal	Zero	Maximum	Constant	
+q-4f62858242bf15	2	How is the time of flight determined?	By vertical distance	By horizontal range	By angle of projection	By initial velocity	
+q-2758187dfbcb89	2	What occurs to the balls in a perfectly elastic collision?	No rebound	Maximum height	Minimum energy loss	Increased friction	
+q-d484c2c6aeb045	2	Why is energy lost in inelastic collisions?	Heat and sound	Momentum conservation	Mass increase	Speed reduction	
+q-a87766fa6ac83a	2	Why do bodies stick together in inelastic collisions?	Momentum conservation	Kinetic energy loss	Forces equalize	External energy	
+q-b6c46b397b88b3	2	What happens to bodies in a vacuum?	Varying speeds	No motion	Different velocities	Same velocity	
+q-cb83f5492d3e90	2	How is the change in momentum expressed?	Force times time	Mass times velocity	Acceleration times distance	Velocity times time	
+q-abf0f40932a090	2	What characterizes the cross product of two vectors?	Commutative property	Directionality	Magnitude only	Scalar nature	
+q-0ddd35c3b92ac7	2	What quantity is electric flux based on?	Vector product	Scalar product	Cross product	Force ratio	
+q-ea31ec57586e91	2	If a vector has an angle of 30°, what is needed to find its components?	Pythagorean Theorem	Trigonometric functions	Graphical method	Average value	
+q-59ae8611be9ebb	2	Why are measuring standards important?	For design	For art	For images	For accurate comparison	
+q-f9608338307df8	2	How is force related to momentum change?	F = mv	F = dp/dt	F = p/t	F = m + v	
+q-3b816e650680ed	2	What happens when antinodes pass through the equilibrium position?	No motion	Maximum potential	Zero amplitude	Maximum kinetic	
+q-72d6f6f3a9e10e	2	What happens to momentum with applied force?	Remains constant	Changes	Increases only	Decreases only	
+q-120447b0deb7e8	2	The projectile gains its maximum height at an angle of:	0°	45°	60°	90°	
+q-3511c9259b0a71	2	How are vector components typically aligned?	Parallel	Randomly	At right angles	Opposite directions	
+q-bed3632f7ddd49	3	Which symbol is used for torque?	α	τ	ω	l	
+q-6d89e9aec93346	3	A stone on the end of long string is whirled in vertical circle at a constant speed. The tension in the string is:	at the top of the circle	halfway down	greatest at the top of the circle	anywhere in the circle	
+q-58afbc694831aa	3	A binary system includes:	One rotating planet	Two compact objects	A single cloud	Two orbiting gases	
+q-0eaf7769f7c83e	3	Every point of rotating rigid body has:	same angular velocity	same linear velocity	same linear distance	same angular displacement	
+q-10f7f461ad1d47	3	What describes the motion of an object in free fall?	Variable acceleration	Constant speed	Uniform acceleration	Non-linear motion	
+q-28d0976bcc0f5b	3	A figure skater pulling arms inward spins faster due to:	Mass increase	Moment drop	Radius increase	Force added	
+q-ee1394cc1c87db	3	Why does the tension in spring inside a satellite become zero?	String is broken	No external force	Apparent weightlessness	Due to gravity	
+q-a8c2b48e5a016f	3	Angular momentum is a product of:	Mass and time	Inertia and velocity	Inertia and torque	Radius and speed	
+q-d4087b30280eb7	3	What is the SI unit of angular momentum?	N·m	J/s	kg·m²/s	kg·m/s²	
+q-8aaa28826decee	3	Why is angular momentum considered a vector?	It has units	It’s measurable	It has direction	It changes speed	
+q-d4af3c87a47519	3	An astronaut is orbiting around the Earth in a large capsule. Then,	he will be in a state of weightlessness with respect to capsule	he is freely falling towards the Earth	a ball projected at an angle has a straight line path as observed by him	all of the above	
+q-47a995ac9be782	3	What principle must hold true in an inertial frame?	Newton 2nd law	Law of inertia	Law of friction	Conservation of charge	
+q-2e5964f436e9cd	3	Which two vectors define angular momentum?	Force and velocity	Mass and radius	Position and momentum	Radius and speed	
+q-4a47106ed34362	3	How is angular displacement positive?	Clockwise rotation	Counterclockwise rotation	Linear distance	Vertical distance	
+q-521ea4e8177422	3	What is centripetal acceleration?	v²/r	r²/v	m·v	F/m	
+q-43cf104c8ea218	3	What quantity is equivalent to mass in rotational motion?	Torque	Angular velocity	Moment of inertia	Centripetal force	
+q-3b051fc4b60aae	3	Why is mass of a satellite irrelevant in orbit calculation?	It cancels out	It’s very small	It is constant	It is negligible	
+q-6827f06433c161	3	Doubling angular velocity while keeping l same results in:	Half L	Double L	No change	Square L	
+q-f67c79f2b0ac82	3	What happens to torque if radius is doubled?	Doubles	Halves	Quadruples	No change	
+q-8affdb76530c39	3	A diver tucks during a flip. Why?	To fly higher	Increase inertia	Increase spin	Reduce gravity	
+q-4a1d28a6a301d4	3	What is the unit of moment of inertia in SI?	kg·m	kg·m²	N·m	m²/s²	
+q-f669a261f9edf8	3	An object in uniform circular motion makes 10 revolutions in 2 seconds. Which of the following statements is true?	Its period is 2.0 s	Its period is 20 s	Its frequency is 5 Hz	Its frequency is 0.2 Hz	
+q-1b41c6a7db1051	3	A man inside the artificial satellite feels weightlessness because the force of attraction due to the Earth is:	zero at pole	balanced by the force of attraction due to the moon	used up in the centripetal force	non-effective due to some particular design of the satellite	
+q-73a32a740187e0	3	A body travelling in a circle at constant speed:	has no acceleration	has an inward radial acceleration	has an outward radial acceleration	has a tangential acceleration	
+q-75240f2cdf1115	3	The moment of inertia of a body depends upon:	mass of the body and its distribution about axis of rotation	volume of the body	kinetic energy of the body	angular momentum of the body	
+q-2530e9ecab0b5f	3	How can athletes improve performance using angular measurements?	Optimize angles	Increase speed	Measure height	All of the above	
+q-1f73547b8a548d	3	What happens to a body in a suddenly accelerating car?	Remains at rest	Follows inertia	Appears to move	Stays still	
+q-9bb8076946687f	3	Identify which pair from the following does not have identical dimensions?	Work and torque	Moment of inertia and moment of force	Angular momentum and Planck’s constant	Impulse and momentum	
+q-450f3d6453023c	3	The minimum velocity necessary to put a satellite into the orbit is called:	terminal velocity	critical velocity	artificial velocity	angular velocity	
+q-7c52a17745683b	3	What condition is necessary for angular momentum conservation?	High mass	External force	No external torque	Uniform speed	
+q-3409512f23c513	3	What does tension in a string provide?	Centrifugal force	Centripetal force	Gravitational pull	Frictional force	
+q-987f7b101895f5	3	If g = 9.8 m/s² and r = 6.4 × 10⁶ m, what is orbital speed?	4.5 × 10³ m/s	6.6 × 10³ m/s	7.9 × 10³ m/s	9.1 × 10³ m/s	
+q-2e5c5ba09aa64b	3	What is the calculated area of a circle with radius 1.25 cm²?	3.14 cm²	6.25 cm²	5.12 cm²	4.91 cm²	
+q-1118b87e07ca80	3	Why does a flywheel resist orientation change?	Friction	Gravity	Angular momentum	Air resistance	
+q-638697f6243dd9	3	Why does a diver spin faster when curling in?	More gravity	Less air drag	Less inertia	More torque	
+q-6a268a83254bac	3	How is angular displacement measured?	In meters	In radians	In seconds	In degrees	
+q-76f56cac5d6ade	3	If a mass moves in a circle at constant speed, its angular momentum is:	Constant	Decreasing	Increasing	Zero	
+q-088c9e93785533	3	A body with larger radius and same mass will have:	Less inertia	More torque	Higher inertia	Equal speed	
+q-b47d76aea15612	3	What is the acceleration of low-flying satellites?	10 m/s²	7.9 m/s²	11 m/s²	9.8 m/s²	
+q-97531d5066b900	3	What force acts on a vehicle turning?	Gravitational force	Centripetal force	Tension	Magnetic force	
+q-ac28e879246e09	3	A skater brings arms in while spinning. What happens?	Spins faster	Spins slower	Stops rotating	Changes mass	
+q-863bb638f62b02	3	What principle allows washing machines to dry clothes?	Heating	Centrifugal force	Gravitational pull	Air resistance	
+q-ffad632ff0685d	3	In a rigid body, what stays common for all particles?	Radius	Speed	Angular velocity	Linear momentum	
+q-45663f5a3ae7c7	3	What is the outcome of high-speed rotation in a centrifuge?	Uniform mixture	Separation of particles	Increased temperature	Decreased pressure	
+q-c5d3d21fc5cdff	3	The ratio of the angular speed of minute's hand and hour's hand of watch is:	1: 12	12: 1	1: 24	6: 1	
+q-d66d430abba9e3	3	Why do all parts of a rigid body have the same angular acceleration?	Uneven force	They are rigid	Different radii	Different mass	
+q-713d73b880af07	3	What is a key use of SONAR?	Weather prediction	Underwater detection	Space exploration	Satellite communication	
+q-97642ea187d3c4	3	What is the formula for angular momentum in circular motion?	L = mv	L = Iω	L = rF	L = ma	
+q-9b1e431b06ecb8	3	A person pulls weights inward on a turntable. What changes?	Moment increases	Angular speed increases	Mass increases	Direction reverses	
+q-f73ef865633796	3	A satellite orbits 6400 km from Earth’s center. What is its speed?	6.5 km/s	8.2 km/s	7.9 km/s	5.9 km/s	
+q-911fbc516c3645	3	What role does radius play in moment of inertia?	Adds mass	Multiplies force	Squared factor	Inversely affects	
+q-b3d059e4fd25c5	3	What is the radius of the Earth used in orbital calculations?	4000 km	6400 km	8400 km	7200 km	
+q-066b30d983876a	3	What defines angular velocity?	Rate of distance	Rate of angle change	Horizontal velocity	Vertical velocity	
+q-29e23d59924433	3	What is the symbol for angular momentum?	M	F	L	A	
+q-a8ffafa21638c2	3	What remains unchanged in Earth’s motion around Sun?	Velocity	Rotation axis	Speed	Force	
+q-307acee7f328e5	3	What shape is a satellite’s orbit around Earth typically?	Parabolic	Spiral	Circular	Rectangular	
+q-5662fee0bf8bc0	3	What is the period of a satellite orbiting Earth at 7.9 km/s?	60 minutes	70 minutes	88 minutes	90 minutes	
+q-8859c68a102880	3	The unit of angular momentum is:	J	N·m	kg·m²/s	m/s²	
+q-067354541a4ac8	3	Why is angular acceleration vectorial?	Magnitude is constant	Direction matters	Only speed varies	It’s always positive	
+q-efc2a8a17ea075	3	What is the formula for angular acceleration?	α = Δω/Δt	α = ω/f	α = v/r	α = Δθ/t	
+q-0a8f24baab4967	3	Why does angular motion differ from linear motion?	Different units	Different forces	Direction of motion	Circular paths	
+q-499494d9055eb2	3	How do engineers use angular motion in design?	Analyze forces	Determine speeds	Design rotating machinery	All of the above	
+q-ff4e6e9d51eb9c	4	Why does a light body bounce off a heavy body?	Energy transfer	Friction differences	Momentum conservation	Mass difference	
+q-bd624a3a74e39e	4	How does heating affect molecules in a gas?	Decreases their speed	Stops their motion	Increases kinetic energy	Lowers their mass	
+q-227573c1a905ab	4	What is the unit of energy?	Watt	Volt	Newton	Joule	
+q-1a3ab0a867aa56	4	Why does a light body bounce back?	Less mass	Conservation of momentum	High speed	Increased friction	
+q-936c06b9a1da50	4	Why is kinetic friction non-conservative?	Work depends on path	Force is vertical	It’s always zero	Depends on energy	
+q-94d09d4e4fb57f	4	What is the work done from 0 to 4 m in Fig 4.8?	10 J	15 J	20 J	25 J	
+q-c0b9009b26e6d6	4	Work is considered positive when the angle is:	Equal to 180°	Greater than 90°	Less than 90°	Equal to 90°	
+q-ff8ad1194fdc75	4	Why does work along vertical segments under gravity matter?	Displacement is in direction of gravity	Speed is constant	Time is same	Force is zero	
+q-e2ba4b72b2af7e	4	What is the work done by gravity on a book carried horizontally?	Zero	Positive	Negative	Maximum	
+q-3e84668f254e32	4	What happens when a bat hits a ball?	No energy loss	Energy absorbed	Perfect rebound	Increased velocity	
+q-e3f962c8b07a02	4	A body slowing down due to friction illustrates:	Negative work	No acceleration	Balanced forces	Static energy	
+q-8412ad23eab864	4	A person pulls a sled with constant force over a distance. What is calculated?	Energy loss	Work done	Mass flow	Acceleration	
+q-2748a7e1e50580	4	If angle between force and displacement is 90°, work is:	Positive	Zero	Negative	Maximum	
+q-a96cf8210851a8	4	Why does P.E. decrease as the body falls?	Height increases	Speed reduces	Height decreases	Force reduces	
+q-430816bc63a00b	4	What is the unit of Boltzmann constant?	J mol⁻¹	J K⁻¹	Pa s	N m	
+q-0b1c7f01b8bc24	4	What keeps the satellite from falling back to Earth?	Escape energy	Upward thrust	Orbital speed	Air pressure	
+q-30f149c8e491c6	4	Why is gravitational PE negative?	Downward force	Attractive nature	Variable mass	Constant radius	
+q-31623a1b97b6a2	4	A 1.5 kW appliance runs for 2 hours. Energy consumed is:	3 kWh	1.5 kWh	0.75 kWh	2.5 kWh	
+q-4d0bfddb83a924	4	What does the area under a force-extension graph represent?	Resistance	Kinetic energy	Work done	Mass	
+q-41e28bdb934019	4	If a machine does 2000 J work in 4 s, its power is:	1000 W	500 W	200 W	250 W	
+q-69bcd8e53d12c9	4	If the displacement is subdivided infinitely, the result becomes:	Exact work done	Infinite value	Maximum force	Zero net force	
+q-b3d17c6bc7c29c	4	What is the unit of work?	Newton	Kilogram	Joule	Watt	
+q-aaa5059fb357db	4	What is the SI unit of work?	Newton	Watt	Joule	Meter	
+q-ffe19ec2045aad	4	What does F cosθ represent in variable force work?	Resultant force	Perpendicular force	Component along displacement	Rotational force	
+q-e2542444a3075f	4	What converts to kinetic energy as a body falls?	Heat energy	Sound energy	Potential energy	Chemical energy	
+q-145e3030c407ab	4	What is the kinetic energy at the top before a fall?	mgx	zero	mgh	None of these	
+q-9e39d8d9bbdd90	4	What indicates a body falling from height h?	S = h	S = ½ gt²	S = v₀t	S = v² - v₀²	
+q-82882be888aa0b	4	Which factor would increase escape velocity?	Smaller Earth radius	Lower Earth mass	Greater Earth mass	Lower density	
+q-a57934d5a167c1	4	An iron sphere whose mass is 30 kg has the same diameter as an aluminium sphere whose mass is 10.5 kg. The spheres are simultaneously dropped from a cliff. When they are 10 m from the ground, they have identical:	accelerations	momentums	potential energies	kinetic energies	
+q-1b5e6147d45bf1	4	A rocket’s fuel is designed to provide energy equal to:	Rotational energy	Increase in P.E.	Elastic potential	Heat energy	
+q-71b867cdeee41c	4	In physics, work is not done if:	Time is short	No displacement	Force is large	Distance is curved	
+q-6fdc0725f9d94b	4	When a ball is thrown vertically upward and then falls back to the ground, which force can be considered conservative in this scenario?	Air resistance	Gravity	Friction between ball and air	Contact force with hand	
+q-1c70a041468050	4	What balances increase in P.E. to escape gravity?	Friction force	Electric energy	Initial K.E.	Heat energy	
+q-502f8ba964f0b6	4	Why is kilowatt-hour used commercially?	It is smaller	It is constant	It represents large work	It uses joules	
+q-18fb109e62489e	4	If force varies with position, the work-energy theorem:	Is invalid	Needs new formula	Still applies	Requires gravity	
+q-6edabdcb8fd538	4	A car speeds up on a road. What principle is applied?	Newton’s third law	Law of reflection	Work-energy theorem	Ohm’s law	
+q-fec3c86d169e9b	4	What indicates a loss of kinetic energy?	Energy absorption	Increased velocity	Perfect elasticity	No energy transfer	
+q-296c994ac16712	4	A body at rest may have:	speed	velocity	momentum	energy	
+q-7595661306006d	4	What is the scalar product used in power calculation?	Speed and work	Work and energy	Force and velocity	Mass and gravity	
+q-4c306a7011a9aa	4	What does negative work imply in the theorem?	Acceleration increases	Kinetic energy decreases	Displacement stops	Mass changes	
+q-c354082d72cb27	4	A body moving with uniform velocity is considered inertial if:	It has an engine	It has constant speed	No net force acts	Earth pulls it	
+q-b6f26f360508db	4	What is the unit of power?	Joule	Volt	Ampere	Watt	
+q-439a439834aa32	4	How is average power calculated?	Force × time	Work ÷ time	Speed × mass	Distance ÷ time	
+q-1ffe9f2e38b403	4	If friction is present, total energy is converted to:	Only K.E.	Only heat	K.E. + friction	P.E. only	
+q-4090cdd290ef48	4	Why is work zero when pushing a wall?	Wall absorbs energy	No force applied	Displacement is zero	Wall resists motion	
+q-40e6d8582839e8	4	Which term refers to transfer of energy via mechanical means?	Heat	Work	Power	Energy	
+q-43dc57ab580a05	4	Why is power important in real applications?	It changes direction	It is instantaneous	It measures work rate	It reduces friction	
+q-54a18e7707a643	4	What does instantaneous power depend on?	Total mass	Instantaneous work	Acceleration	Kinetic energy	
+q-02bda554fa914d	4	What must happen for a body’s velocity to increase?	Negative work	Constant mass	Work is done	Force is zero	
+q-b85455043c0c94	4	Why is the kinetic energy gained when potential energy decreases?	To increase force	Due to conservation of energy	To reduce voltage	To remove charge	
+q-7c1d59fb6b3dad	4	Why is kinetic energy scalar?	Depends on force	Directionless	Uses speed	Derived from work	
+q-a6719663711171	4	What does the period of a wave represent?	Total energy	Time for one oscillation	Number of crests	Height of a crest	
+q-e85a11b312ea10	4	Which type of energy increases when work is done on a body?	Chemical energy	Kinetic energy	Thermal energy	Sound energy	
+q-0512fa3a5d80c5	4	A ball falling in vacuum demonstrates:	Energy loss	Energy gain	Energy conversion	Energy destruction	
+q-56729d4c547dd6	4	What happens to a satellite if launched at exactly escape velocity?	Crashes down	Orbits Earth	Leaves Earth	Burns up	
+q-9537c43a05767e	4	Which of the following is not a conservative force?	Gravity	Elastic spring	Electrostatic force	Friction	
+q-dd068afbbc069b	4	A body moves a distance of 10 m along a straight line under the action of 5 N force. If the work done is 25 J, the angle which the force makes with the direction of motion of the body is:	0°	30°	60°	90°	
+q-2ddc222fbbf0bd	4	Why is average force used in the work formula?	For simplicity	For approximation	Force varies uniformly	To reduce error	
+q-d77aa9966260fb	4	In the absence of friction, total mechanical energy is:	Increasing	Decreasing	Constant	Zero	
+q-cbbaa0c8ebf235	4	What is the work done along a horizontal path under gravity?	-mgd	Zero	mgh	Cannot be determined	
+q-0477a8db20e84f	4	Why is escape velocity independent of mass?	Mass cancels out	Earth rotates	High altitude	Air friction	
+q-c3ae9afb7bf718	4	What quantity is given by force multiplied by distance?	Power	Energy	Work	Momentum	
+q-2723fc45768b4a	4	What type of energy loss occurs in a karate chop?	Potential energy	Elastic energy	Kinetic energy	Chemical energy	
+q-8972dcbc9471ef	4	A force acts, but object doesn’t move. Work is:	Increasing	Maximum	Zero	Negative	
+q-d9b6c33afbef01	4	What is the relation for gravitational PE?	mgh	mv²	Fd	Derived from work	
+q-2b278ddc987494	4	When the system is expanded by adding heat energy, then the work done will be:	positive and on the system	negative and on the system	positive and by the system	negative and by the system	
+q-9ce10ea9df527f	4	PE of a 10 kg object on 10 m hill:	100 J	980 J	1000 J	98 J	
+q-99fa2cbe49e411	4	What is the kinetic energy expression in relativity?	mv²	mc²	(m–m₀)c²	mv⁴	
+q-1f1570af242a6a	4	How is energy transformed in a car crash?	Into potential energy	Into heat and deformation	Into light energy	Into kinetic energy	
+q-d3f8d1e01e32a2	4	What does power measure in physics?	Force applied	Total energy	Rate of work	Distance covered	
+q-8a5b9eff7ad8a1	4	1 kilowatt-hour is equal to:	1000 J	3600 J	3.6 MJ	3.6 W	
+q-3ad330b203c989	4	The height above the ground of a child on a swing varies from 0.5 m of his lowest point to 1.5 m at his highest point. The maximum speed of the child is approximately:	1.5 m/s	4.4 m/s	9.8 m/s	depends upon child’s mass	
+q-986994185e7053	4	A small amount of mass lost in a nuclear reaction produces:	No energy	Very little energy	Enormous energy	Constant force	
+q-17d9056eb1a4aa	4	What type of force exists between unlike charges?	Gravitational force	Repulsive force	Attractive force	Electromagnetic force	
+q-2261c2a217b1e8	4	Why is average force considered during stretching?	Force is variable	Force is maximum	Force is unknown	Force is constant	
+q-bef9d42d5c5930	4	What does increase in height do to PE?	Decreases it	Increases it	Keeps it same	Constant radius	
+q-1fd087b20408f5	4	Why is work zero along a closed path under gravity?	No force acts	Displacement cancels out	Distance is maximum	Speed is constant	
+q-d1a2b848746c81	4	Why is work calculated using small intervals?	Force changes frequently	Mass varies	Acceleration is zero	To reduce displacement	
+q-391ce603724f9c	4	What happens when a stationary light body is hit by a massive body?	Light body stops	Light body rebounds	Light body moves forward	Heavy body moves	
+q-e730d9a1c937c3	4	A ball lifted straight up 5 m has work done equal to:	Zero	5mg	-5mg	+5mg	
+q-a55c884806714d	4	If a constant force acts on an object moving at constant velocity, power equals:	Force × acceleration	Force $\div time$	Force × velocity	Work $\div mass$	
+q-0921df95c41a0e	4	What is the initial velocity of a freely falling body?	Constant	Positive	Negative	Zero	
+q-bfce9dab60dc8d	4	A 1 kg mass has potential energy of 1 joule relative to the ground when it is at a height of:	0.102 m	1 m	9.8 m	32 m	
+q-d4dec1ae129825	4	A force varies with distance and is graphed. To calculate work:	Take average force	Measure area under curve	Measure curve slope	Use displacement only	
+q-08f04d129d8fac	4	Power is also equal to force multiplied by:	Distance	Speed	Time	Velocity	
+q-2e4901af8a9a45	4	How does a centrifuge work?	Separates light particles	Uses gravity	Applies heat	Uses friction	
+q-3a590aae5e3cba	4	What increases accuracy in calculating work by variable force?	Bigger intervals	More rectangles	More time	Less friction	
+q-fbee87b104a542	4	Which variable represents displacement in the theorem?	v	m	d	F	
+q-024c41b7a2d7b3	4	Why do objects fall at the same velocity?	Same mass	Uniform acceleration	Same height	No air resistance	
+q-25f35d0b982d67	4	A 5 kg rock is dropped from a height. What form of energy increases?	K.E.	Thermal	Electrical	Sound	
+q-b31f320135c2cb	4	According to work-energy principle in linear motion, the work done on body is equal to:	change in K.E.	change in P.E.	zero	sum of K.E. and P.E.	
+q-e817e5d21ccfa6	4	What is the expression for velocity at height x?	2gh	2gx	g*x	v2 =gx	
+q-404d01f792fb87	4	How is displacement calculated when velocity is variable?	Total distance	Average velocity	Instantaneous velocity	Initial velocity	
+q-0f4373cc00d3ce	4	What is the relationship between loss in P.E. and gain in K.E.?	P.E. > K.E.	Equal	K.E. > P.E.	No relation	
+q-c5d4929d99c94d	4	If an object slides on a surface, frictional work is:	Path-independent	Positive	Negative	Zero	
+q-a936c6a82e62f3	4	Which form of energy depends on speed?	Light	Kinetic	Potential	Magnetic	
+q-57059bd2a42600	4	To keep a charge in equilibrium while moving through a field, which condition must be met?	No force applied	Force greater than qE	Force equal to qE	Kinetic energy remains constant	
+q-416a3430f2f482	4	Why does the work-energy theorem apply to all directions?	Gravity is constant	Work is scalar	Force is constant	Mass is large	
+q-4577b4c2af54b5	4	What is the formula for work done in stretching?	½ kx	2kx	kx²/2	Fx²	
+q-d3ab4d7847f9ac	5	The effect of decrease of pressure with the increase in speed of fluid in horizontal pipe is:	Torricelli’s effect	Bernoulli’s effect	Venture’s effect	Doppler’s effect	
+q-8a2a30951797a1	5	What allows vortices in superfluids to form?	Moving boundary	Rapid freezing	High surface tension	Density increase	
+q-f1be55e20f09e0	5	How can we find the upthrust on a cylinder in a liquid?	Use F=ma	Use density and volume	Measure diameter	Measure surface area	
+q-8f89e12354cbab	5	What is the formula for liquid pressure?	p = Agh	p = VgA	p = ρgh	p = g/h	
+q-953d61fb615187	5	What is the spring constant represented by?	x	F	k	m	
+q-1dfb3dc693fc89	5	How can velocity be increased in a fluid system using continuity?	Reduce pressure	Increase temperature	Decrease area	Add friction	
+q-98aed97d19a4b9	5	How is deformation related to applied force?	Independent	Inversely proportional	Directly proportional	No relation	
+q-6ae633cd0974b2	5	At what condition does superfluidity occur?	High altitude	High temperature	Low temperature	High speed	
+q-20f2d3db1c8193	5	What is the SI unit of stress	Pascal	Joule	Newton	Radian	
+q-c3f6c57559b2ba	5	How is the volume of displaced liquid related to upthrust?	Inversely	Not related	Equal to mass	Directly proportional	
+q-69be41bba64df3	5	A bottle full of water is grasped from the neck and swung briskly in a vertical circle. Near which portion of the bottle do the bubbles collect?	Near the neck of bottle	In the middle of bottle	Bubbles remain distributed throughout the volume of the bottle	Below the neck of the bottle	
+q-3ff1e0cab9eea6	5	What causes pressure difference in Bernoulli’s principle?	Heat transfer	Height and speed	Equal velocity	Density	
+q-68cc89b379da18	5	What helps determine how fast rain drops fall?	Water temperature	Atmospheric pressure	Terminal velocity	Droplet shape	
+q-479145521c9f69	5	What does the term ½ρv² represent in Bernoulli’s equation?	Volume	Pressure	Kinetic energy	Density	
+q-0e90ca0cbfa637	5	Why is ideal fluid a theoretical model?	Exists in labs	Perfect properties	Found in oceans	Used in practice	
+q-e87dc45e049e8a	5	Why does superfluid helium keep moving past objects?	Buoyant force	No viscosity	High density	Surface tension	
+q-d1b6a1a69c5626	5	Which of the following is a defining characteristic of a super fluid?	zero viscosity	infinite density	infinite thermal conductivity	zero temperature	
+q-8812b91dbaa6bd	5	What condition helps reduce energy loss in fluid transport?	High turbulence	Frictional resistance	Laminar flow	Irregular flow	
+q-4dddbac7a2fbe5	5	A rubber band stretched and returned to its shape shows what?	Plasticity	Elasticity	Ductility	Brittleness	
+q-b9d61a3882860a	5	The lift force experienced by an aeroplane wings is primarily due to:	viscosity of air	density of air	pressure difference above and below the wing	gravitational force	
+q-9afcade75df007	5	How does temperature affect atomic motion in solids?	Increases bonding	Stops motion	Reduces order	Increases vibration	
+q-2b764aa4c361c1	5	A stone is submerged in water and it weighs less in water than in air, this phenomenon is due to:	the reduction of mass in water	buoyant force acting upwards	the gravitational force acting upwards	increase to density in water	
+q-fa952c1fea5349	5	Why does shear strain occur?	Equal force on all sides	Compression from top	Lateral heating	Parallel force application	
+q-db75d16244286c	5	What makes the net force on an object submerged in a fluid?	Only top pressure	Difference in pressure	Surface tension	Weight only	
+q-b09f63d5ac510e	5	"The region of stress-strain curve which obeys ""Hook's law"" is"	proporational limit	elastic limit	plastic region	yield limit	
+q-15af38db5ceb27	5	Why do super fluids not lose kinetic energy?	Infinite mass	External cooling	No viscosity	No momentum	
+q-7837a2eab2369c	5	What is the role of Magnus effect in sports?	Speed boost	Spin control	Ball direction change	Reduces air drag	
+q-bccc2b25b1ba48	5	What helps a filter pump to draw air?	Slower flow	Constriction jet	External suction	Pressure change	
+q-4c617828a19672	5	Why does fast moving car experience high drag?	Air Density	Viscosity of air	Surface area	The friction	
+q-073e69a4307827	5	Which expression calculates potential energy in a stretched spring?	½ mv²	mgx	½ kx²	Fx	
+q-14cf4263b3bae3	5	What practical issue does air viscosity cause in vehicles?	Engine failure	High tire wear	Retarding Force	Fuel evaporation	
+q-9bfb07b0336ef8	5	What is the most studied superfluid?	Nitrogen-14	Superfluid helium-4	Hydrogen-1	Oxygen gas	
+q-24fba1d2f304a8	5	Which quantity would be used to compare elasticity of two materials?	Force	Density	Young’s modulus	Weight	
+q-0de1eceeca3325	5	Which condition must hold true to use Young’s modulus formula?	No deformation	Temperature change	Within elastic limit	Material breaking	
+q-2e56e5e1bf8580	5	How can turbulent flow be controlled in pipes?	Increasing velocity	Decreasing pipe diameter	Streamlined pipe shape	Adding more bends	
+q-a7a02958f39a26	5	What equation represents displacement in free fall?	S = v₀t + ½ gt²	S = gt²	S = v² - v₀²	S = v₀t	
+q-a058a94d13239a	5	Why do fluids in turbulent flow have high energy loss?	Increasing velocity	Constant speed	Irregular motion	Low velocity	
+q-86b0f33b9243ef	5	What is the condition for terminal velocity?	Gravity is zero	Drag > weight	Drag = weight	Mass = zero	
+q-7642034222ef09	5	What is represented by ρgh in Bernoulli’s equation?	Kinetic energy	Potential energy	Pressure	Heat energy	
+q-0b4f52b4638509	5	Why is drag force difficult to calculate exactly?	It varies with color	Depends on heat	Fluid behavior is complex	Mass changes	
+q-517e50cfd97994	5	If velocity increases in a fluid, what happens to pressure?	Increases	Decreases	Stays same	Doubles	
+q-71652c65f6fd95	5	What principle helps in designing carburetors?	Archimedes	Newton	Bernoulli	Pascal	
+q-5e4441957ac234	5	What is the relationship between mass ejected and thrust?	Directly proportional	Inversely proportional	Unrelated	Exponentially related	
+q-874c5697e3469f	5	What makes fog droplets fall slowly?	High mass	Low air resistance	Small terminal velocity	Gravity loss	
+q-d2ec8a3e108972	5	How is fluid flow affected if density changes?	Continuity breaks	Flow speeds up	Pressure increases	Streamlines smooth	
+q-e4d1d3d59eb485	5	What remains constant according to the continuity equation?	Pressure	Area	Flow rate	Mass	
+q-53edef5a139701	5	What is the principle of floatation based on?	Gravity	Fluid motion	Archimedes’ principle	Air resistance	
+q-c16ce76b7d41de	5	An ideal flow of any fluid must satisfy:	Pascal law	Bernoulli’s equation	Continuity equation only	Both (b) and (c)	
+q-9a6c5da7561436	5	Where is continuity equation most applicable?	Boiling fluid	Free-fall liquids	Pipe networks	Gas mixtures	
+q-453c9d4d38c3ec	5	Which formula represents stress in the wire?	F/A	F/mg	mg/L	kx²	
+q-c57d69c3797ca5	5	Why does a droplet stop accelerating eventually?	Buoyant force dominates	It hits ground	Drag balances weight	Speed becomes zero	
+q-6bc7c34ea7ddcf	5	What happens to a solid under tensile stress?	Volume increases	Length increases	Shape remains same	Breaks instantly	
+q-48e3aed73e577f	5	What material is best for elastic bands?	Glass	Rubber	Metal	Plastic	
+q-12f07f83ec2f32	5	What is the unit of spring constant k in Hooke’s Law?	N/m²	N/m	J/m	kg/s²	
+q-d06eee2f1dfc9c	5	A spring with higher k value means what?	Lower energy	Higher stiffness	Less stretch	Weak force	
+q-6186ddacf29759	5	What does the symbol A represent in fluid flow?	Pressure	Area	Velocity	Density	
+q-c2dba84ee7ce89	5	Which of the following is more elastic?	rubber	wood	sponge	steel	
+q-a7b6aea75484a7	5	Which factor affects potential energy in a spring?	Spring length	Spring radius	Extension x	Temperature	
+q-33482878e09b56	5	As per law of fluid friction for steady streamline flow, the friction:	varies proportionally to velocity of fluid	varies inversely proportional to pressure	does not depend on pressure	first increases then decreases	
+q-9bb14840c1872c	5	What is the real-life application of squeezing a pipe?	Increase flow rate	Reduce volume	Increase velocity	Maintain temperature	
+q-414f691a1057b7	5	Which scenario best illustrates viscosity?	Water freezing	Oil heating	Honey Dripping	Light refraction	
+q-02b7a1a2143548	5	Which tool is used to study crystalline structures?	Thermometer	Barometer	X-ray Diffraction	Hydrometer	
+q-8d887314a85d47	5	What property of fluid remains constant in steady incompressible flow?	Velocity	Density	Temperature	Volume	
+q-53172eb2ead74c	5	Why is average diameter taken from several points?	To make it quicker	For precise area	To simplify calculation	To find volume	
+q-644b5cf6416153	5	How are ferrfluids help in MRI scans?	Power supply	Cooling system	Contrast agents	Imaging processer	
+q-f7b9f909c7f3fc	5	When is Stokes law most accurate?	Low speed flow	Heated Fluids	High-speed motion	Turbulent Flow	
+q-a0f8ebcc333c2c	5	What does strain describe?	Energy storage	Deformation level	Weight balance	Mass transfer	
+q-e8fd27d6aa7b2e	5	Why are superfluids useful in narrow spaces?	Low weight	High pressure	No resistance	Expanding volume	
+q-ce88854d5f4490	5	How do perfume atomizers work?	Gravity	Bernoulli principle	Vacuum suction	Steam force	
+q-9f50454bff4ffc	5	What is the unit of flow rate?	m/s	m³/s	kg/s	Pa	
+q-62ba5ef2df9b55	5	What causes pressure difference on spinning ball?	Rotation of air	Friction with air	Uneven airflow speed	Change in altitude	
+q-99425ca8cb2282	5	What is the best-known example of a superfluid?	Water vapor	Supercooled nitrogen	Superfluid helium-4	Liquid oxygen	
+q-d1497581bda52a	5	Which law is used to calculate drag on small droplets?	Pascal’s law	Newton’s law	Stokes’ law	Bernoulli’s law	
+q-ddfcea56c452fe	5	What happens to pressure when fluid speed increases?	Increases	Remains same	Decreases	Doubles	
+q-fed8ca7a9ee36f	5	How can you compute energy stored in a stretched spring?	½ kx	kx²/2	k/x	k+f	
+q-e78a36a3ffecd9	5	In medical field a venture mask, used to deliver a known oxygen concentration to patients operates is based on:	Newton’s third law	Archimedes’ principle	Bernoulli’s principle (Venturi effect)	Pascal’s law	
+q-70a9982e651a6b	5	Why is Bernoulli’s equation important in fluid motion?	Explains energy flow	Predicts pressure	Shows density	Balances force	
+q-d2ecd8edd1db26	5	What determines if a solid object will float in water?	Volume of object	Mass of object	Density relative to water	Shape of object	
+q-ef95949b3d2fe6	5	What is the formula for energy stored in a stretched spring?	½ mv²	½ kx²	Fx	mgx	
+q-740b75d31619db	5	What occurs when the applied force on a solid is removed?	It melts	It explodes	Regains shape	It stiffens	
+q-af531b6a6a4f2a	5	Which fluid has a low viscosity?	Honey	Tar	Water	Molasses	
+q-fddb987d8397bb	5	What does shear strain involve?	Volume change	Length increase	Lateral shift	Compression	
+q-8c4bf81c11d85c	5	Why do engineers use continuity in pipe design?	For aesthetics	Reduce cost	Ensure constant flow	Manage turbulence	
+q-056c4fdf7a2725	5	Why can super fluids move through narrow spaces?	They are hot	Have strong cohesion	Face no friction	Are denser	
+q-e2431e6b0b90a3	5	What fuels rockets typically use?	Liquid oxygen	Solid hydrogen	Liquid or solid	Gasoline	
+q-1c760d8215412e	5	What is a common use of superfluid helium?	Engine fuel	Structural material	High-field magnet coolant	Optical fiber coating	
+q-f828197b5007f8	5	What is required to calculate Young’s modulus?	Weight and pressure	Stress and strain	Mass and height	Area and density	
+q-b96fa9840b77b9	5	What is a unit cell in a crystalline solid?	Irregular block	Liquid unit	Smallest repeating structure	Melting particle	
+q-14ab9d929d87e8	5	Which object experiences more upthrust?	Denser object	Smaller object	Larger volume object	Lower temperature	
+q-b4d54212c3d0ab	5	The pressure will be low when speed of a fluid is:	zero	high	low	constant	
+q-f5025220ac62c9	5	Why are polymers ideal for lightweight applications?	High melting point	Brittle behavior	Low density	Metal properties	
+q-8469db273be6df	5	Why must mass inflow equal mass outflow in steady flow?	Law of inertia	Conservation of mass	Law of volume	Bernoulli’s law	
+q-a9271c5cc00eb9	5	When pipe’s cross-sectional area decreases, how is velocity affected?	Increases	Decreases	Stays same	Stops	
+q-10088596537f05	5	What makes superfluid helium ideal for cooling superconducting magnets?	High boiling point	High mass	Excellent thermal conductivity	Electrical insulation	
+q-fc6d5eaa76ac68	5	Why are nozzles designed for laminar flow?	More heat	Faster chaos	Smooth flow	Vibrations increase	
+q-5e29d7b8455b6a	5	What changes about drag force at high speed?	Direction	Viscosity	Speed relation	Object shape	
+q-583df41f1b37c2	5	What happens to energy when a spring is stretched within limits?	It dissipates	It vanishes	It is stored	It increases pressure	
+q-ad16775eb09124	5	Why does the spirit level tilt when weight is added?	Wire contracts	Wire bends	Wire elongates	Bar rotates	
+q-87fad3a357e9e1	5	The principle of floatation is a direct application of:	Pascal’s law	Bernoulli’s principle	Archimedes’s principle	Newton’s third law	
+q-92906054c4a087	5	What happens to a rubber string when stretched?	Increases in length	Becomes solid	Breaks immediately	Changes color	
+q-795009e7804634	5	When designing springs, which property is essential?	Hardness	Conductivity	Elasticity	Brittleness	
+q-96fdd1eac99df3	5	What temperature condition leads to superfluidity?	Room temperature	Extremely high	Moderately cool	Extremely low	
+q-50d6cb392d3f6e	5	If a spring is stretched twice as much, the energy stored becomes?	Doubled	Tripled	Quadrupled	Halved	
+q-e8ca0984b4d1df	5	Why does a soft ball regain shape after squeezing?	Due to friction	Due to elasticity	Due to gravity	Due to pressure	
+q-3c323048e1fab2	5	What happens to atoms under stress in solids?	Disappear	Ionize	Displace from position	Vibrate less	
+q-dfb384b184ec2c	5	What Greek letter represents viscosity?	α	β	η	σ	
+q-54c7386595df2e	5	What is the assumption about fluid in Bernoulli’s equation?	Gas	Viscous	Incompressible	Sticky	
+q-5c2628e06ef22d	5	In air, the speed of sound is:	slower in dry are than in moist air	directly proportional to the pressure	directly proportional to temperature	faster in dry air than in moist air	
+q-28ad42b3dfaa88	5	What happens to superfluid helium when it starts flowing?	Stops quickly	Slows down	Keeps moving	Changes color	
+q-186a7ebee1ce5d	5	Why does upthrust act upwards on submerged objects?	Liquid flows downward	Pressure at bottom is higher	Liquid is lighter	Gravity pulls up	
+q-d5d45e24314711	5	What does Doppler echocardiography measure?	Blood pressure	Blood flow velocity	Heart rate	Oxygen levels	
+q-283d80a3caa221	5	What does stokes law apply to?	Cylinder	Plane surface	Cube	Sphere	
+q-b1f7933b70b666	5	How does laminar flow affect pipeline efficiency?	Reduces efficiency	Increases resistance	Minimizes energy loss	Causes blockages	
+q-5ace59892260fd	5	Which of the following is polymer solid?	wool	glass	sodium chloride	copper	
+q-82424dac12e030	5	Why do vortices remain stable in superfluids?	Constant heat	Magnetic field	No friction	Layered pressure	
+q-3e412765b39bdd	5	Why does water speed up when a pipe narrows?	Friction loss	Gravity pulls	Continuity and bernoulli	Pump Action	
+q-1e68c781f301f9	5	What is the continuity equation for incompressible fluids?	A₁v₁ = A₂v₂	pV = nRT	F = ma	Q = it	
+q-82e8a11ca4ba9d	5	How can Young’s modulus be determined from the graph?	By area under curve	By maximum stress	From slope of line	By intercept	
+q-2d67f5790a7483	5	What is tensile strain defined as?	Change in volume	Shear deformation	Change in length / Original length	Force / Area	
+q-457baf52deac28	5	What does a streamline represent?	Particle velocity	Pressure gradient	Particle path	Fluid density	
+q-39e277e4c76b4d	5	What causes change in micrometer reading?	Wire heating	Load removal	Wire extension	Bar swinging	
+q-dbc00f0c1e7016	5	Which material is least likely to regain shape after deformation?	Glass	Steel	Rubber	Nylon	
+q-4ea45e5cdbcaee	5	What quantity is directly proportional to force in Hooke’s law?	Velocity	Acceleration	Extension	Pressure	
+q-e349a932f2d67e	5	Why do polymers have low density?	Light molecules	High tension	Weak bonds	High voids	
+q-e22e2db24f1772	5	What is the SI unit of pressure?	Joule	Kelvin	Pascal	Meter	
+q-154126fc1a9395	5	What happens to fluid velocity if cross-sectional area increases?	Increases	Decreases	Remains constant	Becomes infinite	
+q-e0dd152f4538b1	5	Why does air move faster above a wing?	It is lighter	Wing shape directs it	Heat rises it	External force	
+q-cddfed924b478a	5	Which solid has a regular molecular pattern?	Liquid	Crystalline solid	Amorphous solid	Gas	
+q-f3f24c51fec25b	5	How is the resistance of a wire related to its length?	Inversely proportional	Directly proportional	No relation	Exponentially proportional	
+q-183349834d976c	5	Why does Bernoulli’s equation explain lift on airplane wings?	Low pressure at wing top	High temperature	Friction loss	Air compresses	
+q-4400be95663640	5	What happens when net force on a droplet is zero?	Droplet evaporates	Speed reduces	Terminal velocity occurs	Weight increases	
+q-93c76a5d5766a2	5	How is superfluid helium used in industry?	Combustion engine fuel	Leak detection	Heat insulation	Circuit breaking	
+q-b5d80e83edb972	5	Which law gives the equation of continuity?	Bernoulli’s law	Newton’s law	Thermodynamic law	Conservation of mass	
+q-01ff6d71fdb50d	5	If wire diameter increases, area becomes:	Smaller	Zero	Constant	Larger	
+q-cb0f0d9f7c3630	6	The formula expressing the first law of thermodynamics is:	Q = U + W	Q = W – U	Q = U – W	Q = (U₂ – U₁) + W	
+q-e01acad959252b	6	Which real-life machine operates as a heat engine?	Bicycle	Refrigerator	Car engine	Electric iron	
+q-0426f7c4774c03	6	What does a petrol engine convert into work?	Electricity	Air pressure	Burning fuel	Water steam	
+q-38af839e66db7c	6	Which of the following is NOT a heat engine?	Steam turbine	Petrol engine	Diesel engine	Electric motor	
+q-ea1a3313f1965c	6	What is the earliest example of a heat engine?	Gas turbine	Solar panel	Steam engine	Diesel engine	
+q-55bb40d2d12fe4	6	In natural processes, what is the trend of entropy?	Decrease	Remain constant	Increase	Stabilize	
+q-ab98b07137a772	6	Why does a bicycle pump get hot when used rapidly?	Frictional force	Heat from outside	Work done on gas	Heat loss to surroundings	
+q-ec4910da05b2c0	6	What role does food play in thermodynamics of the human body?	Supplies protein	Builds mass	Maintains energy	Regulates water	
+q-cd59ebdd90eaef	6	Which law is represented by PV = nRT?	Boyle’s Law	Charles’ Law	Ideal Gas Law	Newton’s Law	
+q-1940a8c4b173b2	6	If the piston moves up slowly, what remains constant?	Pressure	Heat	Force	Temperature	
+q-cc8843be246650	6	Why is the change in internal energy zero in a cyclic engine?	Work is done	Heat escapes	System returns to start	Fuel is used	
+q-7d2590ba9325b5	6	Why is a single heat reservoir not sufficient?	Causes overheating	No heat flow direction	Too large to manage	Needs pressure	
+q-9b9ae50e8076a3	6	If you compress air in a piston quickly, what will be observed?	Cooling effect	No change	Pressure drop	Temperature rise	
+q-3581e5f867f8ee	6	Why is the time of collisions between gas particles considered negligible?	It simplifies equations	It increases energy	It adds volume	It reduces weight	
+q-4d0b7249cd1138	6	What would happen if T₂ approaches T₁ in a Carnot engine?	Efficiency increases	Engine explodes	Efficiency drops	Engine cools down	
+q-bb8b6f724800b1	6	Why is internal energy in an ideal gas only kinetic?	Molecules are large	Molecules repel	No intermolecular forces	Strong attraction present	
+q-a43615b60cc42c	6	What is a key feature of irreversible processes?	Constant entropy	Decrease in disorder	Increase in entropy	Energy conservation	
+q-d6daaa74deac1e	6	What condition keeps internal energy unchanged during gas expansion?	Isothermal Process	Heating process	Adiabatic process	Thermal conductors	
+q-378e0213643e04	6	If no low-temperature reservoir is available, what happens?	Engine works better	Heat is lost	No work output	Steam increases	
+q-3a757159bdcbff	6	What happens to unused heat in an engine?	Stored as fuel	Converted to light	Expelled to sink	Forms steam	
+q-55af134f60dd83	6	If pressure is doubled and temperature remains constant, what happens to volume?	Doubles	Halves	Triples	Remains same	
+q-15c9c587c5585a	6	What is the formula for change in entropy due to heat transfer?	ΔQ / T	Q / T₁	Q / T₂	Q / (T₁ − T₂)	
+q-62b8d3ead11c58	6	How many stages are in a Carnot cycle?	Two	Three	Four	Five	
+q-05a64f0b1fd651	6	How can a real engine improve its efficiency based on Carnot principle?	Reduce piston size	Use more fuel	Raise hot temperature	Increase compression	
+q-0377065a95b8d5	6	What happens in a reversible process?	Entropy increases	Entropy remains constant	Energy is lost	Heat is extracted	
+q-24670e18b99f62	6	How is lift created for an airplane?	Equal pressure zones	High pressure above	Low pressure above	High temperature	
+q-5879cde7b771c9	6	According to the second law, what is necessary for heat to do work?	Friction	Fuel combustion	Two reservoirs	Constant pressure	
+q-023c8f49ef42aa	6	What results from mixing hot and cold water?	Increased order	Constant entropy	Decreased entropy	Increased entropy	
+q-5eb57e3cc4bb1e	6	What happens to internal energy when an ideal gas is compressed adiabatically?	It decreases	It stays constant	It increases	No change at all	
+q-80c0584851392f	6	If a substance absorbs heat without changing temperature, what process is likely occurring?	Adiabatic change	Expansion	Phase change	Radiation	
+q-cb03a9ad912575	6	Thermodynamics mostly deals with:	change of state	transfer of quantity of heat	conversion of heat to other forms of energy	change in internal energy	
+q-bedfce35c29cef	6	In an isothermal change, internal energy:	decreases	increases	remains same	becomes zero	
+q-7dc302580847e6	6	What happens to internal energy of an object when its temperature is constant?	decreases	reamins constant	increase	fluctuates	
+q-24c4f8bdd4df9a	6	Why can’t we extract energy from atmospheric heat?	Air is too thin	No combustion	No colder reservoir	No power source	
+q-adb4b13893117b	6	What ensures efficient refrigerator operation?	Large compressor size	Low external work	High refrigerant flow	High pressure difference	
+q-e0acebc843715b	6	Why does heat flow increase entropy?	Decreases disorder	Increases disorder	Stabilizes energy	Reduces heat	
+q-8e0ef6688d521b	6	Who introduced the Carnot cycle?	Joule	Kelvin	Carnot	Clausius	
+q-af51b62aaa0d8d	6	What symbol represents Boltzmann constant?	R	Nₐ	Cáµ¥	kB	
+q-29092dbe420c12	6	What is the work done if a gas at constant pressure of 2 Pa expands by 3 m³?	5 J	6 J	3 J	2 J	
+q-60ea4b8beded23	6	Which of the following is nearly reversible?	Explosion	Sudden compression	Slow liquification	Energy loss by radiation	
+q-54b9657dee07dc	6	What happens when your body uses energy during exercise?	Internal energy increases	Internal energy decreases	No change in energy	Energy disappears	
+q-3b3bcd1de88994	6	In a real-life lab, which is closest to a reversible process?	Flash boiling	Slow evaporation	Quick melting	Strong stirring	
+q-a7fb1922203f10	6	If density of gas increases, what happens to intermolecular distance?	Increases	Stays same	Decreases	Doubles	
+q-39469de71eeb99	6	What is the value of universal gas constant R?	9.81 J/mol·K	1.00 J/mol·K	6.626 J/mol·K	8.314 J/mol·K	
+q-b229804f936266	6	What happens to the heat removed from LTR?	Absorbed by surroundings	Converted to work	Rejected to HTR	Used to cool the refrigerator	
+q-58f3614c6f029d	6	Why does a heat engine need two reservoirs?	For balance	To release pressure	For cyclic flow	To transfer heat	
+q-2e1232dd79d626	6	If the coefficient of performance increases, what happens?	Less heat is removed	More work is needed	Efficiency improves	Refrigerant freezes	
+q-4a63e1e0fa1152	6	When two objects are made in thermal contact having same temperature, then they are at:	thermal equilibrium	mechanical equilibrium	chemical equilibrium	physical equilibrium	
+q-0fe086276c1880	6	First law of thermodynamics is based upon law of conservation of:	mass	energy	momentum	charge	
+q-91353fff9bcd12	6	What is drawn into a carburetor by low pressure?	Oil	Steam	Petrol vapour	Gasoline	
+q-31ed1fea32a9ba	6	Why must a process be slow to be reversible?	Allows control	Prevents heat flow	Ensures energy loss	Avoids dissipation	
+q-a3530cabc4a7cf	6	If an engine has no cold reservoir, what fails?	Internal energy	Fuel supply	Work production	Heat intake	
+q-a4940e1e09e928	6	What percentage of heat is converted by diesel engines?	10–15%	25–30%	35–40%	50–60%	
+q-aee23286c7c132	6	What happens to heat in a reversed reversible process?	It is stored	It is absorbed again	It is given out	It increases	
+q-8e61079ecb5957	6	What would improve a refrigerator’s performance?	Increasing heat rejected to HTR	Reducing Qc absorbed from LTR	Minimizing work input W	Using a weaker compressor	
+q-d1dd6efa042827	6	In the equation Q = (U₂ – U₁) + W, what does (U₂ – U₁) represent?	Change in pressure	Volume difference	Internal energy change	Heat absorbed	
+q-42b7cd4a535a74	6	How fast are burnt gases ejected?	2000 m/s	3000 m/s	4000 m/s	5000 m/s	
+q-7275ea57dd33ca	6	Why does a refrigerator need external work?	To move heat against natural flow	To cool down the compressor	To circulate refrigerant	To heat the HTR	
+q-186d73f6447d63	6	Why do gases at high temperature behave more ideally because:	Intermolecular forces increases	Particles slows down	Molecules spread out	Pressure decreases	
+q-5a3b169c7adac8	6	What is the unit of pressure in SI system?	Newton	Pascal	Joule	Watt	
+q-8467779d111763	6	What does a positive change in entropy indicate?	Heat loss	Heat gain	Energy storage	Energy transfer	
+q-de01e2da93d6a4	6	Why is slow gas compression considered reversible?	No energy used	Sudden effect occurs	Can be expanded slowly	It creates friction	
+q-c29c1fe506b45a	6	What happens to internal energy in one Carnot cycle?	Increases	Decreases	Fluctuates	Remains zero	
+q-5454c7c86ac3bb	6	What type of process has constant entropy?	Irreversible	Reversible	Spontaneous	Non-spontaneous	
+q-5d11f892c2a913	6	What is the symbol for work in thermodynamic equations?	Q	W	U	T	
+q-508a7c6cc608ca	6	What process changes internal energy without heat transfer?	Boiling	Adiabatic process	Melting	Heating	
+q-ece296e6936081	6	What does thermal equilibrium indicate?	No heat transfer	Constant temperature	Increased order	Increased energy	
+q-dd81a2509235dc	6	What pushes the lid in the steam engine example?	Fuel pressure	Water level	Air pressure	Steam force	
+q-dc17fed3f5c124	6	What does a thermocouple measure in a gas system?	Volume	Pressure	Temperature	Mass	
+q-f22850e6f58b4a	6	Which condition makes gas expansion reversible?	Sudden piston motion	Constant external heating	Slow decrease in pressure	High friction piston	
+q-0cfbd38475d6a4	6	What does the PV diagram area represent in Carnot cycle?	Heat input	Heat loss	Work done	Temperature	
+q-8f86ba78453c1a	6	What happens when heat enters a system?	Temperature drops	Work decreases	Internal energy increases	Pressure becomes zero	
+q-5f755d34bff15b	6	How is mechanical work generated in a heat engine?	Pressure drop	Direct combustion	Heat expansion	Magnetic induction	
+q-41719ea80f6534	6	What does a refrigerator require to operate?	Heat from HTR	External work	Heat from LTR	Energy from Carnot cycle	
+q-6147fae9849381	6	What is the formula for pressure in terms of force and area?	F × A	F/A	A/F	F + A	
+q-07b343d33041d4	6	Which of the following is an irreversible process?	Slow gas compression	Slow expansion	Explosion	Controlled boiling	
+q-68d3dd8dca1251	6	What does the coefficient of performance measure in a refrigerator?	Cooling power	Energy efficiency	Work input	Heat capacity	
+q-bbd121aa389afd	6	Which reservoir absorbs heat in a refrigerator?	High-temperature reservoir	External environment	Low-temperature reservoir	Internal compressor	
+q-5400a7b674ede1	6	A gas behaves ideally at 500 K and 1 atm. What happens if temperature drops to 100 K?	Becomes more ideal	Becomes real	Pressure increases	Volume increases	
+q-ed00543ed9ce45	6	Entropy of a system in reversible process:	decreases	increases	is infinite	is zero	
+q-cf4a377f0ded96	6	In an adiabatic process, there is no:	change in temperature	exchange of heat	change in internal energy	work done	
+q-81e855f6b6b3bf	6	What is a Venturi duct used for in a carburetor?	Heat engine	Fuel storage	Pressure increase	Air-fuel mixing	
+q-2a51063a2678ac	6	The increase in temperature of a gas in a pump is due to:	Cooling	Pressure loss	Mechanical work	Radiation	
+q-780a44f860e15a	6	A piston moves due to internal pressure. What does this represent?	No work	Negative work	Work by system	Static energy	
+q-eee93ad1917084	6	Which part of the Carnot cycle rejects heat?	AB	BC	CD	DA	
+q-eaa33b4a156d2c	6	What occurs if pressure is suddenly reduced on a piston?	Process becomes reversible	Process remains ideal	Sudden expansion occurs	System stays unchanged	
+q-ca40762ddf6400	6	How can work done be calculated graphically?	Slope of P-V graph	Peak of the graph	Temperature plot	Area under P-V graph	
+q-4eca85d3689dce	6	What type of gas is used in thermodynamics models?	Real gas	Heavy gas	Ideal gas	Wet gas	
+q-fb1b4e9ad1bf7e	6	What makes a practical engine less efficient than a Carnot engine?	Cold air intake	Fuel type	Energy dissipation	Size of cylinder	
+q-ec36a24bbe5359	6	How can the temperature of HTR affect refrigerator efficiency?	Higher HTR improves performance	Lower HTR improves performance	HTR temperature has no effect	HTR controls refrigerant volume	
+q-199cad3e46a68f	6	How do friction and radiation affect a process?	Make it cyclic	Make it reversible	Make it irreversible	Improve energy	
+q-1a07e1091ee32e	6	In what year was entropy introduced?	1845	1856	1865	1875	
+q-912113127a98ba	6	Advice which converts mechanical energy into heat energy is called:	heat engine	Carnot engine	refrigerator	turbine	
+q-b3801d1d34ce72	7	Two waves of amplitude 4 cm and 6 cm are in the same phase. What is the resultant amplitude?	10 cm	2 cm	24 cm	1.5 cm	
+q-83682322bc4160	7	Which scenario will show more bending of waves?	Large gap, short wavelength	Narrow gap, long wavelength	Equal gap and wavelength	Wide gap, high frequency	
+q-0f5f95dd88065b	7	What is the relation between length and wavelength in the first mode?	λ₁ = l	λ₁ = 2l	λ₁ = 3l	λ₁ = l/2	
+q-0dba741298638e	7	What happens when two frequencies are very close but not equal?	Echo	Noise	Beats	Interference	
+q-cda5fd19f76d55	7	What happens to sound quality with more harmonics?	It increases	It decreases	It remains same	It fluctuates	
+q-73008f2718c428	7	What is observed when a train approaches a platform?	Lower pitch	No change	Higher pitch	Distorted sound	
+q-847aac8b888796	7	What is common between all modes of stationary waves?	Constant frequency	Equal amplitudes	Formation of nodes	No reflection	
+q-e958c10cdc47c5	7	Why do beats become difficult to recognize above 10 Hz?	Too loud	Too faint	Frequency difference	Harmonic interference	
+q-311055c3b22394	7	Why are stationary waves called “standing”?	They bounce back	They grow taller	They remain fixed	They slow down	
+q-0c9369e0de6411	7	What do stationary waves in a pipe depend on?	Temperature	Pipe length	Air pressure	Wind speed	
+q-26c237f2c0e7c0	7	How would a synthesizer create beats?	By lowering volume	By using filters	By using slightly different oscillators	By changing tempo	
+q-3229a3db4acb29	7	What equipment demonstrates wave diffraction using water?	Laser box	Ripple tank	Optical bench	Spring balance	
+q-b027245f1a58ea	7	If two waves with amplitudes 5 cm and 5 cm meet in opposite phase, what is the result?	10 cm	0 cm	5 cm	2.5 cm	
+q-9fd1c2402cdb10	7	What type of signal will the CRO detect at P₂ where a compression meets a rarefaction?	Loud pulse	Constant wave	No displacement	Phase shift	
+q-314591a720edcc	7	How does the Doppler Effect apply to light?	No effect	Redshift and blueshift	Frequency doubling	Light absorption	
+q-1a5eb74b8d622c	7	In a ripple tank, what must be adjusted to increase diffraction?	Use high power	Decrease water level	Use smaller gap	Increase tray height	
+q-0f472c4805c376	7	Why do musicians use beats intentionally?	To reduce noise	To tune faster	For rhythmic effects	To increase amplitude	
+q-e95cf3a5d4bd26	7	Why does plucking the string at the middle produce one loop?	It reduces tension	It doubles frequency	It forms one antinode	It shortens length	
+q-6f0321c463ff07	7	How is speed measured in RADAR?	Sound waves	Light waves	Radio waves	Mechanical waves	
+q-e2455addd399c6	7	How does satellite navigation utilize the Doppler Effect?	For signal strength	To determine position	To improve imagery	For data transfer	
+q-ecfa4651c84de2	7	What happens to frequency if tension is increased?	It decreases	It stays the same	It doubles	It increases	
+q-fe9b8844da3bf6	7	What causes the formation of nodes and antinodes in microwaves?	Signal amplification	Sound vibration	Superposition of waves	Loss of energy	
+q-53877fd0fcacdc	7	An antinode in a stationary wave is:	a point of maximum displacement	a point of minimum displacement	a point of zero displacement	a point of infinite displacement	
+q-82740df7ee8dad	7	How is wave motion shown on a graph?	Frequency vs time	Speed vs energy	Displacement vs time	Wavelength vs speed	
+q-d4a554a61c5a56	7	What occurs during minimum displacement of waves?	Loud sound	Faint sound	No sound	Continuous sound	
+q-52e7cbd5380dbe	7	Why do points P₁, P₃, and P₅ show high amplitude on the CRO?	Random overlap	Energy loss	Constructive interference	Incoherent waves	
+q-5a95486b2a41db	7	What is a primary use of Doppler ultrasound?	Measuring heart size	Calculating blood flow	Diagnosing cancer	Assessing lung function	
+q-549900a4ba4af2	7	What can be concluded if water ripples travel outward after a stone is thrown?	Energy is lost	Particles move with the wave	Energy is transferred	Waves stop immediately	
+q-8190da186e35cc	7	What is the condition for destructive interference in terms of waves meeting?	Compression meets compression	Rarefaction meets rarefaction	Compression meets rarefaction	No wave overlap	
+q-d8b38303d60d93	7	Which of these is a progressive wave?	Stationary wave	Water wave	Node wave	Resonant wave	
+q-2d980fed163b3b	7	If y₁ - y₂,what is the resultant when waves are in same phase?	y₁ - y₂	y₁ ÷ y₂	2y₁	y₁/y₂	
+q-1ccbb1e679766a	7	What is the first harmonic frequency called?	Fundamental frequency	Second harmonic	Third harmonic	Fourth harmonic	
+q-1ca4613755607a	7	What is the relationship between beats and frequency difference?	Directly proportional	Inversely proportional	No relationship	Constant	
+q-04f7e43c25817b	7	The bending of waves around an obstacle is called as:	refraction	reflection	diffraction	interference	
+q-a2ab669dc13908	7	What is the unit of frequency?	Joules	Hertz	Meters	Newton	
+q-2435ec42d0235f	7	What occurs during Doppler shift?	Constant wavelength	Change in pitch	Sound distortion	Waves disappearance	
+q-88b7e20db82b1c	7	The result of constructive interference between two waves is represented as:	a decrease in amplitude	an increase in amplitude	no change in amplitude	a shift in phase	
+q-c55cf045c3bd0b	7	Which formula is correct for wave speed?	v = λ × f	v = λ × T	v = f × λ	v = λ / T	
+q-8dd3fe29cb10e0	7	In an experiment, how is the vibration mode affected by plucking position?	No effect	Amplitude reduces	Vibration mode changes	Tension changes	
+q-7c840cc5f2cf22	7	How can interference patterns help determine wavelength?	By tuning frequency	Using wave amplitude	Measuring path difference	Observing color	
+q-92ef74ba768934	7	If the frequency of a wave is 5 Hz and the wavelength is 2 meters, what is the speed?	10 m/s	2.5 m/s	5 m/s	3.5 m/s	
+q-7e2f19539d5240	7	Why is the Doppler Effect important in medical imaging?	Measures heart size	Assesses blood flow	Monitors body temperature	Detects diseases	
+q-4165dcc2289647	7	Three waves with displacements 2 cm, -3 cm, and 1 cm act on a point. What is the resultant displacement?	0 cm	6 cm	-1 cm	1 cm	
+q-b116419cdb3e9f	7	Stationary waves are defined as:	waves that move with a constant velocity	waves that move with a changing velocity	waves that oscillate in a fixed position	waves that propagate through a medium	
+q-4d46a58496301c	7	What happens when the string is plucked at 1/4 of its length?	One antinode forms	Two loops forms	No wave forms	Wave stops	
+q-92e18adb0ef31e	7	How many antinodes are in the second mode of vibration?	One	Two	Three	Four	
+q-dae54ecfc8307e	7	What happens to beat frequency when tuning forks become closer in frequency?	It increases	It stops	It decreases	It multiplies	
+q-2c3b03030e9387	7	In which part of a stationary wave is energy fully potential?	At crest	At equilibrium	At nodes	At antinodes	
+q-639410ef137cfd	7	Why does diffraction decrease when gap width increases?	Interference reduces	Energy is lost	Wave passes straight	Frequency doubles	
+q-a2f8aac4957ef5	7	In a medium acted upon by multiple waves, what determines the final displacement?	Only first wave	Greatest amplitude	Algebraic sum	Lowest energy	
+q-dbb1fe62aa229f	7	What kind of wave is generated when a string is plucked?	Longitudinal wave	Torsional wave	Transverse wave	Surface wave	
+q-3f1702876e0fd1	7	How does adding weight to a tuning fork affect sound?	Increases volume	Lowers frequency	Changes pitch	No effect	
+q-b1e8af351c4108	7	A surface has area A and is inclined at angle θ. What is the effective area?	A	A sinθ	A cosθ	A tanθ	
+q-15a0aa21bf1151	7	How does the Doppler Effect help in navigation?	Reducing noise	Identifying obstacles	Measuring speed	Enhancing visibility	
+q-d209a4ed3561dc	7	What is the effect of closing one end of a pipe?	More harmonics	Fewer harmonics	No effect	Higher frequency	
+q-b4ca0f39c7ad7a	7	Why does zero displacement occur in opposite-phase waves with equal amplitudes?	They reflect	Their displacements cancel	One stops the other	Their speeds differ	
+q-61ad4fe0441927	7	What should be adjusted to detect different points of a standing wave?	Microwave source	Power supply	Metal reflector or probe	Wave frequency	
+q-325e8159d4b10b	7	What is the formula for wave speed in a stretched string?	v = √Fm	v = √F/m	v = m/F	v = Fm	
+q-f2bcb567222454	7	What happens when tuning forks sound simultaneously?	Separate notes	Single pure note	Loud noise	Dissonant chords	
+q-37f60f718f539a	7	How does an organ pipe produce sound?	Vibrating strings	Vibrating air column	Mechanical parts	Electrical signals	
+q-34426a695d671e	7	What happens when a car moves towards a radar?	Frequency decreases	Frequency increases	No change	Amplitude decreases	
+q-7e9368636d75c0	7	What creates a beat note?	Two identical frequencies	Two different frequencies	Equal amplitudes	Same wavelength	
+q-27ed60d2135467	7	What device is used to detect microwave standing waves?	Galvanometer	Optical lens	Probe detector	Thermometer	
+q-12b244658ae619	7	The purpose of study and discoveries in Physics is:	the probing of interstellar spaces	the betterment of mankind	the development of destructive technology in warfare	development in aesthetics for the world	
+q-f0b7f96c798ce8	7	What can Doppler Effect indicate in medical ultrasound?	Tissue density	Blood flow speed	Sound clarity	Wave frequency	
+q-f3f526883ca6a9	7	Which setup correctly detects nodes in a beat frequency experiment?	Tuning forks of same pitch	Two identical speakers	Two slightly out-of-tune sources	Metal plate and magnet	
+q-50d18de57264e2	7	The Doppler Effect used in astronomy is for:	measuring the diameters of stars	determining velocity of galaxies	analyzing properties of black holes	studying behaviour of electromagnetic waves	
+q-64f5dad822615d	7	What happens when the gap width is much smaller than the wavelength?	No wave passes	Strong diffraction	Faster vibration	Complete reflection	
+q-dedc29fdf24be7	7	How can the Doppler Effect be used in radar?	Measures speed	Detecting direction	Increasing accuracy	Enhancing clarity	
+q-9e9e01af4a56bd	7	The effect of increasing the angle between the light wave and the analyzer on the intensity of light is:	the intensity increases	the intensity decreases	the intensity remains the same	the intensity becomes zero	
+q-6c0581858e6aa0	7	What happens to the sound when two tuning forks are sounded together?	Separate sounds	Muffled sound	Single sound	Echoing sound	
+q-5a6edd8cffe7f6	7	Harmonics are:	integer multiples of a fundamental frequency	integer submultiples of a fundamental frequency	random frequencies	non-integer multiples of a fundamental frequency	
+q-46988d1739e2cb	7	How do overlapping waves form a new wave pattern?	Reflection off boundaries	Changing speed	Adding amplitudes	Changing direction	
+q-715f3be4949d1b	7	How can you find the wavelength of a microwave standing wave?	By using a stopwatch	Measuring temperature	By locating two antinodes	By increasing frequency	
+q-aafa1892a2839f	7	What does wavelength measure?	Speed of wave	Height of wave	Distance between consecutive crests	Time for one cycle	
+q-cff323c16cdb8e	7	The intensity of a wave depends on:	amplitude and frequency	wavelength and speed	amplitude and wavelength	frequency and speed	
+q-3392038cbd15e3	7	What leads to zero displacement at points P₂ and P₄?	Signal loss	Destructive interference	Sound amplification	No phase shift	
+q-fed004ad13f767	7	If the amplitude of the wave is tripled, then the amount of energy is increased by:	3 times	6 times	9 times	12 times	
+q-d671a4659d8af4	7	What is the distance between two consecutive nodes in a stationary wave?	λ	λ/4	λ/2	2λ	
+q-567d24be9a351a	7	Which setup would result in standing waves?	One moving wave	Two in-phase waves in opposite directions	Two waves of different frequencies	Multiple scattered waves	
+q-d4983912e3220e	7	What device displays waveforms in the experiment?	Voltmeter	Barometer	Cathode Ray Oscilloscope (CRO)	Oscillator	
+q-030b4869f12c3f	7	How can beats be used in music tuning?	Adjusting volume	Matching pitches	Identifying notes	Measuring length	
+q-1e218e5f76bc10	7	How does the Doppler Effect help in astronomy?	Measures temperature	Calculates star speeds	Measures star colors	Detects gravitational waves	
+q-b6cfc3d8df361f	7	A node in a stationary wave is:	a point of maximum displacement	a point of intermediate displacement	a point of zero displacement	a point of infinite displacement	
+q-0825a76bc236cf	7	What generates harmonic sound waves in the setup?	Oscilloscope	Audio generator	Tuning fork	Amplifier	
+q-297e1e8e021e5e	7	Why is energy unable to flow past the nodes in stationary waves?	They absorb energy	They reflect energy	They stay at rest	They cancel energy	
+q-2a7f153036d855	7	What type of waves do headphones use to produce sound?	Electromagnetic waves	Mechanical waves	Pressure waves	Longitudinal waves	
+q-c6b36a3421102e	7	If S₁ and S₂ produce sound in phase, what type of interference occurs at points with zero displacement?	Destructive	Constructive	Scattered	Absorbed	
+q-f1de0c4c787528	7	The principle of superposition in waves is stated as:	the displacement of a wave is the sum of the displacements of its individual components	the velocity of a wave is the product of its individual components	the frequency of a wave is the difference of its individual components	the amplitude of a wave is the ratio of its individual components	
+q-3ee24568ef992f	7	How many beats occur per second with 32 Hz and 28 Hz?	2 beats	4 beats	6 beats	8 beats	
+q-93c1e99f5d59a0	7	The typical frequency range of microwaves is:	103 - 105 Hz	105 - 107 Hz	107 - 109 Hz	109 - 1011 Hz	
+q-ab0a1bee0a8367	7	What kind of wave pattern forms when waves pass through a narrow gap?	Linear wavefront	Straight rays	Semicircular pattern	Irregular reflection	
+q-70cd21cfa4a93a	7	What causes a visible wave on the CRO screen at constructive points?	Signal loss	Phase mismatch	Waves addition	No interaction	
+q-3cc84d3bb3f872	7	How can a musician change the frequency of the string?	Change the string length	Reduce the tension	Vary air pressure	Use a thicker string only	
+q-4f65f24abac5ae	7	What unit is used to measure wave intensity?	Joule	Newton	Watt	W/m²	
+q-7f8cd7f5ad97a6	7	In which type of pipe is the first harmonic produced?	Closed	Open	Both	Neither	
+q-d79b3cd3a5c7d5	7	Which points exhibit maximum amplitude in a stationary wave?	Crests	Nodes	Antinodes	Troughs	
+q-970a58b3d12e27	7	How is Doppler radar used in meteorology?	Predicting earthquakes	Measuring wind speed	Tracking wildlife	Analyzing soil moisture	
+q-c52401b8064328	7	What change helps reduce beats between two guitar strings?	Increase tension	Decrease amplitude	Equalize frequencies	Shorten string	
+q-02663737c1a480	7	If an observer is moving in the same direction as a sound wave, the velocity of the wave seems to be:	more	less	constant	sum of the two velocities	
+q-619e474a01b33b	7	What type of wave is formed on a vibrating string clamped at both ends?	Longitudinal wave	Progressive wave	Stationary wave	Mechanical wave	
+q-5655e226934dbc	7	A wave has a period of 0.25 seconds. What is its frequency?	2 Hz	4 Hz	0.25 Hz	10 Hz	
+q-f9b120b0f435b9	7	Why does the pitch change with motion?	Wave interference	Compression of waves	Reflection of sound	Temperature variation	
+q-e96030986842f5	7	Relativistic mechanic yields results different from classical mechanics for objects moving with:	low velocity	velocity equal to that of sound waves	velocity greater than sound waves	velocity approaching that of light	
+q-acdddf3ca8dd25	7	What does the Doppler Effect depend on?	Observer’s speed	Source’s motion	Medium density	Wave frequency	
+q-3dd8b2a64f7ce0	7	What is needed to increase the frequency in an organ pipe?	Longer length	Shorter length	Higher temperature	Lower pressure	
+q-e8dd3da0a0d161	7	How does air column length affect sound?	Increases speed	Affects frequency	Reduces amplitude	Changes phase	
+q-f2a9a2107c3c9f	7	Why can sound be heard around a corner?	Sound reflects off walls	Sound bounces off the floor	Sound gets absorbed	Sound diffracts around corners	
+q-beaf79c7fa9441	7	In a pipe producing sound, where would you find a node?	Near open end	At middle	At closed end	Mid-antinode	
+q-413377343a04bd	8	What type of polarized light is likely seen through polarized sunglasses?	Elliptical	Linear	Circular	None	
+q-2c13667bfe2891	8	Why are polarized sunglasses useful in daylight?	Absorb UV	Reduce glare	Produce heat	Reflects light	
+q-b33158d8e9106d	8	What is the typical wavelength range of microwaves?	Kilometres	Millimetres or centimetres	Nanometres	Light years	
+q-37e3cd7f28fbda	8	What type of interferometers is LIGO based on?	Newton’s	Young’s	Michelson’s	Galileo’s	
+q-35b9831c64cd9b	8	Malus’s law states that:	the intensity of light is directly proportional to the square of the cosine of the angle between the light wave and the analyzer	the intensity of light is directly proportional to the square of the sine of the angle between the light wave and the analyzer	the intensity of light is directly proportional to the angle between the light wave and the analyzer	the intensity of light is inversely proportional to the angle between the light wave and the analyzer	
+q-9b1428972e000b	8	How would you polarize light from a flashlight?	Place a mirror	Use a lens	Use a polaroid sheet	Heat the bulb	
+q-8e16c8ccfdc6b4	8	What will happen if you rotate your polarized sunglasses while looking at a car window?	Light intensity changes	Color changes	Lens breaks	Reflection increases	
+q-8bdde1317bc704	8	When unpolarized light strikes glass at Brewster’s angle, which light is most polarized?	Reflected light	Refracted light	Transmitted light	Diffracted light	
+q-2e45c78d07bd2b	8	Why are arm cavities used in a gravitational wave interferometer?	Enhance laser light	Increase gravity	Block background noise	Store energy	
+q-fafd19976d5e5d	8	What type of polarization is observed in light from a CD?	Linear polarization	Elliptical polarization	Circular polarization	No polarization	
+q-6c680918216c64	8	Gravitational waves increase in:	Frequency and amplitude	Speed and wavelength	Pressure and mass	None of these	
+q-f8c53f0c55d685	8	What proves that reflected light is polarized?	Change in wavelength	It becomes brighter	It can be extinguished	It refracts more	
+q-218fe6d666182d	8	Which component in LIGO is responsible for splitting the laser beam into two paths?	Beam splitter	Power mirror	Detector	Amplifier	
+q-cf3f8435023438	8	What are gravitational waves?	Electromagnetic waves	Mechanical waves	Ocean waves	Ripples in the fabric of spacetime	
+q-7ccbdc7e5b298c	8	Which of the following is a primary source of gravitational waves?	Binary black hole merger	Solar flares	Earthquake	Solar wind	
+q-6e62f7e14c7ffc	8	How can diffraction of light be demonstrated in a lab?	Use glass block	Use convex lens	Use narrow slit	Use prism	
+q-fcf1c4e2f57cce	8	The condition for maximum intensity of light in a polarization experiment is when:	the light wave and analyzer are perpendicular	the light wave and analyzer are parallel	the light wave and analyzer are at an angle of 45°	the light wave and analyzer are at an angle of 60°	
+q-a33e7b0297110b	8	The key purpose of an analyzer in a polarization experiment is:	to polarize the light	to measure the intensity of light	to change the direction of light	to filter out unwanted light	
+q-e9665935bf8a5d	8	Which device is used to detect gravitational waves?	Spectrometer	Telescope	LIGO	Microscope	
+q-340c496ba821ae	8	What does Malus’s law help explain?	Absorption	Reflection angle	Light polarization	Color filtering	
+q-2fa56152458f8b	8	A pond wave analogy is used to explain:	Magnetic fields	X-rays	Gravitational waves	Sound waves	
+q-97adc1f9896814	8	What proves that light is not a longitudinal wave?	It disappears between polaroids	It has color	It reflects	It produces heat	
+q-be6c1f1f3aefde	8	Why can’t sound waves be polarized?	They are electromagnetic	They are too fast	They are longitudinal	They are inaudible	
+q-c9379966733ab4	8	What happens when unpolarized light passes through a polarizer?	Light disappears	Light becomes brighter	Light becomes polarized	Light slows down	
+q-a0800391c33d6a	8	Why is LIGO more sensitive than conventional interferometers?	It uses mirrors	It’s placed underground	It uses lasers and is larger	It’s solar-powered	
+q-8f3b18231755a0	8	Why does the light reflected from a table darken through a polaroid?	Light is scattered	Light is refracted	Light becomes partially polarized	Light is absorbed	
+q-e44ba859114404	8	Why does intensity vary when a polaroid is rotated?	Speed increases	Color changes	Angle changes	Wavelength increases	
+q-b45e62e553bd0e	8	If reflected light vanishes through a polaroid at a certain angle, what has occurred?	Diffraction	Total reflection	Brewster’s polarization	Refraction	
+q-cc2c45fdbd06d2	8	Where is Malus’s law applied in daily life?	Radar	Sunglasses	Heating	Refrigeration	
+q-8ad6d1448180d7	8	What kind of light is emitted from an ordinary bulb?	Polarized	Coherent	Unpolarized	Circularly polarized	
+q-c7becb49a9a105	8	The intensity of light when it passes through a polarizer:	increases	decreases	remains the same	becomes zero	
+q-7ab4d710d4f27e	8	The mathematical representation of Malus’s law is:	I = I₀ cos²θ	I = I₀ sin²θ	I = I₀ tan²θ	I = I₀ cot²θ	
+q-57fba92682ca0a	8	How does the power recycling mirror improve LIGO’s sensitivity?	Absorbs vibrations	Reuses laser light	Blocks ambient light	Cools the mirrors	
+q-b651ee07328522	8	What kind of wave is light confirmed to be through polarization?	Longitudinal	Transverse	Stationary	Rotational	
+q-4713fd7cb14bce	8	What can be used to vary light intensity practically?	Telescope eyepiece	Laser pointer	Rotating polaroid	Prism	
+q-e0595f70a4c282	8	The phenomenon of polarization of light is:	the process of scattering of light	the property of light to vibrate in a specific plane	the ability of light to travel in a straight line	the phenomenon of light changing colour	
+q-b5759d5cdaa1b4	8	If two neutron stars collide, the event will:	Emit gravitational waves	Produce electric fields	Absorb light	Create a black hole instantly	
+q-b4cbee4fd55a3e	8	What happens when polarizer and analyzer axes are aligned?	No light passes	Maximum light passes	Light changes color	Light reflects	
+q-3b63940dc08c4f	8	What equation represents Brewster’s law?	sin i = n	tan i = n	cos i = n	i + r = 90°	
+q-f1b94a30065391	8	Gravitational waves help us:	Transmit radio signals	Understand Earth’s core	Study distant cosmic events	Measure magnetic poles	
+q-b9da95a6f85645	8	The angle between the light wave and the analyzer is called:	polarization angle	refraction angle	reflection angle	azimuth angle	
+q-26a6b4b91d6aa8	8	What is the typical Brewster’s angle for glass?	30°	45°	57°	70°	
+q-eafd223ca8eb99	8	What physical analogy is used to visualize space-time curvature?	Wire mesh	Elastic fabric	Spinning disc	Spiral funnel	
+q-ac67d66d29d9fe	8	The detection of gravitational waves proves:	Gravity is an illusion	Space is flat	General relativity is accurate	Newton’s law	
+q-c54a169cf9b616	8	If only vertical vibrations are allowed through a filter, the light is:	Absorbed	Unpolarized	Vertically polarized	Reflected	
+q-af16ffc54ed229	8	What device arrangement proves polarization of light experimentally?	Two mirrors	One polaroid	Two polaroids	One lens	
+q-c660c67cf5b2f9	8	Which material can help polarize light in labs?	Glass rod	Quartz crystal	Iron bar	Rubber	
+q-7fc76720447a42	8	What year were gravitational waves first detected?	Newton	Planck	Einstein	Bohr	
+q-06334b1acf2e91	8	Who discovered polarization of reflected light?	Newton	Malus	Huygens	Brewster	
+q-b970274b8e55fc	8	What happens when the analyzer is aligned parallel to the polarizer?	No light passes	Light is fully absorbed	Light is partially reflected	Maximum light passes	
+q-92ae35821ab293	8	The unwanted light that interferes with vision is termed as:	haze	glare	contrast	flare	
+q-f62d5dc52b38d5	8	What is the most common method to polarize light?	Diffraction	Reflection	Passing through a polarizer	Refraction	
+q-6c44caec47d100	8	What is the mathematical form of Malus’s law?	I = I₀cosθ	I = I₀cos2θ	I = I₀sinθ	I = I₀sin²θ	
+q-d8cd5d9dcaaf55	8	Which is the primary method used to detect gravitational waves?	Optical telescopes	Radio telescopes	LASER interferometry	Gravitational lensing	
+q-35cd8c328f5eb6	8	Who discovered the relationship between intensity and analyzer angle?	Newton	Huygens	Malus	Young	
+q-7eb11c2607170b	8	Why does rotation of polaroid affect light intensity?	Frequency shifts	Absorption varies	Alignment with polarization	Temperature increases	
+q-b6eb89b5ca462d	8	Which light source is used in LIGO interferometers?	Sunlight	LED light	Laser light	Neon light	
+q-54b19347588fde	8	Why is sunlight considered unpolarized?	It lacks electric fields	It has vibrations in one plane only	It has vibrations in all planes	It is a magnetic wave	
+q-dabdb11b002ac4	8	What can you use Brewster’s law to calculate?	Speed of light	Magnetic strength	Refractive index	Light frequency	
+q-94156c8f42ebc6	8	If a gravitational wave passes through LIGO, what does the device detect?	Color change	Sound vibration	Phase shift	Light absorption	
+q-a79130b8f29252	8	A stress plate creates what type of polarization?	Circular	Random	Linear	Elliptical	
+q-186a0029a37dc9	8	Which material is naturally capable of polarization?	Quartz	Glass	Tourmaline	Metal	
+q-a977b6ecbca325	8	Who predicted the existence of gravitational waves?	Galileo Galilei	Albert Einstein	Issac Newton	Leonardo da Vinci	
+q-4f9f6548d46899	8	What distinguishes elliptical polarization from circular?	One component is zero	Constant phase difference	Unequal field components or arbitrary phase	Parallel field directions	
+q-590fd624639d58	8	What is the function of the photodetectors in a gravitational wave interferometer?	Generate heat	Measure phase shifts	Absorb laser light	Emit sound	
+q-176ec392489d42	8	What was detected in 2015 as a proof of Einstein’s theory?	Dark matter	Light rays	Gravitational waves	Time loops	
+q-89a268aa031a74	9	What happens when a cell is open-circuited?	Current flows	Voltage drops	No current flows	Resistance increases	
+q-f966d3b812acb9	9	What happens to power when resistance increases?	Decreases	Increases	Remains constant	Fluctuates	
+q-974987bd19d905	9	What is the current limitation of string theory?	It is fully proved	It only applies to atoms	It lacks experimental proof	It ignores gravity	
+q-f61c552997a8b5	9	What direction is the electric field at the surface of a conductor in electrostatic equilibrium?	Parallel	Circular	Tangential	Perpendicular	
+q-5915a10661f5cb	9	How is current (I) defined?	Charge per second	Energy per charge	Voltage per resistance	Power per time	
+q-f45fe26da6d88b	9	What does a digital voltmeter measure?	Current	Voltage	Resistance	Power	
+q-c70abf0d605e95	9	What is the SI unit of electric potential?	Newton	Coulomb	Volt	Joule	
+q-a6edcf1a39f4d0	9	How do thermistors function as voltage dividers?	Increase voltage	Decrease resistance	Measure current	Stabilize output	
+q-001a0422f9f3d5	9	What causes field lines to curve near two like charges?	Similar mass	Electric dipole	Field repulsion	Unequal forces	
+q-2ab2bfcb6879bd	9	Which application uses thermistors for temperature control?	Air conditioners	Light bulbs	Electric motors	Batteries	
+q-6e8066530d38c5	9	How can we determine a solid’s crystalline nature?	Using thermometer	Through XRD	Heat resistance test	Weighing it	
+q-d2485458faa932	9	What happens when a thermistor in a fire alarm heats up?	Voltage increases	Circuit triggers	Current decreases	Resistance increases	
+q-ee18010540ba83	9	What is the expression for electric field between two plates?	E = Fq	E = Vd	E = V/d	E = dV	
+q-f2b4aba156a434	9	Who invented the Faraday cage?	Newton	Coulomb	Faraday	Volta	
+q-1dcec5e067a18c	9	In which circuits is the galvanometer often used?	Series circuits	Parallel circuits	Bridge circuits	Open circuits	
+q-e5d730caaf259a	9	What will happen to field intensity if a test charge is placed closer to the source charge?	Increases	Decreases	No charge	Becomes zero	
+q-6c67b80cd98d47	9	Which diagram best represents the electric field lines around two oppositely charged particles? What does Kirchhoff’s First Rule ensure?	Energy conservation	Current conservation	Voltage balance	Resistance equality	
+q-7962ee1016c84b	9	Who introduced the idea of electric field lines?	Newton	Faraday	Gauss	Coulomb	
+q-b4126792018e56	9	Why do thermistors decrease resistance with increasing temperature?	More heat	Less energy	More charge carriers	High voltage breakdown	
+q-b63f25db8ae3ec	9	What is required to find unknown voltage with a potentiometer?	Constant current	Balanced circuit	Null deflection	High resistance	
+q-5fcfbff88ecf34	9	Why does resistance decrease in an LDR with light exposure?	Higher temperature	More free electrons	Lower voltage	Increased power	
+q-1df4656a8afff3	9	What should you do if the galvanometer shows deflection?	Increase resistance	Adjust the sliding contact	Disconnect the battery	Change the circuit layout	
+q-9ec757ea0e4c61	9	What does a resistor do in a circuit?	Increases voltage	Decreases current	Converts energy	Stores charge	
+q-ace94e10e69399	9	The unit N A⁻¹ m⁻¹ is called:	weber	tesla	coulomb	none of these	
+q-c4062ec41bec54	9	What is the constant of proportionality in resistance?	Conductivity	Resistivity	Voltage	Current	
+q-ecbd7d1851f109	9	The algebraic sum of potential changes for a complete circuit is zero. It is the statement of:	Ohm’s law	Gauss’s law	Kirchhoff’s first law	Kirchhoff’s second law	
+q-a2e94130a3f959	9	What is the SI unit of electric flux?	N/C	Nm²/C	V/m	C²/N	
+q-0da9652471c249	9	The potential at a point situated at a distance of 50 cm from a charge of 50 μC is:	9 × 10⁵ volts	18 × 10⁴ volts	9 × 10⁴ volts	18 × 10⁵ volts	
+q-d532401d0ba75b	9	What is the value of permittivity in SI units?	6.23 x 10⁻¹²	8.85 x 10⁻¹²	9.00 x 10⁻¹²	7.41 x 10⁻¹²	
+q-2183d83e329d2a	9	Why is the galvanometer’s resistance negligible at null point?	No current flows	High resistance	Low voltage	Short circuit	
+q-42f55ff5d93d98	9	Why is digital error reflected in instruments?	Human error	Graduations limit	Light fluctuation	Electrical error	
+q-9c5b8b5616d033	9	What is the formula for electric potential difference?	V = qE	V = W/q	V = F/q	V = qW	
+q-91876804372c37	9	How is power dissipated in a resistor calculated?	Using voltage only	Using current only	Using voltage and current	Using charge only	
+q-d42c4dfeaedb7c	9	A dry battery can deliver 3000 J of energy to a 2 W small electric motor before the battery is exhausted. For how many minutes does the battery run?	1500 min	100 min	50 min	25 min	
+q-36b00fe12bda48	9	In which case is the field considered uniform?	Between point charges	Between plates	Around spheres	Near poles	
+q-604d842635f79a	9	What adjustment is needed if the galvanometer deflects?	Decrease R₁	Increase R₂	Adjust R₁, R₂, R₃	Disconnect battery	
+q-a18b0b5589c70c	9	What prevents microwave radiation from escaping the oven?	Plastic body	Light bulb	Heating coils	Metal enclosure	
+q-e6093043686700	9	How many resistances are in a typical Wheatstone bridge?	Two	Three	Four	Five	
+q-36b89c7cd7fa95	9	How do you apply Kirchhoff’s First Rule practically?	Calculate power	Find voltage	Sum currents at junctions	Measure resistance	
+q-f939a2d5f2dea0	9	In Ohm’s law, what does a constant resistance imply?	No voltage	Linear relationship	Alternating current	Variable charge	
+q-f2ff143de53c79	9	What might occur if the induced current flows clockwise?	Accelerates motion	Opposes motion	Stops motion	Increases resistance	
+q-cbb4482c149783	9	How does the battery lift charge?	By increasing voltage	By decreasing resistance	By providing energy	By storing current	
+q-4bfdbb6e314a82	9	What does the total flux through a surface enclosing q equal to?	q2/ε₀	q/ε₀	q/4πε₀	qE	
+q-46a763ff621205	9	In what year was Coulomb’s law established?	1754	1801	1874	1902	
+q-b543d2a59ef907	9	What is the energy equivalent of 1 electron-volt?	1.6 × 10⁻²⁰ J	3.2 × 10⁻²⁰ J	1.6 × 10⁻¹⁹ J	3.2 × 10⁻¹⁹ J	
+q-f9399371c1b454	9	What happens when a unit positive charge is moved with uniform velocity from A to B?	Field weakens	Potential energy increases	Electric field disappears	Potential difference becomes zero	
+q-bd0c6eaa980790	9	Which symbol is used to represent electric flux?	t	Φ	θ	E	
+q-0653a49e74be42	9	Which object creates a radially outward field?	Negative charge	Neutral object	Positive charge	Capacitor	
+q-45da6cc98eb6e5	9	What indicates that the potentiometer is balanced?	High voltage	Zero current	Current flow	Resistance change	
+q-a2e0c33fb14af0	9	If an electron gains 3.2 × 10⁻¹⁹ J energy, what is the potential difference?	0.5 V	1 V	2 V	3 V	
+q-780c2b4a1e7d97	9	If A = 2 m², L = 1 m, and n = 5 × 10²⁸ m⁻³, how many carriers are present?	5 × 10²⁸	1 × 1029	5 × 10¹⁰	1 × 10¹⁰	
+q-1ff4916e97a1a1	9	How does a Faraday cage protect from external electric fields?	Absorbs them	Reflects them	Grounds them	Blocks them	
+q-e23735a098cba3	9	What is measured when current flows through a cell?	Internal resistance	Terminal potential	Chemical energy	Total emf	
+q-6e9d4d3a44ab88	9	What part of a car acts as a Faraday cage during a thunderstorm?	Tires	Windshield	Metal body	Roof light	
+q-bf2d096e443f56	9	If 3 C of charge flows in 1.5 seconds, what is the current?	0.5 A	1.5 A	2 A	3 A	
+q-7989563df595d3	9	Why does increasing coil turns increase flux linkage?	It reduces resistance	It decreases voltage	It raises capacitance	More flux lines are linked	
+q-3bd7d97343585d	9	Which particle will deflect toward the upper plate in a horizontal electric field setup?	Positive charge	Neutron	Negative charge	Stationary particle	
+q-e5e8b044af576c	9	What does it mean when the galvanometer shows deflection?	Circuit is balanced	Current is flowing	Resistance is unknown	Voltage is stable	
+q-357a2287dfe385	9	What happens to energy as charge moves through a circuit?	Energy is conserved	Energy is dissipated	Energy is stored	Energy is transformed	
+q-234ba95671b086	9	If charge carriers are electrons, why is current in opposite direction?	Electrons don’t move	Electric field reverses	Current is always zero	Convention defines direction	
+q-871ee934a46512	9	What does a galvanometer measure?	Voltage	Current	Power	Resistance	
+q-92b60ecc2c0c20	9	What kind of quantity is electric potential difference?	Scalar	Vector	Matrix	Tensor	
+q-d63b738d8e5a82	9	What happens when a microwave hits a metal reflector?	It passes through	It is absorbed	It is refracted	It is reflected	
+q-faeb58966b95ee	9	A ball of weight 0.1 N having a charge of 100 μC remained suspended between two oppositely charged horizontal metal plates. The electric intensity between the plates is:	1.0 N C⁻¹	100 N C⁻¹	1000 N C⁻¹	10000 N C⁻¹	
+q-3fdd387d9fdab9	9	Why does a negatively charged particle deflect toward the positive plate?	It repels negative charges	It seeks neutrality	Opposite charges attract	Same charges repel	
+q-bf60b7181941b0	9	What is the effect of using copper wires in electrical systems?	Increased resistance	Decreased efficiency	Better conductivity	Higher costs	
+q-f6f15e5922818c	9	How can carbon fibers assess bridge integrity?	By measuring temperature	By checking resistance	By detecting light	By measuring pressure	
+q-e229722cb19462	9	How does distance affect the force between charges?	Directly proportional	No effect	Inversely proportional	Exponentially related	
+q-7c65204dadf2bc	9	How does a potentiometer measure unknown emf?	By balancing currents	By measuring voltage	By comparing lengths	By adjusting resistance	
+q-7b126d426dd56c	9	What will be the effect on current if drift velocity doubles?	Becomes zero	Remains same	Doubles	Halves	
+q-8af8021a5555b1	9	If two like charges are brought closer, what occurs?	Force decreases	Force increases	No effect	Changes direction	
+q-ec2e35b2daf08b	9	How does mass affect stopping distance?	Increases stopping distance	Decreases stopping distance	No effect	Changes direction	
+q-f5c128a7753ad5	9	What is the first step in analyzing a circuit?	Measure currents	Calculate voltages	Draw the circuit diagram	Identify resistors	
+q-8c3d931048d16b	9	What indicates structural integrity in carbon fiber networks?	Decreasing resistance	Constant resistance	Increasing voltage	Fluctuating current	
+q-bd642e551396e9	9	Why is the electric field outside a sphere treated as if the charge is at the center?	Zero field inside	Uniform charge	Spherical symmetry	Conducting material	
+q-45c7168a26e1dd	9	What is a thermistor primarily used for?	Current measurement	Voltage regulation	Temperature sensing	Power amplification	
+q-acb3d4ce15c99f	9	How is current calculated in a circuit?	I = V/R	I = E/R	I = P/V	I = V × R	
+q-99f39123549ba6	9	Why is electric intensity uniform between two plates?	Plates are curved	Charges are moving	Plates are parallel and charged evenly	Field lines bend	
+q-db139493147a49	9	Why are positrons represented with an over-bar symbol?	It’s tradition	For electric balance	To indicate anti-particle	Denotes opposite charge	
+q-aabb85e43690d0	9	How is the condition for no current through the galvanometer expressed?	R₁ = R₄	I₁ = I₂	R₁/R₂ = R₃/R₄	V = 0	
+q-1050c97b02222c	9	The current through a conductor is 3.0 A when it is attached across a potential difference of 6.0 V. How much power is used?	0.5 W	6.0 W	9.0 W	18 W	
+q-4ed0cf75b0e9a3	9	How do you find the unknown emf using a potentiometer?	Measure voltage directly	Adjust known resistances	Use a multimeter	Observe galvanometer deflection	
+q-f7b74b536d93e4	9	Why does a tilted area reduce electric flux?	Reduces angle	Decreases field	Decreases projection	Increases surface	
+q-e939052c7e6342	9	What effect does increasing light have on an LDR’s voltage output?	Increases voltage	Decreases voltage	No effect	Fluctuates voltage	
+q-b75f56fd151d1f	9	How is terminal voltage affected by internal resistance?	Increases with current	Decreases with current	Remains constant	Fluctuates randomly	
+q-ce226f5ee03926	9	What components are in a Wheatstone bridge?	Resistors only	Capacitors only	Resistors and battery	Inductors only	
+q-35ea82c754d722	9	How is an unknown resistance measured using a galvanometer?	By adjusting voltage	By observing current	By measuring power	By achieving zero deflection	
+q-e22214babd9334	9	What is the formula used to calculate area of a circle?	A = 2πr²	A = πd²	A = πr²	A = 2πr	
+q-5432dbb5e9f417	9	What is the significance of adjusting resistances R₁, R₂, and R₃?	To measure power	To find unknown resistance	To stabilize current	To increase voltage	
+q-5cd3b04074843b	9	For B = 0.2 T and r = 3.0 cm, E = 4800 N/C, what is q/m?	2.7 × 10⁶	4.0 × 10⁶	6.1 × 10⁶	3.5 × 10⁶	
+q-c5099cf498e76b	9	Which household system uses alternating current?	Remote controls	Flashlights	Home wiring	Batteries	
+q-ffd36e669559d4	9	What is the unit of electric field intensity?	Volt	Joule	Newton	N C⁻¹	
+q-cccc9e64b1f81d	9	What is the SI unit of electric intensity?	Volt	Volt per meter	Coulomb	Joule	
+q-67c95c0e01ba1f	9	Why is electric field inside a hollow conductor zero?	Positive core	Surface charges cancel	No electrons	Field reversal	
+q-b2c68aafbe8fae	9	What is the electric potential at infinity considered to be?	Maximum	Infinite	Zero	One	
+q-8f37a6ec5ac5a4	9	What does the constant k represent?	Charge	Force magnitude	Proportionality constant	Distance	
+q-debb2c623a803d	9	What does Kirchhoff’s Second Rule state?	Voltage changes sum to zero	Current remains constant	Charge is conserved	Emf is zero	
+q-8cc3e97dcd220b	9	What occurs to a conductor’s resistance when cooled?	Increases	Decreases	Remains unchanged	Fluctuates	
+q-1322ad442b322d	9	What happens when a battery’s voltage increases?	Power decreases	Power increases	Resistance decreases	Current remains constant	
+q-7ecc9d4201a24b	9	What does a negative temperature coefficient indicate?	Increased resistance	Decreased resistance	Constant resistance	No effect	
+q-f628a07fba8af4	9	What does the term “n” represent in the equation I = nAqV?	Total charge	Drift velocity	Number of carriers	Area of segment	
+q-2cb3a577c82c4b	9	If θ = 90°, what is the electric flux?	Equal to E	Zero	Maximum	Infinite	
+q-8ad8c03ed761d9	9	If a meson has a net charge of zero, what does it likely contain?	u and u	d and s	u and anti-u	s and d	
+q-99ddea450b0154	9	If the distance between two charges is doubled, what happens to the force?	Doubles	Halves	Quadruples	Reduces to a quarter	
+q-4d41ccfe4b7a3f	9	Why don’t electrons move at electrostatic equilibrium on a conductor’s surface?	They vanish	No parallel field	No gravity	Field is zero	
+q-39d93fec920a78	9	Which minimum electric charge is possible on a particle?	2.5 × 10⁻¹⁹ C	3.2 × 10⁻¹⁹ C	1.6 × 10⁻¹⁹ C	6.02 × 10²³ C	
+q-9d8ce9c5761591	9	The value of Boltzmann constant is:	1.38 × 10-23 J K-1	1.38 × 1023 J K-1	1.38 × 1026 J K-1	1.38 × 10-23 J-1 K-1	
+q-c0dfa207101020	9	How does the null method work with a galvanometer?	Measures average current	Adjusts until zero deflection	Measures total resistance	Indicates high voltage	
+q-0f9a5c460e105c	9	Why do electrons not accelerate freely in a conductor?	Lack of voltage	Random motion	Constant collisions	Insulated wires	
+q-98126f836d5e05	9	Why is flux zero when field is parallel to the surface?	Area becomes large	No lines pass	Flux cancels	E is zero	
+q-7f53071225dcb7	9	What condition does a thermistor help prevent in engines?	Overheating	Freezing	Short circuits	Voltage spikes	
+q-60c28d1e7f4a83	9	What makes flux calculation easier using Gauss’s law?	Simple shape	Flat surface	Uniform radius	Constant E	
+q-903396d454321c	9	Two point charges A and B are separated by 10 m. If the distance between them is reduced to 5 m, the force exerted on each:	decreases to half its original value	increases to twice the original value	decreases to one quarter of its original value	increases four times to its original value	
+q-2c5e8b8f3ea2d8	9	When distance Δd is very small, what does ΔV/Δd become?	Constant energy	Field intensity	Gradient of current	Gradient of potential	
+q-ccbc88b6292cbe	9	Why does an electron accelerate toward the positive plate?	It is heavier	It gains mass	Opposite charges attract	Same charges repel	
+q-954760a4aa28de	9	What is Kirchhoff’s Second Rule also known as?	Point rule	Loop rule	Charge rule	Energy rule	
+q-85c62d875f9fea	9	A positively charged particle enters a uniform electric field perpendicularly. What happens to its motion?	Uniform straight line	Circular path	Parabolic trajectory	Random direction	
+q-7b78a204a46543	9	What is drift velocity?	Random electron motion	Electron’s average speed	Speed of electric field	Speed of light	
+q-d8bb932d20e9ae	9	A 3 C charge is moved through 6 V potential difference. The energy gained is:	9 J	18 J	2 J	6 J	
+q-f97697fe684b73	9	Which factor affects the resistivity of a wire?	Length only	Area	Temperature	Voltage	
+q-6f9e5d27eae71e	9	What is the vertical distance at time t?	y = v₀t	y = ½ gt²	y = v sin θ	y = vt cos θ	
+q-a58b26967dc06f	9	What happens to the wavelength as the source approaches?	Increases	Decreases	Remains unchanged	Fluctuates	
+q-0d61f5fb9f0f38	9	Why is a spherical Gaussian surface ideal here?	Minimizes potential	Matches symmetry	Reduces energy	Increases flux	
+q-c0d154edff8690	9	How can you calculate power in a circuit?	P = V/I	P = I²R	P = E/Q	P = R/V	
+q-03f90df0f78d51	9	How does increasing the resistance affect current?	Increases current	Decreases current	No effect	Fluctuates current	
+q-bc34f6d113b2c7	9	How can one visually determine field direction at a point?	By field lines	Measuring charge	Reading voltage	Using resistance	
+q-039ef4da316bb5	9	If the voltage is 30 V and plate separation is 0.03 m, what is E?	10 N/C	900 N/C	1000 N/C	1100 N/C	
+q-60a4df6eb7c178	9	What is the function of the sliding contact in a potentiometer?	Adjust resistance	Measure current	Change voltage	Set power	
+q-7fadf8bc0fca01	9	What is the formula for volume of the conductor segment?	I/A	A × L	qnAL	I – A	
+q-d50ad58e840d1b	9	What happens to total electric flux if sphere encloses two charges?	Adds up	Cancels	Multiplies	Unchanged	
+q-1f5d0564bb2055	9	What is the SI unit of electric current?	Volt	Ohm	Ampere	Coulomb	
+q-bf1b1cc1f3672d	9	A piece of wire has resistance of 4 Ω. It is doubled on itself so that its length becomes half but area of cross-section is doubled. Its resistance now will be	8 Ω	4 Ω	2 Ω	1 Ω	
+q-3c63d161881382	9	What is the total number of charge carriers in volume AL?	ALq	nq	nAL	qnAL	
+q-4289255b17df71	9	What components are in a potentiometer?	Resistors only	A wire and galvanometer	Capacitors only	Inductors only	
+q-5334827cbb24f4	9	What is the formula for conductance?	G = V/I	G = 1/R	G = R/V	G = I/V	
+q-d1924f966d62ab	9	What does a higher temperature coefficient indicate?	More stable resistance	Greater change in resistance	Decreased resistivity	No change	
+q-c8a0bc720a5caa	9	What happens when a positive and negative charge are placed together?	Repulsion occurs	Attraction occurs	No interaction	Only distance matters	
+q-0ffb335fddfecb	9	What is the unit of electric current?	Volt	Coulomb	Ampere	Joule	
+q-dc1aa2066c8342	9	What is the first step in using a Wheatstone bridge?	Adjust known resistances	Measure voltage across resistors	Connect the galvanometer	Close the switch	
+q-ae15be97258bcb	9	If the length of a wire doubles, what happens to resistance?	Halves	Doubles	Triples	Quadruples	
+q-34bb5f370a7af7	9	What determines the value of the constant k?	Charge magnitude	Distance only	Medium nature	Temperature	
+q-d32f76d451a95a	9	What method is commonly used with a galvanometer?	Direct method	Null method	Indirect method	Series method	
+q-c62d24a9d7e0be	9	What causes fluctuations in digital scales?	Electric current	Air currents	Temperature	Humidity	
+q-3aca6a96dcad71	9	If the current in a conductor is doubled, what happens to the force?	Halved	Doubled	Tripled	No change	
+q-ade0603e75c92d	9	In the equation F = qv × B, what does ‘v’ represent?	Voltage	Velocity of the charge	Volume	Viscosity	
+q-221b86c46796d2	9	What is the work done on an electron by potential difference of 100 volts?	1.6 × 10⁻¹⁹ eV	1.6 × 10⁻¹⁷ eV	6.25 × 10¹⁷ eV	100 eV	
+q-59db31e80f04e2	9	What is the base unit for electric current?	Volt	Ampere	Ohm	Watt	
+q-1400454547281d	9	What happens to electrons in an LDR when exposed to light?	They absorb energy	They become free	They lose energy	They change direction	
+q-59dcd1f954af41	9	What is the direction of conventional current in a circuit?	-E	Electron flow	Neutral to live	Positive to negative	
+q-9d50e0b67d3dc7	9	What is the role of thermistors in fire alarms?	Measure humidity	Limit current	Trigger circuits	Control resistance	
+q-94e961f8cc37b9	9	Why do field lines move radially outward from a positive charge?	Attraction	Direction of force	Charge magnitude	Shape of object	
+q-a672459b4af093	9	In which direction is a positively charged particle deflected in a uniform electric field?	Toward positive plate	Toward negative plate	In circular motion	Upward	
+q-37b4e9205132cf	9	If 2 joules of work is done to move a 1 C charge, the potential difference is:	0.5 V	2 V	1 V	4 V	
+q-65c2a072fc4380	9	Which component in a circuit produces direct current?	Capacitor	Resistor	Battery	Inductor	
+q-9f8434d82226ec	9	Which of the following can act as a Faraday cage?	Wooden house	Glass cabinet	Metal car	Plastic box	
+q-8caf57053178a6	9	Which type of current changes direction regularly?	Static current	Direct current	Alternating current	Drift current	
+q-5a269f10e77999	9	What does a voltmeter measure?	Current flow	Resistance	Voltage difference	Power	
+q-1cc7eae01f39d2	9	What does a neutral zone between two like charges indicate?	Strong force	Weak attraction	Zero field	Negative charge	
+q-503363b5a09e99	9	How do LDRs help in automatic lighting systems?	Measure temperature	Control brightness	Detect light levels	Adjust voltage	
+q-950ebea50a8fd9	9	Why is light called circularly polarized on a CD surface?	It’s monochromatic	It has random directions	Electric field rotates circularly	It is diffracted	
+q-6e8ec6118bfd3b	9	What is the typical use of LDRs in devices?	Measure temperature	Control exposure	Detect pressure	Measure voltage	
+q-a3b7dc33ab3d77	9	How is current direction determined in circuits?	Voltage levels	Resistance values	Cell emf	Charge type	
+q-a3ec7ec640d3bc	9	Why does lightning not harm airplane passengers?	High altitude	Pilot controls	Metal frame acts as shield	Engine protection	
+q-503c08af35cc69	9	How does a 1 V potential difference affect an electron?	Slows it down	Heats it	Increases energy by 1 eV	Reduces its charge	
+q-d4dc9a662b7d85	9	If a conductor has resistance of 2 Ω and current of 3 A flows, what is the voltage?	5 V	6 V	3 V	2 V	
+q-43987ea770d92a	9	What happens to the horizontal component of a charged particle’s velocity in a uniform electric field?	Increases	Becomes zero	Decreases	Remains constant	
+q-1794c1a6f8f48a	9	What is an application of thermistors in measurement?	Change color	Convert temperature to voltage	Change power	Stabilize voltage	
+q-903ce56debf0c6	9	How does emf relate to potential difference?	Emf equals potential	Emf is zero	Emf causes potential difference	Emf always increases	
+q-5cde4f04799702	9	A proton moves through a potential difference of 5 V. What energy does it gain?	8.0 × 10⁻¹⁹ J	1.6 × 10⁻¹⁹ J	5.0 × 10⁻¹⁹ J	8.0 × 10⁻¹⁸ J	
+q-7fc70ad7b5e9ca	9	The unit of flux density is:	N A⁻¹ m⁻¹	N A⁻¹	N m A⁻²	N m A	
+q-03155e3915f298	9	If radius of Gaussian surface doubles, what happens to E?	Halves	Doubles	Becomes zero	Reduces four times	
+q-718623db140cc7	9	What principle does an LDR operate on?	Thermal conductivity	Photoelectric effect	Resistance change	Magnetic induction	
+q-ce2a725e16ee3c	9	What type of material is used to build a Faraday cage?	Plastic	Glass	Conductor	Rubber	
+q-b0c543bfe3af2a	9	What is the formula for electric current?	I = V/R	I = P/V	I = Q/t	I = W/t	
+q-3ca51a12563975	9	What is the relationship between voltage and current?	Directly proportional	Inversely proportional	Independent	Random	
+q-008bd8401be1f0	9	How do you calculate the unknown resistance Rₓ?	Measure current	Use known resistances	Calculate voltage drop	Analyze circuit layout	
+q-e4d2370d90b209	9	What will be the electric field 1 cm outside a charged sphere with radius 2 cm?	Depends on surface	Acts as center charge	Zero outside	Doubles	
+q-641a6e1865dcc1	9	What is the formula for electric field due to charged sphere at r > R?	E = q/ε₀	E = q/r	E = q/4πε₀r²	E = 4πε₀/q	
+q-6aeede1c5a3dac	9	What causes an internal resistance in a cell?	Voltage differences	Electrode material	Electrolyte presence	External load	
+q-da58b7a3b6dd09	9	Which system is commonly used as a reference in physics?	Polar system	Linear system	Cartesian system	Cylindrical system	
+q-64780f9a9bbe11	9	How do thermistors contribute to temprature measurement?	Change color	Convert temprature to voltage	Increase power	Stabilize voltage	
+q-74bf84e31e1a01	9	If a system receives 50 J of heat and does 20 J of work, what is the internal energy change? How is an LDR used in light sensing?	Adjusts current	Measures heat	Detects light intensity	Changes voltage	
+q-de9b0eb9081a69	9	What is the final speed of an electron accelerated across 2 cm with E = 1000 N/C?	2.0 × 10⁵ m/s	2.65 × 10⁶ m/s	1.5 × 10⁴ m/s	1.76 × 10³ m/s	
+q-45f051ee677387	9	What is the effect of connecting more resistance in series?	Increases current	Decreases current	No effect	Increases voltage	
+q-4fe6f6162abf10	9	What happens to electric flux when θ = 0°?	Flux is zero	Flux is minimum	Flux is maximum	Flux is undefined	
+q-8867ad97861a6a	9	How does resistivity affect resistance?	Directly proportional	Inversely proportional	No effect	Randomly changes	
+q-cac136fb3de0ab	9	Why does LIGO use Fabry-Perot cavities in its arms?	To bend light	To delay signal	To increase sensitivity	To reflect air	
+q-651ac4084ac49d	10	Why does ferrofluid jump towards a magnet in a bottle experiment?	Surface tension increases	It becomes a magnet	Density decreases	Fluid temperature rises	
+q-388833c1ff36ee	10	A current is flowing towards north along a power line. The direction of the magnetic field over the wire is directed towards:	north	south	east	west	
+q-60230850eae260	10	How does the length of the conductor affect the force?	Decreases force	No effect	Increases force	Alters direction	
+q-ffa06a55ad1236	10	What does the force on a charged particle involve?	Mass and velocity	v × B	r · F	A + B	
+q-bdacbd74400699	10	"What does the symbol ""B"" represent in the equation F = kBIL?"	Force	Current	Magnetic field	Length	
+q-1173a18dc02514	10	A moving charged particle is surrounded by:	electric field only	magnetic field only	both electric and magnetic field	no field	
+q-ae109d6775107a	10	Why does an object fall back when thrown upward?	Air resistance	Gravitational pull	Electric force	Magnetic field	
+q-aa91c01b3ae7ff	10	What does the right-hand rule determine?	Direction of magnetic field	Direction of current	Magnetic field intensity	Voltage drop	
+q-ba6a2203da71f6	10	What does a cosθ represent in the flux formula?	Area force	Area projection	Angle of field	Line direction	
+q-d9b5215012d4a5	10	Why does the path of a particle become parabolic in a uniform field?	It spirals naturally	Vertical acceleration changes	No force acts	Velocity becomes zero	
+q-62b9d787888706	10	The force exerted on a wire of 1 metre length carrying 1 ampere current placed at right angle to the magnetic field is called:	magnetic field intensity	magnetic flux	magnetic induction	none of these	
+q-b00c1a4cac498d	10	What is the formula to determine selected velocity in the selector?	v = qE	v = B/E	v = E/B	v = qB	
+q-1ff1ee0d8f6f60	10	Why does air enter a filter pump?	Gravitational pull	Magnetic field	Pressure drop	High temperature	
+q-ac734ec8283009	10	In the context of motional emf, what does the term 'L' represent in the formula ε = BLv?	Length of the conductor	Inductance	Angular momentum	Luminosity	
+q-f4765e43638abc	10	Why do we use θ in magnetic flux calculation?	To increase area	To resolve magnetic field	To add fields	To cancel flux	
+q-8bfb3fd57938a8	10	The radius of curvature of the path of a charged particle in a uniform magnetic field is directly proportional to:	the particle’s charge	the particle’s momentum	particle’s energy	the flux density of the field magnetic field	
+q-5dc08e5a985fbe	10	"What does the term ""magnetic induction"" refer to?"	Field intensity	Force generation	Current flow	Energy transfer	
+q-207c50daf4f48e	10	Magnetic force on the charge q moving parallel to magnetic field with velocity v is:	qvB sin θ	qvB	zero	ILB	
+q-96e7a9eb5e4e8c	10	How does a magnet affect the behavior of ferrofluid?	Makes it freeze	Turns it gaseous	Causes solid-like spikes	Increases evaporation	
+q-fe7cf8b4484814	10	What is the condition for a particle to move undeviated in a velocity selector?	Bq = Ev	qE = Bqv	F = ma	E = vq	
+q-5d67ac16ca88a4	10	What is the formula for force on a moving charge in a magnetic field?	F = qv Bsin θ	F = qv+B	F = mv²	F = qE	
+q-16587e6958983b	10	Why does the conductor move towards the weaker field?	Stronger pull	Magnetic cancellation	Increased current	Field alignment	
+q-5092af89e46778	10	How does increasing current affect magnetic force?	Decreases force	Increases force	No effect	Reverses direction	
+q-9d46be2ae1becf	10	What is the SI unit of magnetic flux?	Tesla	Weber	Ampere	Volt	
+q-7353d781acb428	10	A particle moves at 5 m/s in a 0.5 T magnetic field making 30° angle. If charge is 1 C, what is force?	1.25 N	2.5 N	0.5 N	5 N	
+q-cc454676fd6f09	10	Which law explains the induction of emf due to motion in a magnetic field?	Ohm’s Law	Newton’s Second Law	Faraday’s Law	Coulomb’s Law	
+q-e137d2fbe58199	10	How would the force change if the magnetic field strength is increased?	Decrease	Remain constant	Increase	Reverse	
+q-8764a1d14ed0c7	10	In a lab, to demonstrate the first law, what setup is best?	Balloon and string	Thermometer and pump	Stopwatch and pendulum	Magnet and coil	
+q-98b88d8270d998	10	What is the formula for motional emf?	ε = BLv	ε = IR	ε = qE	ε = mv²	
+q-3b0c60db26575f	10	What is the SI unit of magnetic field B?	Newton	Tesla	Joule	Ampere	
+q-83d5ed0a9f828b	10	When does elliptical polarization occur?	Equal components, zero phase	Electric field is zero	Unequal components or phase	No magnetic field present	
+q-2b92e1e0ae3a48	10	How are electric and magnetic fields related according to Maxwell?	Separate but balanced	Two parts of electromagnetism	Always repulsive	Only exist in matter	
+q-42eb3dd65da557	10	How does a magnetic field affect the path of a charged particle?	Speeds it up	Stops it	Bends the path	Changes charge`	
+q-a253cbe2f1525a	10	Why is the force on a charge zero when velocity is along magnetic field?	No flux exists	Vectors are same	Angle is 90°	Sine θ is zero	
+q-b4c0636461465b	10	A charge of 2C moves at 3 m/s perpendicular to a magnetic field of 4T. What is the force?	6 N	24 N	8 N	12 N	
+q-13955840c10e5f	10	A negatively charged particle in a magnetic field curves downward. What causes this?	Downward current	Energy of particle	Direction of force	Particle energy	
+q-7994af1dff8545	10	What happens if the magnet is pulled away from the coil?	Current stops	Current increases	Generates heat	Current flows opposite	
+q-be67df60e03376	10	What is the force on a charge moving parallel to the magnetic field?	Maximum	Zero	Infinite	Depends on mass	
+q-e1e66fbc04b976	10	What unit is used to measure magnetic induction?	Ampere	Tesla	Newton	Volt	
+q-d80b1da590b989	10	Which law or rule gives the direction of magnetic force on a moving charge?	Ohm’s Law	Ampere’s Law	Fleming’s Rule	Newton’s Law	
+q-39d72d2816a70d	10	How deep is a typical seismometer buried underground?	5–10 meters	10–100 meters	50–1000 meters	1–2 meters	
+q-95565c586299f9	10	A coil with 50 turns links 0.02 Wb of flux per turn. What is the flux linkage?	0.1 Wb	1 Wb	2.5 Wb	3.5 Wb	
+q-4931d2fe3b8386	10	What is the formula for magnetic flux linkage?	Ï• × A	λ = Vt	λ = NÏ•	F = ma²	
+q-a36fa1d562d751	10	How is ferrofluid used in loudspeaker?	For insulation	To cool the voice coil	To improve bass	As a magnetic switch	
+q-ce9e00156bef73	10	A magnet is suspended from a spring. The magnet oscillates and moves in and out of the coil connected to a galvanometer. When the magnet oscillates, the galvanometer shows:	deflection to the left and to the right with constant amplitude	deflected on one side	no deflection	deflection to the left and right, but the amplitude steadily decreases	
+q-5f5147eb0ec990	10	A curved surface in uniform magnetic field is divided into flat parts. Why?	To simplify area	To create vectors	To calculate total flux	To reduce field	
+q-1456dd0d184487	10	What is the main magnetic component in printer toner used to make ferrofluid?	Copper oxide	Aluminum	Iron oxide	Zinc chloride	
+q-903fd07dc1eeec	10	A conductor is moved quickly through a magnetic field, what can be expected?	Decrease in emf	Constant temperature	Greater induced emf	Less magnetic field strength	
+q-62766db35f9c4e	10	What is the angle between field and area vector when the flux is maximum?	0°	60°	30°	90°	
+q-72c664add0b679	10	What is the role of the electrical signals induced by a seismometer?	Power generation	Heat control	Data recording	Soil testing	
+q-3a01a809f1e360	10	The SI unit of magnetic field strength is:	Weber per meter	Ampere per second	Weber per square meter	Tesla per ampere	
+q-c8cb67c6cd0b76	10	How does a seismometer help in predicting earthquake behavior?	Measures gas levels	Tracks magnetic poles	Records wave motion	Detects moon phase	
+q-80a5c17b055eec	10	In Faraday’s law, what does the negative sign indicate?	Change in voltage	Direction of field	Opposition to change	Increase in flux	
+q-94cc494d8023d5	10	What part of the seismometer is attached to the ground?	The spring	The frame	The magnet	The weight	
+q-089684f5dcb4cd	10	Magnetic field strength is also known as:	Magnetic flow	Magnetic moment	Magnetic resistance	Magnetic flux density	
+q-77d6421f79b062	10	What effect does faster movement of a conductor through a magnetic field have?	Reduces magnetic field	Increases emf	Stops induction	All of these	
+q-83b625019f7265	10	Why is angle θ important in L = r p sinθ?	Gives direction	Affects magnitude	Determines radius	Changes speed	
+q-9ebd1b8dec1dd1	10	What type of container is used to protect the seismometer underground?	Glass vault	Wooden box	Steel vault	Rubber case	
+q-c10a0c35039c4b	10	Who discovered Lenz’s Law?	Faraday	Maxwell	Lenz	Tesla	
+q-607d1930a0fd4e	10	Why is superfluidity studied alongside superconductivity?	Same chemical elements	Shared magnetic effects	Related quantum properties	Identical uses	
+q-de0b56933e0141	10	How does the seismometer convert ground motion into electrical signals?	Static induction effect	Piezoelectric effect	Electromagnetic induction	Electrostatic action	
+q-2323d4674da1ca	10	Why does a charge gain kinetic energy when moving from B to A?	Due to gravity	Due to friction	Due to electric field	Due to magnetic field	
+q-210025a9e140d0	10	The diagram shows a beam of electrons entering a magnetic field. What is the effect of magnetic field on the electrons	they are deflected into the plane of the diagram	they are deflected out of the plane of the diagram	they are deflected towards the bottom of the diagram	they are deflected towards the top of the diagram	
+q-647ebd21b647ff	10	What does induced emf produce in a circuit?	Electric current	Magnetic field	Thermal energy	Mechanical work	
+q-f96818a3bf02d7	10	A 0.5 m² area is perpendicular to a field of 4 T. What is the flux?	0.5 Wb	1 Wb	2 Wb	4 Wb	
+q-e4c708ee372a27	10	What should be applied to keep a magnet moving?	No force	External force	Magnetic force	Gravitational pull	
+q-a4adf2a2a1af18	10	Which component of light varies periodically?	Intensity only	Mass and charge	Heat and pressure	Electric and magnetic fields	
+q-aae1a73078415a	10	Who formulated the electromagnetic field equations?	Newton	Einstein	Maxwell	Rutherford	
+q-1a6c5c8277e521	10	According to general relativity, gravity is:	Caused by magnetic force	A nuclear force	curvature of spacetime	Caused by electric fields	
+q-22a980ae828ceb	10	What is the role of the electric field in the selector?	To attract electrons	To balance magnetic force	To produce heat	To energize the coil	
+q-2607750dcc842b	10	Electrons while moving perpendicularly through a uniform magnetic field are:	deflected towards north pole	deflected towards south pole	deflected along circular path	not deflected at all	
+q-bbf113bb77e0a1	10	What happens to magnetic flux if the magnetic field is parallel to the surface?	It increases	It is maximum	It becomes zero	It becomes infinite	
+q-75e28f02665532	10	What happens when the magnet is removed from ferrofluid?	Freezes in place	Forms a gas	Liquefies again	Crystallizes	
+q-30955b394f2b59	10	What type of substance coats the magnetic particles in ferrofluid?	Detergent	Surfactant	Alcohol	Electrolyte	
+q-07d9ae66b547d7	10	What is the area of the triangle from 4 m to 6 m in Fig.4.8?	5 J	10 J	20 J	15 J	
+q-33244443b09e52	10	What is the formula used to calculate the force on a current-carrying conductor?	F = BIL	F = kBIL	F = IL	F = B + I	
+q-36a0f15b16acd4	10	What happens if a particle with v = 1000 m/s enters a selector with E = 300 N/C and B = 0.2 T?	Moves straight	Deflects	Stops	Reverses	
+q-c36b7b22345972	10	If a coil with more turns is rotated faster in a magnetic field, what will happen?	Resistance increases	Emf increases	Emf decreases	Flux increases	
+q-a4c55435eeca1d	10	In medicine which one is major advantage of using ferrofluid for drug delivery?	Speeds up digestion	increase body temperature	Targeted delivery	Enhances taste	
+q-f5d33798d3175c	10	What type of loop does Lenz’s Law apply to?	Open loop	Closed loop	Parallel loop	Series loop	
+q-29b11f91ee60bf	10	If the angle of the conductor is 90 degrees, what component of L is used?	L cos θ	L sin θ	L	L/2	
+q-89b9be4a997202	10	A conductor of length 0.5 m moves at 3 m/s perpendicular to a magnetic field of 0.2 T. What is the induced emf?	0.3 V	0.5 V	0.1 V	0.6 V	
+q-00fee790eae0df	10	A magnetic field of 3 T makes a 60° angle with a 2 m² area. What is the flux?	3 Wb	2 Wb	1.5 Wb	0 Wb	
+q-30763d99abd25e	10	Which factor directly increases induced emf as per Faraday’s law?	Coil width	Coil’s temperature	Coil insulation	Number of turns	
+q-1ab71227144f7a	10	Why is the seismometer buried underground?	Aesthetic purposes	Earth cooling	Vibration insulation	Noise reduction	
+q-5495d532963626	10	How does a magnetic field affect a moving charged particle?	It changes its charge	It accelerates it linearly	It alters its path	It stops the motion	
+q-a2d58f3d7772b9	10	According to Faraday’s law, what does the induced emf depend on?	Magnetic pole strength	Temperature of the coil	Change in magnetic flux	Color of conductor	
+q-3a2629b1703017	10	What happens to the induced emf if the velocity of the conductor doubles?	It halves	It remains the same	It doubles	It quadruples	
+q-60398a39c5898f	10	A rod moves through a magnetic field and induces an emf of 5 V. If the velocity is tripled, what is the new emf?	15 V	10 V	5 V	20 V	
+q-708071604a7c63	10	What happens when the magnet inside the coil moves during seismic vibration?	Coil breaks	Emf is induced	Sound is produced	Magnet is heated	
+q-edd631fe9573ea	10	What is the effect of a stronger magnetic field on force experienced by charge?	Decreases force	Reverses force	Has no effect	Increases force	
+q-fa1890ce4fe7be	10	Why does light get dimmer when rotating the analyzer?	Energy decreases	Vibration direction changes	Light gets absorbed	Magnetic field weakens	
+q-72c49cd8d57a33	10	What data is obtained by analyzing signals from a seismometer?	Wind speed	Earthquake details	Temperature levels	Soil texture	
+q-f2cb82f1754c3f	10	Why must electric and magnetic forces be equal in a velocity selector?	To increase charge	For constant acceleration	To prevent deflection	To reduce energy	
+q-d8093afb4fdb2b	10	If the magnetic field is doubled while keeping other factors constant, how does the motional emf change?	It halves	It remains the same	It doubles	It quadruples	
+q-0bd6c9290d9c21	11	If E = 300 N/C and B = 0.2 T, what is the selected speed?	150 m/s	600 m/s	1500 m/s	3000 m/s	
+q-11f0eac4ac7b6b	11	Why does the traveler see both doors open at the same time?	He walks between them	Light travel Faster to the back	Light speed is constant	The Train is stopped	
+q-3044f128e146fa	11	How does the motion of an object affect its total energy?	No effect	Reduces mass	Adds kinetic energy	Stops time	
+q-1eee373e874163	11	Which frame should be used to measure the position of a spaceship in deep space?	Earth	Space station	Sun	Distant stars	
+q-cafbf7b7082a5e	11	Who developed the Special Theory of Relativity?	Isaac Newton	Albert Einstein	Galileo Galilei	Max Planck	
+q-8192b7cccea2ca	11	A 2 kg object at 5 m has PE:	20 J	10 J	98 J	100 J	
+q-a59da691b30f33	11	What type of frames does special relativity apply to?	Accelerating	Rotating	Inertial	Expanding	
+q-e48b1a4fa04eaf	11	What does a deep space-time curve indicate?	Light spreads	More energy	Greater mass	Longer time	
+q-c3419619530b05	11	What is the correct reference frame when measuring a ball’s motion in a lab?	Moving car	Laboratory	Rocket	Distant stars	
+q-95ab64c9e3c95d	11	How would travelers on a fast-moving spaceship perceive distance?	Longer	Contracted	Same	Undefined	
+q-b3afa074bd1a8c	11	If a particle exhibits mass due to string vibration, which theory explains this?	Relativity	Classical mechanics	String theory	Thermodynamics	
+q-cbce64c994ccd5	11	Why does the outside observer see different door timings?	Trains moves slowly	Light bends	Doors are faulty	Relative motion of light	
+q-6ed326f261fd42	11	How does heating a system affect molecular speed?	Decreases speed	Increases speed	No change	Stabilizes speed	
+q-997261fd5107b8	11	In a spaceship moving at constant velocity, what changes for a stationary observer?	Gravity	Light direction	Time and length	Reflection	
+q-aa50148de00833	11	In what year was the Special Theory of Relativity introduced?	1915	1805	1905	1925	
+q-fee6194b19fe7e	11	What happens to light passing near a massive object?	Stops	Disappears	Bends	Slows	
+q-f2e68ef97b87a0	11	If you're in a moving train and see your reflection in a mirror, what does it imply?	Light bends backward	Light speed is relative	Light speed is constant	Speed changes view	
+q-365c3b7040d178	11	How do you identify a non-inertial frame?	It never moves	It accelerates	It is very large	It remains in space	
+q-bdeabffd9bae84	11	What type of frame is the Earth typically treated as?	Fixed frame	Polar frame	Non inertial frame	Inertial frame	
+q-80930730898216	11	If the rest mass of a particle m₀ increases to m due to its high speed, then its kinetic energy K is:	½ mv²	½ m₀v²	(m – m₀)c²	½ (m – m₀)c²	
+q-c201857ef034a8	11	What does the speed of light equal in free space?	3 × 10⁶ m/s	3 × 10⁷ m/s	3 × 10⁸ m/s	3 × 10⁹ m/s	
+q-d37946d7c10616	11	Why did observers during the 1919 eclipse support Einstein’s theory?	Moon aligned	Starlight bent	Light dimmed	Orbit changed	
+q-de8dd0e5d985eb	11	What should be measured to determine motion in a reference frame?	Pressure and mass	Time and force	Vertical and horizontal displacement	Heat and energy	
+q-26c320d28a8379	11	A mass m on a rod is accelerated tangentially. What is F?	F = ma	F = mr	F = ra	F = mrα	
+q-599e5ceefbcf6f	11	Why is Einstein’s theory preferred over Newton’s in strong gravity?	Simple math	Ignores mass	Explains cause	Uses force	
+q-2769a1614ffab7	11	What is time considered in the theory of relativity?	A force	Absolute	A dimension	Irrelevant	
+q-83be9b95fc9650	11	What does the example of the ball on the train demonstrate about frames of reference?	They have no effect	They determine perspective	They’re imaginary	They’re identical	
+q-2378bdb529378d	11	What constant value is central to Special Relativity?	Planck’s constant	Gravitational force	Speed of light	Mass of electron	
+q-0497dcb07b43cf	11	If an object appears to move inside an accelerating train, what type of frame is the train?	Fixed frame	Inertial frame	Rest frame	Non-inertial frame	
+q-538ecbf8ff101e	11	What real-world setup could demonstrate relativity of simultaneity?	A ruler measurement	A stopwatch test	A light bulb at rset	A laser in moving vehicle	
+q-94143b5320df70	11	What does the train and mirror example illustrate?	Train moves slowly	Light bends	Motion cannot be detected	Light reaches per different door	
+q-df9b085256dcc8	11	How would you demonstrate relativity using a simple classroom experiment?	Measure temperature changes	Drop a ball on a stationary table	Drop a ball while walking	Use a mirror to reflect light	
+q-6acd4768634ec3	11	Why did clocks on the spaceship record less time than on Earth?	Faster light	Energy gain	Time dilation	Space curve	
+q-cae3b18f2197d8	11	What is the first postulate of special relativity?	Energy is mass	Law of physics are same	Time is variable	Light bends in space	
+q-40b00d8ac80ca3	11	A photon is a particle of light. What is its mass when it moves with 0.9 c?	9.1 × 10⁻³¹ kg	1.67 × 10⁻²⁷ kg	1.67 × 10⁻³⁶ kg	Zero	
+q-cef68141ff55e2	11	The speed of beam light of a car while moving with high speed as compared to its rest position is:	greater	less	same	zero	
+q-cc9378eb17552c	12	What is the rest mass energy represented by?	mv²	mc²	E=mc²	mv⁴	
+q-3e0b0d3e9c130e	12	The asymmetry of matter and anti-matter is due to imbalance number of:	hadron	lepton	baryon	photons	
+q-0c9fc081430178	12	Why do mesons have integer charge values?	They contain bosons	Quark-antiquark pairs cancel spin	Charges of quark and antiquark add	All mesons are neutral	
+q-6d0c49a812a6d5	12	Which one of the following pair of particles creates annihilation?	proton-proton	proton-neutron	neutron-photon	electron-positron	
+q-2291707f89b2a3	12	Why is 95% of the universe considered unknown?	Because it’s dark	Because it consists of unobservable components	Because it’s invisible	Because it’s too far	
+q-fbfcfa86bda114	12	Which particles are produced by strong interaction?	Graviton	Leptons	Hadrons	Mesons	
+q-5ef11598c3893f	12	The strong nuclear force between the two particles is mediated by:	gluons	photon	mesons	gravitons	
+q-e44d1175329c4f	12	If more quarks than antiquarks were created, what would result?	Dark energy formation	Stable antimatter	Matter asymmetry	Isotope balance	
+q-0ae25dcdae155f	12	Which particle mediates the strong nuclear force?	Photon	Graviton	Gluon	Electron	
+q-d9c63d099d7255	12	To explore gravitational effects at the quantum level, what would you investigate?	Photons	Gravitons	Gluons	Higgs bosons	
+q-104a9e220e7e11	12	Which particle would you expect to penetrate deepest in matter?	Alpha	Beta	Gamma	Neutron	
+q-e81d89d97c5557	12	What is the speed of beta particles relative to light?	0.1 c	0.5 c	0.9995 c	2 c	
+q-3f9b33c90f5129	12	Why is lepton number conserved in nuclear decay?	To balance energy	To maintain mass	To preserve particle types	To increase temperature	
+q-b3a3227b6f953d	12	How does β⁻ decay affect the nucleon count?	Increases nucleons	Decreases nucleons	No change	Doubles nucleons	
+q-c127f58544c4c1	12	In a nucleus, a neutron changes into a proton, the atomic number changes by one, the mass number will:	decrease	increase	remain the same	none of these	
+q-3b0a04f1ebd9cc	12	What percentage of the universe is believed to be dark energy?	27%	68%	5%	32%	
+q-d1832217447db0	12	What happens to the atomic number during β⁻ decay?	Stays constant	Increases	Decreases	Becomes zero	
+q-2f005122ab279e	12	What is the charge of an alpha particle?	Negative	Neutral	Positive	Varies	
+q-bf52812aa42172	12	Baryon is formed by combination of:	2 quarks	3 quarks	4 quarks	A quark and an anti-quark	
+q-63f84eac190391	12	In string theory, what defines a particle’s mass and force properties?	Shape of particle	Charge	Vibration of strings	Energy level	
+q-ed3017116333ab	12	What happens to the excess energy in pair production?	Neutrons released	Forms neutrons	Converts to heat	Kinetic energy of particles	
+q-161d4f6cd7097d	12	What might explain the imbalance of matter and antimatter in the universe?	Neutrino decay	Baryon number violation	Photon annihilation	Time dilation	
+q-5c9b854fe6c362	12	Why are quanta important in field theory?	They produce gravity	They form electrons	They transfer energy and momentum	They break atoms	
+q-ef0927c8cb6bb2	12	Which isotope of carbon is unstable?	¹²C	¹³C	¹⁴C	⁶C	
+q-09d80ee77df0e5	12	The first discovered anti-particle is:	anti-proton	anti-neutrino	anti-photon	anti-electron	
+q-6c1037c49e557c	12	What percentage of the universe does matter make up?	5%	27%	50%	68%	
+q-7fab00e5a8115f	12	What outcome follows if radium-226 undergoes alpha decay?	Same element remains	Element disappears	Transmutation occurs	Proton count increases	
+q-eecacb2836d4b2	12	What does the atomic number (Z) represent in a nucleus?	Number of neutrons	Mass of atom	Number of protons	Number of electrons	
+q-7cd2a3b45bef2f	12	Which quark transformation explains beta-minus decay?	u → d	d → u	s → u	c → t	
+q-f5c1c29409ccb8	12	What is the anti-particle of an electron called?	Neutrino	Positron	Proton	Photon	
+q-bbb7fcc60ce6f9	12	Which of the following is the strongest of all fundamental forces?	Gravity	Electromagnetic	Weak nuclear	Strong nuclear	
+q-a3746274e36aa9	12	What do the figures indicate about the form of most observable matter?	Solid crystals	Plasma state	Gas molecules	Liquid droplets	
+q-d07d06e44b2f60	12	When a neutron changes into a proton, then we will observe:	β⁻-decay	β⁺-decay	γ-decay	α-decay	
+q-49f0938d8841d8	12	A proton is composed of up and down quarks, the order of quarks is:	udd	udu	uud	dud	
+q-0148ac1f9f275c	12	How does a neutron convert to a proton in beta decay?	u changes to d	d changes to u	u and d annihilate	d and d combine	
+q-1714ecac1557f0	12	What was the first experimentally discovered anti-particle?	Antineutrino	Antiproton	Positron	Quark	
+q-830d984092b5ec	12	What allows the weak nuclear force to influence nuclear reactions?	It’s long-range	It neutralizes mass	It changes particles	It emits light	
+q-0c473a75eabea9	12	What quark composition would you expect in an antiproton?	uud	ddd	anti-u anti-u anti-d	u anti-u	
+q-cadac359aff0ad	12	What happens to atomic and mass number in alpha decay?	Both increase	Both decrease	Atomic decreases, mass constant	Atomic decreases, mass decreases	
+q-b3460dee424775	12	If an atom has 6 protons and 8 neutrons, what is its mass number?	6	8	14	12	
+q-5f882712d72d98	12	What must be true for a gamma photon to create a pair?	Energy ≥ 1.02 MeV	It must strike an electron	No particles nearby	Neutrons present	
+q-0e59a1d8706568	12	Who proposed the original quark model?	Einstein and Dirac	Bohr and Heisenberg	Gell-Mann and Zweig	Fermi and Yukawa	
+q-3e07e80ae08732	12	A change occurs in atomic number of a nucleus but its mass number remains the same. It is:	α	β	γ	α and γ	
+q-2c416840cc6cad	12	Which one of the following radiation/particles has the highest ionization power?	α	β⁻	γ	X-rays	
+q-c6f69495fd12a4	12	What is the approximate mass of the Higgs boson?	100 MeV	1 GeV	125 GeV	1000 GeV	
+q-860297624197bc	12	Which quantity remains unchanged in a nuclear reaction?	Velocity	Baryon number	Atomic volume	Gravitational pull	
+q-354de2f7fbac28	12	Which forces are explained by bosons in the Standard Model?	Gravity only	Weak, strong, and electromagnetic	Dark energy and gravity	Nuclear and gravitational	
+q-0b489bc0b6c1f2	12	Which particles mediate the weak nuclear force?	Quarks	Electrons	W⁺, W⁻ and Z bosons	Gravitons	
+q-27a37083b24cae	12	What is the charge of a neutrino or antineutrino?	Positive	Negative	Neutral	Variable	
+q-25b82591aaf9a8	12	Which one of the following forces interacts between two particles through photons?	Strong nuclear force	Weak force	Electromagnetic force	Gravitational force	
+q-d87477b5c182b5	12	Which decay would correct a high neutron-to-proton ratio?	Beta-plus decay	Alpha decay	Beta-minus decay	Gamma radiation	
+q-82fd936ada0264	12	What role do gluons play between quarks?	Give mass	Carry gravity	Carry strong force	Cause radiation	
+q-5ee17f7f43e8e5	12	Which particle gives mass to other particles in the Standard Model?	Graviton	Neutrino	Higgs boson	Gluon	
+q-35344221a370f3	12	How is linear momentum conserved during pair production?	Electron moves slowly	Photon gives energy	Nucleus absorbs momentum	Neutron is released	
+q-11c9f150b794b7	12	What is the composition of an alpha particle?	One proton	One neutron	One electron	Two protons and two neutrons	
+q-d7795fa216436c	12	Why are mesons not classified as nucleons?	They are heavier than protons	They are unstable particles	They do not exist in nuclei	They aren’t protons or neutrons	
+q-73dfa03f21674b	12	A strong nuclear force exists between the nucleons of:	p – p	n – n	p – n	all of these	
+q-089cbb4e490637	12	If 1u = 931 MeV, what is the approximate energy equivalent of a neutron in MeV?	930	939	908	915	
+q-a6a9f9bcfa3aed	12	What is the proposed mediator of the gravitational force?	Gluon	Proton	Graviton	Photon	
+q-4788e72f588bca	12	What particle is emitted in β⁻ decay?	Neutron	Positron	Electron	Photon	
+q-cb34f796a6f314	12	If electromagnetic forces alone acted in the nucleus, what would happen?	Electrons disappear	Protons fuse	Nucleus explodes	Nucleus stays intact	
+q-6a2b6e906043fa	12	Which quark carries a charge of -1/3?	Up	Down	Strange	Charm	
+q-c7c2671678789b	12	Why can tiny mass differences be used to power nuclear weapons?	Mass can’t vanish	Gravity helps	c² amplifies energy	Time reverses	
+q-9b04504f4b7564	12	Which condition must be met for pair production to occur?	Cold temperature	Low-energy photon	Nearby nucleus	Proton-rich atom	
+q-8ef58620c6c71c	12	What is the structural difference between glass and diamond?	Density	Atomic number	Molecular arrangement	Color reflection	
+q-57bf07af34cfbf	12	Understanding plasma in the universe helps scientists study which part of known matter?	Only helium	Solid state	Ordinary matter	Hydrogen and helium	
+q-1803f562402291	12	What happens to water particles when a stone is thrown into a pond?	Move forward	Move side to side	Stay still	Move up and down	
+q-639cbe156ef395	12	Why is a third particle necessary in β⁻ decay?	For balance	For ionization	To conserve momentum	To create heat	
+q-42fa51d0c9867e	12	Why can statistical methods describe gas behavior?	Particles are heavy	Only a few particles exist	Large number of particles	All particles are equal	
+q-8a0b6bdd6247e3	12	Why doesn’t the nucleus fly apart due to proton repulsion?	Protons cancel each other	Gravity holds them	Strong nuclear force acts	Electrons attract them	
+q-bc1251e9d6cc76	12	What is the mass of a proton in unified atomic mass units?	1.008665 u	1.007276 u	0.00055 u	1.6606 × 10⁻²⁷ kg	
+q-f7430659066c4a	12	Which one of the following is the fundamental particle?	Proton	Neutron	Electron	Meson	
+q-be97e2d6e8b746	12	Which one of the following forces has negligible effect between the elementary particles?	Strong nuclear force	Weak force	Gravitational force	Electromagnetic force	
+q-27229fccccaba0	12	The number of quarks that composed of a neutron is:	2	3	4	5	
+q-84c013c6c81a51	12	Why might the Higgs boson help study early universe conditions?	It decays slowly	It causes weak force	It’s connected to quarks	It reveals dark matter clues	
+q-c7325ad47a6632	12	What are nucleons made of according to the latest discoveries?	Mesons	Quarks	Photons	Positrons	
+q-b606dbe1575057	12	What happens during beta decay at quark level?	Proton converts to neutron	Up quark becomes strange	Down quark becomes up	Quark splits in half	
+q-1710243a5e6152	12	If a photon has 2.0 MeV energy, what happens in pair production?	Pair destroyed	Pair and extra energy	Only positron formed	Pair annihilates	
+q-14b396047baf75	12	Which force should be considered when explaining nuclear fusion in stars?	Gravity only	Electromagnetism	Weak nuclear force	Strong nuclear force	
+q-4bedc58718c5bb	12	What categories of particles make up matter in the Standard Model?	Electrons and photons	Protons and neutrons	Quarks and leptons	Gluons and bosons	
+q-76df4b3f091b1a	12	Why can β-particles have a range of kinetic energies?	Due to random decay	Due to gamma interference	Shared with neutrino	Shared with photon	
+q-e47a263dea596a	12	What is the quark composition of a proton?	udd	uuu	uud	ddu	
+q-7c0c70111c45c4	12	Why are beta particles deflected more than alpha particles in an electric field?	Higher mass	Stronger charge	Lower mass	Neutral nature	
+q-8bcf24a13f46a8	12	Which one of the following particle is responsible for the mass of the fundamental particle?	Quarks	Anti-quark	Lepton	Higgs boson	
+q-97061755510f65	12	In a nuclear lab, which radiation deflects toward a negative terminal?	Gamma rays	Neutrons	Alpha particles	Beta particles	
+q-7469b03d2b90e6	12	What does the Q-value of a nuclear reaction represent?	Number of particles	Rate of decay	Energy released	Mass loss only	
+q-75f10635b4b70f	12	Which force is responsible for radioactive beta decay?	Gravity	Electromagnetic	Strong nuclear	Weak nuclear	
+q-4edc095b37c71f	12	Who predicted the existence of anti-particles?	Albert Einstein	Paul Dirac	Niels Bohr	James Chadwick	
+q-1e101f8195452f	12	If scientists wanted to understand dark matter, what limitation would they face in the Standard Model?	Lack of charge equations	Absence of energy rules	No mechanism for dark matter	Ignorance of particles	
+q-019856b9ac019a	12	Which field particle would you study to understand how energy moves between quarks?	Photon	Graviton	Gluon	Electron	
+q-e555114d08b760	12	Which one of the following radiation/particles has the highest penetrating power?	α	β⁻	γ	β+	
+q-962a85f507e0ae	12	Why is energy-mass conversion significant in nuclear reactions?	Mass is zero	Energy is weak	c² is small	Energy changes are large	
+q-3273fb2d594dd0	12	Which particle was discovered in 2012 at CERN’s LHC?	Gluon	Photon	Higgs boson	Z boson	
+q-b76fbde864f306	12	What percent of the universe is made up of ordinary matter?	95%	72%	24%	5%	
+q-1b711e5a114987	12	In γ-radiation, the excited nucleus returns to:	Ionized state	Ground state	Radioactive state	Beta decay	
+q-6b756e470b8b67	12	Which bosons mediate the weak nuclear force?	Gluons	Photons	Gravitons	W⁺, W⁻, Z	
+q-c96ff07da9456e	12	The electroweak theory was introduced by:	Dirac	Einstein	Anderson	Dr. Abdul Salam	
+q-0bd46827008f6b	12	What process changes Thorium into Protactinium?	Fusion	Beta-minus decay	Alpha decay	Gamma decay	
+q-78e53687ad7f3f	12	Who discovered the neutron in 1932?	Einstein	Bohr	James Chadwick	Rutherford	
+q-4d28bdd2e8f47e	12	What is the estimated percentage of the universe we actually understand?	68%	27%	5%	95%	
+q-4119e0022ffe62	12	What explains the attraction between two protons in the nucleus despite their like charges?	Weak force	Gravitational pull	Electron shielding	Strong nuclear force	
+q-b114c134f4e117	12	If scientists develop tools to observe dark matter, what percentage of the unknown universe might be explained?	5%	27%	68%	95%	
+q-05a8375174c8e6	12	In beta decay, what ensures the balance of electron emission?	Photon emission	Neutron capture	Lepton number conservation	Nucleon loss	

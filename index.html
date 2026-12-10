@@ -11,9 +11,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="fonts/fonts.css?v=40">
-<link rel="stylesheet" href="app.css?v=40">
-<link rel="stylesheet" href="paper.css?v=40">
+<link rel="stylesheet" href="fonts/fonts.css?v=47">
+<link rel="stylesheet" href="app.css?v=47">
+<link rel="stylesheet" href="paper.css?v=47">
 
 </head>
 <body>
@@ -40,11 +40,21 @@
 </header>
 
 <div class="work">
-<nav class="nav" id="nav" aria-label="Settings sections"><button data-pane="paper" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span>Paper</span></button><button data-pane="header"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 15h3"/></svg><span>Header</span></button><button data-pane="layout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Layout</span></button><button data-pane="edit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg><span>Edit</span></button><button data-pane="library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg><span>Library</span></button></nav>
+<nav class="nav" id="nav" aria-label="Paper setup">
+  <button data-pane="course" class="on"><b>1</b><span>Course<small id="navCourse"></small></span></button>
+  <button data-pane="content"><b>2</b><span>Chapters<small id="navChapters"></small></span></button>
+  <button data-pane="structure"><b>3</b><span>Marks and counts<small id="navMarks"></small></span></button>
+  <details class="nav-more" id="navMore"><summary>More settings<small>Header · Look · Review</small></summary>
+    <button data-pane="header"><span>Header</span></button>
+    <button data-pane="layout"><span>Look and layout</span></button>
+    <button data-pane="edit"><span>Review and pin</span></button>
+  </details>
+  <button data-pane="library" class="nav-export"><span>Export and library<small id="navReady"></small></span></button>
+</nav>
 <aside class="rail" id="rail">
   <div class="panehead"><h2 id="paneTitle">Paper</h2><div class="railtools"><button class="qb" id="grpNone">Collapse all</button><button class="qb" id="grpAll">Expand all</button></div></div>
   <div class="panes">
-<section class="pane" data-pane="paper">
+<section class="pane" data-pane="course">
   <div class="grp g-v">
     <h3><i></i>Class &amp; Subject<em id="bookEm"></em></h3>
     <div class="bd">
@@ -62,7 +72,20 @@
       </div>
     </div>
   </div>
-<div class="grp g-a" id="grpSections">
+  <div class="stepnav"><span></span><button class="qb pri" data-go="content">Next →</button></div>
+</section>
+<section class="pane" data-pane="content"><div class="grp g-v">
+    <h3><i></i>Chapters<em id="chEm"></em></h3>
+    <div class="bd">
+      <div class="chgrid" id="chGrid" hidden></div>
+      <div class="content-pick" id="contentPick"></div>
+      <div class="quick"><button class="qb" data-q="all">All</button><button class="qb" data-q="alp">ALP set</button><button class="qb" data-q="scheme">Scheme set</button></div>
+      <div class="hint">Tick a chapter to include it, then open it to narrow to topics or exercises. Numbers are <b>MCQ · Short · Long</b> questions available now.</div>
+    </div>
+  </div>
+  <div class="stepnav"><button class="qb" data-go="course">← Back</button><button class="qb pri" data-go="structure">Next →</button></div>
+</section>
+<section class="pane" data-pane="structure"><div class="grp g-a" id="grpSections">
     <h3><i></i>Paper sections<em id="secEm"></em></h3>
     <div class="bd">
       <div class="tgs">
@@ -73,16 +96,7 @@
       <div class="hint">Switch a section off to print a paper without it. Part numbers, question numbers, marks, the OMR sheet and the Blueprint adjust automatically. At least one section stays on.</div>
     </div>
   </div>
-    <div class="grp g-v">
-    <h3><i></i>Chapters<em id="chEm"></em></h3>
-    <div class="bd">
-      <div class="chgrid" id="chGrid"></div>
-      <div class="content-pick" id="contentPick"></div>
-      <div class="quick"><button class="qb" data-q="all">All</button><button class="qb" data-q="alp">ALP set</button><button class="qb" data-q="scheme">Scheme set</button></div>
-      <div class="hint">Badge = live bank <b>MCQ · Short · Long</b>. The picker can still reach <u>any</u> chapter.</div>
-    </div>
-  </div>
-  <div class="grp g-g">
+    <div class="grp g-g">
     <h3><i></i>Pairing Scheme<em id="schEm"></em></h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>Active scheme</span></div><select id="schSel"></select></div>
@@ -137,6 +151,7 @@
       <div class="hint" id="longHint"></div>
     </div>
   </div>
+  <div class="stepnav"><button class="qb" data-go="content">← Back</button><button class="qb pri" data-go="library">Export →</button></div>
 </section>
 <section class="pane" data-pane="header">
   <div class="grp">
@@ -195,8 +210,18 @@
         <div class="seg" id="segLogo"><button data-v="left">Left</button><button data-v="center">Center</button><button data-v="right">Right</button></div></div>
     </div>
   </div>
+  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
 </section>
 <section class="pane" data-pane="layout">
+  <div class="grp g-m looks-card">
+    <h3><i></i>Quick looks</h3>
+    <div class="bd">
+      <div class="hint">Pick a starting look. Everything can still be fine-tuned under <b>Advanced layout settings</b> below.</div>
+      <div class="look-grid" id="lookGrid"></div>
+    </div>
+  </div>
+  <details class="adv" id="layoutAdv"><summary>Advanced layout settings <small>fonts, sizes, bold, table, OMR</small></summary>
+
   <div class="grp g-m">
     <h3><i></i>Type Sizes &amp; Faces</h3>
     <div class="bd">
@@ -241,7 +266,7 @@
       <div class="ctl" id="bwWrap"><div class="lab"><span>Border weight</span><b id="vBw">0.75 pt</b></div><input type="range" id="rBw" min="0.25" max="2.5" step="0.25"></div>
       <div class="ctl"><div class="lab"><span>Serial column width</span><b id="vNumW">10%</b></div><input type="range" id="rNumW" min="6" max="18" step="0.5">
         <div class="hint" id="numWidthHint">The English and Urdu serial columns are always the same width. No marks column.</div></div>
-      <div class="tg" data-tg="insAuto"><div><span>Auto-fit instruction row</span><small>keeps “Q. No. 4: … (4 × 2 = 8)” on one line</small></div><div class="sw"></div></div>
+      <div class="tg" data-tg="qAuto"><div><span>Auto-fit questions</span><small>English and Urdu share each row so both stay on one line where possible</small></div><div class="sw"></div></div>
       <div class="ctl"><div class="lab"><span>Instruction row split</span><b id="vInsSplit">Auto</b></div><input type="range" id="rInsSplit" min="45" max="76" step="1">
         <div class="hint">Width of the English side of each “Q. No. …” row when auto-fit is off. The stems below stay equal.</div></div>
       <div class="ctl"><div class="lab"><span>MCQ option rows</span></div>
@@ -286,6 +311,9 @@
       </div>
     </div>
   </div>
+
+  </details>
+  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
 </section>
 <section class="pane" data-pane="edit">
   <div class="grp g-g">
@@ -311,8 +339,41 @@
       <div class="hint"><u>Click any question</u> → 🎲 replace · ☰ <s>browse every chapter</s> · 📌 pin.</div>
     </div>
   </div>
+  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
 </section>
 <section class="pane" data-pane="library">
+  <div class="grp g-g ready-card" id="grpReady">
+    <h3><i></i>Ready to export?</h3>
+    <div class="bd"><div id="readyList" class="ready-list" aria-live="polite"></div></div>
+  </div>
+
+  <div class="grp g-p es-grp" id="grpEsheet">
+    <h3><i></i>E-sheet · answer booklet</h3>
+    <div class="bd">
+      <div class="es-sum" id="esSummary" role="status" aria-live="polite"></div>
+      <div class="seg" id="esMode" role="group" aria-label="E-sheet contents"><button type="button" data-v="paper" title="Exactly the sections, counts and parts of the paper you built">Match paper</button><button type="button" data-v="custom" title="Choose sections and counts yourself">Choose</button><button type="button" data-v="full" title="Cover, MCQ and award sheet, every question, rough work">Full sheet</button></div>
+      <div class="es-cust hidden" id="esCustom">
+        <div class="es-sec" id="esMcqBox"><label class="es-chk"><input type="checkbox" id="esMcqOn"><span>MCQs</span></label><div class="es-row"><label class="es-num"><span>Questions</span><input type="number" inputmode="numeric" id="esMcqN" min="1" max="100"></label><label class="es-num"><span>Columns</span><input type="number" inputmode="numeric" id="esMcqCols" min="1" max="6"></label></div></div>
+        <div class="es-sec" id="esShortBox"><label class="es-chk"><input type="checkbox" id="esShortOn"><span>Short questions</span></label><div class="es-row"><label class="es-num"><span>Questions</span><input type="number" inputmode="numeric" id="esShortN" min="1" max="40"></label><label class="es-num"><span>Attempt any (0 = all)</span><input type="number" inputmode="numeric" id="esShortAttempt" min="0" max="40"></label></div></div>
+        <div class="es-sec" id="esLongBox"><label class="es-chk"><input type="checkbox" id="esLongOn"><span>Long questions</span></label><div class="es-row"><label class="es-num"><span>Questions</span><input type="number" inputmode="numeric" id="esLongN" min="1" max="10"></label><label class="es-num"><span>Parts (1 = none, 2 = a, b)</span><input type="number" inputmode="numeric" id="esLongParts" min="1" max="4"></label></div><div class="es-row"><label class="es-num"><span>Attempt any (0 = all)</span><input type="number" inputmode="numeric" id="esLongAttempt" min="0" max="10"></label></div></div>
+      </div>
+      <div class="es-lab">Pages to include</div>
+      <div class="es-chks"><label class="es-chk"><input type="checkbox" id="esCover"><span>Cover and roll-number page</span></label><label class="es-chk"><input type="checkbox" id="esResponse"><span>MCQ response and award sheet</span></label><label class="es-chk"><input type="checkbox" id="esRough"><span>Rough work page</span></label><label class="es-chk"><input type="checkbox" id="esBack"><span>Blank &ldquo;Do not write&rdquo; backs</span></label><label class="es-chk"><input type="checkbox" id="esBoard"><span>Level, Part, Session bubbles</span></label><label class="es-chk"><input type="checkbox" id="esMarks"><span>Show marks</span></label></div>
+      <div class="es-row"><label class="es-num"><span>Short answers per page</span><input type="number" inputmode="numeric" id="esShortPer" min="1" max="4"></label><label class="es-num"><span>Pages per long question</span><input type="number" inputmode="numeric" id="esLongPages" min="1" max="6"></label></div>
+      <div class="es-row"><label class="es-num"><span>Line spacing (pt)</span><input type="number" inputmode="numeric" id="esPitch" min="18" max="40"></label></div>
+      <div class="es-lab">Name and logo</div>
+      <label class="es-txt"><span>Institute / board name</span><input type="text" id="esName" maxlength="120" autocomplete="off"></label>
+      <label class="es-txt"><span>Name in Urdu (optional)</span><input type="text" id="esNameUr" maxlength="120" autocomplete="off" dir="rtl"></label>
+      <label class="es-txt"><span>Subject (box on the cover)</span><input type="text" id="esSubject" maxlength="120" autocomplete="off"></label>
+      <label class="es-txt"><span>Line under the subject</span><input type="text" id="esTitle" maxlength="120" autocomplete="off"></label>
+      <div class="es-logo"><label class="es-chk"><input type="checkbox" id="esUseLogo"><span>Show logo</span></label><small id="esLogoInfo"></small></div>
+      <input type="file" id="esLogoFile" accept="image/*" class="hidden" aria-label="Choose e-sheet logo">
+      <div class="row2"><button type="button" class="filebtn" id="esLogoPick">Upload e-sheet logo</button><button type="button" class="filebtn danger hidden" id="esLogoClear">Remove it</button></div>
+      <button type="button" class="qb es-go" id="esExport">Download e-sheet (.docx)</button>
+      <div class="hint">Uses the paper page size and margins. Opens in Word and OnlyOffice; print double-sided as an answer booklet.</div>
+    </div>
+  </div>
+
   <div class="grp g-m">
     <h3><i></i>Presets<em id="preEm">0 saved</em></h3>
     <div class="bd">
@@ -329,7 +390,7 @@
   <div class="grp g-v">
     <h3><i></i>Preview &amp; Output</h3>
     <div class="bd">
-      <div class="ctl"><div class="lab"><span>Preview zoom</span><b id="vZm">100%</b></div><input type="range" id="rZm" min="40" max="150" step="1"></div>
+      <div class="ctl"><div class="lab"><span>Preview zoom</span><b id="vZm">100%</b></div><input type="range" id="rZm" min="40" max="200" step="1"></div>
       <div class="actg">
         <button class="act" id="btnFit">Fit width</button><button class="act" id="btn100">100%</button>
         <button class="act wide shf" id="btnShuffle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>Shuffle unpinned questions</button>
@@ -367,6 +428,7 @@
       <div class="hint" id="buildInfo"></div>
     </div>
   </div>
+  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
 </section>
   </div>
 </aside>
@@ -378,6 +440,7 @@
     <div class="tl cy"><i></i><span id="tagStruct"></span></div>
     <div class="tl mg"><i></i><span id="tagScheme"></span></div>
     <div class="sp"></div>
+    <button class="mini zbtn" id="miniZoomIn" type="button" aria-label="Zoom paper in">+</button><button class="mini zbtn" id="miniZoomOut" type="button" aria-label="Zoom paper out">−</button><button class="mini zbtn" id="miniZoomFit" type="button" aria-label="Fit paper to screen">Fit</button>
     <button class="mini" id="miniShuffle">↻ new set</button>
     <button class="mini" id="miniKey">key</button>
   </div>
@@ -436,7 +499,7 @@
 <div class="busy" id="busy" role="status" aria-live="polite"><div class="bx"><div class="sp2"></div><b>Building your .docx</b><small>packaging WordprocessingML + images…</small></div></div>
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 
-<script src="bank-loader.js?v=40" data-boot="40"></script>
+<script src="bank-loader.js?v=47" data-boot="47"></script>
 <noscript><p style="position:fixed;inset:0;background:#05091a;color:#fff;padding:2em;font:16px sans-serif">Paper Press needs JavaScript to build question papers.</p></noscript>
 
 </body>

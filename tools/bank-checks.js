@@ -38,7 +38,8 @@ function checkBank(file,bank,ctx){
     const opts=Array.isArray(q.options)?q.options:[];
     if(opts.length!==4)E(`${at}: MCQ must have exactly four options (has ${opts.length})`);
     const idx='ABCD'.indexOf(String(q.answer).trim().toUpperCase());
-    if(typeof q.answer==='string'&&q.answer.trim().length!==1||idx<0)E(`${at}: MCQ answer key "${q.answer}" is not one of A, B, C, D`);
+    if(String(q.answer).trim()==='')W(`${at}: answer key pending`);
+    else if(typeof q.answer==='string'&&q.answer.trim().length!==1||idx<0)E(`${at}: MCQ answer key "${q.answer}" is not one of A, B, C, D`);
     else if(opts.length===4&&!(opts[idx]&&(String(opts[idx].en||'').trim()||opts[idx].figure)))E(`${at}: MCQ answer key ${q.answer} points to an empty option`);
     const optTexts=opts.map(o=>norm(o&&o.en)).filter(Boolean);
     if(new Set(optTexts).size!==optTexts.length)W(`${at}: two MCQ options have identical text`);

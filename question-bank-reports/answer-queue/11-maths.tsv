@@ -1,0 +1,442 @@
+﻿id	chapter	question	A	B	C	D	answer
+q-735435fcdea39f	1	The sum of cube roots of unity is:	0	1	ω	ω2	
+q-4b85a373cefdf3	1	The square roots of unity are:	ω, ω2	1, ω, ω2	1, ω	1, - 1	
+q-257367cad847a6	1	If z1 , z2 ∈ C, then $\overline{\left ( \frac{z_{1}}{z_{2}} \right )} is equal to$	$\overline{z_{1}+z_{2}}$	$\overline{z_{1}-z_{2}}$	$\bar{z_{1}}\bar{z_{2}}$	$\frac{\overline{z_{1}}}{\overline{z_{2}}}$	
+q-5fc927eb1d8e32	1	$Degree of \sqrt{7} x2 + 3x − 1 is:$	4	3	2	1	
+q-07ac744337437f	1	$If f(x) = \sqrt{2x+3 }, then f (-3) is:$	0	undefined	3	-3	
+q-3377a1f817c9a6	1	If θ = 1800 then |u × v| is ___________.	1	2	3	0	
+q-533355cb2edfdc	1	The linear factors of z2 - 2iz + i2 are:	(z + i) (z - i)	(z + i) (z + i)	(z - i) (z - i)	None of these	
+q-32e946785d084d	1	The conjugate of a real number is:	Additive inverse of the number	Multiplicative inverse of the number	Reciprocal of the number	The number itself	
+q-636904e64dfc70	1	If z1 , z2 ∈ C, then $\overline{z_{1}z_{2}} is equal to$	$\overline{z_{1}+z_{2}}$	$\overline{z_{1}-z_{2}}$	$\overline{z_{1}z_{2}}$	$\frac{z_{1}}{z_{2}}$	
+q-6770907e9e4d7b	1	Given an = 4 + 3n, what is a2	4	6	8	10	
+q-be94f4fe92d500	1	The linear factors of z2 + 4 are.	(z + 2) (z - 2)	(z + 2)2	(z + 2i) (z - 2i)	(z + 2i) (z + 2i)	
+q-a217651fbe75af	1	The roots of equation z2 - 6z + 25 = 0 are:	(3 + 4i) and ( 3 - 4i)	(3 - 4i) and ( 3 - 4i)	(-3 + 4i) and ( -3 - 4i)	(-3 - 4i) and ( -3 - 4i)	
+q-b8f73562081447	1	The ordered pair form of a complex number z = a + bi is:	(a, b)	(b, a)	(bi, a)	(a, bi)	
+q-3d2f84ba29ef83	1	"The encrypted form of letter ""M"" by multiplying a complex number k = 1 + i is:"	13 +	1 + 13	13 + 13i	$\frac{1+i}{13}$	
+q-d42cbe3f0d9541	1	The factorial function is defined for:	All real numbers	Only natural numbers and zero	Only even numbers	Only integers > 0	
+q-ff480f63cbe3a4	1	"The encrypted form of letter ""H"" by adding a complex number k = 1 + i is:"	8 + i	1 + 8i	9 + i	1 + 9i	
+q-c846b92328470a	1	$For z ∈ C, z\overline{z} is equal to$.	z2	|z|	|z|2	$(\overline{z})2$	
+q-9a63dd5e558c27	1	For a complex number z = x + yi, |z| is equal to.	x2 + y2	x2 - y2	$\sqrt{x^{2}+y^{2}}$	$\sqrt{x^{2}-y^{2}}$	
+q-c0c9a621b8fe25	1	f′(x) notation was given by:	Leibniz	Newton	Lagrange	Euler	
+q-06faf9dcaa7218	1	The modulus of complex number z = x + yi is:	|z| = x2 + y2	|z| = x2 - y2	$|z| = \sqrt{x^{2}+y^{2}}$	$|z| = \sqrt{x^{2}-y^{2}}$	
+q-c69a14981c9f2a	1	The fourth roots of unity are:	1, -1, i, -i	1, ω, ω2	-1, -ω, -ω2	1, -1	
+q-0c03859539733c	1	The linear factors of z3 + z2 + z + 1 are:	(z + 1) (z + 1) (z - 1)	(z + 1) (z - 1) (z - 1)	(z + 1) (z - i) (z - i)	(z + 1) (z + i) (z - i)	
+q-839e2a1bc2dc9c	1	The product of cube roots of unity is:	0	1	ω	ω2	
+q-43adf5d5d76adf	1	Degree of 4x3 + 2x2 + 7x − 4 is:	4	3	2	1	
+q-eba3e67a064acf	1	The cube roots of -1 are:	1, ω, ω2	1, -ω, -ω2	-1, ω, ω2	-1, -ω, -ω2	
+q-3ed79261bbb190	1	$For z ∈ C \frac{z-\overline{z}}{2} , is equal to:$	Re (z)	Im (z)	|z|	$\overline{z}$	
+q-45ee4fd45d2bc4	1	The square root of complex number 0 + i is:	$\sqrt{i}$	$\pm \left ( \frac{1}{\sqrt{2}}+\frac{1}{\sqrt{2}}i \right )$	$\pm \left ( \frac{\sqrt{2}}{2}+\frac{\sqrt{2}}{2}i \right )$	All of these	
+q-ab44d31b3aed97	1	The additive identity in the set of complex numbers is:	0	1	0 + i	1 + i	
+q-8883706ece4fa9	1	Which equation describe the relation of voltage (V), current (I) and impedance (Z)?	I - VZ	Z = VI	V = IZ	$V = \frac{1}{Z}$	
+q-a3f16d4f2913ae	1	$\frac{f\left (x\right )g\left (x\right )-f\left (x\right )g'\left (x\right )}{\left (gx\right )^{2}} = _____________$	$\frac{f\left (x\right )}{g\left (x\right )}$	$\left ( \frac{f\left (x\right )}{g\left (x\right )} \right )^{'}$	$\frac{f\left (x\right )}{g'\left (x\right )}$	None of these	
+q-fdf0773418adcb	1	Given an = 4 + 3n, what is an-1	4 + 3n + 1	4 + 3n + 3	7 + 3n	Both B & C	
+q-b4e83fe665a2ad	1	The roots of equation z2 - 4z + 5 = 0 are:	(2 - i) and (-2 + i)	(2 + i) and (-2 - i)	(2 + i) and (2 - i)	(-2 + i) and (-2 - i)	
+q-6fa364410cbd6b	1	The product of fourth roots of unity is:	0	1	- 1	i	
+q-5c7e16965004b9	1	Every real number is a ______ number.	Natural	Rational	Irrational	Complex	
+q-10ea5348ac69c1	1	The set of complex numbers is represented by.	R	Q	Z	C	
+q-9df68b7b81977a	1	If z1 , z2 ∈ C, then $\overline{z_{1}+z_{2}} is equal to:$	$\overline{z_{1}+z_{2}}$	$\overline{z_{1}-z_{2}}$	$\overline{z_{1}}+\overline{z_{2}}$	$\overline{z_{1}}-\overline{z_{2}}$	
+q-cc191324981e79	1	The multiplicative identity in the set of complex numbers is:	0	1	0 + i	1 + i	
+q-59b321821b2f70	1	The sum of fourth roots of unity is:	0	1	- 1	i	
+q-453c0e659c035f	1	If z1 , z2 ∈ C, then $\overline{z_{1}-z_{2}} is equal to$	$\overline{z_{1}-z_{2}}$	$\overline{z_{1}}+\overline{z_{2}}$	$\overline{z_{1}}-\overline{z_{2}}$	$\overline{z_{1}+z_{2}}$	
+q-619c9c0314759f	1	"$For z ∈ C \frac{z+\overline{z}}{2} is equal to""$"	Re (z)	Im (z)	$\overline{z}$	|z|	
+q-303dca350182fb	2	What is the domain of f(x) = $\sqrt{x^{2}-9 }$	(− ∞, + ∞)	(− ∞, − 3) ∪ [3, + ∞)	[− 3, 3]	(0, + ∞)	
+q-32456224f63079	2	Given P(x) = x3 + x2 + 2x + 1, what is P(4)?	81	85	89	93	
+q-461138b3bb85ee	2	Given f (x) = x3 - 2x2 + 4x - 1, what is f (0)?	0	-1	1	2	
+q-812145ba68cff3	2	$Domain of g(x) = \frac{x+2}{3-x}$	R − {3}	R − {−2}	R − {0}	R	
+q-13c281cbc51c30	2	$The range of f(x) = \frac{x}{x^{2}-4} is$.	(− ∞, + ∞)	(− ∞, 0) ∪ (3, + ∞)	[− 2, 2]	(0, + ∞)	
+q-737e21428de069	3	Inverse of y = x2, x < 0, is:	$\sqrt{x}$	$- \sqrt{x}$	$\sqrt{x} / 2$	$-\sqrt{x} / 2$	
+q-b2f275f908bc60	3	Domain of x2 + 4x + 3, x ≥ - 2 is:	[2, ∞)	[-2, ∞)	[-2, -∞)	[2, -∞)	
+q-2b469713f2c149	3	Standard form of quadratic function is:	f(x) = ax2 + bx − c	f(x) = ax2 + bx + c	f(x) = ax2 − bx + c	f(x) = ax2 + c	
+q-99058cc3c4a41a	3	Quadratic model (regression) is P(x) = x3 + 7k, it is filled at x = −1, find kkk:	7	-1	$\frac{1}{7 }$	$- \frac{1}{7 }$	
+q-fbbb16965db12a	3	Intersection of y = 3x +2 and y = -x + 6:	(1, 5)	(2, 8)	(-1, -1)	(0, 6)	
+q-0b22a8a41fb728	3	The graph of y = $\sqrt[3]{x} passes through:$	(0, 0)	(2, 2)	Quadrants II and III only	Quadrants I and IV only	
+q-60f75295bd201c	3	Domain of f-1x = domain of:	Domain of f-1x	Range of f-1x	Domain f(x)	Range of f(x)	
+q-fef15472ba5b47	3	A linear and quadratic function can intersect at most:	1 point	2 points	3 points	Infinite points	
+q-70c0c9fb6a376d	3	A function f is one-to-one if:	It passes the vertical line test	f (x1) = f (x2) ⇒ x1 = x2	Its range equals its codomain	It is piecewise-defined	
+q-e77585cba1b718	3	For quadratic function f(x) = ax2 + bx + c, if a > 0, then vertex is a:	Maximum	Minimum	May be both	None	
+q-6ed5d51937080c	3	For quadratic function f(x) = ax2 + bx + c, if a < 0, then vertex is a:	Maximum	Minimum	May be both	None	
+q-18ec350b57bc86	3	The function f (x) = x + 1 is:	Only injective	Only surjective	Bijective	Neither	
+q-52c270047463fd	3	What is the inverse of x2 + 3x + 3 is:	$2 ± \sqrt{1+x }$	$2 ± \sqrt{1-x }$	$2 ± \sqrt{-1+x }$	$- 2 ± \sqrt{1+x }$	
+q-b954a72288a444	3	$The graph of y = \sqrt{x} is:$	A straight line	A parabola opening sideways	A curve in the first quadrant only	Symmetric about the y-axis	
+q-5d669e573fefb3	3	"If domain of a function f(x) is [3, ∞), what is the range of f-1 (x) is"""	[-3, ∞)	[3, ∞)	[3, -∞)	[-3, -∞)	
+q-9863f873b346bf	3	f(x) = x2 is ____________ function.	even	odd	both	none	
+q-b39f12bcda3208	3	Exponential growth model P(t) = P0ert. If P0 = 5000 and r = 0.05, P(10) ≈?	Rs. 8244	Rs. 7500	Rs. 6000	Rs. 5000	
+q-8449467d5e66c1	3	Pollutant decay C(t) = $\frac{100}{\sqrt{t+1 }}. After 4 days, concentration ≈ ?$	44.72 ppm	10 ppm	20 ppm	50 ppm	
+q-0d9c1a68f7758d	4	Determinant is only possible for _____ matrix:	Square	Rectangular	Row	Column	
+q-2df636ac508082	4	In matrices, A + 0 =:	0	I	A	B	
+q-5d74aee515c8f9	4	An equation is an equation in which the variable appears inside a radical:	Radical	Rational	Irrational	All of these	
+q-613a987f6b4292	4	In matrices, A + B and B + A are:	Equal	Not equal	Always equal	All of these	
+q-53707bb075570d	4	In matrices, AB and BA are:	Equal	Not equal	Always equal	All of these	
+q-82b89c14a42373	4	The breadth of a rectangle is 6 meters less than its length. If the area is 540 square meters, find the dimensions.	30m, 24m	27m, 20m	36m, 15m	24m, 18m	
+q-620e2e52eaec42	4	For subtraction of matrices, _____ must be same:	Order	Corresponding elements	Both a and b	None of these	
+q-e02a0d313c73eb	4	A matrix having different number of rows and columns is called _____ matrix.	Row	Column	Rectangular	Square	
+q-defd5f705b5deb	4	In matrices, (A + B) + C and A + (B + C) are:	Equal	Not equal	Always equal	All of these	
+q-b5ca82eb6efabc	4	A room is 4 meters longer than it is wide. If its area is 320 square meters, find the length and width.	20m, 16m	24m, 12m	18m, 14m	22m, 14m	
+q-04a33165760066	4	The length of rectangle is 2 meters more than its breadth. If the area of the rectangle is 48 square meters, its length and breadth:	7m, 6m	8m, 8m	8m, 6m	9m, 7m	
+q-1b78f990ea0fa5	4	For reflection of matrix over x-axis, we have to multiply with:	$\begin{bmatrix}1&0\\0&1 \\ \end{bmatrix}$	$\begin{bmatrix}1&0\\-1&0 \\ \end{bmatrix}$	$\begin{bmatrix}1&0\\0&-1 \\ \end{bmatrix}$	$\begin{bmatrix}1&1\\1&0 \\ \end{bmatrix}$	
+q-104e124678c626	4	For reflection of matrix over line y = x we have to multiply with:	$\begin{bmatrix}1&0\\0&1 \\ \end{bmatrix}$	$\begin{bmatrix}0&1\\1&0 \\ \end{bmatrix}$	$\begin{bmatrix}-1&0\\0&-1 \\ \end{bmatrix}$	$\begin{bmatrix}1&0\\0&-1 \\ \end{bmatrix}$	
+q-dda7bef2402a51	4	For addition of matrices, _____ must be same:	Order	Corresponding elements	Both a and b	None of these	
+q-f055e21d58c7a8	4	In matrices, AI =:	0	I	A	B	
+q-d6b83c4ae29600	4	The length of a hall is 8 meters more than its width. If the area is 384 square meters, find the dimension.	16m, 24m	20m, 12m	24m, 16m	28m, 10m	
+q-c6ac8833968513	4	The length of a rectangular park is 10 meters more than its breadth. If the area is 600 square meters, find the length and breadth.	20m, 30m	25m, 15m	30m, 20m	40m, 15m	
+q-4ded711f1e99fc	4	A matrix having one row is called _________ matrix.	Row	Column	Rectangular	Square	
+q-5540cd94ec451d	4	For equal matrices, _____ must be same:	Order	Corresponding elements	Both a and b	None of these	
+q-7dc41ddbb26e3b	4	In unit matrix, number of diagonal entries are:	1	Same	Different	Zero	
+q-6b2ec333199f3a	4	The length of a rectangular garden is 12 meters more than its breadth. If the area is 432 square meters, find the length and breadth.	30m, 18m	27m, 16m	24m, 12m	36m, 12m	
+q-a3a4155465d198	4	In unit matrix, number of non-diagonal entries are:	1	Same	Different	Zero	
+q-b7cec671a9964e	4	In scalar matrix, number of diagonal entries are:	1	Same	Different	Zero	
+q-b13a9730d4df35	4	In null matrix, _____ entries are 0:	1	2	3	All	
+q-40bbed3bcd4bfb	4	A matrix having one column is called _________ matrix.	Row	Column	Rectangular	Square	
+q-70bdcc9f6a0af9	4	A matrix having same number of rows and columns is called _____ matrix.	Row	Column	Rectangular	Square	
+q-ebd9593cec0e51	5	Matrix A has order 3 × 2, and B has 2 × 3, what is order of AB?	2 × 2	3 × 2	3 × 3	Not possible	
+q-136ef79b687746	5	For a singular matrix A, inverse =	0	26	- 26	Not possible	
+q-273cac82782d4c	5	An equation that involves rational expression, which are fractions with polynomials in the numerator, the denominator, or both:	Radical Equation	Rational Equation	Irrational Equation	All of these	
+q-5f847c34c5e93c	5	A system of linear equations is said to be inconsistent if the system has no solution:	Consistent	Inconsistent	Both a and b	None	
+q-749e6af0e82a85	5	$\frac{x^{3}}{1-x^{4}} is ___________ fraction$.	Proper fraction	Improper	Both a & b	None of these	
+q-d82d91acacd4b9	5	For a matrix $\begin{bmatrix}0&3&2\\5&1&-8\\0&7&1 \\ \end{bmatrix} , find A22 = :$	0	12	-12	10	
+q-653dd49d88ce05	5	If the degree of numerator is less than the degree of denominator, fraction is:	Proper	Improper	Both a and b	None	
+q-b36bb854b60edf	5	A system of linear equations is said to be ___________ if the system has a unique solution or has infinitely many solutions:	Consistent	Inconsistent	Both a and b	None	
+q-c2eb032404b761	5	For a matrix $\begin{bmatrix}0&3&2\\5&1&-8\\5&1&-8 \\ \end{bmatrix}, find M31 = :$	0	26	-26	16	
+q-d761a682e3924e	5	For a non-singular matrix A, inverse =	Adj / det A	Adj + det A	Adj – det A	Not possible	
+q-0d716d5e3ef7cd	5	$\begin{bmatrix}1&0&0\\0&1&0\\0&0&1\\ \end{bmatrix} is in ___________ form = :$	Echelon	Reduce echelon	Both a & b	None	
+q-c200d999d3113e	5	Number of non-zero rows in reduced echelon form:	Order	Rank	Both a & b	None	
+q-1dc5cedf4a696d	5	$\begin{bmatrix}0&3&2\\5&1&-8\\5&1&-8 \\ \end{bmatrix} is ________ triangular = :$	Upper	Lower	Both	None	
+q-60a6c4a4305a9c	5	For a matrix $\begin{bmatrix}0&3&2\\5&1&-8\\5&1&-8 \\ \end{bmatrix}, determinant = :$	0	26	- 26	16	
+q-c0251ed6cc8d89	5	If the degree of numerator is equal to the degree of denominator, fraction is:	Proper	Improper	Both a and b	None	
+q-ba5941b6dd5902	5	$\frac{x^{4}}{1-x^{4}} is ___________ fraction$.	Fraction	Proper	Improper	None of these	
+q-9fe5f3dd3d1c48	5	$\begin{bmatrix}1&3&5\\0&1&0\\0&0&-8 \\ \end{bmatrix} is ___________ triangular = :$	Upper	Lower	Both	None	
+q-4abb10cacfb074	5	For a matrix $\begin{bmatrix}0&3&2\\5&1&-8\\5&1&-8 \\ \end{bmatrix}, find M22 = :$	0	12	-12	10	
+q-30de2f40b9dffd	5	If the degree of numerator is greater than the degree of denominator, fraction is:	Proper	Improper	Both a and b	None	
+q-b322fe0514130c	5	What is meant by a trivial solution of a homogeneous system of linear equations?	A solution where all variables are zero	A solution where at least one variable is non-zero	A solution with no values	A solution with only constant terms	
+q-9510e23104b0af	5	Matrix A has order 3 × 2, what is order of transpose of A?	3 × 2	3 × 3	2 × 3	2 × 2	
+q-de8eeda81d7695	5	Matrix A has order 3 × 2, and B has 3 × 2, what is order of AB?	3 × 2	3 × 3	2 × 3	Not possible	
+q-02858ea159b97c	5	$\begin{bmatrix}1&0&0\\5&1&0\\5&1&-8 \\ \end{bmatrix} is ___________ triangular = :$	Upper	Lower	Both	None	
+q-f4fe7fb57c9860	5	For a matrix $\begin{bmatrix}0&3&2\\5&1&-8\\0&0&0 \\ \end{bmatrix}, find A31 = :$	0	26	-26	16	
+q-f4eae9ddbfa53a	5	_________ is the process of converting a message into a specific formet using a code.	Formatting	Matrix	Coding	None	
+q-1feb56162cdb2f	5	$\frac{2x+1}{x+1 } is ___________ fraction$.	Proper	Improper	May be both	None of these	
+q-04bba36a3f3e66	5	$\begin{bmatrix}1&3&5\\0&1&2\\0&0&1 \\ \end{bmatrix} is in ____________ form = :$	Echelon	Reduce echelon	Both a & b	None	
+q-96b91c5016b74b	5	For reflection of matrix over y-axis, we have to multiply with:	$\begin{bmatrix}-1&0\\0&1 \\ \end{bmatrix}$	$\begin{bmatrix}1&0\\0&1 \\ \end{bmatrix}$	$\begin{bmatrix}1&0\\0&-1 \\ \end{bmatrix}$	None of these	
+q-3ee174aea4465d	6	Next two terms in 3, 1, -1, -3 are:	-5, -7	4, -5	-4, -6	24, 28	
+q-e8b166b03ed255	6	First term in an = 3n - 6 is:	3	-2	-3	-5	
+q-f9037c09da9de4	6	Number of terms in (4 + x)9 is:	7	8	9	10	
+q-d2ef1cdd721439	6	What is the sum of the first 3 terms of the G.P: 2, 4, 8?	10	12	14	16	
+q-be4d70e20f8e40	6	Third term in an = 3n2 + 6 is:	33	-23	-33	-53	
+q-2d27665cee31da	6	If the sum of the first 8 terms of an arithmetic series is 208, and the first term is 4, what is the 8th term?	42	44	46	48	
+q-26817b554d9432	6	What is the common ratio in the geometric sequence: 2, 6, 18, 54?	2	3	4	5	
+q-a22cf395fa9568	6	A sequence which consists of an infinite number of terms is called a:	Finite	Infinite	Both a and b	None of these	
+q-6284880dae07f1	6	For geometric series:	r < 1	r > 1	r = 1	r ≠ 1	
+q-5bdbbf56b8c727	6	|x2 + 3| < 7 means:	x2 + 3 < 7	x2 + 3 > -7	x2 + 3 = 7	Both A & B	
+q-fc345de06aa9ca	6	Which of the following is a geometric progression?	2, 4, 6, 8	3, 6, 12, 24	1, 2, 3, 4	All of these	
+q-4cc0402fd5c5cb	6	Sum of G.P is _______________:	$\frac{a_{1}\left (a-r^{n}\right )}{r-1}$	$\frac{a_{1}\left (1-r^{n}\right )}{1-r}$	$\frac{a_{1}}{1-r}$	None of these	
+q-a4e98321b0d3bf	6	What is the common difference of the arithmetic sequence 9, 16, 23,...?	7	8	9	10	
+q-f08aaef2e2c56b	6	If 2x, x + 8, 3x + 1 are in A.P., find the value of x:	3	2	4	5	
+q-917fed676b3d11	6	Sum of sequence is called:	Sum	Arithmetic sequence	Series	All of these	
+q-91171c20179c56	6	Which of the following is not a geometric progression?	1, 3, 9, 27	5, 10, 20, 40	4, 8, 12, 16	2, 6, 18, 54	
+q-572a2506fff88d	6	The 18th term of a sequence is 36 and the 30th term is 499. What is the common difference d?	10	11	12	13	
+q-c498a6fdeb9bec	6	If a, b, c are in Harmonic Progression, then:	a + c = 2b	a, b, c are in Geometric Progression	b = (a + c)/2	1/a, 1/b, 1/c are in Arithmetic Progression	
+q-936f0e4886629f	6	Trains arrive at a railway station at a rate of 40 trains every day. What will be the sequence?	10, 20, 30, 40,....	5, 10, 15, 20,....	40, 80, 120, 160,....	4, 8, 12, 16,.....	
+q-a13fa931a581be	6	2, 5, 8, 11, 14, 17, 20, 23,... is a _____ sequence.	Finite	Infinite	Both a and b	None of these	
+q-c55713151abcf8	6	If 2 and x are two positive numbers such that their geometric mean is 6, what is x?	12	14	16	18	
+q-4658cb88a4a593	6	The 4th term of a G.P is 144 and the common ratio is 3. What is the sum of the first 5 terms?	242	142	42	440	
+q-71355d9cb5806b	6	If 12 and 20 are two terms of an arithmetic sequence, what is their arithmetic mean?	14	15	16	17	
+q-7642db7f9d2d14	6	A systematic arrangement of numbers according to a given rule is called:	Sequence	Term	Arrangement	Order	
+q-e996cc74b5f2d8	6	Arithmetic mean between $\sqrt{2} = 3 \sqrt{2}$	$3\sqrt{2}$	$2\sqrt{2}$	$\sqrt{2}$	$4\sqrt{2}$	
+q-d944b48fd180cc	6	The sum of the first 20 terms of an arithmetic series is 710. If the first term is 5, what is the common difference?	3	3.21	4.21	4.31	
+q-a914676d9d9333	6	If the 5th term of an arithmetic series is 18 and the 10th term is 33, what is the sum of the first 10 terms?	175	158	195	205	
+q-43a3ec35c0ce92	6	Common difference in 3, 6, 9, 12, 15... is:	2	3	4	5	
+q-385526bb73d7d0	6	If k is a real number, then k (a, b) is equal to:	(a, kb)	(a, k)	(ka, kb)	(kb, ka)	
+q-258a4ffbc97fce	6	What is the sum to infinity of the G.P: 1 +... +... +?	1	2	3	4	
+q-45cc0c6560feeb	6	Which of the following is the 12th term of the sequence 3, 8, -2,...?	-43	-45	-47	-49	
+q-ecf5a93165824a	6	Insert two harmonic means between 2 and 6. The means are:	3 and 4	2.4 and 3.6	12/5 and 60/17	None	
+q-315eb6937b4696	6	C(5, 2) equals:	10	20	5	15	
+q-5be7bbbea71905	6	Find the 14th term of an arithmetic sequence with a1 = 3, d = 7:	94	96	98	100	
+q-62d45ac354757c	6	What is the sum of the first 10 terms of the arithmetic series: 2 + 5 + 8 +...?	135	145	155	165	
+q-c610309faa5810	6	The numbers in a sequence are called its:	Order	Terms	Sequence	Arrangement	
+q-8b4c886c658c05	6	If the harmonic mean of two numbers is 10 and one of the numbers is 20, the other number is:	5/3	10/3	15	20/3	
+q-d31000f42974d8	6	A sequence which consists of a finite number of terms is called a:	Finite	Infinite	Both a and b	None of these	
+q-58106583d73eac	6	The arithmetic mean of two numbers is 25. If one number is 18, what is the other number?	28	30	32	34	
+q-a90e71c563bbc5	6	In the G.P: 3, 6, 12, 24, what is the 6th term?	90	48	96	192	
+q-f995af97168886	6	The geometric mean of 3 and 27 is:	9	81	3	16	
+q-f82c6ee84028f8	6	If a, b, c are in geometric progression, what is G?	a + b	(a + b)/2	(a - b)	$\sqrt{ab}$	
+q-506c3af3847326	6	Is 301 term of the arithmetic sequence 5, 11, 17,...?	Yes	No	May be or not	None of these	
+q-fedd861fe5e425	6	Vehicles arrive at a toll booth at a rate of 1 car every 5 minutes. What will be the sequence?	2, 4, 6, 8....	4, 8, 12, 16....	10, 20, 30, 40....	5, 10, 15, 20....	
+q-5d0c52467d39a3	6	Arithmetic mean between 4 and 10 =:	3	5	7	9	
+q-21a64bba913cdc	6	In Pascal’s triangle, each number is the sum of:	Two numbers to its left and right	The two numbers directly above it	Three numbers in the previous row	Only one number above it	
+q-c57532a2a20452	6	If the first term a1 = 2 and the common difference d = 13, what are the first two terms?	2, 4	2, 3	2, 15	2, 16	
+q-9ab4293e02735a	6	What is the geometric mean of 4 and 16?	8	-8	16	-16	
+q-b944e861c786a0	6	Example of arithmetico-geometric series:	2 + 4 + 6 + 8 +....	1 + 2x + 3x2 + 4x3 +....	x + x2 + x3 + x4 +....	3 + 9 + 27 + 81 +....	
+q-9e341422f1944b	6	If A is harmonic, G is geometric and H is harmonic mean, then G2 =	A.H2	A/H	A.H	None	
+q-9412230be642ff	6	The harmonic mean between 4 and 6 is:	5	4.8	4.9	4.5	
+q-59bcb0990c18e2	6	What is the nth term of a Harmonic Progression if its reciprocal terms form an AP with first term A and common difference d:	1/(A + (n - 1d)	A + (n - 1)d	1/(An + d)	A/(1 + nd)	
+q-834b9db9ac7733	6	What is the 5th term of the G.P: 1, 2, 4, 8...?	10	12	14	16	
+q-e59a2936fd04f2	6	Next two terms in 12, 16, 20 are:	24, 26	27, 20	24, 28	None of these	
+q-eaf0b7c23126cd	6	The reciprocal of a Harmonic Progression is:	Arithmetic Progression	Harmonic Progression	Geometric Progression	None of the above	
+q-e6f150ab1b3e4c	6	Find the sum of the first 4 terms of the G.P: 3, 6, 12,...	40	45	50	55	
+q-2e135ddad23f87	6	Sn = N1 if:	r < 1	r > 1	r = 1	r ≠ 1	
+q-7281bc1a415797	7	What is the value of C(10, 0)?	0	1	10	Undefined	
+q-ca4030a396b4ff	7	What is the value of 3! × 2!?	6	12	720	7200	
+q-1c164f192f2a77	7	What is the number of permutations of the word 'MISSISSIPPI'?	34600	34650	34500	34620	
+q-32112e8573f486	7	How many distinct permutations of 'AABB'?	6	12	24	4	
+q-562158629d8ca5	7	What is the permutation of 7 objects taken 3 at a time?	210	35	5040	120	
+q-7deaa1fa8cf440	7	"How many different 3-letter arrangements can be made from the word ""CAT""?"	3	6	9	12	
+q-82eaf6a05b4a2e	7	What is the value of 5!?	20	60	120	100	
+q-5bc344409cd7a9	7	What is the value of C(6, 3)?	10	15	20	12	
+q-67d229ca0cfd61	7	In diagonal matrix, number of non-diagonal entries are:	1	Same	Different	Zero	
+q-1ac48cfff6ce75	7	How many ways can the letters of the word 'BALLOON' be arranged?	1260	2520	840	2100	
+q-cb017a7618a9d7	7	To buy furniture, Ali borrowed Rs. 50,000 at 8% interest for 1 year. How much interest he will pay in two years?	4000	6000	8000	10,000	
+q-758da67b791bec	7	How many permutations of the word 'LEVEL' are there?	60	120	30	20	
+q-2901ff3062223f	7	What is the formula for combinations?	n! / n!	n! / (r! × (n - r)!)	r! / n!	(n - r)! / n!	
+q-a9fed4a57b808a	7	In how many ways can the letters of 'GARDEN' be arranged if 'A' and 'E' must come together?	240	360	480	720	
+q-dfd4fd24590f56	7	If n! = 120, what is the value of n?	4	5	6	7	
+q-710f0e8b9185f4	7	In how many ways can the word 'TATTOO' be arranged?	120	180	90	60	
+q-c91396a491b58a	7	The word 'SUCCESS' has how many distinct permutations?	420	2520	630	180	
+q-fbedf1ff5969a0	7	What is the value of 9! / (7! × 2!)?	36	72	18	24	
+q-6b2290777682c1	7	In 'COMMITTEE', how many total letters are repeated?	3	4	5	6	
+q-7850d8935c81ed	7	What is the value of 0!?	0	1	Undefined	Not defined	
+q-5a4a05ff2a24bb	7	In how many ways can 5 different books be arranged on a shelf?	20	60	120	240	
+q-e40c3ffea9321b	7	Which one is not a permutation?	Arranging letters	Selecting a committee	Seating people	Organizing books	
+q-027256d5f2b447	7	Which of the following sequences is a Harmonic Progression?	1, 1/2, 1/3, 1/4	2, 4, 6, 8	1, 3, 5, 7	2, 3, 5, 7	
+q-a5ccb62c6a4037	7	How many ways can 3 people be arranged in a line?	6	3	9	12	
+q-eab50ed80a4f8c	7	If you have 7 books and want to select 3, how many combinations are there?	210	35	120	84	
+q-14b6c4dc394109	7	How many 4-digit numbers can be formed using 1, 2, 3, 4 with no repetition?	24	12	256	16	
+q-7c363a6e5a5cf3	7	What is the number of distinct permutations of 'BOOKKEEPER'?	151200	302400	604800	75600	
+q-996e67490d73fb	7	What is the number of ways to arrange 4 distinct books on a shelf?	16	12	24	8	
+q-38c1e398665e75	7	What is the formula for the number of permutations of r distinct objects taken r at a time?	n! / (n - r)!	n! / r!	r! / n!	(n + r)!	
+q-e7d5d03f604720	7	Repeated objects reduce the total number of permutations. TRUE or FALSE?	TRUE	FALSE	Depends on position	Only when objects are more than 3	
+q-4257a0d09a78f9	7	Amina invests Rs. 100,000 at 7% interest annually. What will be the interest amount after 1 year?	6000	5000	7000	9000	
+q-edbae19f427f8b	7	If n = 6 and r = 2, what is P(n, r)?	12	30	36	720	
+q-fdc41b23d38be9	8	The sum of the elements in the 4th row of Pascal’s triangle is:	8	16	32	64	
+q-398f346db80fe6	8	Remainder when x3 − x is divided by x + 3:	-24	-26	-28	-30	
+q-429c8a501cda6b	8	x − 2 is a factor of x3 − 7x + 6, true or false?	True	False	Both a and b	None of these	
+q-813d36300a8527	8	In the expansion of (1 − x)−4, the coefficient of x3 is:	20	10	-20	15	
+q-872e9c88972ce1	8	How many ways can you choose 3 people from a group of 5?	10	15	20	30	
+q-b6477ceda41232	8	The value of (1.001)4 using binomial theorem up to 2 terms is:	1.004	1.008	1.006	1.002	
+q-5ccc0c54ce5258	8	Remainder when x2 + 1 is divided by x − 1:	2	3	4	5	
+q-1bda70b38372e0	8	The binomial coefficient $\begin{pmatrix}5\\11 \end{pmatrix} can be found in which row of Pascal’s triangle?$	4th row	5th row	6th row	3rd row	
+q-87eafda2c518b5	8	$\sum_{k=1}^{n} k2 = ?$	$\frac{n\left (n+1\right )\left (2n+1\right )}{6}$	$\frac{n\left (n-1\right )\left (2n+1\right )}{2}$	$\frac{\left (n+1\right )}{2}$	$\frac{n\left (n\right )}{2}$	
+q-9cb20e440cd909	8	The coefficient of the 3rd last term in the expansion of (1 + x)300 is:	277	44850	303	4305600	
+q-f2c6c14e409780	8	In the expansion of (a + b)20, a term is at the 11th position. Its position from the end is:	9th	10th	11th	12th	
+q-97ab972ac093ff	8	If the third term in the expansion of (1+x)1 is - $\frac{1}{8 } x2, then the value of p is:$	2	1/2	4	3	
+q-61eb314a6f7ce6	8	Real-life application of mathematical induction can be seen in:	Algorithm correctness in computer science	Weather prediction	Speed of light measurement	Tuning musical instruments	
+q-c77e96ce6dfb30	8	Which of the following is the best use of binomial theorem in mathematics?	To solve quadratic equations	To expand powers of binomials	To draw graphs	To calculate derivatives	
+q-1af282866ff059	8	(9.9)10 can be written as:	(10 − 0.1)10	(10 − 0.01)10	(10 + 0.1)10	(10 + 0.01)10	
+q-6baabca9355ad8	8	$\sum_{k=1}^{n} 1= ?$	1	2	3	n	
+q-0d65c4acd6281d	8	1 + ω + ω2 is equal to:	0	1	ω	ω2	
+q-63244c812fd396	8	The greatest coefficient in the expansion of (1 + x)10 is:	2x	210	$\begin{pmatrix}10\\5 \end{pmatrix}$	$\begin{pmatrix}10\\6 \end{pmatrix}$	
+q-b08cff978df307	8	$\begin{pmatrix}11\\0 \end{pmatrix}+\begin{pmatrix}11\\2 \end{pmatrix}+\begin{pmatrix}11\\4 \end{pmatrix}+...+\begin{pmatrix}11\\10 \end{pmatrix} is equal to:$	211	212	210	211 - 1	
+q-66155e89b5c54b	8	1 + 2x + 3x2 + 4x3 +....α =:	$\frac{1}{1-x}$	$\frac{1}{\left (1-x\right )^{2}}$	$\frac{1}{1+x }$	$\frac{1}{\left (1+x \right )^{2}}$	
+q-6642d58a3e0e80	8	Mathematical induction is used to check a proposition for all n, where n is a:	Real number	Rational number	Integer	Positive integer	
+q-eb4f05139e6a16	8	______ (1494 – 1575) devised the method of induction.	Francesco Mourolico	Newton	Gilleo	None	
+q-bbe9064406b890	8	$For z ∈ C , \frac{1}{2} is equal to:$	$\frac{2}{\left |z\right |}$	$\frac{2}{\left |z\right |^{2}}$	$\frac{\overline{z}}{\left |z\right |}$	$\frac{\overline{z}}{\left |z\right |^{2}}$	
+q-d15dc5a97b51b0	8	If n is an even positive integer, then the middle term in the expansion of (a + b)n is:	$\left ( \frac{n}{2} \right )^{th} term$	$\left ( \frac{n+1}{2 } \right )^{th} term$	$\left ( \frac{n-1}{2 } \right )^{th} term$	$\left ( \frac{n}{2}+1 \right )^{th} term$	
+q-d433e795ded3c6	8	In probability, binomial theorem is used in:	Deriving binomial distribution	Calculating standard deviation	Drawing normal curve	None of the above	
+q-1245a407f326c6	8	Mathematical induction is used to:	Prove equations for all natural numbers	Solve geometry problems	Draw graphs	Convert units	
+q-519baad0135bd2	8	A mathematical statement which is true for all positive integers is also true for all:	Negative integers	Positive numbers	Whole numbers	None	
+q-c596361c9fbfcc	8	Permutations consider the order of selection. Is this TRUE?	Yes	No	Only for distinct objects	Only for identical objects	
+q-0cfcecb0d4c293	8	ω3 is equal to:	0	1	ω	ω2	
+q-7a29b0591066c6	8	Base Case: S(1) is true i.e. S(n) is true for n:	1	2	3	4	
+q-29bb2c8be41a7e	8	i15 is equal to:	1	-1	-i	i	
+q-62c1eee32bb532	8	C(n, r) = C(n, n – r). Is this true?	Yes	No	Only when n > r	Depends on r	
+q-839fccca4a900d	8	The coefficient of xn in the expansion of (1 + x + x2 +... )−n, where n is an even number, is:	1	-n + 1	n	-1	
+q-1a5b25b866bf7f	8	What is 7! divided by 5!?	42	84	210	2420	
+q-fb393e642766d0	8	The binomial series (2 + 3x)−1/2 is valid when:	∣x∣ ≤ 1	∣x∣ < 1	$∣x∣ < \frac{2}{3 }$	$∣x∣ < \frac{3}{2 }$	
+q-c2347abc3806d7	8	What is the middle term in the expansion of (x + y)6?	20x3y3	15x3y3	6x3y3	30x3y3	
+q-c84ee7eaf900ef	8	The binomial theorem is useful in expansion when the exponent is:	Integer only	Negative integer only	Fraction only	Any real number	
+q-d459d4ce58f897	8	How many committees of 3 can be formed from 4 people?	6	8	10	4	
+q-8a98cc7322f5cd	8	Binomial theorem helps in approximating which of the following?	(1.01)5	(2 + 3)5	$\sqrt{2}$	All of these	
+q-d52a9085693491	8	$\frac{2x+3}{\left (x+1\right )\left (x+2\right )} = \frac{A}{x+1}+\frac{B}{x+2}, then A = ?$	1	0	2	4	
+q-34e5ca66883e00	8	The 6th row of Pascal’s triangle corresponds to coefficients of which expansion?	(a + b)5	(a + b)6	(a + b)4	(a + b)3	
+q-72c648d71326f4	8	Which of the following is proven using mathematical induction?	Sum of first n natural numbers	Area of a triangle	Slope of a line	Pythagoras theorem	
+q-77bb1823e8718f	8	The codomain of a function is:	The set of actual outputs	The set of all possible outputs	Always equal to the range	The independent variable	
+q-f9b3bee2d80a22	8	x − 1 is the factor of x2 − x + 1, true or false:	True	False	May be both	None of these	
+q-b48bc4dc61d16c	8	In how many ways can 4 people be seated in a row of 6 chairs?	360	720	120	24	
+q-f5ffdac448b786	8	Which of the following is a real-life use of binomial expansion?	Designing bridges	Predicting inheritance patterns	Estimating interest using compounding	All of the above	
+q-224d1ff7be8c3d	8	$\sum_{k=1}^{n} k3 = ?$	$\left [ \frac{n\left (n+1\right )}{2} \right ]$	$\frac{n\left (n-1\right )}{2}$	$\frac{\left (n+1\right )}{2}$	$\frac{n\left (n\right )}{2}$	
+q-07cfd4cbe7552e	8	The 3rd term in the expansion of (1 − 2x)1/2 is:	− x2	-x \ 2	− x2/2	1/2	
+q-28e93b798d7cb0	8	Which of the following uses binomial theorem for quick calculation?	(1 + 0.1)3	(1 + x)2	(x + y)1	(1 − x)0	
+q-e7ebb357168cad	8	Combinations consider the order of elements. TRUE or FALSE?	TRUE	FALSE	Only sometimes	Depend on elements	
+q-4b5273ca0408bc	8	Which one is an example of a combination?	Arranging books	Selecting team members	Seating students	Creating passwords	
+q-9efdccc4a80b8e	8	The expansion (1 + x)1/2 contains:	Only a finite number of terms	Exactly 5 terms	Infinitely many terms	Only odd powers of x	
+q-4c46cbe47fabdb	9	A model is P(x) = x3 + x2 + 2x + 1. If the observed sales in 3rd month is 40 units:	3	-3	4	-4	
+q-3c76daaf12474a	9	x − 1 is the factor of x2 − 6x + k, find k:	2	3	4	5	
+q-3fe08cb446ab4b	9	$\sqrt{3x } + 7x2 − 8x is:$	A polynomial	Not a polynomial	Both (A) & (B)	None of these	
+q-67dc85517b431f	9	In a regression model, observed – predicted is equal to:	Error	Uncertainty	Accuracy	All of these	
+q-ea8f6981a3386a	9	Find q, if x − 1 is the factor of x3 + qx − 1:	0	1	2	3	
+q-5589de67e23311	9	Remainder when x3 − x2 + x − 1 is divided by x − 2:	2	3	4	5	
+q-bcdefa7e69a439	9	If P(x) is divided by Q(x) and remainder is zero, then Q(x) is called:	Dividend	Quotient	Factor	None	
+q-0740e44768bbee	9	Regression model is P(x) = x2 + ax + 12. It is fitted at x = -3, find 'a':	3	5	7	9	
+q-ee748a6f6d4dad	9	Short cut way of division:	Long division	Short division	Synthetic division	All of these	
+q-262c1f40e82c2e	10	For P(x) = x3 + x2 + 2x + 1, if the observed value at x = 3 is 40, what is the percentage error?	5.5%	6.5%	7.5%	8.5%	
+q-dee2a0242a5859	10	For observed = 84 and predicted = 89, what is the percentage error?	5.9%	6.3%	6.8%	7.1%	
+q-36a65c3e88a614	11	sin (π + 45) =	sin 45	cos 45	-sin 45	-cos 45	
+q-4adb2a54077864	11	Maximum value of 5 + 6 sin 10x:	10	9	11	None	
+q-492770304c4035	11	sin3 α = ______________.	3 sin3 α - 4 sin α	3 sin α - 4 sin3 α	sin2 α - sin α	4 sin α - 3 cos3 α	
+q-45ba4da3b49889	11	$Cos \left ( \frac{\pi }{2}+\alpha \right ) =$	sin α	cos α	-sin α	-cos α	
+q-a9782629a36739	11	sin (450 + 450) =?	1	2	Undefined	0	
+q-531c8147729aca	11	cos2 α - sin2 α = _____________.	cos2 α	1 - 2 sin2 α	Both A & B	None of these	
+q-29f50ebb699ecd	11	$sin \left ( \frac{\pi }{2}-\alpha \right ) =$	sin α	cos α	-sin α	-cos α	
+q-8bdc7269cc2052	11	cos (2π + θ) =:	cos (θ)	-cos (θ)	sin (θ)	-sin (θ)	
+q-93843104c1c347	11	Sin (π - α) =	sin α	cos α	-sin α	-cos α	
+q-11e79258722105	11	sin⁡ 2α = _____________.	2 sin α 2 sin	2 sin α cos α	2 cos α	2 sin2 α - 1	
+q-e01c6a7288097b	11	$Cos \left ( \frac{\pi }{2}-\alpha \right ) =$	sin α	cos α	-sin α	-cos α	
+q-e7254184080fdb	11	sin (300 + 300) =?	0.5	1	0	$\sqrt{3 }/2$	
+q-c7f46c0c44dfc7	11	If 3 sin⁡ θ + 4 cos⁡θ = r sin ⁡(θ + ϕ), r =?	5	4	2	$\sqrt{2}$	
+q-75f8838ecda7f1	11	Cos (π - α) =	sin α	cos α	-sin α	-cos α	
+q-1a71b77a7d488b	11	Maximum value of 5 + 6 sin 2x:	9	10	11	12	
+q-5cf25cfeb3c09c	11	Period of sin x/2:	3π	4π	π/2	π	
+q-64658140b8207e	11	If cos a = 5/13 and sin b = 12/13, then cos (a - b) =?	1	2	3	4	
+q-1d0280dec84711	11	cos2α + cos2β + cos2γ = ___________.	0	1	cos2α	$\sqrt{2}$	
+q-b69baf0afae101	11	Which identity is correct?	cos2θ − sin2θ = cos2θ	sin2θ + cos2θ = sin2θ	sin2θ − cos2θ = cos2θ	tan2θ = sin 2θ	
+q-bdf0396f37cce5	11	cos (π + α) =	Sin α	cos α	-sin α	-cos α	
+q-008044d9b58350	11	Tan (π - α) =	Cot α	tan α	-cot α	-tan α	
+q-4a124a005584a6	11	sin (a + β) sin (a − β) =	sin⁡2 α − sin⁡2 β	cos2 α − cos2 β	Both A & B	None	
+q-8f3b57655ae06a	11	tan 3(300) = __________.	tan 900	cot 00	Undefined	All of these	
+q-02f6e5cbaaa8de	11	What is the distance between the points (3, 4) and (7, 1)?	3	4	5	$\sqrt{27}$	
+q-1868f358d77c72	11	What is the distance between (0, 0) and (–3, 4)?	5	25	1	7	
+q-3542a132964db1	11	$sin \left ( \frac{\pi }{2}+\alpha \right ) =$	sin α	-cos α	-sin α	cos α	
+q-a3c5e45c3731cc	12	Maximum value of -2x2 + 4x + 3 is.	5	6	7	8	
+q-78f404f0c972cb	12	$\displaystyle \lim_{x \to \propto } \left (1+\frac{1}{n}\right )^{n} = _________$	e2	e	0	$\frac{1}{e}$	
+q-18fa6ab52e901b	12	cot (2π + α) =	Cot α	tan α	-cot α	-tan α	
+q-b988f5b2510a24	12	Period of tan x/3:	3π	4π	π/2	π	
+q-44dcde93e17d91	12	What is sin⁡ (a − b) equal to?	sin a cos b − cos a sin b	sin a cos b + cos a sin b	cos a cos b + sin a sin b	sin a sin b − cos a cos b	
+q-8a70d618fb5298	12	A stone's height h(x) = 40 − 10x2. It hits the ground at x =?	1 sec	2 sec	3 sec	4 sec	
+q-b2a92447bda586	12	cos (-θ) =:	cos (θ)	sin (θ)	-sin (θ)	-cos (θ)	
+q-2cfdcea0f16353	12	$\frac{1}{\sqrt{2}} (sin α + cosα) = ___________$.	sin 450	sin (450 + α)	cos (450 + α)	Tan 450	
+q-b157dd532b4eb9	12	If cos⁡ A = 3/5 and cos ⁡B = 4/5, what is is cos (A + B)?	24/25	0	0.92	Cannot be determined	
+q-ffbfd94ea25bf3	12	What is the simplified form of cos⁡ (a + b) + cos ⁡(a − b)?	2cos a cos b	2sin a sin b	0	cos a + cos b	
+q-e0baf38aad7460	12	tan (2π + θ) =:	cos (θ)	tan (θ)	-tan (θ)	-cos (θ)	
+q-ed9dd7a7a77ed1	12	$\sqrt{\frac{1+cos\alpha }{2}} = ____________ $.	sin α	$sin \frac{\alpha }{2}$	$cos \frac{\alpha }{2}$	None of these	
+q-a68f126b14db6d	12	$\displaystyle \lim_{x \to 0} ex = _____________$	0	1	2	3	
+q-3964033ec95c75	12	$\frac{2x+1}{x^{2}-4 } = ________________$.	$\frac{A}{x^{2}-4}+\frac{B}{x}$	$\frac{Ax+B}{x-4 }$	$\frac{A}{x+2}+\frac{B}{x-2 }$	$\frac{A}{x+2}+\frac{B}{x+2 }$	
+q-156726bba83609	12	Period of sin 2x:	3π	2π	π/2	π	
+q-a7ed4d5c7291d0	12	tan (-θ) =:	tan (θ)	-tan (θ)	-cos (θ)	cos (θ)	
+q-002ac2e0822d2d	12	f(x) = −x is _____________ function.	even	odd	both	none	
+q-ae15950565c490	12	Which of the following is equal to cos⁡ (a − b)?	cos a cos b + sin a sin b	cos a cos b − sin a sin b	sin a cos b − cos a cos b	cos a sin b − sin a cos b	
+q-7af4ebdb778dbf	12	$\frac{x^{2}+x+1}{\left (x+2 \right )^{2}} = \frac{A}{x+2}+\frac{B}{\left (x+2 \right )^{2}} + ________________$.	$\frac{Cx+D}{\left (x+2\right )^{3}}$	$\frac{C}{x+2 }$	$\frac{C}{\left (x+2 \right )^{3}}$	$\frac{C}{\left (x+2 \right )^{2}}$	
+q-9860d62087818f	12	If $\displaystyle \lim_{x \to c} f(x) exists and f(c) = \displaystyle \lim_{x \to c} f(x), then the function is _____$	Continuous	Discontinuous	Both A & B	None	
+q-11fb37ca616595	12	Tan (π + 45) =	tan 45	cos 45	-sin 45	-cot 45	
+q-d8ae1b0785286d	12	$\sqrt{\frac{1-cos\alpha }{1+cos\alpha }} = ___________ $.	$cot \frac{\alpha }{2}$	$tan \frac{\alpha }{2}$	$\frac{1}{cot\frac{\alpha }{2}}$	Both B & C	
+q-13aaa820341f39	12	f(x) = 2 + x2 is ______________ function.:	even	odd	both	none	
+q-c35f3a398cacbc	12	$f(x) = \frac{x^{2}-1}{x-1 } is continuous at x = 1$.	True	False	Both A & B	None	
+q-4664fb263eb1bc	12	Minimum value of 5 + 6 sin 2x:	-2	-3	-1	-4	
+q-244f49cb5b4668	12	A piecewise function is defined as: f(x) = $\left\{\begin{matrix}2x+1&,x<0\\x^{2}-1&,x^{3}<0\\ \end{matrix}\right. what is f (-1) ?$	-1	1	-2	0	
+q-4224e86455b870	12	$\frac{4x^{2}+3x+2}{\left (x+1\right )\left (x^{2}+1 \right )} = ______________$.	$\frac{A}{x+1}+\frac{Bx+c}{x^{2}+1}$	$\frac{A}{x^{2}+1}+\frac{Bx+c}{x+1}$	$\frac{A}{x+1}+\frac{Cx+D}{x^{2}+1}$	None of these	
+q-ac7acbce2ea361	12	f(x) = 3x2 − 5x + 4 is continuous at x = 1.	True	False	Both A & B	None	
+q-43ee086d09e9c8	12	Period of tan 2x:	3π	-3π	π/2	π	
+q-9caad9be5e95c6	12	Period of sec x/3:	6π	4π	π/2	π	
+q-4e7c55b6c2c88f	12	$\displaystyle \lim_{x \to-\propto } \frac{2n+3}{n+1 } = ___________$	0	1	2	3	
+q-e55420324bc5c5	12	(x + 1)2 = x2 + 2x + 1 is an ____________.	Identity	Not identity	Both a & b	None of these	
+q-df530141ea831f	12	$2sin2 \left ( \frac{P+Q}{2 } \right ) cos2 \left ( \frac{P-Q}{2 } \right )$	sin P - sin Q	sin2 P + sin2 Q	cos P + cos Q	cos Q - cos P	
+q-17b4c908f3775a	12	sin(−θ) =	-sin (θ)	sin (θ)	cos (θ)	-cos (θ)	
+q-bfefcfb960e923	12	$\displaystyle \lim_{x \to-2 } (x2 + 2x - 1) =$	0	-1	-2	-3	
+q-36f2278842ebed	12	Left limit of 2x + 1 is _____ for x→3:	6	5	7	9	
+q-055948331778a4	12	What is the value of cos ⁡(600 + 300)?	0.5	3/2	0	-0.5	
+q-3faad40472f365	12	$For f( x) = f(x) = tan x, \frac{f\left (a+h\right )-f\left (a\right )}{h} approaches:$	sec2 a	tan a	sin a	cos a	
+q-a66c9f8df25204	12	$\frac{5x+7}{\left (x-3\right )^{2}} = ______________$.	$\frac{A}{x-3}+\frac{B}{x-3 }$	$\frac{A}{x-3}+\frac{B}{\left (x-3\right )^{2}}$	$\frac{A}{x+3}+\frac{B}{x-3 }$	$\frac{A}{x-3}+\frac{B}{x+3 }$	
+q-80e4564c069a23	12	$\displaystyle \lim_{x \to 0} (5x+7) =$	2	3	4	7	
+q-931ec5b29a6c83	12	sin (a + b) - sin (a - b) =?	2 cos a sin b	2 sin a cos b	2 cos b sin a	2 sin b cos a	
+q-aaba235ed72164	12	cot (π + α) =	Cot α	tan α	-cot α	-tan α	
+q-e0d30ffece3193	12	tan (a − b) equals	(tan − tan b) / (1 + tan a tan b)	(tan + tan b) / (1 - tan a tan b)	(tan a − tan b) / (1 − tan a tan b)	tan a tan b	
+q-b39ee85be42515	12	Maximum value of 5 - 3 cos 2x:	2	3	4	5	
+q-c5f650f74edeb0	12	$\displaystyle \lim_{x \to 0} (1+x)1/x = _____________$	e	e2	0	1	
+q-1926e2904d9096	12	Minimum value of 5 - 6 cos 2x:	12	13	11	14	
+q-f72f002d52b265	12	$\displaystyle \lim_{x \to 0} C =_____________$	a	0	c	-c	
+q-c5360955f4693f	12	$\displaystyle \lim_{x \to 3} \frac{x-3}{\sqrt{x}-\sqrt{3}} = _______________$	$\sqrt{3}$	$2\sqrt{3}$	$-2\sqrt{3}$	None of these	
+q-9d6c63f43c794b	12	Minimum value of 4 + 6 cos 2x:	-2	-3	-∞	None	
+q-5b1ad87707c315	12	sin 150 = _____________.	sin (900 - 750)	co (900 - 750)	Both A & B	None of these	
+q-a5cd3ca8a02a98	12	sin2 α = _____________.	$\frac{1+cos2\alpha }{2}$	$\frac{1-cos2\alpha }{2}$	$\frac{1+sin2\alpha }{2}$	$\frac{1-sin2\alpha }{2 }$	
+q-03e1a3dfaa7888	12	$\displaystyle \lim_{\theta \to 0} \frac{sin6\theta }{\theta } = ____________$	6	1	0	$\frac{1}{6}$	
+q-7428f0193a1de6	12	Minimum value of 5 + 6 tan 2x:	-2	-3	-∞	none	
+q-877cee521773cf	12	$\displaystyle \lim_{x \to a} [f(x)]n = ___________$	$\displaystyle \lim_{x \to a} [f(x)]n$	$\left [ \displaystyle \lim_{x \to a}f\left (x\right ) \right ]^{n}$	Both A & B	None	
+q-c8794c0ac7b987	12	$\displaystyle \lim_{x \to 2} \frac{x^{2}-x}{x-2 } = __________$	0	4	2	None	
+q-e8bdaf2c8ccc96	12	Maximum value of 2x2 + 4x + 3 is:	5	6	7	Infinity	
+q-9ddbe2ec8a20f2	12	Cos 110 + cos 150 = ____________.	2 cos 260 cos 130	2 cos 130 cos 20	2 cos 130 cos 260	2 cos 130 cos 100	
+q-20ae4619403fd3	12	$\displaystyle \lim_{t \to 0} Ao e-kt = _____$	e	1	A0	A0e1	
+q-989671ade58817	12	$\frac{4x+7}{\left (x^{2}+7\right )\left (x+1\right )} = ______________$.	$\frac{A}{x+1}+\frac{Bx+C}{x+1}$	$\frac{A}{x+1}+\frac{B}{x^{2}+7}$	$\frac{A}{x^{2}+7}+\frac{Bx+7}{x+1 }$	None of these	
+q-aaee6b6bb24323	12	If sin ⁡a = 3/5 and cos ⁡b = 4/5, what is sin ⁡(a + b)?	12/25	14/25	22/25	24/25	
+q-c646bd563c74eb	12	Solution of x2 - 2x - 1 = 0 is:	${1 ± \sqrt{2}}$	${-1 ± \sqrt{2}}$	${1 ± \sqrt{-2 }}$	${-1 ± \sqrt{-2 }}$	
+q-86b6b065b7a862	12	$\displaystyle \lim_{x \to 0} (2x - 3)3 =_____________$	-9	-6	9	-4	
+q-297178dc21e937	12	tan (a + b) equals:	(tan + tan b) / (1 − tan a tan b)	(tan a + tan b) / (1 − tan a tan b)	tan a tan b	(tan ⁡a - tan⁡ b) / (1 + tan a tan b)	
+q-de6a02dd5fe09d	12	$\displaystyle \lim_{x \to 4} (4x2 - 7x) =$	36	64	44	None	
+q-6b25adbf9c2504	12	f(x) = −x2 is:	even	odd	both	none	
+q-6c4e618cdde196	12	f(x) = x3 is ____________ function.	even	odd	both	none	
+q-bcdd3d816ab23a	12	$\displaystyle \lim_{x \to 0} (1+2n)1/n = ___________$	e	e2	e3	None	
+q-28ae4cdafd5390	12	$\displaystyle \lim_{x \to 1} (2x2+1) =$	2	3	4	5	
+q-ed636a79f9142f	12	$\displaystyle \lim_{x \to 0} (1+x) = ___________$	0	1	2	3	
+q-d78f4ed38d5481	12	$Tan \left ( \frac{\pi }{2}+\alpha \right ) =$	cot α	tan α	-cot α	-tan α	
+q-26e0ba18173ec9	12	cos (a + b) - cos (a - b) =?	-2 sin a sin b	2 cos a sin b	2 sin a sin b	-2 cos a cos b	
+q-7757f68e5159e6	12	$\displaystyle \lim_{x \to 2} \left ( \frac{3x+4}{x+3 } \right ) = _____________$	10	5	4	2	
+q-31dac3df8a4686	12	cos (a + b) is equal to:	cos a cos b − sin a sin b	sin a sin b + cos a cos b	sin a cos b + cos a sin b	sin a cos b - cos a sin b	
+q-bc88feda874ba3	14	$Solution of \sqrt{x-5 } = -3$	14	-14	15	None of these	
+q-f58b40f997f667	14	Df(x) was perposed by:	Leibniz	Newton	Lagrange	Euler	
+q-d2f89323fdbc80	14	$For y = 2\sqrt{x} +1, the y-intercept is:$	(0, 1)	(1, 0)	(0, 0)	(-1, 0)	
+q-9af6f07913a737	14	i × j = _____________.	k	j	i	-k	
+q-e471e0eebe5c1a	14	$\displaystyle \lim_{\delta t\to 0} \frac{\left (t+\delta t\right )-S\left (t\right )}{\delta t} = ____________$	Vave	Vins	Velocity	Speed	
+q-8fd05897de9d8e	14	The vertex of y = x2 - 6x + 3 is at:	(3, -6)	(-3, 6)	(0, 3)	(6, 3)	
+q-222cae73cc4069	14	If derivative does not exist, there is ______ tangent line of graph.	0	1	2	3	
+q-6a704b8db3ecfd	14	F. d = ______________:	Power	Energy	Work	Pressure	
+q-989dd135089bf9	14	Which of the following best describes a non-trivial solution of a homogeneous system?	A solution where all variables are zero	A solution that cannot be found	A solution where at least one variable is non-zero	A solution with infinite variables	
+q-f356026d65be57	14	Distance b/w [2, 4, 7] and [6, 1, 3] is:	$\sqrt{41}$	40	$\sqrt{40}$	$\sqrt{35}$	
+q-0e20990f52bfdb	14	$f \frac{\left (x+\delta x\right )-f\left (x\right )}{\delta x} = ___________$	msec	mtan	both A & B	None	
+q-27725b2370db08	14	u = 2i + 3j, v = 4i + 7j then u. v =?	23	25	27	29	
+q-7eebe8045818b3	14	Derivative of (x + 2) (x + 1) is:	2x + 3	2x - 3	2x	2	
+q-489bb346883e56	14	$Derivative of y = 2\sqrt{x } + 2$	$\frac{1}{x}$	x-1/2	$\frac{1}{\sqrt{x}}$	Both B & C	
+q-dba141404c22e7	14	j = ———:	[1, 0, 0]	[0, 0, 1]	[0, 1, 0]	[0, 0, 0]	
+q-acc1d3c0604489	14	If two lines are parallel, their graphs:	Never intersect	Intersect at one point	Overlap completely	Intersect at two points	
+q-837fecfae951e3	14	Solution of |x2| = 3 is:	3	-3	Both A and B	None	
+q-8f2d563f345201	14	Magnitude of unit vector:	1	0	2	3	
+q-c5c141123ff166	14	y = 2x + 6 intersects the x-axis at:	(0, 6)	(-3, 0)	(3, 0)	(0, -3)	
+q-3439880beb1c95	14	$\frac{d}{dx} (c) = ___________$	0	1	C	e	
+q-c7b40d3fbc2e6e	14	i × i = _____________.	i	j	k	0	
+q-ec1efb15261085	14	Secant line slope becomes equal to slope of tangent line if:	δx = 0	δx → 0	δx < 1	δx > 1	
+q-ab1ceded2bc192	14	$\frac{d}{dx} xn is ________$	nx	nx2	nx-1	nxn-1	
+q-50a974191e43be	14	$\frac{x^{2}+3x+2}{\left (x+1\right )\left (x+2\right )\left (x+3\right )} = \frac{A}{x+1}+\frac{B}{x+3}+\frac{C}{x+3 } , then A + B + C = :$	0	1	2	3	
+q-758847aa47dd44	14	b2 + c2 − 2bc cosA = ____________.	a2	b2	c2	None	
+q-e87c62c1c6c30f	14	The system y = 2x + 5 and y = -x + 5 intersects at:	(0, 5)	(5, 0)	(-5, 0)	(1, 7)	
+q-cdfd6196911f82	14	f'(x) was proposed by:	Leibniz	Newton	Lagrange	Euler	
+q-29672be52c38e3	14	$\frac{1}{\left (x+2\right )^{2}\left (x^{2}-1\right )} = \frac{A}{x-1}+\frac{B}{x+1}+\frac{C}{\left (x+1\right )^{2}} + ____________$.	$\frac{Dx+E}{x-1}$	$\frac{D}{x+1 }$	$\frac{D}{\left (x+1 \right )^{3}}$	None of these	
+q-c85922b061a611	14	Scalar triple product is:	u.(v × w)	v.(w × u)	w.(u × v)	All of these	
+q-4e38ddbc99ef79	14	$\displaystyle \lim_{\delta x\to 0+} \frac{\left | \delta x\right |}{\delta x} = _____________$	0	1	2	3	
+q-121ae332bacbf9	14	Projection of u along v is:	v cosθ	u cosθ	|uv|	u. v	
+q-4d8bb0281c5262	14	Magnitude of 4i - j + k is:	$\sqrt{18 }$	$3\sqrt{2}$	Both A, B	None of these	
+q-a23491f252339c	14	Dot product is also called ____________ Product.	Scalar	Vector	May be both	None	
+q-951582aedce6b4	14	Vectors have ____________.	Magnitude	Direction	Both A & B	None	
+q-56ad148a9e335c	14	If f (x) = x3 - ax2 + bx + 1, f (-1) = 3, then a + b =?	-1	-3	1	3	
+q-b7ac5ccbbf9f68	14	u × v = _____________.	v × u	- v × u	u × u	v × v	
+q-c74849f379084c	14	$For y = \sqrt[3]{x+1}, the x-intercept is at:$	(-0.5, 0)	(0.5, 0)	(-1, 0)	(0, -0.5)	
+q-7437ddcaca8adb	14	mtan means slope of ______ line.	secant	tangent	both A, B	None	
+q-e96aeb1f0174c7	14	$\displaystyle \lim_{\delta x\to 0-} \frac{\left | \delta x\right |}{\delta x} = _____________$	-1	0	1	2	
+q-b2b1fcd19160bf	14	Magnitude of 2i + 3j is:	13	12	$\sqrt{12}$	$\sqrt{13}$	
+q-0d8fea2a92dac2	14	Solution to y = x − 1 and y = x2 - 4x + 3:	(1, 0) and (4, 3)	(0, -1)	(3, 2)	No solution	
+q-4482f65aed0ece	14	Magnitude of [1, 3, 5]	35	34	$\sqrt{34}$	$\sqrt{35 }$	
+q-78fc87af663b7a	14	msec means slope of ______ line.	secant	tangent	both A, B	None	
+q-312db9c778bc84	14	Unit vector of 2i - 3k is:	2i - 3k	$\frac{1}{13 } (2i - 3k)$	$\frac{1}{\sqrt{13 }} (2i - 3k)$	None of these	
+q-f1dcc7e9a67ac5	14	Derivative of x2 − 4 is:	2x − 4	2x	2x2	4	
+q-5e12a0b5aa6d6b	14	u + v = ____________	u + u	v + u	2u	2v	
+q-a84197be01d2fc	14	Null vector is denoted by:	$\overrightarrow{N}$	$\overrightarrow{O }$	$\overrightarrow{P }$	$\overrightarrow{S }$	
+q-5458d3faf6e66c	14	$\frac{d}{dx} xn, n ∈ Z-, Then \frac{d}{dx} xn = ______$	nx	nx2	nx-1	nxn-1	
+q-dcec199060be26	14	∣δx∣ = −δx if __________	δx > 0	δx < 0	δx = 0	None	
+q-d2b1e27365443a	14	y = -5x + 10 intersects the y-axis at:	(0, 10)	(2, 0)	(2, 10)	(10, 0)	
+q-5c6d5b3ce9862a	14	$\displaystyle \lim_{\delta x\to 0} f \frac{\left (x+\delta x\right )-f\left (x\right )}{\delta x} = __________$	msec	mtan	both A & B	None of these	
+q-551f74b35621d4	14	u. u = ___________.	|u|	|u| |u|	|u|2	Both B & C	
+q-9982e8fb521d03	14	Average velocity becomes equal to instantaneous velocity if:	δx → 0	δx = 0	δt = 0	δt → 0	
+q-7be930ef78d1c8	14	Area of triangle having adjacent side u and v:	|u × v|	$\frac{1}{6 } |u × v|$	$\frac{1}{2 } |u × v|$	$\frac{3}{2 } |u × v|$	
+q-1c2dd086b92135	14	$\frac{df}{dx} notation was given by:$	Leibniz	Newton	Lagrange	Eule	
+q-95bea36888068d	14	If a1 = 2, d = -3, then a7 = a:	-16	-18	-20	-23	
+q-0d3b50efc4117a	14	k × i = _____________.	-j	j	-i	i	
+q-1ccff5578fc03b	14	$\displaystyle \lim_{\delta x\to 0} \frac{\delta y}{\delta x} is denoted by:$	$\frac{dy}{dx}$	$\frac{dy}{\delta x}$	$\frac{\delta y}{dx}$	None of these	
+q-60bdc89fc0fd5e	14	Cross product is also called ____________ product	Scalar	Vector	Both a & b	None	
+q-c0ebef32acc5a1	14	$\frac{d}{dx} (2x)2 = ___________$	4x	4x2	4	0	
+q-7e7bc064e42d5b	14	|u||v| cosθ = ___________.	uv	u.v	u × v	$\frac{\underline{u}}{\underline{v}}$	
+q-b0edb417be3c38	14	$\frac{S\left (t_{1}\right )-S\left (t_{2}\right )}{t_{1}-t_{2}} = _____________$	Velocity	Vave	speed	None	
+q-e3536ece1a61b9	14	It is an equation in which two algebraic expressions are equal for particular values of the variable:	Condition	Identity	Both a and b	None	
+q-cd446dfa75c775	14	Vertex of the graph of − x2 − 2x + 3 is:	(1, 4)	(1, -4)	(-1, 4)	(-1, -4)	
+q-e246dcb178f856	14	If it's an equation which holds good for all values of the variable:	Condition	Identity	Both a and b	None	
+q-902739763073b0	14	Dot product is zero for ___________ vectors.	Parallel	Perpendicular	Both a & b	None	
+q-d1e3a6a0f633fa	14	u = 4i + j - k, v = i + j - k, find u × v	3k	3j	3j + 3k	3j + 4k	
+q-262b7d9bed1968	14	u + O = _____________	u	O	May be both	None of these	
+q-07959a5abb283f	14	Magnitude of i is:	0	1	2	None	
+q-3151334207dc21	14	Derivative of 4x3 − 7x2 + 8 is:	12x2 + 14x	12x2 - 14x	12x2 - 7x	12x2 - 14x2	
+q-77fe788be95a83	14	Volume of Tetrahedron is:	[ u v w]	$\frac{1}{6 } [ u v w]$	$\frac{1}{2 } [ u v w]$	$\frac{1}{3 } [ u v w]$	
+q-ce63866a4fe111	14	$Solution of \sqrt{x-5 } = 3$	14	-14	15	-15	
+q-c30a243046ca2f	14	$\frac{d}{dx} 3x4/3 = ___________$	4x3	4x1/3	4x4/3	4	

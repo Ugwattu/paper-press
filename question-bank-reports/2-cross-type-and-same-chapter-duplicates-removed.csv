@@ -1,0 +1,282 @@
+﻿course,chapter,removed_type,id,kept_type,text
+10-biology,1,mcq,q-555d405d6f6191,short,Which enzymes are present in pancreatic juice?
+10-biology,2,mcq,q-cc360e8cbe1e6b,short,How many pairs of ribs make up the chest wall?
+10-biology,8,mcq,q-9b59a645800fb7,short,Which techniques are used in modern biotechnology?
+10-chemistry,14,short,q-772be491ca8058,long,What do you mean by internal energy?
+10-chemistry,15,short,q-fdf634e507b58a,long,How would you identify the limiting reactant in a chemical reaction?
+10-chemistry,17,mcq,q-e1023ae696c487,mcq,Strength of electrostatic attraction depends on:
+10-chemistry,17,mcq,q-a910d0d12ae1ea,mcq,Increasing the concentration of reactants will:
+10-chemistry,18,mcq,q-8cf41fdacbe280,short,Which salts are always soluble in water?
+10-chemistry,20,short,q-ddc0c0c7016498,long,Why Pakistan is facing a severe shortage of water?
+10-chemistry,20,short,q-5dbf11f0b2a2f7,long,Write down the importance of water?
+10-chemistry,22,short,q-74fd9ff50cb254,long,On what do the physical properties of petroleum fractions depend?
+10-chemistry,24,mcq,q-768094118ee755,short,Which acid is used in the manufacture of soaps and detergents?
+10-chemistry,24,short,q-258d927a1cae13,long,What is carboxylic acid?
+10-chemistry,26,mcq,q-511378480c889e,short,Why do plastics cause environmental problems?
+10-computer,1,short,q-a7dabf71c571f3,mcq,What is a process?
+10-computer,2,mcq,q-e9c2feb7108cff,mcq,Startup Repair is used to:
+10-computer,2,mcq,q-2828fee0dc7640,mcq,Safe Mode starts Windows with:
+10-computer,3,mcq,q-d5ffbc161d166c,short,What does the += operator do?
+10-computer,4,mcq,q-fafa3ba5ef6b1f,short,What is a list in Python?
+10-computer,5,mcq,q-3c584c39340bd5,short,What are the two main ways to store structured data?
+10-computer,6,mcq,q-2d0d29b8c01e11,short,What is Machine Learning (ML)?
+10-computer,6,mcq,q-68b1c87c272c18,short,What is Artificial Intelligence (AI)?
+10-computer,7,mcq,q-e4e86b4fd7af5c,short,Why is fairness important in AI?
+10-computer,7,mcq,q-758a8e79c64d25,short,Why must AI be used fairly and safely?
+10-computer,8,mcq,q-aef5fd8177b2ab,short,What is entrepreneurship?
+10-maths,3,mcq,q-a2aec1821a24f2,mcq,Which of the following is a diagonal matrix?
+10-maths,3,mcq,q-4e185299e3fd7a,mcq,For which multiplicative inverse is not possible?
+10-maths,8,mcq,q-59029af1689273,mcq,Which is true about law of cosines?
+10-maths,9,short,q-96419e599ed1d3,long,Find the value of x.
+10-physics,12,mcq,q-da5d0dffdeffb7,short,A wave moving on a slinky with frequency of 4Hz and wavelength 0.4m. What is the speed of the wave?
+10-physics,16,mcq,q-dbf3eaeca14b23,mcq,Electric power (P) is equal to:
+11-biology,3,mcq,q-cc6c5432665ce5,short,What is passive transport?
+11-biology,4,mcq,q-818560b05ea99b,short,What is the primary structure of a protein?
+11-biology,4,mcq,q-650b985f50d42e,short,What is the tertiary structure of a protein?
+11-biology,4,mcq,q-4a1b0b9a295ef5,short,What role does water play in metabolism?
+11-biology,4,mcq,q-18df7f4b16a58c,short,What is the chemical formula of water?
+11-biology,4,mcq,q-8cc716a60228e3,short,What is a gene?
+11-biology,4,mcq,q-6acb8dd06366b4,mcq,Which enzyme breaks down lipids into fatty acids and glycerol?
+11-biology,4,mcq,q-936490cd416526,short,What determines the identity of an amino acid?
+11-biology,4,mcq,q-887a04e3a6632f,mcq,Which of the following enzymes breaks down maltose into glucose?
+11-biology,4,mcq,q-8be835bc6503fc,short,What is the quaternary structure of a protein?
+11-biology,4,mcq,q-169840216937ea,short,What is the secondary structure of a protein?
+11-biology,4,mcq,q-4eef75641662c6,short,What is the central dogma of molecular biology?
+11-biology,5,mcq,q-e78e8e3e2d4628,short,What is the active site of an enzyme?
+11-biology,6,mcq,q-cb121fa579b443,short,What is the role of water in photosynthesis?
+11-biology,6,mcq,q-6042847471843d,short,What is an action spectrum?
+11-biology,6,mcq,q-7f6ee6f4ab9dbc,short,What type of process is photosynthesis?
+11-biology,6,mcq,q-9419b1f1b3d25e,short,What is chemiosmosis in photosynthesis?
+11-biology,6,mcq,q-154f44eca1c81b,short,What is photolysis?
+11-biology,6,mcq,q-7f26333b702ff6,short,Which photosystems are involved in non-cyclic photophosphorylation?
+11-biology,6,mcq,q-b108ff972aa8e4,short,What is substrate-level phosphorylation?
+11-biology,6,mcq,q-1c851a0e2146f1,short,What is bioenergetics?
+11-biology,6,mcq,q-1cfc631a46a977,short,What happens to water molecules during photosynthesis?
+11-biology,6,mcq,q-493accbfde4527,short,What is photorespiration?
+11-biology,6,mcq,q-cc08980f6e1c84,short,How do CAM plants reduce photorespiration?
+11-biology,6,mcq,q-989f05a64e02e4,short,What happens when light is absorbed by PS-I?
+11-biology,7,mcq,q-0a8a31b04e8267,short,What is computational biology?
+11-biology,8,mcq,q-f85308f626ca59,short,What is thigmotropism?
+11-biology,8,mcq,q-208aec9a7e9178,short,What is thermoregulation in plants?
+11-biology,8,mcq,q-32fd33c44c25ea,short,What is osmoregulation in plants?
+11-biology,8,mcq,q-a3a0274d2ea3a3,short,What is vernalisation?
+11-biology,8,mcq,q-bef155c7112168,short,What are mesophytes?
+11-biology,8,mcq,q-b5a2ed4fea8c6e,short,What is the function of vascular cambium?
+11-biology,8,mcq,q-a79208d967edb7,short,What is pressure potential (ΨP)?
+11-biology,8,mcq,q-307c103743342c,short,What is photoperiodism?
+11-biology,9,mcq,q-be7559a0f149b2,short,What is the oral cavity?
+11-biology,9,mcq,q-6b4013f0157d7a,short,What is the main function of the colon?
+11-biology,9,mcq,q-4eb0fc18ea5ac5,short,What is chyle?
+11-biology,9,mcq,q-f99439498be1a9,short,Where is the pancreas located in the body?
+11-biology,9,mcq,q-d096dfa261c5fc,short,What is the caecum?
+11-biology,11,mcq,q-111e07cb59aedb,short,What is the normal duration of the QT interval in an ECG?
+11-biology,11,mcq,q-e9f2f59b0774b1,short,What is the partial pressure of oxygen in alveoli at sea level?
+11-biology,11,mcq,q-a5c51f1fa4027a,short,What causes otitis media?
+11-biology,11,mcq,q-82881ea7f5d65b,short,What is sinusitis?
+11-biology,11,mcq,q-56ba947c471726,short,Where is the human heart located?
+11-biology,11,mcq,q-d24254cb78ce16,short,What is the most important step in managing emphysema?
+11-biology,11,mcq,q-323bf2e726765d,short,What is otitis media?
+11-biology,11,mcq,q-0c495e2c3568f3,short,How is carbon dioxide finally removed from the body?
+11-biology,11,mcq,q-e838f88c7fa9ad,short,What is breathing or ventilation?
+11-biology,12,mcq,q-cf0892783cd7e0,short,How do metabolic wastes contribute to muscle fatigue?
+11-biology,12,mcq,q-08b890d260f4a8,short,What is muscle fatigue?
+11-biology,12,mcq,q-d825d627e61382,short,What is a joint?
+11-biology,12,mcq,q-6ffcf07bdb893f,short,What is spondylosis?
+11-biology,12,short,q-eb4b5dfbb0e22e,long,Draw a diagram of sarcomere and label its parts.
+11-chemistry,2,mcq,q-9b2924d348a8a7,mcq,What is a free radical?
+11-chemistry,3,mcq,q-542b9288b78cad,short,What is the bond angle in H₂O?
+11-chemistry,3,mcq,q-15c74e9a2a0bc5,short,Why is He₂ molecule not formed?
+11-chemistry,3,mcq,q-538544c150345e,short,What is the bond order of N₂ molecule?
+11-chemistry,4,mcq,q-72e2c4aad7b9d4,short,How many moles of HCl are neutralized by 2.1 g of NaHCO₃?
+11-chemistry,4,mcq,q-ffbdb416fcb895,short,What is actual yield?
+11-chemistry,4,mcq,q-aeaf25dec6e973,short,How many moles are present in 3.76 × 10²⁴ molecules of glucose?
+11-chemistry,5,mcq,q-a79371abc963ab,short,Why are liquids less compressible than gases?
+11-chemistry,5,mcq,q-c668e58bb11b88,short,Why can gases be compressed easily?
+11-chemistry,8,mcq,q-65b3cb238b36cc,short,What is a reversible reaction?
+11-chemistry,9,mcq,q-2510d42a2584b7,short,What is the common ion effect?
+11-chemistry,9,mcq,q-e260e6bd3dc57d,short,What is a buffer solution?
+11-chemistry,9,mcq,q-d1b78fb1a2f06e,short,What is the solubility product constant (Ksp)?
+11-chemistry,10,mcq,q-c5962cbb3eceb1,mcq,"In electrolysis, positive ions move towards the:"
+11-chemistry,10,mcq,q-3816c4b59dbf40,mcq,"If the salt bridge is not used between two half cells, then the voltage"
+11-chemistry,12,mcq,q-859a198ca994da,short,What is the boiling point of sulfur?
+11-chemistry,13,mcq,q-cef269b07ce9e1,mcq,Which halogen has the highest boiling point?
+11-chemistry,13,mcq,q-16a253d2f4f389,short,Which halide ion is the weakest reducing agent?
+11-chemistry,14,mcq,q-dd18cd88ce127a,short,What is the purpose of the Vehicle Emission Standard?
+11-computer,1,mcq,q-54f3819711879f,short,What is an Integrated Development Environment (IDE)?
+11-computer,1,mcq,q-9bacb7a66e1266,short,What is the primary goal of Unit Testing?
+11-computer,1,mcq,q-cdd601eaf8b236,short,What does UML stand for?
+11-computer,2,mcq,q-b4dfde3517ad9b,short,What is the purpose of functions in Python?
+11-computer,2,mcq,q-ea3542d7c893a2,short,What does the not operator do in Python?
+11-computer,2,mcq,q-2c23377bfe5c87,short,How do you import a module from a package in Python?
+11-computer,2,mcq,q-710b39317045af,short,What is a package in Python?
+11-computer,3,mcq,q-6c2426210014dd,short,What is a computational problem?
+11-computer,3,mcq,q-21ede5a00b1f1f,short,What is Big O notation used for?
+11-computer,3,mcq,q-ffe51d3f263f4b,short,What is the time complexity of Selection Sort?
+11-computer,3,mcq,q-6e121bf2ce6e8e,short,What is an element in a list?
+11-computer,3,mcq,q-c4a11bbf99a8bf,short,What is the time complexity of Binary Search?
+11-computer,5,mcq,q-1b094a02aa2f2c,short,How do you find the median of a dataset with an even number of values?
+11-computer,5,mcq,q-bfc1be9c437a0b,short,What does a high standard deviation indicate?
+11-computer,7,mcq,q-186529ba487ba5,short,Why are Terms of Use important for users?
+11-computer,8,mcq,q-9e8ea5bff5e9e1,short,What is one positive impact of computing on education?
+11-computer,9,mcq,q-7314ff5c41cfb0,short,Why do businesses save money?
+11-computer,9,mcq,q-c16e159cbf27ff,short,What is collaboration?
+11-computer,9,mcq,q-e412e491b029f8,short,What is a loan?
+11-computer,9,mcq,q-47fb2429d02c06,short,What are the two main types of market research techniques?
+11-computer,9,mcq,q-f8f6d4f1c8a760,short,What is innovation?
+11-maths,8,mcq,q-271edd6bba3f55,mcq,$\sum_{k=1}^{n} k2 = ?$
+11-maths,11,mcq,q-3dc87ded01ede5,mcq,sin (450 + 450) =?
+11-maths,12,mcq,q-5dbb01643b4656,mcq,$\displaystyle \lim_{x \to \propto } \left (1+\frac{1}{n}\right )^{n} = _________$
+11-maths,14,mcq,q-d95308aa1da7a6,mcq,$\displaystyle \lim_{\delta x\to 0} \frac{\delta y}{\delta x} is denoted by:$
+11-physics,1,short,q-b88ee68f1fc9c2,long,"Why do we find it useful to have two units for the amount of a substance, the kilogram and the mole?"
+11-physics,1,short,q-10c7c49449a0f6,long,"Why is the kilogram (not the gram), the base unit of mass?"
+11-physics,1,short,q-ba0bc2309f828a,long,What is meant by a dimensionless quantity? Give one example.
+11-physics,2,short,q-b818e30f3277d2,long,Why does a hunter aiming a bird in a tree miss the target exactly at the bird?
+11-physics,2,short,q-75982c2955c825,long,A person falling on a heap of sand does not hurt more as compared to a person falling on a concrete 
+11-physics,2,short,q-b5813f0be612bb,long,State the conditions under which birds fly in air.
+11-physics,3,short,q-51fa18f7df128e,long,Why do we tumble when we take the sharp turn with large speed?
+11-physics,3,short,q-3cf0e8bb608a24,long,"Is the motion of a satellite in its orbit, uniform or accelerated?"
+11-physics,3,short,q-c0da5783895a32,long,"In uniform circular motion, what are the average velocity and average acceleration for one revolutio"
+11-physics,3,short,q-72e1eb52582ef0,long,"In a rainstorm with a strong wind, what determines the best position to hold an umbrella?"
+11-physics,3,short,q-bb037c4ff4fdd9,long,"A ball is just supported by a string without breaking. If it is whirled in a vertical circle, it bre"
+11-physics,4,mcq,q-fdb5a0604bf3c3,short,What is the SI unit of power?
+11-physics,4,short,q-8d2aeb723fd8e3,long,A motorcycle is running with constant speed on a horizontal track. Is any work being done on the mot
+11-physics,4,short,q-1576aad3162209,long,A slow moving truck can have more kinetic energy than a fast moving car. How is this possible?
+11-physics,4,short,q-f494cb43961440,long,Why work done against friction is non-conservative in nature? Explain briefly.
+11-physics,5,mcq,q-af022fbb6edef6,short,What is an ideal fluid?
+11-physics,6,short,q-9d34c96c4f641d,long,Explain how thermodynamics relates to the concept of energy conservation.
+11-physics,6,short,q-b5e08ef1dabec8,long,"Explain how thermodynamics applies to biological systems, such as human body."
+11-physics,6,short,q-69bba0281c232d,long,A gas is expanding adiabatically. Explain what happens to temperature and pressure of the gas.
+11-physics,6,short,q-1a3072a8d6c328,long,"A coffee cup is left on a table, and overtime coffee cup cools down. Explain thermodynamics processe"
+11-physics,7,short,q-167951c8e58c13,long,Which measurement of a wave is the most important when determining the wave’s intensity?
+11-physics,7,short,q-5b0b9855fce973,long,Can you apply Doppler effect to light waves? Describe briefly.
+11-physics,7,short,q-3577647ebbfa73,long,How should a source of sound move with respect to an observer so that the frequency of its sound doe
+11-physics,7,short,q-ae3d74169cb5c0,long,Why is it difficult to recognize beats when the frequency difference is greater than 10 Hz? Exemplif
+11-physics,8,short,q-b4d3a80bc3f0a9,long,Explain how Malus’s law is used in the design of polarized sunglasses. How do these surfaces reduce 
+11-physics,8,short,q-f9b5c14a82e7d5,long,What is the significance of detecting gravitational waves?
+11-physics,8,short,q-2823a49ff65a2a,long,How are tidal forces formed?
+11-physics,9,mcq,q-db49294e545dba,mcq,What is the SI unit of electric flux?
+11-physics,9,mcq,q-45db1b299c9fea,short,What is the SI unit of resistance?
+11-physics,9,mcq,q-fb6636ffba7056,short,What is the formula for force on a charge in an electric field?
+11-physics,10,mcq,q-fc38e98e528c15,mcq,The radius of curvature of the path of a charged particle in a uniform magnetic field is directly pr
+11-physics,10,mcq,q-47bed3c30c3973,short,How does Lenz’s Law relate to energy conservation?
+11-physics,10,short,q-3e112ee0193751,long,"When the switch in the circuit is closed, a current is established in the coil and the metal ring ju"
+12-biology,15,mcq,q-2bb6c4b331ed4c,mcq,Secretin is an important hormone of (produced by):
+12-biology,19,mcq,q-7fb1e9d52a6e60,mcq,Once nitrate enters the plant cell it is reduced as:
+12-biology,22,mcq,q-7c58f306d79dc5,short,What is Biostatistics?
+12-biology,25,mcq,q-18e2489470b3bf,mcq,The abiotic component of an ecosystem is:
+12-chemistry,20,mcq,q-7609c57996a884,short,Why does benzene undergo substitution reactions instead of addition reactions?
+12-chemistry,27,mcq,q-fae7679418daf7,mcq,"As the concentration of enzyme is increased, the activity of the reaction:"
+12-chemistry,31,mcq,q-a41ad53e6eb14d,mcq,Which of the following is NOT a criterion for a good synthetic route?
+12-computer,1,mcq,q-9134fbdc58627f,short,What is a computer network?
+12-computer,1,mcq,q-3001b0a11e552b,short,What is the function of DNS?
+12-computer,1,mcq,q-3eb4febc5925ee,short,What can happen if Wi-Fi is not secured?
+12-computer,1,mcq,q-faa30d21df0f39,short,What is network architecture?
+12-computer,1,mcq,q-ffef3cff20a0b5,short,What is the function of HTTP?
+12-computer,2,mcq,q-84634cca247285,mcq,The first step in problem-solving is:
+12-computer,3,mcq,q-50e737a1946eef,mcq,Inheritance allows a class to:
+12-computer,3,mcq,q-86376d00d35b61,mcq,OOP programs are easier to update because of:
+12-computer,3,short,q-84f803d2f57835,long,What is encapsulation in OOP?
+12-computer,4,mcq,q-df87a5a555e493,short,What is a Frame in Tkinter?
+12-computer,4,mcq,q-92e92b400d84c6,short,What is the purpose of Tk() in Tkinter?
+12-computer,5,mcq,q-7a27298f384689,short,What is debugging?
+12-computer,6,mcq,q-45f454ef6c15ab,short,What is validation in machine learning?
+12-computer,6,mcq,q-88fac25c9e1b49,mcq,Machine learning allows systems to:
+12-computer,7,mcq,q-8df62ba6d7775a,short,What is a test statistic?
+12-computer,9,mcq,q-b61c5fa63053bf,short,Why is digital collaboration important?
+12-computer,9,mcq,q-fd52b7d7f0de74,short,Why is cybersecurity awareness important?
+12-computer,9,mcq,q-eea1807beb9769,short,What is cybersecurity awareness?
+12-computer,9,mcq,q-14f8d2106606cb,short,What is digital collaboration?
+12-computer,9,mcq,q-9c02d2f22a1fb1,short,Why should teams set clear goals?
+12-maths,11,mcq,q-922c1ff0cb848a,mcq,Which of the following is a vector-valued function?
+12-physics,15,mcq,q-2a4fe425cc5255,mcq,The fringe spacing increases if you use
+9-biology,5,mcq,q-8c74e4488254fe,mcq,What is an example of an emergent property at the cellular level?
+9-biology,5,mcq,q-bef695f6675917,short,How does sweating help maintain homeostasis?
+9-biology,7,mcq,q-96dbea37af43a2,short,What is enzyme inhibition?
+9-biology,7,mcq,q-c8cbfbb41a318e,mcq,Which of the following is an example of a competitive inhibitor?
+9-biology,7,short,q-5ee7529f828559,long,How does pH affect enzyme activity?
+9-biology,9,mcq,q-4c49252b8d4b2a,short,What is the role of xylem in plants?
+9-biology,11,mcq,q-000d986aceb6c5,mcq,What is the primary function of DNA?
+9-biology,11,mcq,q-4cb063a1603b65,mcq,What is the primary function of ribosomes?
+9-biology,11,short,q-003f5ead1b63ee,long,Define biochemistry and molecular biology.
+9-chemistry,3,mcq,q-7996cfdbe04e0d,mcq,Which one of the following has coordinate covalent bond?
+9-chemistry,3,mcq,q-581b5f020afdad,mcq,Which one is a non-polar molecule:
+9-chemistry,3,mcq,q-5f11c02dbc51b0,mcq,Molecule with double covalent bond is:
+9-chemistry,4,mcq,q-832bc740846336,mcq,The empirical formula of Hydrogen peroxide is:
+9-chemistry,4,mcq,q-3ab2b481b778c6,short,What is a chemical equation?
+9-chemistry,4,mcq,q-b543c53d03e720,short,What is the empirical formula of benzene (C₆H₆)?
+9-chemistry,8,mcq,q-bc9b2787562413,mcq,The horizontal rows of elements in the periodic table are called:
+9-chemistry,9,mcq,q-509cd8a4616fbc,mcq,The general electronic configuration of alkaline earth metals is:
+9-chemistry,9,mcq,q-3f2daa63463162,short,What is the unit of density?
+9-chemistry,9,mcq,q-3a2cd3ea0a9f83,short,What happens to reactivity as we move from metals to non-metals in a period?
+9-chemistry,9,mcq,q-d876ced0bde3c5,short,How does metallic character change across a period?
+9-chemistry,9,mcq,q-03d183c6250349,mcq,Electronegativity of fluorine is:
+9-chemistry,10,mcq,q-ca9c0e0b6ca212,short,Which gas is given out by rotting garbage?
+9-chemistry,10,mcq,q-a8786a080d0afe,short,Which gas do rice plants produce?
+9-chemistry,10,mcq,q-c30645e6c20f92,mcq,pH of acid rain is about:
+9-chemistry,12,mcq,q-c2e8632e48141f,mcq,What are SI units?
+9-chemistry,12,mcq,q-9659c20ca05097,short,How does systematic error affect measurements?
+9-chemistry,12,mcq,q-a636d3d6c7f491,short,Can a measurement be precise but not accurate?
+9-chemistry,13,mcq,q-4a0e1c1546dc67,short,What is the net production of ATP molecules during glycolysis?
+9-chemistry,13,short,q-f1df0b76fc8f60,long,How is enthalpy different from heat?
+9-computer,1,mcq,q-c8a8b057e405bb,short,What is the octal equivalent of the binary number 110101011?
+9-computer,1,mcq,q-f11c2b27a1ee2b,mcq,Which of the following is an example of application software?
+9-computer,1,mcq,q-aea9a20dc1fb02,mcq,What is the hexadecimal equivalent of the decimal number 255?
+9-computer,1,mcq,q-fe36ac47761c7a,mcq,Which of the following activities involves converting numbers from decimal to binary?
+9-computer,1,mcq,q-5d54dd0596fa0f,mcq,Which of the following is a characteristic of the hexadecimal system?
+9-computer,2,mcq,q-e10d5005a600d2,short,What are logic gates?
+9-computer,2,mcq,q-5ec44b3023808b,short,What is the first step in the systematic process of troubleshooting?
+9-computer,5,mcq,q-289254952d66eb,short,Why are headings important for SEO?
+9-computer,5,mcq,q-20ef727da541dc,mcq,The purpose of the <a> tag in HTML is:
+9-computer,5,mcq,q-99ecd956d38b99,mcq,What role does JavaScript play in web development?
+9-computer,8,mcq,q-43c9c9a0e5cf7a,mcq,Why is it necessary for businesses to use trademarks for their products?
+9-maths,3,mcq,q-56bca272f0119f,short,How many types of functions?
+9-maths,9,mcq,q-a269a3d9d462f0,mcq,The interior angle of regular pentagon is:
+9-maths,11,mcq,q-fe944b60a0f44d,mcq,How many types of triangles w.r.t sides?
+9-maths,12,mcq,q-2fb84ade6181be,short,How many altitudes of a triangle?
+9-maths,13,mcq,q-1bcb4e7f149f01,short,How many categories of data?
+9-physics,1,mcq,q-6d2d21a051b0f8,short,What are physical quantities?
+9-physics,1,mcq,q-c7909141e86a6d,mcq,One meter is equal to:
+9-physics,2,mcq,q-f9af3c950a50fb,short,What does the gradient of a speed-time graph represent?
+9-physics,3,mcq,q-487d345818dcc6,short,Can a mechanical balance measure very small weights?
+9-physics,3,mcq,q-fe8867a769f5fa,short,How does an electronic balance display the weight?
+9-physics,3,mcq,q-d0986c063b669c,mcq,One Femto is equal to:
+9-physics,3,mcq,q-5a55b5a4e3e166,short,What is the accuracy of an electronic balance?
+9-physics,3,short,q-b786ef07646d1b,long,Differentiate between mass and weight.
+9-physics,4,mcq,q-5597716354258b,short,What is the principle of moments?
+9-physics,4,mcq,q-a18d2e05b465b4,short,What is the effect of increasing the weight of an object on its stability?
+9-physics,4,mcq,q-b0a6aeba367360,short,What is equilibrium?
+9-physics,5,mcq,q-e73e7e1512a43c,mcq,Work done is maximum when the angle between the force F and the displacement d is:
+9-physics,5,mcq,q-b3224b344f8c00,short,What is the total energy of an isolated system?
+9-physics,5,mcq,q-813294ee6b92c8,short,What is an advantage of wind energy production?
+9-physics,5,mcq,q-1734ff0aa503f3,short,Can the total energy of an isolated system be changed?
+9-physics,5,mcq,q-b6bc45a0938db0,mcq,Which of the following is not renewable energy source?
+9-physics,5,mcq,q-14d4eb48bbadc6,mcq,"If a car doubles its speed, its kinetic energy will be:"
+9-physics,5,mcq,q-cfc228cd547b36,short,What happens to energy during a transformation?
+9-physics,5,mcq,q-917425c77c11b4,short,What is an advantage of hydro energy production?
+9-physics,6,mcq,q-de00c78e31939a,long,What is the relationship between atmospheric pressure and weather?
+9-physics,6,mcq,q-18d4b0218236df,short,What is the pressure at the surface of a liquid?
+9-physics,6,mcq,q-1b6e0907b07c95,short,What is the standard atmospheric pressure at sea level?
+9-physics,6,mcq,q-a50c9df5e40f15,short,What is the effect of atmospheric pressure on the human body?
+9-physics,6,mcq,q-f2f71711d49b5a,short,What is the effect of atmospheric pressure on a liquid?
+9-physics,6,mcq,q-e5c49c1155340b,short,What is pressure in a liquid?
+9-physics,7,mcq,q-e97ef4e2bada2f,short,What is the function of the glass tube in a thermometer?
+9-physics,7,mcq,q-3e82ded4c80cfe,short,What happens to the liquid column in a thermometer when it is placed in hot water?
+9-physics,7,mcq,q-218ddf157f7c07,short,What is the main component of a liquid-in-glass thermometer?
+9-physics,7,mcq,q-d2c4de4bd43d0d,short,What type of liquid is commonly used in thermometer?
+9-physics,7,mcq,q-c1fb897b252947,short,What is the purpose of the bulb in a thermometer?
+9-physics,7,mcq,q-b5388c3c6adc45,short,What happens to the liquid in a thermometer when the temperature increases?
+9-physics,8,mcq,q-cc3901efd92383,short,What happens when an electromagnet is turned off?
+9-physics,8,mcq,q-1d9ed25d6b026d,short,What is the effect of an alternating current on a magnet?
+9-physics,8,mcq,q-7365daea692cf9,short,What is a temporary magnet?
+9-physics,8,mcq,q-878eed9d110c0f,short,What is the application of permanent magnets in medical devices?
+9-physics,8,mcq,q-46d47d22ebd5d5,short,What is the principle of an electromagnet?
+9-physics,8,mcq,q-acc0bbdd923daa,short,What happens when a magnet is cut into two pieces?
+9-physics,8,mcq,q-596fc285439c26,short,What is the application of permanent magnets in wind turbines?
+9-physics,8,mcq,q-b29b5ca4d46afb,short,What is magnetism?
+9-physics,8,mcq,q-e8bb3bbda4035c,short,What is the property of soft iron that makes it suitable for use in magnetic cores?
+9-physics,8,mcq,q-139d338ecf565d,short,What is the application of permanent magnets in magnetic storage devices?
+9-physics,8,mcq,q-eb6ad3bc6b96a1,short,What is the advantage of using an electromagnet?
+9-physics,8,mcq,q-9d5ed8f86ffe24,short,What is a permanent magnet?
+9-physics,8,mcq,q-71a641f30a15b7,short,What is the use of soft iron in electromagnetic devices?
+9-physics,9,mcq,q-e2e3b8af142d39,short,What is the scope of physics in transportation?
+9-physics,9,mcq,q-f3a6f379e965eb,short,What is the scope of physics in environment?

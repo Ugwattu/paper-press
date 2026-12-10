@@ -6,10 +6,10 @@ const checks=[
 ['subject tiles show bank availability',ui.includes('Question bank coming soon')&&ui.includes('questions available')],
 ['subject tile shows selected state',ui.includes('Selected')&&ui.includes('subject-state')],
 ['grade tiles show numeric class labels',ui.includes('grade-number')&&ui.includes('grade-name')],
-['topic and exercise are separated into tabs',ui.includes('data-content-tab="topics"')&&ui.includes('data-content-tab="exercises"')],
-['tabs show selection progress counts',ui.includes('${selectedT}/${topics.length}')&&ui.includes('${selectedE}/${exercises.length}')],
+['topics and exercises are separate lists inside each chapter row',ui.includes("block(+dch,dsel,'topics','topics','Topics',dcat.topics)")&&ui.includes("block(+dch,dsel,'exercises','exercises','Exercises',dcat.exercises)")],
+['lists show selection progress counts',ui.includes('${(sel[kind]||[]).length}/${items.length}')],
 ['selection items are large row targets',css.includes('.content-item{display:flex')&&css.includes('min-height:35px')],
-['chapter cards show selected/filter status',ui.includes('selection-count')&&ui.includes('Not filtered')],
+['chapter rows show selected/filter status',ui.includes('pick-topics')&&ui.includes("picked+' picked':'Topics'")],
 ['ALP overrides remain accessible',ui.includes('data-content-alp="${kind}"')&&ui.includes("x.dataset.contentAlp")],
 ['layout has responsive adjustments',css.includes('@media(max-width:520px)')]
 ];for(const [name,ok] of checks){console.log((ok?'PASS ':'FAIL ')+name);if(!ok)process.exitCode=1;}console.log(`${checks.filter(x=>x[1]).length}/${checks.length} UI-selection checks passed`);

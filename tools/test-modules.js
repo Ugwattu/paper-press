@@ -6,7 +6,7 @@ const vm = require('vm');
 const { scripts, bundle } = require('../bank-loader.js');
 const root = path.join(__dirname, '..');
 const expected = [
-  'app-core.js', 'app-state.js', 'app-schemes.js', 'app-long.js', 'app-planning.js', 'app-paper.js', 'app-docx.js',
+  'app-core.js', 'app-state.js', 'app-schemes.js', 'app-long.js', 'app-planning.js', 'app-paper.js', 'app-docx.js','app-esheet.js',
   'app-analysis.js', 'app-presets.js', 'app-history.js', 'app-render.js', 'app-editors.js', 'app-interface.js', 'app-runtime.js'
 ];
 let failures = 0;

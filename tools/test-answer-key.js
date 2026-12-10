@@ -6,7 +6,7 @@ const ok = (c, m) => { n++; if (c) console.log('PASS ' + m); else { fails++; con
 (async () => {
   for (const mode of ['single', 'two']) {
     ev(`state=JSON.parse(JSON.stringify(DEF));state.grade=9;state.sid='computer';state.alp=true;state.chapters=BOOKS['9-computer'].alpCh.slice();state.schemeId=offFor('9-computer').id;state.omr=true;state.sheetMode='${mode}';state.seed=77;overrides={};sticky={};applySchemeCounts(true);render();`);
-    const letters = JSON.parse(ev('JSON.stringify(built.mcq.map(m=>"ABCD"[m.a]))')), N = letters.length;
+    const letters = JSON.parse(ev('JSON.stringify(built.mcq.map(m=>"ABCD"[m.a]||"\u2014"))')), N = letters.length;
     ok(N > 0, `${mode}: paper has ${N} MCQs`);
     ok(ev('state.answerKey') === false, `${mode}: answer key is off by default`);
     ok(!/pp-answer-key/.test(ev('paperInner(state,"export",true)')), `${mode}: no key HTML when off`);

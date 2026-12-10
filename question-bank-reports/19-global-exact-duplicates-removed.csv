@@ -1,0 +1,189 @@
+﻿removedCourse,removedChapter,removedType,removedId,removedQuestion,keptCourse,keptChapter,keptType,keptId,keptQuestion
+10-computer,4,short,q-7b4a4baae7f336,What is a Python library?,11-computer,2,mcq,q-cdccc8f7089f93,What is a Python library?
+11-computer,2,short,q-5ea7ea28aec080,What is a variable in Python?,10-computer,3,short,q-5ea7ea28aec080,What is a variable in Python?
+10-computer,4,short,q-17d40f2fe35639,What is a List in Python?,11-computer,2,short,q-17d40f2fe35639,What is a list in Python?
+11-computer,3,short,q-b02943b14ca0a3,What is an algorithm?,9-computer,4,short,q-d811ba8cf8c895,What is an algorithm?
+11-computer,5,short,q-f46d4d2f205901,What is standard deviation?,10-maths,11,short,q-f46d4d2f205901,What is standard deviation?
+11-computer,6,short,q-9c8a545c9d2091,What is Artificial Intelligence (AI)?,10-computer,6,short,q-9c8a545c9d2091,What is Artificial Intelligence (AI)?
+11-computer,8,short,q-0dd68e35ef7501,What does a trademark protect?,10-computer,8,mcq,q-5984591ec2bba5,What does a Trademark protect?
+12-chemistry,27,mcq,q-f8ed634b7d04e8,Which of the following is an example of a non-competitive inhibitor?,9-biology,7,mcq,q-a5db01ef477a96,Which of the following is an example of a non-competitive inhibitor?
+12-chemistry,31,mcq,q-bce50bef2be4c0,Nuclear fission involves:,10-physics,20,mcq,q-c024992ad86a6d,Nuclear fission involves:
+9-biology,1,short,q-b87882a0cebe61,What is Computational Biology?,11-biology,7,short,q-b87882a0cebe61,What is computational biology?
+10-biology,10,short,q-a92b776c72be55,What are fossils?,9-biology,1,short,q-a92b776c72be55,What are fossils?
+9-physics,1,short,q-a353f33ff2c949,Define Science.,9-biology,1,short,q-a353f33ff2c949,Define Science.
+11-biology,3,mcq,q-d7c25400500410,What happens to chromatin during cell division?,9-biology,3,mcq,q-a0dfa635f5cec1,What happens to chromatin during cell division?
+11-biology,3,mcq,q-5f5a37596582e7,What is the shape of guard cells?,9-biology,3,mcq,q-389d6b7fffdee9,What is the shape of guard cells?
+9-biology,4,mcq,q-1ff73b86915f74,........ is reversal of Prophase.,9-biology,4,mcq,q-b1881c7d3226eb,________ is reversal of Prophase.
+12-biology,15,mcq,q-65891f62caad10,Which hormone lowers blood glucose levels?,9-biology,5,mcq,q-2ad9586f796421,Which hormone lowers blood glucose levels?
+9-biology,5,short,q-35c02fd104cbb8,What is the role of hydrochloric acid in the stomach?,11-biology,9,mcq,q-6c04b83361103e,What is the role of hydrochloric acid in the stomach?
+11-biology,5,mcq,q-10af33d6fafde2,Which of the following is an example of a competitive inhibitor?,9-biology,7,mcq,q-ed33bc7c02b73d,Which of the following is an example of a competitive inhibitor?
+11-biology,8,short,q-053dc98e2d4e65,What happens to oxygen produced during photosynthesis?,9-biology,8,mcq,q-db6d6e0666f39f,What happens to oxygen produced during photosynthesis?
+11-biology,3,mcq,q-e8fe0845f8bd24,What is the primary function of mitochondria?,9-biology,8,mcq,q-64a1e2f69012f9,What is the primary function of mitochondria?
+11-biology,6,mcq,q-12afc13a47d917,What is the final electron acceptor in the electron transport chain?,9-biology,8,mcq,q-9ebd7046e2b692,What is the final electron acceptor in the electron transport chain?
+11-biology,6,short,q-53a6186e9d01ab,What are the components of an ATP molecule?,9-biology,8,short,q-53a6186e9d01ab,What are the components of an ATP molecule?
+9-biology,8,short,q-bcc0da0b78687b,What is glycolysis?,9-chemistry,13,short,q-bcc0da0b78687b,What is glycolysis?
+11-biology,6,short,q-bcc0da0b78687b,What is glycolysis?,9-chemistry,13,short,q-bcc0da0b78687b,What is glycolysis?
+11-biology,6,short,q-6787eda6c20292,What is lactic acid fermentation?,9-biology,8,short,q-6787eda6c20292,What is lactic acid fermentation?
+11-biology,6,short,q-1e6f33bfd6fcef,What is alcoholic fermentation?,9-biology,8,short,q-1e6f33bfd6fcef,What is alcoholic fermentation?
+11-biology,4,mcq,q-d997cbbe053c06,Which sugar is found in DNA?,9-biology,11,mcq,q-394eab7d1ea2b7,Which sugar is found in DNA?
+11-biology,3,short,q-9151525564cc96,What is the primary function of ribosomes?,9-biology,11,mcq,q-c6359ff78b5ab6,What is the primary function of ribosomes?
+10-biology,7,mcq,q-5f26f815c8eb09,Which molecule is formed during transcription?,9-biology,11,mcq,q-4eaaa6035164b9,Which molecule is formed during transcription?
+12-biology,22,short,q-2665228a2809f8,What is biostatistics?,9-biology,11,short,q-2665228a2809f8,What is biostatistics?
+11-biology,4,short,q-3b0ce7605e2e51,What are polysaccharides?,9-biology,11,short,q-3b0ce7605e2e51,What are polysaccharides?
+11-biology,4,short,q-f0c96e3b815b19,What are proteins and why are they important?,9-biology,11,short,q-f0c96e3b815b19,"What are proteins, and why are they important?"
+11-biology,4,short,q-15f83dabfced87,What is a gene?,9-biology,11,short,q-15f83dabfced87,What is a gene?
+11-biology,4,short,q-4068eba7bc1699,What are non-essential amino acids?,9-biology,11,short,q-4068eba7bc1699,What are non-essential amino acids?
+10-chemistry,25,short,q-c2b2663e292060,What is the function of DNA?,9-biology,11,short,q-c2b2663e292060,What is the function of DNA?
+10-biology,4,short,q-da8a120c9fe1fc,Define Osmoregulation.,12-biology,13,short,q-da8a120c9fe1fc,Define osmoregulation.
+12-biology,14,short,q-3ac685923ae461,Differentiate between Haemodialysis and peritoneal dialysis.,10-biology,4,short,q-650aff963e0644,Differentiate between: Haemodialysis and peritoneal dialysis
+10-biology,4,short,q-5cab33fda247db,Differentiate between renal cortex and renal medulla.,10-biology,4,short,q-d588c829666590,Differentiate between: Renal cortex and renal medulla
+12-biology,14,short,q-5cab33fda247db,Differentiate between Renal cortex and renal medulla.,10-biology,4,short,q-d588c829666590,Differentiate between: Renal cortex and renal medulla
+12-biology,15,short,q-e9586ac5477713,What are nodes of Ranvier?,10-biology,6,short,q-e9586ac5477713,What are nodes of Ranvier?
+12-biology,17,short,q-42b2051badcae2,Differentiate between Spermatogenesis and oogenesis.,10-biology,6,short,q-8e9b736333cf74,Differentiate between: Spermatogenesis and oogenesis
+12-biology,18,short,q-32ad7054b6134b,Differentiate between Gene and allele.,10-biology,7,short,q-52f957a6f0247c,Differentiate between: Gene and allele
+12-biology,18,short,q-b1484746777011,Differentiate between Genotype and phenotype.,10-biology,7,short,q-544750d9ec6261,Differentiate between: Genotype and phenotype
+12-biology,18,short,q-2b994fc7aa68dd,Differentiate between Homozygous and heterozygous.,10-biology,7,short,q-c9b4a3abebc2b4,Differentiate between: Homozygous and heterozygous
+10-biology,9,short,q-e8ea1485cc5d15,Differentiate between innate and acquired immunity.,12-biology,21,short,q-e8ea1485cc5d15,Differentiate between Innate and acquired immunity.
+11-biology,9,mcq,q-22e85e133a0a50,Which enzyme in pancreatic juice digests proteins?,10-biology,1,mcq,q-7a42a0cc8992fb,Which enzyme in pancreatic juice digests proteins?
+10-biology,5,short,q-fa7376b4227d95,Which particles are not filtered through the glomerular capillaries?,10-biology,3,mcq,q-5ce05906d20169,Which particles are not filtered through the glomerular capillaries?
+10-biology,4,short,q-446d5190384c90,Differentiate between renal corpuscle and renal tubule.,10-biology,4,short,q-c4ac430dce4ad7,Differentiate between: Renal corpuscle and renal tubule
+11-chemistry,1,mcq,q-dac9251682ac8a,Magnesium reacts with steam to form:,10-chemistry,19,mcq,q-a99f841244e04f,Magnesium reacts with steam to form:
+11-chemistry,1,short,q-c959d088dc3cf3,Define ionization energy.,9-chemistry,9,short,q-c959d088dc3cf3,Define ionization energy.
+11-chemistry,1,short,q-2211fd61dd670b,Define electronegativity.,9-chemistry,8,short,q-2211fd61dd670b,Define electronegativity.
+11-chemistry,1,short,q-d422c24519585c,Define metallic character.,9-chemistry,8,short,q-d422c24519585c,Define metallic character.
+11-chemistry,1,short,q-9f042d2bf5f814,How does metallic character change across a period?,9-chemistry,9,short,q-9f042d2bf5f814,How does metallic character change across a period?
+11-chemistry,1,short,q-e46d4dfe9350b5,Why does metallic character increase down a group?,9-chemistry,9,short,q-e46d4dfe9350b5,Why does metallic character increase down a group?
+11-chemistry,2,short,q-aa7462ac9921fc,What are semiconductors?,10-physics,19,short,q-aa7462ac9921fc,What are semiconductors?
+11-chemistry,4,mcq,q-dc832c4e1e71fe,The term 'molar volume' refers to,10-chemistry,15,mcq,q-4b56147ed83cf2,The term molar volume refers to:
+11-chemistry,4,short,q-75dd7fbf41b1fe,Define theoretical yield.,10-chemistry,15,short,q-75dd7fbf41b1fe,Define theoretical Yield.
+11-chemistry,4,short,q-89ca0af75f9076,Why is actual yield usually less than theoretical yield?,10-chemistry,15,mcq,q-b04980c269640c,Why is actual yield usually less than theoretical yield?
+11-chemistry,5,mcq,q-5263345331aaf2,Liquid crystals are used in:,9-chemistry,1,mcq,q-dcf225e13fd90d,Liquid crystals are used in:
+11-chemistry,5,mcq,q-d96164378dc522,Condensation is the process of:,10-chemistry,14,mcq,q-b3f7497cc0fabf,Condensation is the process of:
+11-chemistry,5,mcq,q-cfc3d2055c8ef3,Boiling point increases when:,10-chemistry,14,mcq,q-31eaa9941d9156,Boiling point increases when:
+11-chemistry,5,short,q-17138e98962afe,Why does evaporation cause cooling?,10-physics,10,short,q-17138e98962afe,Why does evaporation cause cooling?
+11-chemistry,5,short,q-0b76386d00bdb0,What is condensation?,10-physics,10,short,q-0b76386d00bdb0,What is condensation?
+11-chemistry,6,mcq,q-d3838a287cd0d1,Which of the following is an example of an exothermic reaction,9-chemistry,13,mcq,q-9d58f3b7df0a75,Which of the following is an example of an exothermic reaction?
+11-chemistry,7,short,q-83ce7f18bc1b21,Define activation energy.,10-chemistry,17,short,q-83ce7f18bc1b21,Define activation energy.
+11-chemistry,8,short,q-2c1494dd85aab4,Why is high pressure used in the Haber process?,10-chemistry,19,short,q-2c1494dd85aab4,Why is high pressure used in the Haber process?
+11-chemistry,10,mcq,q-34c850d8800975,Loss of electrons is called,10-chemistry,16,mcq,q-5f99214cea1118,Loss of electrons is called:
+11-chemistry,10,mcq,q-1e63ecc0b76857,The oxidation number of Mn in KMnO₄,10-chemistry,16,mcq,q-8de4f75e72689e,The oxidation number of Mn in KMnO4:
+11-chemistry,10,short,q-e129bed506368d,What is an electrolytic cell?,10-chemistry,16,short,q-e129bed506368d,What is an electrolytic cell?
+11-chemistry,11,mcq,q-68533684a621f6,Alkenes are also known as:,10-chemistry,22,mcq,q-895ffd58c4a6ac,Alkenes are also known as:
+11-chemistry,11,mcq,q-e8b6fec2c8a67d,The general formula of alkanes is:,9-chemistry,11,mcq,q-5d5c1d1bb4dd77,The general formula of alkanes is:
+11-chemistry,13,mcq,q-443576705ad2be,Which of the following is a reducing agent?,10-chemistry,16,mcq,q-490b21cbc8c13b,Which of the following is a reducing agent?
+11-chemistry,14,short,q-7d3a01e9c34368,Define global warming.,9-chemistry,10,short,q-7d3a01e9c34368,Define global warming.
+10-chemistry,17,short,q-a9125142d521e9,What are enzymes?,11-biology,4,mcq,q-e474fdf0993d06,What are enzymes?
+11-biology,4,short,q-27d03fdef91d64,What is the chemical formula of water?,9-chemistry,4,mcq,q-0ebdee66bd6f6a,What is the chemical formula of water?
+11-biology,8,short,q-7ce2700a1d35ef,Why can't plants show locomotion like animals?,11-biology,8,mcq,q-ea1cb4b51b8d5b,Why can’t plants show locomotion like animals?
+10-maths,1,short,q-f8e18884d07dad,What is the conjugate of - 4 + 4i.,10-maths,1,mcq,q-9b83791ddf3a5a,What is the conjugate of -4 + 4i?
+10-maths,1,short,q-01047b5b7be48f,"If z1 = 5 + 4i, z2 = 3 + 2i, then find
+z1z2",10-maths,1,short,q-d92f3dcb80f0c7,"If z1 = 5 + 4i, z2 = 3 + 2i, then find
+|z1 z2|"
+11-maths,4,short,q-1d6101216c8e93,Define equal matrices.,10-maths,3,short,q-1d6101216c8e93,Define equal matrices.
+11-maths,4,short,q-6c714ae1b773ab,What is a square matrix?,10-maths,3,short,q-3fced918056dc3,"What is a ""square matrix""."
+11-maths,4,short,q-2ea1f659142de4,Define diagonal matrix.,10-maths,3,short,q-8afdba2924edab,"Define ""Diagonal matrix""."
+11-maths,4,short,q-501f3c714cba48,Define scalar matrix.,10-maths,3,short,q-b58ac17470f3ff,"Define ""Scalar matrix""."
+11-maths,2,short,q-92e83233ce66e0,Define a function.,10-maths,4,short,q-84d38e4192149c,"Define a ""Function""."
+11-maths,2,short,q-a0033e6440a710,Define one-to-one function.,10-maths,4,short,q-a0033e6440a710,Define one-to-one function.
+11-maths,2,short,q-b22554d54d9a18,Define onto function.,10-maths,4,short,q-b22554d54d9a18,Define onto function.
+10-maths,6,mcq,q-1b8ceb5231ccb4,$\frac{a}{b} + \frac{c}{d} =$ ______,9-maths,1,mcq,q-971a532ead1959,$\frac{a}{b}+\frac{c}{d} =$ ______
+10-chemistry,14,mcq,q-c71c8736e9cedd,Evaporation occurs:,10-physics,10,mcq,q-f23b402d57f450,Evaporation occurs:
+10-chemistry,14,short,q-ba8ea7f1d9e283,Define evaporation.,10-physics,10,short,q-ba8ea7f1d9e283,Define evaporation.
+10-physics,12,short,q-bcc3a4670ed335,Define vibratory motion.,9-physics,2,short,q-2298a8f189ed21,Define vibratory motion
+10-physics,18,short,q-7ab2e8778ce5b3,What is the SI unit of magnetic flux?,11-physics,10,mcq,q-9d46be2ae1becf,What is the SI unit of magnetic flux?
+10-physics,18,short,q-6f07bbb1176d52,State Faraday's law of electromagnetic induction.,11-physics,10,short,q-6f07bbb1176d52,State Faraday’s law of electromagnetic induction.
+12-physics,18,short,q-e1266da3b8bc89,What is a photon?,10-physics,18,short,q-e1266da3b8bc89,What is a photon?
+10-physics,19,short,q-8abc2f639ba163,What does a DAC do?,9-computer,2,mcq,q-8f11c223e8bdff,What does a DAC do?
+12-physics,19,mcq,q-16bf5cac78ee6a,The half-life of uranium-238 is:,10-physics,20,mcq,q-cda7ffa11fc703,The half-life of uranium-238 is:
+12-computer,2,short,q-fcc76c15c30a2a,What is a truth table?,9-computer,2,short,q-fcc76c15c30a2a,What is a Truth Table?
+9-physics,3,short,q-df769d1a75ba57,What is a system?,9-computer,3,mcq,q-494231bdfa9ccd,What is a system?
+12-computer,1,mcq,q-6027eb306ea750,The main function of a router is:,9-computer,3,mcq,q-ae78f2a17df16c,The main function of a router is:
+9-computer,3,short,q-616f453388a879,What is a computer network?,12-computer,1,short,q-616f453388a879,What is a computer network?
+12-computer,1,short,q-33b96909d4afc0,What are networking devices?,9-computer,3,short,q-33b96909d4afc0,What are networking devices?
+12-computer,1,short,q-8060249cbae9ea,What is IPv6?,9-computer,3,short,q-8060249cbae9ea,What is IPv6?
+12-computer,1,short,q-ada9923cb2cf77,What is a firewall?,9-computer,3,short,q-420b35cfefff65,What is a firewall?
+12-computer,2,short,q-92e0c5ceab8d4e,What is the purpose of DNS?,9-computer,3,short,q-ea4e9c358892d7,What is the purpose of DNS?
+12-computer,1,short,q-c0de6317bad060,What is an IP address?,9-computer,3,short,q-72ab6df6f3de24,What is an IP address?
+12-computer,2,short,q-fe5e854acdc390,What is decomposition in computational thinking?,9-computer,4,short,q-fe5e854acdc390,What is decomposition in computational thinking?
+9-computer,4,short,q-cbc5175e671787,What is debugging?,12-computer,5,short,q-e2a77c14e4ecb7,What is debugging?
+12-computer,6,short,q-876eacedf0adab,What is data?,9-computer,6,mcq,q-3fe311cfedce4f,What is data?
+12-computer,4,short,q-75929592e18757,What is SQL?,9-computer,6,short,q-75929592e18757,What is SQL?
+12-computer,6,short,q-b00b389ac35384,What is structured data?,9-computer,6,short,q-80ed60e6fae450,What is structured data?
+12-computer,6,short,q-76ce875a50b9a4,What is unstructured data?,9-computer,6,short,q-2d80bb6294b0f9,What is unstructured data?
+12-computer,6,short,q-1715a669c108e7,What is data science?,9-computer,6,short,q-a574788a13f3f9,What is data science?
+10-computer,6,short,q-33a96db7ee8c71,Define Artificial Intelligence (AI).,9-computer,7,short,q-2805b7e7ac35b5,Define Artificial Intelligence (AI).
+12-computer,9,short,q-36f477f21b6552,What is phishing?,9-computer,8,short,q-0a1372567fbd5f,What is phishing?
+12-computer,9,short,q-099221cdfc6b9e,What is entrepreneurship?,9-computer,9,mcq,q-af1eca05e3b243,What is entrepreneurship?
+9-maths,2,short,q-1a86a14f62e8da,Define Scientific Notation.,9-physics,1,short,q-1a86a14f62e8da,Define Scientific Notation.
+9-maths,3,mcq,q-85a8b824dfce80,A ∩ (B ∪ C) = (A ∩ B) ∪ (A ∩ C) is known as,9-maths,3,mcq,q-aa8680d4a9ce44,A ∪ (B ∩ C) = (A ∪ B) ∩ (A ∪ C) is known as
+9-maths,4,short,q-f087705d07355b,"Factorize.
+a4 + 64",9-maths,4,short,q-af1697431593a8,"Factorize:
+a4 + 64"
+9-maths,4,short,q-157c8c900c651c,"Factorize.
+x³ - 18x² + 108x - 216",9-maths,4,short,q-51f9270411f7b5,"Factorize:
+x³ - 18x² + 108x - 216"
+9-maths,4,short,q-dc0484fe43e532,"Factorize.
+x³ - 27y³",9-maths,4,short,q-95f4f27238917f,"Factorize:
+x³ - 27y³"
+9-maths,5,long,q-786f705ce6e504,"The potential energy V(x) in an electric field varies as a cubic function of distance x, given by: V(x) = 2x³ - 6x² + 4x Determine where the potential energy is zero.",9-maths,4,short,q-225bacb5f26609,"The potential energy V(x) in an electric field varies as a cubic function of distance x, given by: V(x) = 2x³ - 6x² + 4x Determine where the potential energy is zero."
+9-maths,5,long,q-73cdccedc149f6,"In structural engineering, the deflection Y(x) of a beam is given by: Y(x) = 2x² - 8x + 6 This equation gives the vertical deflection at any point x along the beam. Find the points of zero deflection.",9-maths,4,short,q-a34a427e838647,"In structural engineering, the deflection Y(x) of a beam is given by: Y(x) = 2x² - 8x + 6 This equation gives the vertical deflection at any point x along the beam. Find the points of zero deflection."
+9-maths,4,long,q-6b2db04bd22a90,"Factorize.
+(x + 2) (x + 3) (x + 4) (x + 5) - 15",9-maths,4,long,q-1de671c3b4333a,"Factorize:
+(x + 2) (x + 3) (x + 4) (x + 5) - 15"
+9-maths,6,short,q-4fa641a84693b8,"For the right-angle triangle, find the trigonometric ratio sec θ.",9-maths,6,short,q-810c44c9f80637,"For the right-angle triangle, find the trigonometric ratio.
+sec Ï•"
+9-maths,6,short,q-7169aa64364bd3,"Show that
+tanθ + cotθ = secθ cosecθ",9-maths,6,short,q-b536f837bc8f4b,"Show that
+tan θ + cot θ = sec θ cosec θ"
+9-maths,6,long,q-d172304b0e4183,"If $\tan θ = \frac{3}{4}$ , find the remaining trigonometric ratios, when θ lies in first quadrant",9-maths,6,short,q-a773c123562389,If $\tan θ = \frac{3}{4}$ find the remaining trigonometric ratios when θ lies in first quadrant
+9-maths,9,mcq,q-964b7ce12bd1a1,"""^"" this symbol read as:",9-maths,8,mcq,q-6abc991a56ee81,"""∨"" this symbol read as:"
+9-maths,9,mcq,q-8c47dc110a375b,"""~"" this symbol read as:",9-maths,8,mcq,q-6abc991a56ee81,"""∨"" this symbol read as:"
+9-maths,9,short,q-08e2b6e62f4efc,"Construct the Table
+p ∧ q",9-maths,9,short,q-5580d94a938bb2,"Construct the table.
+~ p → ~q"
+9-maths,9,short,q-f24baff13493f3,Two polygons are similar with a ratio of corresponding sides being $\frac{3}{5}$. If the area of the smaller polygon is 54cm2. Find the area of the larger polygon,9-maths,9,short,q-7b259f8ba3ef52,"Two polygons are similar with a ratio of corresponding sides being $\frac{3}{5}$. If the area of the smaller polygon is 54cm², find the area of the larger polygon"
+9-maths,10,mcq,q-5cd2a326d4c590,If ___________ then the parabola opens:,9-maths,10,mcq,q-1628f32cbb03fa,If ______________ then the parabola opens:
+9-maths,12,mcq,q-3e13b1e3b61668,$\frac{LowerClassLimit+UpperClassLimit}{2} =$ ___________,9-maths,12,mcq,q-ff467f533259a3,$\frac{LowerClassLimit+UpperClassLimit}{2} =$ ______________
+9-chemistry,1,mcq,q-a7c061774fe8f3,The branch of chemistry which deals with the study of hydrocarbons and their derivatives is known as:,10-chemistry,21,mcq,q-a7c061774fe8f3,The branch of chemistry which deals with the study of hydrocarbons and their derivatives is known as:
+9-chemistry,4,mcq,q-8e00382005e9f8,Amount of a substance in terms of numbers is measured in:,9-physics,1,mcq,q-8e00382005e9f8,Amount of a substance in terms of numbers is measured in:
+9-chemistry,9,mcq,q-9ab558c11e301b,The melting point of sodium chloride is.,9-chemistry,4,mcq,q-9480dca3c87d66,The melting point of sodium chloride is:
+9-chemistry,4,short,q-481a069d0b41b3,"Calculate the formula masses of: Na₂SO₄, ZnSO₄ and CuCO₃",9-chemistry,4,short,q-17b2a1463ae726,"Calculate the formula masses of Na2SO4, ZnSO4 and CuCO3."
+10-chemistry,18,short,q-c7690214736343,Define Neutralization reaction? Give Example?,9-chemistry,7,short,q-a3718b617727cc,Define Neutralization reaction. Give example.
+10-chemistry,16,mcq,q-761d9ff399c011,The colour of hydrated copper sulphate is:,9-chemistry,10,mcq,q-8dbdd02403a6a8,The colour of hydrated copper sulphate is:
+9-chemistry,11,short,q-01bdc1dfce4db4,What is organic chemistry?,10-chemistry,21,short,q-01bdc1dfce4db4,What is Organic chemistry?
+9-chemistry,11,short,q-67277b46963255,IUPAC stands for?,10-chemistry,21,mcq,q-1dd0c08136ac67,IUPAC stands for:
+9-chemistry,12,mcq,q-b475a5a9c0dba6,What is an error in measurement?,9-physics,1,mcq,q-0fcfd7bb9e8b77,What is an error in measurement?
+9-chemistry,12,mcq,q-1590a180cb856d,A measuring cylinder is used to measure:,9-physics,1,mcq,q-5c90d8f5aa6caf,A measuring cylinder is used to measure:
+9-physics,1,mcq,q-7724aaa533deca,The number of base units in SI are:,9-chemistry,12,mcq,q-80ea6789bb83db,The number of base units in SI are:
+10-chemistry,16,mcq,q-d694d3d84b0e17,The colour of anhydrous copper sulphate is:,9-chemistry,13,mcq,q-b6ae3cffcb2e82,The colour of anhydrous copper sulphate is:
+12-computer,2,mcq,q-2498ee9bdc575b,The symbol ∀ means:,12-computer,1,mcq,q-2c9f806a012e0d,The symbol ∃ means:
+10-computer,4,short,q-97a20abf8af8e9,What is Unit testing?,12-computer,5,short,q-97a20abf8af8e9,What is unit testing?
+12-computer,7,short,q-8acd06a87b731e,What is bias in data collection?,10-computer,5,short,q-8acd06a87b731e,What is bias in data collection?
+12-computer,8,short,q-da63494e87dfae,What is bias in AI?,10-computer,5,mcq,q-f476ab5062b7b9,What is bias in AI?
+10-computer,2,mcq,q-541afe0dd1838d,POST stands for:,10-computer,1,mcq,q-dabaf2a15e179a,POST stands for:
+10-computer,2,mcq,q-1c341029495ed8,Which of the following is an example of AI?,10-computer,7,mcq,q-814b9a68eee639,Which of the following is an example of AI?
+10-computer,2,mcq,q-50188bbf488342,Safe Mode starts Windows with,10-computer,2,mcq,q-e5c64ef1080008,Safe Mode starts Windows with:
+10-computer,5,short,q-19ed702d7e68b1,What is bias in data?,10-computer,5,mcq,q-d54169f1f56e24,"What is ""bias"" in data?"
+10-computer,5,long,q-87662d32cc7db5,Define DSLC and write the name of its steps?,10-computer,5,short,q-5ddc523aa4df26,Define DSLC and write the name of its steps.
+10-computer,8,long,q-509c425048d0aa,Define Advance Entrepreneurship concepts?,10-computer,8,short,q-a59a8b86213dbc,Define Advance Entrepreneurship Concepts.
+11-physics,5,short,q-0ccb60350049a8,What is Hooke’s Law?,9-physics,6,short,q-0ccb60350049a8,What is Hooke’s law?
+11-physics,10,short,q-6c2cefc3a75ca6,What is the unit of magnetic field strength?,9-physics,8,mcq,q-e180436eb3423f,What is the unit of magnetic field strength?
+12-physics,18,mcq,q-56b9db9ae71e20,The Kα line is produced by an electron transition from:,12-physics,18,mcq,q-a985d1839797f5,The Kβ line is produced by an electron transition from:
+9-physics,2,long,q-b78b764bc5718d,"An arrow is thrown vertically upward with the help of a bow. The velocity of the arrow when it leaves the bow is 30 ms-1. Determine time to reach the highest point? Also, find the maximum height attained by the arrow.",9-physics,2,long,q-532a5571b18849,"An arrow is thrown vertically upward with the help of a bow. The velocity of the arrow when it leaves the bow is 30ms⁻¹. Determine time to reach the highest point. Also, find the maximum height attained by the arrow."
+9-physics,2,long,q-bc0fc3a8b92267,A 10 kg block moves on a frictionless horizontal surface with an acceleration of 2 ms-2. What is the force acting on the block?,9-physics,3,short,q-3099abdc9b3519,A 10kg block moves on a frictionless horizontal surface with an acceleration of 2ms⁻². What is the force acting on the block?
+9-physics,5,mcq,q-96a3c747451e6f,A joule can also be written as:,9-physics,3,mcq,q-2ce8e78998834f,A joule can also be written as:
+9-physics,3,long,q-a25a54ee142f7b,A bullet of mass m1 is fired by a gun of mass m2. Find the velocity of the gun in terms of velocity of bullet v1 just after firing.,9-physics,3,long,q-079df3981bc863,A bullet of mass m₁ is fired by a gun of mass m₂. Find the velocity of the gun in terms of velocity of bullet v₁ just after firing.
+9-physics,5,mcq,q-963b5c78e366f0,The power of a water pump is 2kW. The amount of water it can raise in one minute to a height of 5 metres is:,9-physics,5,mcq,q-f178db6bd88ded,The power of a water pump is 2 kW. The amount of water it can raise in one minute to a height of 5 metres is:
+9-physics,8,short,q-1ab4df6c715935,What is magnetism?,9-physics,5,mcq,q-c62c5ed4fb6cf8,What is magnetism?
+9-physics,5,long,q-10cbd21a768a84,A 1000kg car moving with an acceleration of 4ms⁻² covers a distance of 50m in 5 seconds. What is the power generated by its engine?,9-physics,5,long,q-5f0bfa28799d1d,A 1000 kg car moving with an acceleration of 4 ms-2 covers a distance of 50 m in 5 seconds. What is the power generated by its engine?
+9-physics,5,long,q-ca075cef3020dd,"A block weighing 120 N is dragged up a slope with a force of 100 N to lift it up a height of 10 m. If the slope is 20 m long, calculate the efficiency of the system.",9-physics,5,long,q-7d90d5fda08b29,"A block weighing 120N is dragged up a slope with a force of 100N to lift it up a height of 10m. If the slope is 20m long, calculate the efficiency of the system."
+10-chemistry,16,long,q-894a9f04a8cdb6,Define Electrolyte and Electrolysis?,10-chemistry,16,short,q-486094a181b6ab,Define electrolyte and electrolysis.
+10-chemistry,16,long,q-c20e5a2514cac0,What is Corrosion? Explain the reactions involved in corrosion of iron?,10-chemistry,16,long,q-e2b55f7642fb88,What is corrosion? Explain the reactions involved in corrosion of iron.
+10-chemistry,18,mcq,q-330450cb3825ee,"In NaCl, each Na+ ion is surrounded by:",10-chemistry,18,mcq,q-c0d864e6605987,"In NaCl, each Na⁺ ion is surrounded by:"
+10-chemistry,23,mcq,q-476219f5fdbcd2,Major man-made source of NOx is:,10-chemistry,19,mcq,q-891cbc7dc7530c,Major man-made source of NOx is:
+10-chemistry,21,long,q-d2cc073b3a601b,Give IUPAC rules for naming alcohols?,10-chemistry,21,long,q-e43dceef310f47,Give IUPAC rules for naming alcohols.
+10-chemistry,22,long,q-111c43849b5406,Describe the fractional distillation of petroleum?,10-chemistry,22,long,q-9b2a02cdf7efff,Describe the fractional distillation of petroleum.
+10-chemistry,22,long,q-b34c0b20f0cf67,Explain with examples the cracking of alkanes?,10-chemistry,22,long,q-8bf43e0bf4f384,Explain with examples the cracking of alkanes.
+10-chemistry,24,long,q-2e3edb75a0dc42,Describe the Industrial Applications of Carboxylic Acids and Esters?,10-chemistry,24,long,q-b9575df372e40f,Describe the industrial applications of carboxylic acids and esters.
+11-maths,1,long,q-24a098c871a49d,"Show that $∀ z1, z2∈ C, \overline{z_{1}z_{2}} = \bar{z_{1}} \bar{z_{2}}$",11-maths,1,short,q-548cc1f98d9c22,"Show that $∀ z1, z2 ∈ C, \overline{z_{1}z_{2}} = \bar{z_{1}}\bar{z_{2}}$"
+11-maths,12,short,q-6d2a6fe391e3a5,What is the minimum value of -2 + 4cos 7x?,11-maths,12,short,q-2a5080a98b6007,What is the minimum value of -2 + 4 cos 7x?

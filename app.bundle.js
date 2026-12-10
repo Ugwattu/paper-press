@@ -9,7 +9,7 @@ function hydrate(courseId){
  for(const k in raw){const c=+k,r=raw[k];B.names[c]=r.n;
   B.mcq[c]=(r.m||[]).map((a,i)=>({id:a[22]||`legacy-${courseId}-c${c}-m${i}`,ch:c,en:a[0],ur:a[1],o:[[a[2],a[3]],[a[4],a[5]],[a[6],a[7]],[a[8],a[9]]],of:[a[14],a[16],a[18],a[20]],oa:[a[15],a[17],a[19],a[21]],a:a[10],ex:!!a[11],figure:a[12]||'',figureAlt:a[13]||'',content:(B.questionContent[c]&&B.questionContent[c].mcq&&B.questionContent[c].mcq[a[22]])||(B.questionContent[c]&&B.questionContent[c].mcq&&B.questionContent[c].mcq[i])||{topics:[],exercises:[]}}));
   B.short[c]=(r.s||[]).map((a,i)=>({id:a[5]||`legacy-${courseId}-c${c}-s${i}`,ch:c,en:a[0],ur:a[1],ex:!!a[2],figure:a[3]||'',figureAlt:a[4]||'',content:(B.questionContent[c]&&B.questionContent[c].short&&B.questionContent[c].short[a[5]])||(B.questionContent[c]&&B.questionContent[c].short&&B.questionContent[c].short[i])||{topics:[],exercises:[]}}));
-  B.long[c]=(r.l||[]).map((a,i)=>({id:a[6]||`legacy-${courseId}-c${c}-l${i}`,ch:c,en:a[0],ur:a[1],src:a[2]==='c'?'composed':'bank',ex:!!a[3],figure:a[4]||'',figureAlt:a[5]||'',content:(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[a[6]])||(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[i])||{topics:[],exercises:[]}}));}
+  B.long[c]=(r.l||[]).map((a,i)=>({id:a[6]||`legacy-${courseId}-c${c}-l${i}`,ch:c,en:a[0],ur:a[1],src:a[2]==='c'?'composed':'bank',ex:!!a[3],figure:a[4]||'',figureAlt:a[5]||'',part:a[7]||'',content:(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[a[6]])||(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[i])||{topics:[],exercises:[]}}));}
  B.hasQuestions=B.chapters.some(c=>(B.mcq[c]||[]).length||(B.short[c]||[]).length||(B.long[c]||[]).length);
  B.questionCount=B.chapters.reduce((n,c)=>n+(B.mcq[c]||[]).length+(B.short[c]||[]).length+(B.long[c]||[]).length,0);
  return B;
@@ -34,7 +34,7 @@ const SCOPES={
  header:{label:'Header, student fields & logo',keys:['institute','title','klass','subject','subjectUr','timeObj','timeSubj','sheetMode','date','sectionVal','showName','showRoll','showSection','showDate','infoPos','hdrStyle','infoStyle','footer','logo','logoName','logoH','logoPos']},
  type:{label:'Fonts, sizes & bold',keys:['enFont','enSize','urFont','urSize','lineH','pad','bHeader','bBar','bInstr','bNum','bStem','bShort','bLong']},
  omr:{label:'OMR layout & position',keys:['omr','omrRule','omrUrdu','omrPos','omrCols','bubSize','omrPad','omrAlign','omrWidth','omrGapT','omrGapB','omrNewPage','answerKey']},
- page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','insAuto','optMode','page','margin','shade','zebra','showUrdu']}
+ page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu']}
 };
 const ALLSC=Object.keys(SCOPES);
 const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:FIRST_BOOK.alpCh.slice(),contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
@@ -45,7 +45,7 @@ const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:F
  enFont:'Times New Roman',enSize:11,urFont:'Jameel Noori Nastaleeq',urSize:11,lineH:1.35,pad:4,
  bHeader:true,bBar:true,bInstr:true,bNum:true,bStem:true,bShort:false,bLong:false,
  omr:true,omrRule:true,omrUrdu:true,omrPos:'front',omrCols:4,bubSize:13,omrPad:4,omrAlign:'center',omrWidth:100,omrGapT:6,omrGapB:8,omrNewPage:false,
- hideLines:false,borderW:.75,numW:10,insSplit:58,insAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,
+ hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,
  showUrdu:true,showKey:false,answerKey:false,showTags:false,
  qTools:true,noDup:true,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
 const CFG_KEYS=new Set([].concat(...Object.values(SCOPES).map(s=>s.keys)));
@@ -104,7 +104,9 @@ function safeLatex(tex){
  if(/\\begin\s*\{\s*html\s*\}|<\/?[a-z][^>]*>/i.test(x))return false;
  return true;
 }
-function inlineTokens(value){
+function splitNl(a){const o=[];a.forEach(t=>{if(t.type==='text'&&t.text.includes('\n')){t.text.split('\n').forEach((p,i)=>{if(i)o.push({type:'br'});if(p)o.push({...t,text:p});});}else o.push(t);});return o;}
+function inlineTokens(value){return splitNl(inlineTokensRaw(value));}
+function inlineTokensRaw(value){
  const src=String(value==null?'':value),re=/(<\s*\/?\s*(?:sup|sub|b|strong|i|em)\s*>|<\s*br\s*\/?>|\^\{([^{}]{1,8})\}_\{([^{}]{1,8})\}([A-Z][a-z]?)|\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$(?:\\.|[^$\\\n])+?\$)/gi;
  const out=[],stack=[];let at=0,m;
  const style=()=>({b:stack.some(x=>x==='b'||x==='strong'),i:stack.some(x=>x==='i'||x==='em'),sup:stack.includes('sup'),sub:stack.includes('sub')});
@@ -395,7 +397,9 @@ function build(){
   if(st){const q=findAny(s.type,st);if(q&&(!state.noDup||!used.has(q.id))){byKey[s.key]=q;used.add(q.id);}}});
  const r=rng(state.seed*2654435761+state.grade*7919);
  slots.forEach(s=>{if(byKey[s.key])return;
-  let av=pool(s.type,s.ch).filter(q=>!state.noDup||!used.has(q.id));
+  const partOk=q=>{if(s.type!=='long'||!q.part)return true;const L=String(s.partLabel||'').replace(/[^a-z]/gi,'').toLowerCase();return !L||q.part===L;};
+  let av=pool(s.type,s.ch).filter(partOk).filter(q=>!state.noDup||!used.has(q.id));
+  if(!av.length)av=pool(s.type,s.ch).filter(partOk);
   if(!av.length)av=pool(s.type,s.ch).slice();
   if(!av.length){byKey[s.key]={id:'na'+s.key,ch:s.ch,en:'—',ur:'',o:[['—',''],['—',''],['—',''],['—','']],a:0,src:'bank'};return;}
   const q=av[Math.floor(r()*av.length)];byKey[s.key]=q;used.add(q.id);});
@@ -425,7 +429,7 @@ function serials(){const map={};
  built.mcq.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)});
  built.short.forEach(p=>p.items.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)}));
  const first=longQ0();
- built.long.forEach((q,i)=>{const no=q.no||first+i;if(q.parts&&q.parts.length){map[q._key]={no:'Q. No. '+no,ur:'سوال نمبر '+no};q.parts.forEach(p=>map[p._key]={no:'Q. No. '+no+' ('+p.label+')',ur:'سوال نمبر '+no+' ('+p.label+')'});}else map[q._key]={no:'Q. No. '+(first+i),ur:'سوال نمبر '+(first+i)};});
+ built.long.forEach((q,i)=>{const no=q.no||first+i;if(q.parts&&q.parts.length){map[q._key]={no:'Q. No. '+no,ur:'سوال نمبر '+no};q.parts.forEach(p=>map[p._key]={no:'Q. No. '+no,ur:'سوال نمبر '+no});}else map[q._key]={no:'Q. No. '+(first+i),ur:'سوال نمبر '+(first+i)};});
  return map;}
 /* Column grids. "Edges" are % positions where a cell may start or end; every row is built from cells between two edges, so a
    cell simply spans however many narrow columns it needs. That is how the "Q. No." instruction row can split at a different
@@ -453,11 +457,25 @@ let _mc=null;
 function textPt(txt,bold,pt,font){try{_mc=_mc||document.createElement('canvas').getContext('2d');_mc.font=`${bold?'bold ':''}${pt}pt \"${font}\",serif`;return _mc.measureText(txt).width*0.75;}catch(e){return 0;}}
 /* share of the table width (in %) the English instruction needs to stay on one line: text + cell padding + a little safety */
 function fitSplit(s,txt){const need=textPt(txt,s.bInstr,s.enSize,s.enFont)+2*(s.pad+1.5)+9,pct=Math.ceil(need/(PAGES[s.page].w-2*s.margin)*100);return clamp(pct||58,45,76);}
-function qEdges(s,bi,enText){
- const nw=s.numW,mid=100-2*nw,q4=mid/4,H=s.insAuto&&enText?fitSplit(s,enText):clamp(+s.insSplit||58,45,76),R=100-nw,B1=nw+mid/2,B2=nw+mid*.53;
- return{nw,q4,H,R,B1,B2,
-  mcq:bi?[0,nw,nw+q4,B1,nw+3*q4,H,R,100]:[0,nw,nw+q4,B1,nw+3*q4,R,100],
-  two:bi?[0,nw,B2,H,R,100]:[0,nw,100]};}
+function plainQ(t){return String(t||'').replace(/\$/g,'').replace(/\\[a-zA-Z]+/g,'x').replace(/[{}]/g,'');}
+/* Auto-fit for one question row: share of the table (in %) where the English cell ends and the Urdu cell begins,
+   so both sides stay on as few lines as possible. Falls back to the fixed split when text cannot be measured. */
+function rowFit(s,en,ur,nw,R,def){
+ if(!s.qAuto)return def;
+ const W=PAGES[s.page].w-2*s.margin,pad=2*(s.pad+1.5)+6,mid=R-nw;
+ const wid=(t,f,sz)=>Math.max(0,...plainQ(t).split('\n').map(l=>textPt(l,false,sz,f)));
+ const a=wid(en,s.enFont,s.enSize),b=wid(ur,s.urFont,s.urSize);
+ if(!a||!b)return def;
+ const nE=(a+pad)/W*100,nU=(b+pad)/W*100;
+ let e=nE+nU<=mid?nw+nE+(mid-nE-nU)/2:nw+mid*nE/(nE+nU);
+ e=clamp(e,nw+mid*.3,nw+mid*.7);
+ return Math.round(e);}
+function qEdges(s,bi,enText,rows,kind){
+ const nw=s.numW,mid=100-2*nw,q4=mid/4,H=enText?fitSplit(s,enText):clamp(+s.insSplit||58,45,76),R=100-nw,B1=nw+mid/2,B2=nw+mid*.53;
+ const def=kind==='mcq'?B1:B2,rb=(rows||[]).map(r=>bi?rowFit(s,r[0],r[1],nw,R,def):def),ex=bi?rb:[];
+ return{nw,q4,H,R,B1,B2,rb,
+  mcq:bi?[0,nw,nw+q4,B1,nw+3*q4,H,R,100,...ex]:[0,nw,nw+q4,B1,nw+3*q4,R,100],
+  two:bi?[0,nw,B2,H,R,100,...ex]:[0,nw,100]};}
 
 
 ;
@@ -515,7 +533,7 @@ function paperInnerSheet(s,mode){
  const hasM=sheetKind!=='subjective'&&built.mcq.length>0,hasS=sheetKind!=='objective'&&built.short.some(p=>p.items.length>0),hasL=sheetKind!=='objective'&&built.long.length>0,PR=['I','II','III'],PU=['اول','دوم','سوم'];let partNo=0;
  const omrPos=sheetKind==='single'?s.omrPos:(s.omrPos==='front'?'front':'end');
  const mcqEn=`Q. No. 1: Choose the Best option and fill the Bubble.  (${built.mcq.length} × ${s.mcqMark} = ${mk.mcq})`;
- let QE=qEdges(s,bi,mcqEn),GM=mkGrid(QE.mcq,100),GT=mkGrid(QE.two,100),g6=GM.cols,g4=GT.cols;
+ let QE=qEdges(s,bi,mcqEn,(built.mcq||[]).map(m=>[m.en,m.ur]),'mcq'),GM=mkGrid(QE.mcq,100),GT=mkGrid(QE.two,100),g6=GM.cols,g4=GT.cols;
  const cs=(G,a,b)=>{const n=G.sp(a,b);return n>1?` colspan="${n}"`:'';};
  const cg=grid=>`<colgroup>${grid.map(w=>`<col style="width:${w}%">`).join('')}</colgroup>`;
  const ins=(en,ur,G)=>{
@@ -565,7 +583,7 @@ function paperInnerSheet(s,mode){
   if(s.showSection)f.push(['Section',s.sectionVal.trim()?esc(s.sectionVal):'____________']);
   if(s.showDate!==false)f.push(['Date',s.date.trim()?esc(s.date):'________________']);
   if(!f.length)return'';const w=(100/f.length).toFixed(2);
-  return T('margin:0 0 6pt;')+`<tr>${f.map(([k,v])=>`<td style="${cell}width:${w}%;font-weight:${wH};">${k}: ${v}</td>`).join('')}</tr></table>`;};
+  return T('margin:0 0 6pt;')+`<tr>${f.map(([k,v])=>`<td style="${cell}width:${w}%;font-weight:${wH};white-space:nowrap;overflow:hidden;">${k}: ${v}</td>`).join('')}</tr></table>`;};
  const infoSpecHTML=rows=>{
   const edges=[0,100];rows.forEach(r=>{if(r!=='spacer')r.forEach(c=>edges.push(c.a,c.b));});const G=mkGrid(edges,100);
   let x=`<table cellspacing="0" cellpadding="0" style="border-collapse:collapse;table-layout:fixed;width:100%;margin:0 0 6pt;"><colgroup>${G.cols.map(w=>`<col style="width:${w.toFixed(3)}%">`).join('')}</colgroup>`;
@@ -592,7 +610,7 @@ function paperInnerSheet(s,mode){
  built.mcq.forEach((m,i)=>{
   const lay=layoutFor(m),z=zb(i),sk=screen?` data-slot="${m._key}"`:'',S=SN[m._key];
   let stem=`<tr${sk} style="${z}"><td style="${cc}font-weight:${wN};">${S.no}${pin(m)}${cross(m)}</td>`;
-  if(bi)stem+=`<td${cs(GM,QE.nw,QE.B1)} style="${cell}font-weight:${wS};">${richHtml(m.en)}${figureHtml(m.figure,m.figureAlt)}${tg('Ch '+m.ch)}</td><td${cs(GM,QE.B1,QE.R)} style="${uc}font-weight:${wS};">${richHtml(m.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
+  if(bi)stem+=`<td${cs(GM,QE.nw,QE.rb[i])} style="${cell}font-weight:${wS};">${richHtml(m.en)}${figureHtml(m.figure,m.figureAlt)}${tg('Ch '+m.ch)}</td><td${cs(GM,QE.rb[i],QE.R)} style="${uc}font-weight:${wS};">${richHtml(m.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
   else stem+=`<td${cs(GM,QE.nw,100)} style="${cell}font-weight:${wS};">${richHtml(m.en)}${figureHtml(m.figure,m.figureAlt)}${tg('Ch '+m.ch)}</td>`;
   h+=stem+'</tr>';
   const op=k=>{const o=m.o[k];if(!o)return{t:'',st:''};const key=showKey&&k===m.a;
@@ -612,11 +630,11 @@ function paperInnerSheet(s,mode){
   const en=all?`Q. No. ${p.q}: Answer ALL ${NE[p.items.length]} (${p.items.length}) short questions.  (${p.items.length} × ${s.shortMark} = ${p.items.length*s.shortMark})`
    :`Q. No. ${p.q}: Write short answers to any ${NE[p.attempt]} (${p.attempt}) questions.  (${p.attempt} × ${s.shortMark} = ${p.attempt*s.shortMark})`;
   const ur=all?`سوال نمبر ${p.q}: تمام ${NU[p.items.length]} مختصر سوالات کے جوابات دیں۔`:`سوال نمبر ${p.q}: کوئی سے ${NU[p.attempt]} مختصر سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,en);GT=mkGrid(QE.two,100);g4=GT.cols;
+  QE=qEdges(s,bi,en,p.items.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,100);g4=GT.cols;
   h+=T('margin-bottom:7pt;')+cg(g4)+ins(en,ur,GT);
   p.items.forEach((q,i)=>{const sk=screen?` data-slot="${q._key}"`:'',S=SN[q._key];
-   h+=`<tr${sk} style="${zb(i)}"><td style="${cc}font-weight:${wN};">${S.no}${pin(q)}${cross(q)}</td><td${cs(GT,QE.nw,bi?QE.B2:100)} style="${cell}font-weight:${wQ};">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
-   if(bi)h+=`<td${cs(GT,QE.B2,QE.R)} style="${uc}font-weight:${wQ};">${richHtml(q.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
+   h+=`<tr${sk} style="${zb(i)}"><td style="${cc}font-weight:${wN};">${S.no}${pin(q)}${cross(q)}</td><td${cs(GT,QE.nw,bi?QE.rb[i]:100)} style="${cell}font-weight:${wQ};">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
+   if(bi)h+=`<td${cs(GT,QE.rb[i],QE.R)} style="${uc}font-weight:${wQ};">${richHtml(q.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
    h+='</tr>';});
   h+='</table>';});}
  h+=dz('mid');
@@ -626,29 +644,29 @@ function paperInnerSheet(s,mode){
  if(built.longMode==='groups'){
   built.longGroups.forEach(g=>{
    const qs=g.questions,lo=qs[0]?.no||first,hi=qs[qs.length-1]?.no||lo;
-   const en=`${g.name}: Q. No. ${lo}${hi!==lo?' to '+hi:''}. Attempt any ${g.attempt} of ${qs.length} detailed questions. Each question carries ${g.marksEach} marks. (${g.attempt} × ${g.marksEach} = ${g.totalMarks})`;
-   const ur=`${g.name}: سوال نمبر ${lo} تا ${hi} میں سے کوئی سے ${NU[g.attempt]||g.attempt} سوالات حل کریں۔ ہر سوال ${g.marksEach} نمبر کا ہے۔`;
-   QE=qEdges(s,bi,en);GT=mkGrid(QE.two,100);g4=GT.cols;
-   h+=`<div style="margin:4pt 0 2pt;font-weight:${wL};">${esc(g.name)}</div>`+T('margin-bottom:5pt;')+cg(g4)+ins(en,ur,GT);
-   qs.forEach(q=>{
+   const en=`Attempt any ${g.attempt} of ${qs.length} detailed questions. Each question carries ${g.marksEach} marks. (${g.attempt} × ${g.marksEach} = ${g.totalMarks})`;
+   const ur=`کوئی سے ${NU[g.attempt]||g.attempt} سوالات حل کریں۔ ہر سوال ${g.marksEach} نمبر کا ہے۔`;
+   QE=qEdges(s,bi,en,qs.map(q=>[q.parts.map(pt=>pt.en).join(' '),q.parts.map(pt=>pt.ur).join(' ')]));GT=mkGrid(QE.two,100);g4=GT.cols;
+   h+=T('margin-bottom:5pt;')+cg(g4)+ins(en,ur,GT);
+   qs.forEach((q,qi)=>{
     const S=SN[q._key],z=zb(q.no),partHTML=(pt)=>`<div class="pp-long-part" ${screen?`data-slot="${pt._key}"`:''} style="margin:0 0 4pt;">${pin(pt)}${cross(pt)}<b>(${esc(pt.label)})</b> ${richHtml(pt.en)}${figureHtml(pt.figure,pt.figureAlt)}${tg('Ch '+pt.ch)} <span style="white-space:nowrap;">(${pt.marks} marks)</span></div>`;
     const partUr=(pt)=>`<div style="margin:0 0 4pt;"><b>(${esc(pt.label)})</b> ${richHtml(pt.ur)} (${pt.marks} نمبر)</div>`;
-    h+=`<tr style="${z}"><td style="${cc}font-weight:${wN};">${S.no}</td><td${cs(GT,QE.nw,bi?QE.B2:100)} style="${cell}font-weight:${wL};">${q.parts.map(partHTML).join('')}</td>`;
-    if(bi)h+=`<td${cs(GT,QE.B2,QE.R)} style="${uc}font-weight:${wL};">${q.parts.map(partUr).join('')}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
+    h+=`<tr style="${z}"><td style="${cc}font-weight:${wN};">${S.no}</td><td${cs(GT,QE.nw,bi?QE.rb[qi]:100)} style="${cell}font-weight:${wL};">${q.parts.map(partHTML).join('')}</td>`;
+    if(bi)h+=`<td${cs(GT,QE.rb[qi],QE.R)} style="${uc}font-weight:${wL};">${q.parts.map(partUr).join('')}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
     h+='</tr>';
    });
    h+='</table>';
   });
  }else{
   const allL=state.longAttempt>=built.long.length;
-  const len=allL?`Q. No. ${first}${built.long.length>1?' to '+last:''}: Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
-   :`Q. No. ${first}${built.long.length>1?' to '+last:''}: Attempt any ${NE[state.longAttempt]} (${state.longAttempt}) detailed questions.  (${state.longAttempt} × ${s.longMark} = ${mk.long})`;
-  const lur=allL?`سوال نمبر ${first} تا ${last}: تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`سوال نمبر ${first} تا ${last}: کوئی سے ${NU[state.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,len);GT=mkGrid(QE.two,100);g4=GT.cols;
+  const len=allL?`Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
+   :`Attempt any ${NE[state.longAttempt]} (${state.longAttempt}) detailed questions.  (${state.longAttempt} × ${s.longMark} = ${mk.long})`;
+  const lur=allL?`تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`کوئی سے ${NU[state.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
+  QE=qEdges(s,bi,len,built.long.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,100);g4=GT.cols;
   h+=T('margin-bottom:5pt;')+cg(g4)+ins(len,lur,GT);
   built.long.forEach((q,i)=>{const sk=screen?` data-slot="${q._key}"`:'',S=SN[q._key];
-   h+=`<tr${sk} style="${zb(i)}"><td style="${cc}font-weight:${wN};">${S.no}${pin(q)}${cross(q)}</td><td${cs(GT,QE.nw,bi?QE.B2:100)} style="${cell}font-weight:${wL};">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
-   if(bi)h+=`<td${cs(GT,QE.B2,QE.R)} style="${uc}font-weight:${wL};">${richHtml(q.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
+   h+=`<tr${sk} style="${zb(i)}"><td style="${cc}font-weight:${wN};">${S.no}${pin(q)}${cross(q)}</td><td${cs(GT,QE.nw,bi?QE.rb[i]:100)} style="${cell}font-weight:${wL};">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
+   if(bi)h+=`<td${cs(GT,QE.rb[i],QE.R)} style="${uc}font-weight:${wL};">${richHtml(q.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
    h+='</tr>';});
   h+='</table>';
  }
@@ -659,7 +677,7 @@ function paperInnerSheet(s,mode){
  return h;
 }
 /* Answer key: derived from the generated paper (built.mcq), never from stored text. */
-function answerKeyRows(){return (built.mcq||[]).map((m,i)=>({no:i+1,letter:'ABCD'[m.a]||'?'}));}
+function answerKeyRows(){return (built.mcq||[]).map((m,i)=>({no:i+1,letter:'ABCD'[m.a]||'\u2014'}));}
 function answerKeyHTML(s,mode){
  const rows=answerKeyRows();if(!s.answerKey||!rows.length)return'';const pg=PAGES[s.page],per=10,trs=[];
  for(let i=0;i<rows.length;i+=per){const chunk=rows.slice(i,i+per);trs.push('<tr>'+chunk.map(r=>`<td style="border:0.75pt solid #000;padding:3pt 6pt;text-align:center;font-weight:bold;">${r.no}</td><td style="border:0.75pt solid #000;padding:3pt 6pt;text-align:center;">${r.letter}</td>`).join('')+'</tr>');}
@@ -741,7 +759,7 @@ const tw=pt=>Math.round(pt*20),emu=pt=>Math.round(pt*12700);
 const FIGURE_CACHE=new Map(),MATH_CACHE=new Map();let figureDrawingId=200000,mathDrawingId=400000;
 function mathKey(t){return(t.display?'D|':'I|')+t.tex;}
 function richTokenRuns(t,o){
- o=o||{};if(t.type==='br')return '<w:r><w:br/></w:r>';
+ o=o||{};if(t.type==='br')return o.ur?'<w:r><w:rPr><w:rtl/><w:lang w:bidi="ur-PK"/></w:rPr><w:br/></w:r>':'<w:r><w:br/></w:r>';
  if(t.type==='isotope')return run(t.mass,Object.assign({},o,{sup:true}))+run(t.atomic,Object.assign({},o,{sub:true}))+run(t.element,o);
  if(t.type==='math')return mathImageRun(t,o);
  return run(t.text,Object.assign({},o,{b:!!o.b||!!t.b,i:!!o.i||!!t.i,sup:!!t.sup,sub:!!t.sub}));
@@ -876,7 +894,7 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false){
  const hasM=sheetKind!=='subjective'&&built.mcq.length>0,hasS=sheetKind!=='objective'&&built.short.some(p=>p.items.length>0),hasL=sheetKind!=='objective'&&built.long.length>0,PR=['I','II','III'],PU=['اول','دوم','سوم'];let partNo=0;
  const omrPos=sheetKind==='single'?s.omrPos:(s.omrPos==='front'?'front':'end');
  const mcqEn=`Q. No. 1: Choose the Best option and fill the Bubble.  (${built.mcq.length} × ${s.mcqMark} = ${mk.mcq})`;
- let QE=qEdges(s,bi,mcqEn),GM=mkGrid(QE.mcq,CW,true),GT=mkGrid(QE.two,CW,true),grid6=GM.cols,grid4=GT.cols;
+ let QE=qEdges(s,bi,mcqEn,(built.mcq||[]).map(m=>[m.en,m.ur]),'mcq'),GM=mkGrid(QE.mcq,CW,true),GT=mkGrid(QE.two,CW,true),grid6=GM.cols,grid4=GT.cols;
  const CWX=(G,a,b)=>{const n=G.sp(a,b),o={w:G.w(a,b)};if(n>1)o.span=n;return o;},VA='top',SA='top';
  const shd=s.shade?'E9E4D6':null,zeb=i=>s.zebra&&i%2===1?'F7F4EA':null;
  const Bx=[];const push=x=>Bx.push(x),spacer=pt=>push(para('',{exact:Math.max(1,pt||4)}));
@@ -925,13 +943,16 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false){
     return tc(txtP(c.t,{b:s.bHeader}),Object.assign(o,{bd:c.k==='line'?{t:false,l:false,b:true,r:false}:none,valign:'bottom'}));}));});
   return tbl(G.cols,trs,{borders:false,pad:s.pad+3});};
  const infoTblTable=()=>{const f=[];
-  if(s.showName)f.push('Name: ____________________________');
-  if(s.showRoll)f.push('Roll No: ____________________');
-  if(s.showSection)f.push('Section: '+(s.sectionVal.trim()?s.sectionVal:'____________'));
-  if(s.showDate!==false)f.push('Date: '+(s.date.trim()?s.date:'________________'));
+  /* underscore fill is sized to the cell so "Name: ____" never wraps onto a second line */
+  if(s.showName)f.push(['Name: ',28]);
+  if(s.showRoll)f.push(['Roll No: ',20]);
+  if(s.showSection)f.push(['Section: ',s.sectionVal.trim()?s.sectionVal:12,s.sectionVal.trim()?0:12]);
+  if(s.showDate!==false)f.push(['Date: ',s.date.trim()?s.date:16,s.date.trim()?0:16]);
   if(!f.length)return'';const n=f.length,g=[];let acc=0;
   for(let i=0;i<n;i++){const w=i===n-1?CW-acc:Math.round(CW/n);g.push(w);acc+=w;}
-  return tbl(g,[tr(f.map((t,i)=>tc(txtP(t,{b:s.bHeader}),{w:g[i]})))],{borders:!s.hideLines});};
+  const fit=(lab,w)=>{const sz=s.enSize,room=w/20-14-lab.length*sz*.62;return '_'.repeat(Math.max(4,Math.floor(room/(sz*.5))));};
+  const texts=f.map((x,i)=>typeof x[1]==='string'&&x[2]===0?x[0]+x[1]:x[0]+fit(x[0],g[i]));
+  return tbl(g,[tr(texts.map((t,i)=>tc(txtP(t,{b:s.bHeader}),{w:g[i]})))],{borders:!s.hideLines});};
  const infoTbl=()=>{if(s.infoStyle&&s.infoStyle!=='table'){const r=infoSpec(s);return r.length?infoSpecDocx(r):'';}return infoTblTable();};
  if(s.infoPos==='top'){spacer(4);push(infoTbl());}
  spacer(5);
@@ -967,7 +988,7 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
  {const rows=[insRow(GM,mcqEn,'سوال نمبر 1: درست جواب کا انتخاب کریں۔ اور ببل بھریں۔')];
   built.mcq.forEach((m,i)=>{const S=SN[m._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GM,a,b),{shd:z},o||{}));
    const cells=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA})];
-   if(bi){cells.push(cell(QE.nw,QE.B1,richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));cells.push(cell(QE.B1,QE.R,richTxtP(m.ur,{ur:true,b:s.bStem})));cells.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   if(bi){cells.push(cell(QE.nw,QE.rb[i],richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));cells.push(cell(QE.rb[i],QE.R,richTxtP(m.ur,{ur:true,b:s.bStem})));cells.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
    else cells.push(cell(QE.nw,100,richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));
    rows.push(tr(cells));
    const optBody=k=>{const o=m.o[k];if(!o)return'';let body=para(richRuns('ABCD'[k]+'. '+o[0],{}));if(bi&&o[1])body+=para(richRuns('  '+o[1],{ur:true}),{bidi:true});body+=figureParagraph(m.of&&m.of[k],m.oa&&m.oa[k],105);return body;};
@@ -984,10 +1005,10 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
   const en=all?`Q. No. ${p.q}: Answer ALL ${NE[p.items.length]} (${p.items.length}) short questions.  (${p.items.length} × ${s.shortMark} = ${p.items.length*s.shortMark})`
    :`Q. No. ${p.q}: Write short answers to any ${NE[p.attempt]} (${p.attempt}) questions.  (${p.attempt} × ${s.shortMark} = ${p.attempt*s.shortMark})`;
   const ur=all?`سوال نمبر ${p.q}: تمام ${NU[p.items.length]} مختصر سوالات کے جوابات دیں۔`:`سوال نمبر ${p.q}: کوئی سے ${NU[p.attempt]} مختصر سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,en);GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
+  QE=qEdges(s,bi,en,p.items.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
   p.items.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
-   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.B2:100,richTxtP(q.en,{b:s.bShort})+figureParagraph(q.figure,q.figureAlt,190))];
-   if(bi){c.push(cell(QE.B2,QE.R,richTxtP(q.ur,{ur:true,b:s.bShort})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,richTxtP(q.en,{b:s.bShort})+figureParagraph(q.figure,q.figureAlt,190))];
+   if(bi){c.push(cell(QE.rb[i],QE.R,richTxtP(q.ur,{ur:true,b:s.bShort})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
    rows.push(tr(c));});
   push(tbl(g,rows,{borders:!s.hideLines}));spacer(6);});}
  if(s.omr&&hasM&&omrPos==='mid'){omrBlock();spacer(5);}
@@ -996,35 +1017,39 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
  if(built.longMode==='groups'){
   built.longGroups.forEach(g=>{
    const qs=g.questions,lo=qs[0]?.no||first,hi=qs[qs.length-1]?.no||lo;
-   const en=`${g.name}: Q. No. ${lo}${hi!==lo?' to '+hi:''}. Attempt any ${g.attempt} of ${qs.length} detailed questions. Each question carries ${g.marksEach} marks. (${g.attempt} × ${g.marksEach} = ${g.totalMarks})`;
-   const ur=`${g.name}: سوال نمبر ${lo} تا ${hi} میں سے کوئی سے ${NU[g.attempt]||g.attempt} سوالات حل کریں۔ ہر سوال ${g.marksEach} نمبر کا ہے۔`;
-   QE=qEdges(s,bi,en);GT=mkGrid(QE.two,CW,true);const grid=GT.cols,rows=[insRow(GT,en,ur)];
+   const en=`Attempt any ${g.attempt} of ${qs.length} detailed questions. Each question carries ${g.marksEach} marks. (${g.attempt} × ${g.marksEach} = ${g.totalMarks})`;
+   const ur=`کوئی سے ${NU[g.attempt]||g.attempt} سوالات حل کریں۔ ہر سوال ${g.marksEach} نمبر کا ہے۔`;
+   QE=qEdges(s,bi,en,qs.map(q=>[q.parts.map(pt=>pt.en).join(' '),q.parts.map(pt=>pt.ur).join(' ')]));GT=mkGrid(QE.two,CW,true);const grid=GT.cols,rows=[insRow(GT,en,ur)];
    qs.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
     const enBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{b:s.bLong})+richTxtP(pt.en,{b:s.bLong})+figureParagraph(pt.figure,pt.figureAlt,185)+txtP(`Chapter ${pt.ch} · ${pt.marks} marks`,{sz:s.enSize-2})).join('');
     const urBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{ur:true,b:s.bLong})+richTxtP(pt.ur,{ur:true,b:s.bLong})+txtP(`باب ${pt.ch} · ${pt.marks} نمبر`,{ur:true,sz:s.enSize-2})).join('');
-    const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.B2:100,enBody)];
-    if(bi){c.push(cell(QE.B2,QE.R,urBody));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+    const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,enBody)];
+    if(bi){c.push(cell(QE.rb[i],QE.R,urBody));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
     rows.push(tr(c));
    });
-   push(txtP(g.name,{b:s.bLong,align:'center',after:1}));push(tbl(grid,rows,{borders:!s.hideLines}));spacer(5);
+   push(tbl(grid,rows,{borders:!s.hideLines}));spacer(5);
   });
  }else{
   const allL=s.longAttempt>=built.long.length;
-  const en=allL?`Q. No. ${first}${built.long.length>1?' to '+last:''}: Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
-   :`Q. No. ${first}${built.long.length>1?' to '+last:''}: Attempt any ${NE[s.longAttempt]} (${s.longAttempt}) detailed questions.  (${s.longAttempt} × ${s.longMark} = ${mk.long})`;
-  const ur=allL?`سوال نمبر ${first} تا ${last}: تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`سوال نمبر ${first} تا ${last}: کوئی سے ${NU[s.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,en);GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
+  const en=allL?`Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
+   :`Attempt any ${NE[s.longAttempt]} (${s.longAttempt}) detailed questions.  (${s.longAttempt} × ${s.longMark} = ${mk.long})`;
+  const ur=allL?`تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`کوئی سے ${NU[s.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
+  QE=qEdges(s,bi,en,built.long.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
   built.long.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
-   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.B2:100,richTxtP(q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
-   if(bi){c.push(cell(QE.B2,QE.R,richTxtP(q.ur,{ur:true,b:s.bLong})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,richTxtP(q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
+   if(bi){c.push(cell(QE.rb[i],QE.R,richTxtP(q.ur,{ur:true,b:s.bLong})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
    rows.push(tr(c));});
   push(tbl(g,rows,{borders:!s.hideLines}));
  }
  }
  if(s.omr&&hasM&&omrPos==='end'){spacer(5);omrBlock();}
  if(s.infoPos==='bottom'){spacer(6);push(infoTbl());}
+ return docxPackage(Bx.join(''),s,W,H,M,raw);
+}
+/* Shared .docx packaging: wraps body XML in the section, styles, settings, rels and content-types parts. Used by the paper and the e-sheet. */
+function docxPackage(bodyXml,s,W,H,M,raw){
  const sect=`<w:sectPr><w:pgSz w:w="${W}" w:h="${H}"/><w:pgMar w:top="${M}" w:right="${M}" w:bottom="${M}" w:left="${M}" w:header="0" w:footer="0" w:gutter="0"/><w:cols w:space="720"/><w:docGrid w:linePitch="360"/></w:sectPr>`;
- const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${Bx.join('')}${sect}</w:body></w:document>`;
+ const doc=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><w:body>${bodyXml}${sect}</w:body></w:document>`;
  const styles=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="${X(s.enFont)}" w:hAnsi="${X(s.enFont)}" w:cs="${X(s.enFont)}"/><w:sz w:val="${Math.round(s.enSize*2)}"/><w:szCs w:val="${Math.round(s.enSize*2)}"/><w:lang w:val="en-US" w:bidi="ur-PK"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="0" w:line="${Math.round(s.lineH*240)}" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:qFormat/></w:style></w:styles>`;
  const settings=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:settings xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:zoom w:percent="100"/><w:defaultTabStop w:val="720"/><w:compat><w:compatSetting w:name="compatibilityMode" w:uri="http://schemas.microsoft.com/office/word" w:val="15"/></w:compat></w:settings>`;
  const rels=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/settings" Target="settings.xml"/>${media.map(m=>`<Relationship Id="${m.rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="${m.href}"/>`).join('')}</Relationships>`;
@@ -1034,9 +1059,298 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
  const core=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>${X(s.title)} — ${X(B().subject)} ${state.grade}</dc:title><dc:subject>${X(s.subject)}</dc:subject><dc:creator>Paper Press</dc:creator><dcterms:created xsi:type="dcterms:W3CDTF">${now}</dcterms:created></cp:coreProperties>`;
  const app=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Application>Paper Press</Application><Company>${X(s.institute)}</Company></Properties>`;
  const _files=[{name:'[Content_Types].xml',data:ct},{name:'_rels/.rels',data:rootRels},{name:'docProps/core.xml',data:core},{name:'docProps/app.xml',data:app},{name:'word/document.xml',data:doc},{name:'word/_rels/document.xml.rels',data:rels},{name:'word/styles.xml',data:styles},{name:'word/settings.xml',data:settings}].concat(media.map(m=>({name:m.name,data:m.data})));
-  return raw?_files:zipStore(_files);
+ return raw?_files:zipStore(_files);
 }
 
+
+;
+/* === app-esheet.js === */
+"use strict";
+/* ══════════ E-SHEET · printable answer sheet (.docx) ══════════
+   Three ways to describe what the sheet contains:
+   · paper  — exactly the paper that is currently built (sections, counts, a/b parts, marks)
+   · custom — sections and counts chosen here (e.g. 10 short + 2 long with parts a/b, or only 2 long)
+   · full   — every section (MCQ + short + long); counts come from the paper or the scheme defaults
+   The settings live in their own storage key so they never disturb paper presets, history or backups. */
+const ES_KEY='pp.esheet.v1';
+const ES_DEF={mode:'paper',name:'',nameUr:'',title:'ANSWER SHEET',subject:'',useLogo:true,
+ cover:true,response:true,rough:true,backPages:true,boardBubbles:true,showMarks:true,
+ mcqOn:true,mcqN:24,mcqCols:4,
+ shortOn:true,shortN:10,shortAttempt:0,shortPerPage:2,
+ longOn:true,longN:2,longAttempt:0,longParts:2,longPages:3,
+ pitch:26};
+const ES_LIMITS={mcqN:[1,100],mcqCols:[1,6],shortN:[1,40],shortAttempt:[0,40],shortPerPage:[1,4],longN:[1,10],longAttempt:[0,10],longParts:[1,4],longPages:[1,6],pitch:[18,40]};
+let ES=Object.assign({},ES_DEF),esLogoUrl='',esLogoPNG=null;
+function esClean(o){const c=Object.assign({},ES_DEF);if(!o||typeof o!=='object')return c;
+ Object.keys(ES_DEF).forEach(k=>{if(!(k in o))return;const v=o[k],d=ES_DEF[k];if(typeof v!==typeof d)return;
+  if(typeof d==='number'){const lim=ES_LIMITS[k];if(isFinite(v))c[k]=lim?clamp(Math.round(v),lim[0],lim[1]):v;}
+  else if(typeof d==='string'){c[k]=k==='mode'?(['paper','custom','full'].includes(v)?v:d):v.replace(/[\u0000-\u001f]/g,' ').slice(0,120);}
+  else c[k]=!!v;});
+ return c;}
+function esLoad(){try{ES=esClean(JSON.parse(localStorage.getItem(ES_KEY)||'null'));}catch(e){ES=esClean(null);}
+ idbGet('eslogo').then(v=>{if(v&&safeImgSrc(v)){esLogoUrl=v;rasterizeLogo(v).then(p=>{esLogoPNG=p;if(typeof esPaint==='function')esPaint();});}});}
+function esSave(){try{localStorage.setItem(ES_KEY,JSON.stringify(ES));}catch(e){}}
+
+/* ── Spec: what the sheet contains ──
+   { mcq:{n,mark}|null, short:[{no,count,attempt,mark}], long:[{no,parts:[{label,marks}],note}], marks:number|null } */
+function esQ0(){return{mcq:1,short:2};}
+function esFromPaper(){
+ const sp={mcq:null,short:[],long:[],marks:plan.marks.total,mcqMark:state.mcqMark};
+ if(built.mcq.length)sp.mcq={n:built.mcq.length,mark:state.mcqMark};
+ built.short.forEach(p=>{if(p.items.length)sp.short.push({no:p.q,count:p.items.length,attempt:Math.min(p.attempt||p.items.length,p.items.length),mark:state.shortMark});});
+ if(plan.groupMode){
+  built.longGroups.forEach(g=>{const first=sp.long.length;
+   g.questions.forEach(q=>sp.long.push({no:q.no,parts:q.parts.map(p=>({label:p.label,marks:p.marks})),note:''}));
+   if(g.attempt<g.questions.length&&sp.long.length>first)sp.long[first].note=`Attempt any ${g.attempt} of ${g.questions.length} questions`;});
+ }else{
+  built.long.forEach((q,i)=>sp.long.push({no:longQ0()+i,parts:[{label:'',marks:state.longMark}],note:i===0&&state.longAttempt<built.long.length?`Attempt any ${state.longAttempt} of ${built.long.length} questions`:''}));
+ }
+ return sp;}
+function esFull(){
+ /* every section, using the paper's own numbers where it has them and the scheme / settings defaults where it does not */
+ const sp=esFromPaper(),mk=state.mcqMark,sm=state.shortMark;let no=1;
+ if(!sp.mcq)sp.mcq={n:Math.max(1,state.mcqCount),mark:mk};
+ no=2;
+ if(!sp.short.length){for(let i=0;i<state.shortParts;i++)sp.short.push({no:no+i,count:state.shortPrinted,attempt:Math.min(state.shortAttempts[i]||state.shortPrinted,state.shortPrinted),mark:sm});}
+ const afterShort=sp.short.length?sp.short[sp.short.length-1].no+1:no;
+ if(!sp.long.length){
+  const sch=activeScheme();
+  if(Array.isArray(sch.longGroups)&&sch.longGroups.length){let n=afterShort;
+   sch.longGroups.forEach(g=>{const first=sp.long.length,qs=g.questions||[];
+    qs.forEach(q=>sp.long.push({no:n++,parts:(q.parts||[]).map(p=>({label:p.label,marks:p.marks})),note:''}));
+    const att=Math.min(Number(g.attempt)||qs.length,qs.length);if(att<qs.length&&sp.long.length>first)sp.long[first].note=`Attempt any ${att} of ${qs.length} questions`;});
+  }else{for(let i=0;i<state.longPrinted;i++)sp.long.push({no:afterShort+i,parts:[{label:'',marks:state.longMark}],note:i===0&&state.longAttempt<state.longPrinted?`Attempt any ${state.longAttempt} of ${state.longPrinted} questions`:''});}
+ }
+ sp.marks=esMarks(sp);return sp;}
+function esCustom(){
+ const sp={mcq:null,short:[],long:[],marks:null};let no=1;
+ if(ES.mcqOn){sp.mcq={n:ES.mcqN,mark:state.mcqMark};no=2;}
+ if(ES.shortOn){const att=ES.shortAttempt>0?Math.min(ES.shortAttempt,ES.shortN):ES.shortN;sp.short.push({no,count:ES.shortN,attempt:att,mark:state.shortMark});no++;}
+ if(ES.longOn){const labels='abcd'.split('').slice(0,ES.longParts);
+  for(let i=0;i<ES.longN;i++)sp.long.push({no:no+i,parts:ES.longParts<2?[{label:'',marks:null}]:labels.map(l=>({label:l,marks:null})),note:i===0&&ES.longAttempt>0&&ES.longAttempt<ES.longN?`Attempt any ${ES.longAttempt} of ${ES.longN} questions`:''});}
+ sp.marks=null;return sp;}
+function esMarks(sp){let t=0;if(sp.mcq)t+=sp.mcq.n*sp.mcq.mark;sp.short.forEach(s=>t+=s.attempt*s.mark);
+ if(plan.groupMode&&sp.long.length&&sp.long.every(q=>q.parts.every(p=>p.marks>0))){const per=sp.long.map(q=>q.parts.reduce((a,p)=>a+p.marks,0));
+  /* group attempt notes are carried on the first question of a group; fall back to the scheme total when the paper has it */
+  t+=plan.marks.long||per.reduce((a,b)=>a+b,0);}
+ else if(sp.long.length)t+=plan.marks.long||state.longAttempt*state.longMark;
+ return t;}
+function esSpec(){return ES.mode==='custom'?esCustom():ES.mode==='full'?esFull():esFromPaper();}
+function esSpecEmpty(sp){return!sp.mcq&&!sp.short.length&&!sp.long.length;}
+function esSummary(sp){const bits=[];
+ if(sp.mcq)bits.push(sp.mcq.n+' MCQ');
+ if(sp.short.length)bits.push(sp.short.reduce((a,s)=>a+s.count,0)+' short');
+ if(sp.long.length){const parts=sp.long[0].parts.filter(p=>p.label).map(p=>p.label);bits.push(sp.long.length+' long'+(parts.length?' ('+parts.join(' & ')+')':''));}
+ return bits.join(' · ')||'Nothing selected';}
+
+/* ── Word building blocks ── */
+const ES_UR={
+ ans:'جس سوال کا جواب دینا مطلوب ہے اس کی دی گئی جگہ پر جواب بیرونی نشانات اور سطور کے اندر محدود رکھیں۔',
+ hid:['امیدوار کو صرف نیلے یا کالے پین/مارکر استعمال کرنے کی اجازت ہے۔','اس بات کا خاص خیال رکھیں کہ دائرہ مکمل پر ہو اور سیاہی دائرے سے باہر نہ نکلے۔','کاغذ کو موڑنا یا سٹیپل کرنا منع ہے۔','دائروں کے اوپر دی گئی مخصوص جگہ پر Roll No. اور Paper Code لکھیے اور نیچے دیے گئے دائروں کو اس طرح پر کریں کہ ہر خانے میں ایک ہندسہ آئے۔'],
+ note:'ایک سے زیادہ دائروں کو پر کرنے/کاٹ کر پر کرنے کی صورت میں مذکورہ جواب/رول نمبر/پیپر کوڈ غلط تصور ہوگا جس کی تمام ذمہ داری طالب علم پر ہوگی۔',
+ mcq:'(امیدوار خود پر کرے)',award:'(صرف مرکز جانچ پر کرے)',back:'اس صفحے پر کچھ نہ لکھیں',
+ hdr:'ہدایات',note0:'نوٹ:'};
+const esRoman=n=>{const m=[[10,'x'],[9,'ix'],[5,'v'],[4,'iv'],[1,'i']];let s='';m.forEach(([v,r])=>{while(n>=v){s+=r;n-=v;}});return s;};
+const esPt=()=>Math.max(18,ES.pitch);
+function esRuledLine(text,pt,dotted){
+ const l=tw(pt),bd=dotted?'<w:bottom w:val="nil"/>':'<w:bottom w:val="single" w:sz="4" w:space="0" w:color="9A9A9A"/><w:between w:val="single" w:sz="4" w:space="0" w:color="9A9A9A"/>';
+ return `<w:p><w:pPr><w:pBdr>${bd}</w:pBdr><w:spacing w:before="0" w:after="0" w:line="${l}" w:lineRule="exact"/>${dotted?'<w:jc w:val="center"/>':''}</w:pPr>${text||`<w:r><w:rPr><w:sz w:val="2"/></w:rPr><w:t xml:space="preserve"> </w:t></w:r>`}</w:p>`;}
+const esLines=(n,pt)=>esRuledLine('',pt).repeat(Math.max(0,n));
+const esBox=(CW,content,h)=>tbl([CW],[`<w:tr><w:trPr><w:cantSplit/>${h?`<w:trHeight w:val="${tw(h)}" w:hRule="atLeast"/>`:''}</w:trPr>${tc(content,{w:CW})}</w:tr>`],{pad:0});
+const esBar=(CW,text,shd)=>tbl([CW],[tr([tc(txtP(text,{b:true,align:'center',sz:state.enSize+1}),{w:CW,shd:shd,valign:'center'})])],{pad:3});
+const esGap=pt=>para('',{exact:Math.max(1,pt)});
+const esUrLine=(t,sz,align)=>para(run(t,{ur:true,sz:sz||state.urSize-2}),{align:align||'center',lh:1.1});
+function esGrey(text,sz,ur){const f=ur?state.urFont:state.enFont;return `<w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="${tw(sz*1.5)}" w:lineRule="exact"/><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="${X(f)}" w:hAnsi="${X(f)}" w:cs="${X(f)}"/><w:b/><w:color w:val="BDBDBD"/><w:sz w:val="${sz*2}"/><w:szCs w:val="${sz*2}"/>${ur?'<w:rtl/>':''}</w:rPr><w:t xml:space="preserve">${X(text)}</w:t></w:r></w:p>`;}
+let esImgId=3000;
+const esBub=(txt,pt,tag)=>{const bp=bubblePNG(txt,pt,false),m=addMedia(bp.bytes,'png');return imgXml(m,emu(pt),emu(pt),esImgId++,(tag||'Bubble')+' '+txt);};
+
+/* digit-bubble grid: header, a row of write-in boxes, then 0-9 rows. widths are in points */
+function esDigitGrid(cols,label,pt,o){o=o||{};
+ const cw=pt+7,grid=Array(cols).fill(tw(cw)),rows=[],B1=(t,l,b,r)=>({t,l,b,r});
+ rows.push(tr([tc(txtP(label,{b:true,align:'center',sz:state.enSize-2}),{w:tw(cw*cols),span:cols,valign:'center',bd:B1(1,1,1,1)})]));
+ rows.push(`<w:tr><w:trPr><w:cantSplit/><w:trHeight w:val="${tw(o.boxH||21)}" w:hRule="atLeast"/></w:trPr>${Array.from({length:cols},()=>tc('',{w:tw(cw),bd:B1(1,1,1,1)})).join('')}</w:tr>`);
+ for(let d=0;d<10;d++)rows.push(tr(Array.from({length:cols},(_,c)=>tc(para(esBub(String(d),pt),{align:'center'}),{w:tw(cw),valign:'center',bd:B1(0,c===0,d===9,c===cols-1)}))));
+ return {xml:tbl(grid,rows,{borders:false,pad:.4}),w:cw*cols};}
+function esBubbleGrid(n,cols,CW,s){
+ cols=Math.max(1,Math.min(cols,n));
+ const rows=Math.ceil(n/cols),blockW=Math.floor(CW/cols),numW=Math.round(blockW*.23),bubW=Math.floor((blockW-numW)/4),lastW=blockW-numW-3*bubW,grid=[],nSz=Math.max(6,s.enSize-2),AR='Arial';
+ for(let c=0;c<cols;c++)grid.push(numW,bubW,bubW,bubW,lastW);
+ const out=[],bs=Math.min(s.bubSize,Math.floor(bubW/20)-1+8);
+ for(let r=0;r<rows;r++){const cells=[];
+  for(let c=0;c<cols;c++){const idx=c*rows+r+1,ok=idx<=n;
+   cells.push(tc(ok?txtP(idx+'.',{b:true,sz:nSz,font:AR,align:'right'}):'',{w:numW,valign:'center',bd:{t:r===0,b:r===rows-1,l:true,r:false}}));
+   for(let k=0;k<4;k++)cells.push(tc(ok?para(esBub('ABCD'[k],s.bubSize),{align:'center'}):'',{w:k===3?lastW:bubW,valign:'center',bd:{t:r===0,b:r===rows-1,l:false,r:k===3&&c===cols-1}}));}
+  out.push(tr(cells));}
+ void bs;return tbl(grid,out,{borders:false,pad:s.omrPad});}
+
+function esAward(items,CW,s){
+ /* one column pair (two digits) per item, three for the total; shrinks the bubble when there are many columns */
+ const cols=items.reduce((a,x)=>a+x.digits,0),cwTw=Math.floor(CW/cols),cwPt=cwTw/20,pt=Math.max(7,Math.min(11,Math.floor(cwPt-5))),grid=[],B1=(t,l,b,r)=>({t,l,b,r}),rows=[];
+ items.forEach(it=>{for(let d=0;d<it.digits;d++)grid.push(cwTw);});grid[grid.length-1]+=CW-cwTw*cols;
+ const wOf=i=>{let w=0,pos=0;items.forEach(x=>{});return w;};void wOf;
+ const spanW=(idx)=>{let a=0;for(let i=0;i<items.length;i++){if(i===idx)break;a+=items[i].digits;}return grid.slice(a,a+items[idx].digits).reduce((x,y)=>x+y,0);};
+ rows.push(tr(items.map((it,i)=>tc(txtP(it.label,{b:true,align:'center',sz:Math.max(6,s.enSize-3)}),{w:spanW(i),span:it.digits,valign:'center',bd:B1(1,1,1,1)}))));
+ rows.push(tr(items.map((it,i)=>tc(txtP('Marks',{align:'center',sz:Math.max(6,s.enSize-4)}),{w:spanW(i),span:it.digits,valign:'center',bd:B1(0,1,1,1)}))));
+ rows.push(`<w:tr><w:trPr><w:cantSplit/><w:trHeight w:val="${tw(17)}" w:hRule="atLeast"/></w:trPr>${items.map((it,i)=>{let c='';for(let d=0;d<it.digits;d++){const gi=items.slice(0,i).reduce((a,x)=>a+x.digits,0)+d;c+=tc('',{w:grid[gi],bd:B1(0,1,1,d===it.digits-1)});}return c;}).join('')}</w:tr>`);
+ for(let d=0;d<10;d++)rows.push(tr([items.map((it,i)=>{let c='';for(let k=0;k<it.digits;k++){const gi=items.slice(0,i).reduce((a,x)=>a+x.digits,0)+k;c+=tc(para(esBub(String(d),pt),{align:'center'}),{w:grid[gi],valign:'center',bd:B1(0,k===0,d===9,k===it.digits-1)});}return c;}).join('')]));
+ return tbl(grid,rows,{borders:false,pad:.3});}
+
+function esCover(CW,s,sp){
+ const out=[],logoUse=ES.useLogo?(esLogoPNG||logoPNG):null,instName=(ES.name||'').trim()||(s.institute||'').trim();
+ const textBlock=(ES.nameUr.trim()?para(run(ES.nameUr.trim(),{ur:true,sz:s.urSize+2,b:true}),{align:'center',lh:1.1}):'')+(instName?para(run(instName.toUpperCase(),{b:true,sz:s.enSize+5,font:'Arial'}),{align:'center',after:2,lh:1.1}):'');
+ if(logoUse){const m=addMedia(logoUse.bytes,'png'),cy=emu(s.logoH*1.3),cx=Math.round(cy*(logoUse.ratio||1)),lw=Math.max(tw(s.logoH*1.3*(logoUse.ratio||1)+10),tw(60));
+  out.push(tbl([lw,CW-lw],[tr([tc(para(imgXml(m,cx,cy,1900,'Logo'),{align:'left',lh:1}),{w:lw,valign:'center',noBorder:true}),tc(textBlock||esGap(2),{w:CW-lw,valign:'center',noBorder:true})])],{borders:false,pad:0}));}
+ else if(textBlock)out.push(textBlock);
+ out.push(esGap(6));
+ const subj=(ES.subject||'').trim()||(s.subject||'');const sw=Math.round(CW*.42);
+ out.push(tbl([sw],[tr([tc(txtP(subj.toUpperCase(),{b:true,align:'center',sz:s.enSize+2,font:'Arial'}),{w:sw,valign:'center'})])],{align:'center',pad:3}));
+ if((ES.title||'').trim())out.push(txtP(ES.title.trim(),{b:true,align:'center',sz:s.enSize-1,before:2,lh:1.1}));
+ out.push(esGap(6));
+ /* date boxes + shift bubbles */
+ const bw=16,db=tw(bw),dlab=tw(36),shiftW=tw(130),dbox=db*8;
+ const dateRows=[tr(Array.from({length:8},(_,i)=>tc(txtP('DDMMYYYY'[i],{b:true,align:'center',sz:s.enSize-3}),{w:db,noBorder:true}))),`<w:tr><w:trPr><w:cantSplit/><w:trHeight w:val="${tw(18)}" w:hRule="atLeast"/></w:trPr>${Array.from({length:8},()=>tc('',{w:db,bd:{t:1,l:1,b:1,r:1}})).join('')}</w:tr>`];
+ const dateTbl=tbl(Array(8).fill(db),dateRows,{borders:false,pad:0});
+ const shift=para(run('Morning ',{sz:s.enSize-2})+esBub('M',10,'Cover')+run('    Evening ',{sz:s.enSize-2})+esBub('E',10,'Cover'),{lh:1.4});
+ out.push(tbl([dlab,dbox+tw(8),CW-dlab-dbox-tw(8)],[tr([tc(txtP('Date:',{b:true,sz:s.enSize}),{w:dlab,valign:'center',noBorder:true}),tc(dateTbl,{w:dbox+tw(8),noBorder:true}),tc(shift,{w:CW-dlab-dbox-tw(8),valign:'center',noBorder:true})])],{borders:false,pad:0}));
+ if(ES.boardBubbles){
+  const grp=(lab,a,b)=>para(run(lab+':  ',{b:true,sz:s.enSize-2})+run(a[0]+' ',{sz:s.enSize-2})+esBub(a[1],10,'Cover')+run('   '+b[0]+' ',{sz:s.enSize-2})+esBub(b[1],10,'Cover'),{lh:1.4});
+  const cw=Math.floor(CW/3);
+  out.push(esGap(3));
+  out.push(tbl([cw,cw,CW-2*cw],[tr([tc(grp('Level',['Matric','M'],['Inter','I']),{w:cw,noBorder:true}),tc(grp('Part',['1','1'],['2','2']),{w:cw,noBorder:true}),tc(grp('Session',['Annual','A'],['2nd Annual','S']),{w:CW-2*cw,noBorder:true})])],{borders:false,pad:0}));}
+ out.push(esGap(6));
+ /* roll no / paper code grids beside the Urdu instructions */
+ const gpt=12,roll=esDigitGrid(6,'Roll No.',gpt),code=esDigitGrid(3,'Paper Code',gpt),gapW=tw(8),rw=tw(roll.w),cwid=tw(code.w),restW=CW-rw-cwid-2*gapW;
+ const hid=[esUrLine(ES_UR.hdr,s.urSize,'right').replace('<w:jc w:val="center"/>','')].join('')+ES_UR.hid.map(t=>para(run('• '+t,{ur:true,sz:s.urSize-3}),{lh:1.05})).join('')+para(run(ES_UR.note0+' ',{ur:true,sz:s.urSize-2,b:true})+run(ES_UR.note,{ur:true,sz:s.urSize-3}),{lh:1.05,before:2});
+ out.push(tbl([rw,gapW,cwid,gapW+restW],[tr([tc(roll.xml,{w:rw,noBorder:true}),tc('',{w:gapW,noBorder:true}),tc(code.xml,{w:cwid,noBorder:true}),tc(hid,{w:gapW+restW,noBorder:true})])],{borders:false,pad:0}));
+ out.push(esGap(6));
+ const inst=['Use BLUE/BLACK ball pen or marker ONLY.','Fill/Shade the circle completely.','Folding, stapling, cutting and putting unnecessary signs and identification on the sheet is strictly NOT allowed.','Please write the Roll No. and Paper Code in the space allocated above the circles and carefully fill/shade the circles.'];
+ out.push(esBox(CW,txtP('INSTRUCTIONS',{b:true,align:'center',sz:s.enSize+2,font:'Arial'})+inst.map(t=>txtP('•  '+t,{sz:s.enSize-2,font:'Arial',lh:1.2})).join('')+txtP('DISCLAIMER: IN CASE OF INCOMPLETE/CANCELLATION/MULTIPLE FILLING OF CIRCLES, THE ANSWER SHALL BE DECLARED AS WRONG.',{b:true,sz:s.enSize-3,font:'Arial',lh:1.2,before:2}),0));
+ out.push(esGap(2));
+ const fl=['Name:','Father\'s Name:','Roll Number (in words):','Signature of Candidate:','Signature of Deputy Superintendent:'];
+ out.push(tbl([CW],fl.map(t=>`<w:tr><w:trPr><w:cantSplit/><w:trHeight w:val="${tw(46)}" w:hRule="atLeast"/></w:trPr>${tc(txtP(t,{sz:s.enSize-2,font:'Arial'}),{w:CW})}</w:tr>`),{pad:2}));
+ return out.join('');}
+
+function esResponse(CW,s,sp,UH){
+ const out=[];
+ const cpt=10,code=esDigitGrid(3,'Paper Code',cpt),sub=esDigitGrid(6,'Sub-Examiner Code',cpt),gw=tw(code.w),sw=tw(sub.w),lw=CW-gw-sw-tw(16);
+ const ins=txtP('INSTRUCTIONS',{b:true,align:'center',sz:s.enSize+1,font:'Arial'})+['Use BLUE/BLACK ball pen or marker ONLY.','Fill/Shade the circle completely.','Folding, stapling or cutting the sheet is strictly NOT allowed.','Write the Paper Code in the boxes above the circles and shade the circles carefully.'].map(t=>txtP('•  '+t,{sz:s.enSize-2,font:'Arial',lh:1.15})).join('')+txtP('DISCLAIMER: IN CASE OF INCOMPLETE/CANCELLATION/MULTIPLE FILLING OF CIRCLES, THE ANSWER SHALL BE DECLARED AS WRONG.',{b:true,sz:s.enSize-3,font:'Arial',lh:1.15,before:2})+para(run(ES_UR.note,{ur:true,sz:s.urSize-3}),{lh:1.05,before:2});
+ out.push(tbl([lw,tw(8),gw,tw(8),sw],[tr([tc(esBox(lw-tw(4),ins,0),{w:lw,noBorder:true}),tc('',{w:tw(8),noBorder:true}),tc(code.xml,{w:gw,noBorder:true}),tc('',{w:tw(8),noBorder:true}),tc(sub.xml,{w:sw,noBorder:true})])],{borders:false,pad:0}));
+ out.push(esGap(6));
+ const shd=s.shade?'E9E4D6':null;
+ if(sp.mcq){
+  out.push(para(run('MCQs RESPONSE PART ',{b:true,sz:s.enSize+4,font:'Arial'})+run('(TO BE FILLED BY THE STUDENT)',{sz:s.enSize-3,font:'Arial'})+run('  ',{sz:s.enSize})+run(ES_UR.mcq,{ur:true,sz:s.urSize}),{align:'center',lh:1.15}));out.push(esGap(3));
+  out.push(esBox(CW,txtP('PLEASE CAREFULLY READ THE QUESTIONS AND FILL THE ANSWER CORRECTLY',{b:true,align:'center',sz:s.enSize-2,font:'Arial'}),0));
+  out.push(esGap(2));
+  out.push(esBubbleGrid(sp.mcq.n,ES.mcqCols,CW,s));out.push(esGap(8));}
+ const items=[];if(sp.mcq)items.push({label:'MCQs',digits:2});
+ sp.short.forEach(q=>items.push({label:'Q '+q.no,digits:2}));sp.long.forEach(q=>items.push({label:'Q '+q.no,digits:2}));
+ if(items.length){items.push({label:'Total',digits:3});
+  out.push(esBox(CW,para(run('AWARD SHEET ',{b:true,sz:s.enSize+4,font:'Arial'})+run('(FOR OFFICIAL USE IN MARKING CENTRE)',{sz:s.enSize-3,font:'Arial'})+run('  ',{sz:s.enSize})+run(ES_UR.award,{ur:true,sz:s.urSize}),{align:'center',lh:1.15})+esGap(3)+esAward(items,CW-tw(10),s)+esGap(3),0));}
+ out.push(esGap(10));
+ const hw=Math.floor(CW/2);
+ out.push(tbl([hw,CW-hw],[tr([tc(txtP('Signature of Candidate: ______________________',{sz:s.enSize-2,font:'Arial'}),{w:hw,noBorder:true}),tc(txtP('Signature of Sub-Examiner: ______________________',{sz:s.enSize-2,font:'Arial',align:'right'}),{w:CW-hw,noBorder:true})])],{borders:false,pad:0}));
+ void UH;return out.join('');}
+
+function esBackPage(UH){return esGap(UH/2-70)+esGrey("DON'T WRITE ON THIS PAGE",30,false)+esGap(6)+esGrey(ES_UR.back,30,true);}
+
+function esBuildBody(sp,s,CW,UH){
+ const pages=[],P=x=>pages.push(x),pt=esPt(),line=pt+.7,Bw=CW;
+ const full=ES.mode==='full',cover=full||ES.cover,resp=full||ES.response,rough=full||ES.rough,backs=ES.backPages;
+ const shd=s.shade?'E9E4D6':null,SAFE=30,urH=s.urSize*1.15+6;
+ if(cover){P(esCover(CW,s,sp));if(backs)P(esBackPage(UH));}
+ const hasResp=resp&&(sp.mcq||sp.short.length||sp.long.length);
+ if(hasResp){P(esResponse(CW,s,sp,UH));if(backs)P(esBackPage(UH));}
+ /* Short answers: k boxes per page, each box sized to fill its share of the page */
+ const flat=[];sp.short.forEach(q=>{for(let i=1;i<=q.count;i++)flat.push({no:q.no,i,q});});
+ if(flat.length){
+  const k=ES.shortPerPage,headH=52,boxH=(UH-urH-headH-SAFE-(k-1)*6)/k,nl=Math.max(3,Math.floor((boxH-3)/line));
+  for(let p=0;p<flat.length;p+=k){
+   let x=esUrLine(ES_UR.ans,s.urSize-2)+esGap(2);
+   if(p===0){x+=esBar(CW,'(Section I) - Short Questions',shd)+esGap(2);
+    x+=sp.short.map(q=>q.attempt<q.count?`Q.${q.no}: attempt any ${q.attempt} of ${q.count}`:`Q.${q.no}: attempt all ${q.count}`).join('   ·   ').replace(/^(.*)$/,t=>txtP(t,{i:true,sz:s.enSize-2,align:'center',lh:1.1}))+esGap(2);}
+   else x+=esGap(headH);
+   flat.slice(p,p+k).forEach((it,j)=>{
+    const lab=`Q. No. ${it.no} (${esRoman(it.i)})`;
+    x+=esBox(CW,esRuledLine(run(lab,{b:true,sz:s.enSize+1,font:'Arial'}),pt)+esLines(nl-2,pt)+esRuledLine(run('..............................................................................',{sz:s.enSize}),pt,true),0)+(j<k-1?esGap(6):'');});
+   P(x);}}
+ /* Long answers: every question gets whole ruled pages; with parts, the pages are shared between the parts */
+ if(sp.long.length){
+  const headH=52,nl=Math.max(5,Math.floor((UH-urH-headH-SAFE-3)/line));let first=true;
+  sp.long.forEach(q=>{
+   const parts=q.parts.length&&q.parts.some(p=>p.label)?q.parts:[{label:'',marks:q.parts[0]&&q.parts[0].marks}];
+   const pp=parts.map((_,i)=>Math.max(1,Math.floor(ES.longPages/parts.length))+(i<ES.longPages%parts.length&&ES.longPages>=parts.length?1:0));
+   parts.forEach((part,pi)=>{for(let g=1;g<=pp[pi];g++){
+    let x=esUrLine(ES_UR.ans,s.urSize-2)+esGap(2);
+    if(first){x+=esBar(CW,'(Section II) - Long Questions',shd)+esGap(2);
+     x+=txtP(sp.long.map(l=>l.note).filter(Boolean)[0]||' ',{i:true,sz:s.enSize-2,align:'center',lh:1.1})+esGap(2);first=false;}
+    else x+=esGap(headH);
+    const mk=ES.showMarks&&part.marks>0?`   (${part.marks} marks)`:'';
+    const lab=run(`Q. No. ${q.no}`,{b:true,sz:s.enSize+2,font:'Arial'})+(part.label?run(` (${part.label})`,{b:true,sz:s.enSize+2,font:'Arial'}):'')+run(`  Page ${g} of ${pp[pi]}${mk}`,{sz:s.enSize-1,font:'Arial'});
+    x+=esBox(CW,esRuledLine(lab,pt)+esLines(nl-1,pt),0);
+    P(x);}});});}
+ if(rough){
+  const h=UH-urH-SAFE-30;
+  P(esUrLine(ES_UR.ans,s.urSize-2)+esGap(4)+esBox(CW,txtP('Rough Work',{b:true,i:true,sz:s.enSize+1,font:'Arial'}),h));}
+ void Bw;
+ return pages.join(pageBreak());}
+
+function buildEsheetFiles(){
+ media=[];rid=2;mediaMap=new Map();
+ const sp=esSpec();if(esSpecEmpty(sp))throw new Error('The e-sheet has no sections. Choose at least one section.');
+ const s=Object.assign({},state,{title:ES.title||'ANSWER SHEET',institute:(ES.name||'').trim()||state.institute});
+ const pg=PAGES[s.page],W=tw(pg.w),H=tw(pg.h),M=tw(s.margin),CW=W-2*M,UH=pg.h-2*s.margin;
+ return docxPackage(esBuildBody(sp,s,CW,UH),s,W,H,M,true);}
+async function doEsheet(){
+ if(typeof exporting!=='undefined'&&exporting)return;
+ const btn=$('esExport');if(btn)btn.disabled=true;
+ try{
+  if(ES.useLogo&&!esLogoPNG&&esLogoUrl)esLogoPNG=await rasterizeLogo(esLogoUrl);
+  if(ES.useLogo&&!esLogoPNG&&state.logo&&!logoPNG)logoPNG=await rasterizeLogo(state.logo);
+  const bytes=await zipPack(buildEsheetFiles()),sp=esSpec();
+  const name=`${B().code}-E-Sheet-${ES.mode==='custom'?'Custom':ES.mode==='full'?'Full':'V'+String(state.seed).padStart(2,'0')}.docx`;
+  download(bytes,name,'application/vnd.openxmlformats-officedocument.wordprocessingml.document');
+  toast('Saved '+name+' · '+esSummary(sp),'ok');
+ }catch(err){console.error(err);toast('Could not build the e-sheet — '+(err&&err.message?err.message:'unexpected error'),'err');}
+ finally{if(btn)btn.disabled=false;}}
+
+/* ── Panel ── */
+const ES_CHECKS=[['esCover','cover'],['esResponse','response'],['esRough','rough'],['esBack','backPages'],['esBoard','boardBubbles'],['esMarks','showMarks'],['esMcqOn','mcqOn'],['esShortOn','shortOn'],['esLongOn','longOn'],['esUseLogo','useLogo']];
+const ES_NUMS=[['esMcqN','mcqN'],['esMcqCols','mcqCols'],['esShortN','shortN'],['esShortAttempt','shortAttempt'],['esShortPer','shortPerPage'],['esLongN','longN'],['esLongAttempt','longAttempt'],['esLongParts','longParts'],['esLongPages','longPages'],['esPitch','pitch']];
+const ES_TEXTS=[['esName','name'],['esNameUr','nameUr'],['esTitle','title'],['esSubject','subject']];
+function esPaint(){
+ if(!$('esMode'))return;
+ document.querySelectorAll('#esMode button').forEach(b=>{const on=b.dataset.v===ES.mode;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+ $('esCustom').classList.toggle('hidden',ES.mode!=='custom');
+ const full=ES.mode==='full';
+ ES_CHECKS.forEach(([id,k])=>{$(id).checked=ES[k];});
+ ['esCover','esResponse','esRough'].forEach(id=>{$(id).disabled=full;if(full)$(id).checked=true;});
+ ES_TEXTS.forEach(([id,k])=>{if(document.activeElement!==$(id))$(id).value=ES[k];});
+ $('esName').placeholder=state.institute||'Institute / board name';$('esSubject').placeholder=(typeof B==='function'&&B().subject)||'Subject';
+ ES_NUMS.forEach(([id,k])=>{if(document.activeElement!==$(id))$(id).value=ES[k];});
+ ['esMcqBox','esShortBox','esLongBox'].forEach((id,i)=>$(id).classList.toggle('off',![ES.mcqOn,ES.shortOn,ES.longOn][i]));
+ $('esLogoInfo').textContent=!ES.useLogo?'Logo off':esLogoUrl?'Using the e-sheet logo uploaded here':state.logo?'Using the paper logo (Header → logo)':'No logo yet — upload one';
+ $('esLogoClear').classList.toggle('hidden',!esLogoUrl);
+ let sp=null,msg='',bad=false;
+ try{sp=esSpec();bad=esSpecEmpty(sp);msg=bad?(ES.mode==='paper'?'The current paper has no sections.':'Tick at least one section.'):esSummary(sp)+(sp.marks!=null&&ES.showMarks&&ES.mode!=='custom'?` · ${sp.marks} marks`:'');}catch(e){bad=true;msg='Not ready yet';}
+ $('esSummary').textContent=msg;$('esSummary').classList.toggle('warn',bad);$('esExport').disabled=bad;}
+function esWire(){
+ if(!$('esMode'))return;
+ const bump=()=>{esSave();esPaint();};
+ document.querySelectorAll('#esMode button').forEach(b=>b.addEventListener('click',()=>{ES.mode=b.dataset.v;bump();}));
+ ES_CHECKS.forEach(([id,k])=>$(id).addEventListener('change',e=>{ES[k]=e.target.checked;bump();}));
+ ES_TEXTS.forEach(([id,k])=>$(id).addEventListener('input',e=>{ES[k]=e.target.value.slice(0,120);bump();}));
+ ES_NUMS.forEach(([id,k])=>{
+  $(id).addEventListener('input',e=>{const v=parseInt(e.target.value,10);if(!isFinite(v))return;ES[k]=clamp(v,ES_LIMITS[k][0],ES_LIMITS[k][1]);bump();});
+  $(id).addEventListener('change',e=>{e.target.value=ES[k];});});
+ $('esLogoPick').addEventListener('click',()=>$('esLogoFile').click());
+ $('esLogoFile').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(!f)return;
+  if(f.size>3e6){toast('Image is larger than 3 MB — pick a smaller logo.','warn');e.target.value='';return;}
+  const r=new FileReader();r.onload=async()=>{esLogoUrl=await downscaleLogo(r.result,520);if(!safeImgSrc(esLogoUrl)){esLogoUrl='';toast('That image type is not supported.','warn');return;}
+   esLogoPNG=await rasterizeLogo(esLogoUrl);idbSet('eslogo',esLogoUrl);ES.useLogo=true;bump();toast('E-sheet logo saved','ok');};
+  r.readAsDataURL(f);e.target.value='';});
+ $('esLogoClear').addEventListener('click',()=>{esLogoUrl='';esLogoPNG=null;idbSet('eslogo','');esPaint();toast('E-sheet logo removed — the paper logo will be used','info');});
+ $('esExport').addEventListener('click',doEsheet);
+}
 
 ;
 /* === app-analysis.js === */
@@ -1271,7 +1585,7 @@ function render(){plan=makePlan();built=build();const pg=PAGES[state.page];
  syncSheetFrame(pg);
  sheet.innerHTML=paperInner(state,'screen');
  typesetMathIn(sheet);
- bindSheet();applyZoom();paintLedger();syncUI();updatePrint();saveState();}
+ bindSheet();applyZoom();paintLedger();syncUI();updatePrint();saveState();if(typeof esPaint==='function')esPaint();}
 function repaint(){plan=makePlan();built=build();const pg=PAGES[state.page];
  syncSheetFrame(pg);sheet.innerHTML=paperInner(state,'screen');
  typesetMathIn(sheet);
@@ -1575,20 +1889,28 @@ function addContentCatalogItem(c,kind,label){const course=cid();state.contentCat
 function buildContentSelection(){
  const b=B(),course=cid(),openCh=new Set(Array.from($('contentPick').querySelectorAll('details[open]')).map(x=>x.dataset.contentCh)),activeTabs=new Map(Array.from($('contentPick').querySelectorAll('.content-tab.active')).map(x=>[x.dataset.contentCh,x.dataset.contentTab]));
  state.contentSelection=state.contentSelection||{};state.contentSelection[course]=state.contentSelection[course]||{};
- const chapters=b.chapters.map(c=>{
-  const topics=contentConfig(c).topics,exercises=contentConfig(c).exercises,sel=state.contentSelection[course][c]||{topics:[],exercises:[],includeUntagged:false};
-  state.contentSelection[course][c]=sel;
-  const selectedT=(sel.topics||[]).length,selectedE=(sel.exercises||[]).length,selected=selectedT+selectedE,activeTab=activeTabs.get(String(c))||'topics';
-  const renderItems=(kind,items)=>items.length?items.map(x=>`<label class="content-item ${state.alp&&x.alpExcluded?'is-excluded':''}"><input type="checkbox" data-content-kind="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" ${sel[kind].includes(x.id)?'checked':''} ${state.alp&&x.alpExcluded?'disabled title="Excluded by ALP"':''}><span class="item-name">${esc(x.name)}</span>${x.alpExcluded?`<span class="alp-pill" title="Excluded in ALP">ALP</span>`:''}<button type="button" class="alp-override" data-content-alp="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" title="Toggle ALP inclusion">${x.alpExcluded?'Allow':'Exclude'}</button></label>`).join(''):'<div class="content-empty">No items added yet. Use “Add” to create your list.</div>';
-  return `<details class="content-ch" data-content-ch="${c}" ${openCh.has(String(c))?'open':''}>
-   <summary><span class="chapter-summary"><b>Chapter ${c}</b><strong>${esc(b.names[c])}</strong></span><span class="chapter-meta"><span class="selection-count ${selected?'has-selection':''}">${selected?selected+' selected':'Not filtered'}</span><span class="chapter-count">${topics.length} topics · ${exercises.length} exercises</span><span class="chapter-chevron">⌄</span></span></summary>
-   <div class="content-body"><div class="content-tabs" role="tablist"><button type="button" class="content-tab ${activeTab==='topics'?'active':''}" data-content-tab="topics" data-content-ch="${c}">Topics <span>${selectedT}/${topics.length}</span></button><button type="button" class="content-tab ${activeTab==='exercises'?'active':''}" data-content-tab="exercises" data-content-ch="${c}">Exercises <span>${selectedE}/${exercises.length}</span></button></div>
-    <div class="content-panel ${activeTab==='topics'?'active':''}" data-content-panel="topics" data-content-ch="${c}"><div class="panel-actions"><button class="qb" data-content-all="topics" data-content-ch="${c}">Select all</button><button class="qb" data-content-none="topics" data-content-ch="${c}">Clear</button><button class="qb" data-content-add="topics" data-content-ch="${c}">＋ Add topic</button></div>${renderItems('topics',topics)}</div>
-    <div class="content-panel ${activeTab==='exercises'?'active':''}" data-content-panel="exercises" data-content-ch="${c}"><div class="panel-actions"><button class="qb" data-content-all="exercises" data-content-ch="${c}">Select all</button><button class="qb" data-content-none="exercises" data-content-ch="${c}">Clear</button><button class="qb" data-content-add="exercises" data-content-ch="${c}">＋ Add exercise</button></div>${renderItems('exercises',exercises)}</div>
-    <div class="content-footer"><label class="untagged-opt"><input type="checkbox" data-content-untagged="${c}" ${sel.includeUntagged===true?'checked':''}><span>Include questions without tags</span></label><button class="qb clear-chapter" data-content-clear="${c}">Reset chapter selection</button></div>
-   </div></details>`;
+
+ const tagStore=(state.questionTags||{})[course]||{};
+ const tcount=(c,kind,key,id)=>{const m=((b.questionContent||{})[c]||{})[kind]||{};let n=0;Object.keys(m).forEach(q=>{if(((m[q]||{})[key]||[]).includes(id))n++;});Object.keys(tagStore).forEach(q=>{const t=tagStore[q];if(t&&(t[key]||[]).includes(id)&&!(m[q]&&(m[q][key]||[]).includes(id)))n++;});return n;};
+ const cnt=(c,key,id)=>{const m=tcount(c,'mcq',key,id),s2=tcount(c,'short',key,id),l=tcount(c,'long',key,id);return `<span class="tcnt" title="MCQ · Short · Long questions tagged">${m}·${s2}·${l}</span>`;};
+ let totM=0,totS=0,totL=0,nCh=0,nSel=0;
+
+ const chNums=b.chapters.slice().sort((x,y)=>x-y);
+ const item=(c,sel,kind,key,x)=>`<label class="content-item ${state.alp&&x.alpExcluded?'is-excluded':''}" data-name="${esc(x.name.toLowerCase())}"><input type="checkbox" data-content-kind="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" ${sel[kind].includes(x.id)?'checked':''} ${state.alp&&x.alpExcluded?'disabled title="Excluded by ALP"':''}><span class="item-name">${esc(x.name)}</span>${cnt(c,key,x.id)}${x.alpExcluded?'<span class="alp-pill" title="Excluded in ALP">ALP</span>':''}<button type="button" class="alp-override" data-content-alp="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" title="Toggle ALP inclusion">${x.alpExcluded?'Allow':'Exclude'}</button></label>`;
+ const block=(c,sel,kind,key,label,items)=>`<div class="tree-sub"><div class="tree-subhead"><b>${label}</b><span>${(sel[kind]||[]).length}/${items.length}</span><button class="qb" data-content-all="${kind}" data-content-ch="${c}">All</button><button class="qb" data-content-none="${kind}" data-content-ch="${c}">None</button><button class="qb" data-content-add="${kind}" data-content-ch="${c}">＋ Add</button></div>${items.length?items.map(x=>item(c,sel,kind,key,x)).join(''):'<div class="content-empty">Nothing listed for this chapter yet.</div>'}</div>`;
+ const rowsHtml=chNums.map(c=>{
+  const cat=contentConfig(c),sel=state.contentSelection[course][c]||{topics:[],exercises:[],includeUntagged:false};state.contentSelection[course][c]=sel;
+  const excluded=state.alp&&b.alpEx.includes(c),on=state.chapters.includes(c)&&!excluded,k=caps(c),picked=(sel.topics||[]).length+(sel.exercises||[]).length,hasList=cat.topics.length+cat.exercises.length>0;
+  if(on){nCh++;totM+=k.m;totS+=k.s;totL+=k.l;nSel+=picked;}
+  return `<div class="pick-row ${on?'on':''} ${excluded?'excl':''}" data-ch="${c}"><button type="button" class="pick-main" data-chapter-toggle="${c}" aria-pressed="${on}" ${excluded?'disabled':''}><span class="pick-box">${on?'✓':''}</span><span class="pick-no">${c}</span><span class="pick-name">${esc(b.names[c])}</span></button><span class="tcnt" title="MCQ · Short · Long available">${k.m}·${k.s}·${k.l}</span>${hasList?`<button type="button" class="pick-topics ${picked?'has':''}" data-open-topics="${c}" ${excluded?'disabled':''}>${picked?picked+' picked':'Topics'} ›</button>`:'<span class="pick-topics none">—</span>'}</div>`;
  }).join('');
- $('contentPick').innerHTML=`<div class="content-title"><div class="content-heading"><div class="content-heading-icon">☷</div><div><b>Choose topics & exercises</b><small>Filter a chapter to the exact content you want. Chapters stay selected above.</small></div></div><button class="qb export-tags" data-content-export>Export tags</button></div><div class="content-list">${chapters}</div>`;
+ const dch=window.__topicCh,dcat=dch?contentConfig(+dch):null,dsel=dch?(state.contentSelection[course][dch]||{topics:[],exercises:[],includeUntagged:false}):null;
+ const dlg=dch?`<dialog id="topicDlg" class="topic-dlg"><div class="dlg-head"><div><small>Chapter ${dch}</small><h3>${esc(b.names[dch])}</h3></div><button type="button" class="qb" data-dlg-close>Done</button></div><input type="search" id="contentSearch" placeholder="Find a topic…" aria-label="Find a topic"><div class="dlg-body">${dcat.topics.length||!dcat.exercises.length?block(+dch,dsel,'topics','topics','Topics',dcat.topics):''}${dcat.exercises.length?block(+dch,dsel,'exercises','exercises','Exercises',dcat.exercises):''}</div><div class="content-footer"><label class="untagged-opt"><input type="checkbox" data-content-untagged="${dch}" ${dsel.includeUntagged===true?'checked':''}><span>Also include questions without a topic</span></label><button class="qb clear-chapter" data-content-clear="${dch}">Reset</button></div></dialog>`:'';
+ $('contentPick').innerHTML=`<div class="pick-sum"><b>${nCh}</b> chapters · available <b>${totM}</b> MCQ · <b>${totS}</b> short · <b>${totL}</b> long${nSel?` · <b>${nSel}</b> topics picked`:''} <button class="qb export-tags" data-content-export title="Download topic/exercise tags as JSON">Export tags</button></div><div class="pick-list">${rowsHtml}</div>${dlg}`;
+ $('contentPick').querySelectorAll('[data-chapter-toggle]').forEach(x=>x.addEventListener('click',()=>{const chip=$('chGrid').querySelector('.chip[data-ch="'+x.dataset.chapterToggle+'"]');if(chip)chip.click();}));
+ $('contentPick').querySelectorAll('[data-open-topics]').forEach(x=>x.addEventListener('click',()=>{window.__topicCh=x.dataset.openTopics;buildContentSelection();}));
+ const dl=$('topicDlg');if(dl){const close=()=>{window.__topicCh=null;if(dl.close)try{dl.close();}catch(e){}buildContentSelection();};dl.querySelector('[data-dlg-close]').addEventListener('click',close);dl.addEventListener('cancel',e=>{e.preventDefault();close();});dl.addEventListener('click',e=>{if(e.target===dl)close();});if(dl.showModal){try{dl.showModal();}catch(e){dl.setAttribute('open','');}}else dl.setAttribute('open','');}
+ const cs=$('contentSearch');if(cs)cs.addEventListener('input',()=>{const q=cs.value.trim().toLowerCase();$('contentPick').querySelectorAll('#topicDlg .content-item').forEach(it=>{it.style.display=!q||it.dataset.name.includes(q)?'':'none';});});
  $('contentPick').querySelectorAll('[data-content-tab]').forEach(x=>x.addEventListener('click',()=>{const c=x.dataset.contentCh,kind=x.dataset.contentTab,details=x.closest('details');details.querySelectorAll('[data-content-tab]').forEach(t=>t.classList.toggle('active',t===x));details.querySelectorAll('[data-content-panel]').forEach(panel=>panel.classList.toggle('active',panel.dataset.contentPanel===kind));}));
  $('contentPick').querySelectorAll('[data-content-kind]').forEach(x=>x.addEventListener('change',()=>{const c=+x.dataset.contentCh,sel=state.contentSelection[course][c],arr=sel[x.dataset.contentKind],id=x.dataset.contentId;if(x.checked){if(!arr.includes(id))arr.push(id);}else sel[x.dataset.contentKind]=arr.filter(v=>v!==id);markDirty();render();}));
  $('contentPick').querySelectorAll('[data-content-untagged]').forEach(x=>x.addEventListener('change',()=>{state.contentSelection[course][+x.dataset.contentUntagged].includeUntagged=x.checked;markDirty();render();}));
@@ -1665,7 +1987,42 @@ function setCourse(id){
  paintCourseUI();buildChips();render();renderPresets();if(state.autoFit)fitZoom();
  toast(`${b.name} · ${b.subject} course loaded`,'ok');
 }
-function syncUI(){
+
+const LOOKS=[
+ {id:'classic',name:'Classic board',desc:'Times 11 pt, balanced spacing',patch:{enFont:'Times New Roman',enSize:11,urSize:11,lineH:1.35,pad:4,borderW:.75,numW:10,margin:24,shade:true,zebra:false}},
+ {id:'compact',name:'Compact',desc:'10 pt, tight rows, fits more per page',patch:{enFont:'Times New Roman',enSize:10,urSize:10,lineH:1.2,pad:2.5,borderW:.5,numW:8,margin:18,shade:false,zebra:false}},
+ {id:'large',name:'Large print',desc:'13–14 pt, roomy rows',patch:{enFont:'Times New Roman',enSize:13,urSize:14,lineH:1.45,pad:5,borderW:1,numW:11,margin:28,shade:true,zebra:false}},
+ {id:'clean',name:'Clean',desc:'Arial 10.5 pt, light lines, striped rows',patch:{enFont:'Arial',enSize:10.5,urSize:11,lineH:1.4,pad:4,borderW:.5,numW:9,margin:22,shade:true,zebra:true}}
+];
+const lookActive=()=>{const l=LOOKS.find(l=>Object.keys(l.patch).every(k=>String(state[k])===String(l.patch[k])));return l?l.id:'';};
+function paintLooks(){const g=$('lookGrid');if(!g)return;const on=lookActive();g.innerHTML=LOOKS.map(l=>`<button type="button" class="look ${l.id===on?'on':''}" data-look="${l.id}" aria-pressed="${l.id===on}"><strong>${l.name}</strong><small>${l.desc}</small></button>`).join('');g.querySelectorAll('[data-look]').forEach(b=>b.addEventListener('click',()=>{const l=LOOKS.find(x=>x.id===b.dataset.look);Object.assign(state,l.patch);markDirty();syncUI();repaint();if(state.autoFit)fitZoom();toast&&toast('Look applied: '+l.name);}));}
+
+function paperChecks(){
+ const out=[];if(!built)return out;
+ const isNa=q=>q&&String(q.id||'').startsWith('na');
+ const all=[];built.mcq.forEach(q=>all.push({q,type:'MCQ'}));built.short.forEach(p=>p.items.forEach(q=>all.push({q,type:'Short'})));
+ if(built.longMode==='groups')built.longGroups.forEach(g=>g.questions.forEach(qq=>qq.parts.forEach(p=>all.push({q:p,type:'Long',label:`Q.${qq.no} (${p.label})`}))));else built.long.forEach((q,i)=>all.push({q,type:'Long',label:'Q.'+(longQ0()+i)}));
+ const empty=all.filter(x=>isNa(x.q)),real=all.filter(x=>!isNa(x.q));
+ if(!all.length)out.push({lvl:'bad',t:'The paper is empty',d:'Turn on at least one section and select chapters.'});
+ else if(empty.length){const by={};empty.forEach(x=>{const k=x.type;(by[k]=by[k]||[]).push(x.label||((slotMap[x.q._key]||{}).label)||k);});
+  out.push({lvl:'bad',t:`${empty.length} slot${empty.length>1?'s have':' has'} no question`,d:Object.keys(by).map(k=>`${k}: ${by[k].slice(0,6).join(', ')}${by[k].length>6?' …':''}`).join(' · ')+' — add chapters or questions for those chapters.'});}
+ else out.push({lvl:'ok',t:`All ${all.length} questions are filled`,d:''});
+ const mc=real.filter(x=>x.type==='MCQ'),noKey=mc.filter(x=>!(x.q.a>=0&&x.q.a<=3));
+ if(state.answerKey&&noKey.length)out.push({lvl:'warn',t:`${noKey.length} of ${mc.length} MCQs have no answer key yet`,d:'The printed key shows a dash for these. Re-roll them or fill the answers in the bank.'});
+ else if(!state.answerKey&&mc.length)out.push({lvl:'info',t:state.answerKey?'':'Answer key is off',d:noKey.length?`${noKey.length} of ${mc.length} MCQs in this paper have no key in the bank.`:'Turn it on in Layout if you want a key page.'});
+ if(state.showUrdu!==false&&typeof bilingual!=='undefined'&&bilingual){const miss=real.filter(x=>!String(x.q.ur||'').trim());if(miss.length)out.push({lvl:'warn',t:`${miss.length} question${miss.length>1?'s have':' has'} no Urdu text`,d:'They will print with an empty Urdu cell.'});}
+ if(state.noDup===false)out.push({lvl:'info',t:'Duplicate questions are allowed',d:'The same question can appear twice.'});
+ return out;}
+function paintReady(){const el=$('readyList');if(!el)return;const r=paperChecks(),worst=r.some(x=>x.lvl==='bad')?'bad':r.some(x=>x.lvl==='warn')?'warn':'ok';
+ const icon={ok:'✓',info:'i',warn:'!',bad:'✕'};
+ el.innerHTML=r.filter(x=>x.t).map(x=>`<div class="ready-item ${x.lvl}"><span class="ri">${icon[x.lvl]}</span><div><b>${esc(x.t)}</b>${x.d?`<small>${esc(x.d)}</small>`:''}</div></div>`).join('');
+ const nr=$('navReady');if(nr)nr.textContent=worst==='bad'?'Fix '+r.filter(x=>x.lvl==='bad').length+' issue(s)':worst==='warn'?'Check warnings':'Ready';const nb=document.querySelector('#nav [data-pane=library]');if(nb){nb.classList.toggle('flag-warn',worst==='warn');nb.classList.toggle('flag-bad',worst==='bad');}}
+
+function paintNav(){const set2=(id,t)=>{const e=$(id);if(e)e.textContent=t;};
+ try{const b=B();const pc=PP_COURSES.find(x=>x.courseId===cid())||{};set2('navCourse',((pc.classLabel||'')+' '+(pc.subject||'')).trim());
+ const n=state.chapters.filter(c=>!(state.alp&&b.alpEx.includes(c))).length;set2('navChapters',n+' chapter'+(n===1?'':'s'));
+ set2('navMarks',plan&&plan.marks?plan.marks.total+' marks':'');}catch(e){}}
+function syncUI(){paintLooks();paintReady();paintNav();
  const b=B(),sch=activeScheme(),t=schemeTotals(sch);buildContentSelection();
  paintCourseUI();
  $('bookEm').textContent=b.questionCount+' questions · '+b.chapters.length+' chapters';
@@ -1733,7 +2090,7 @@ function syncUI(){
  $('rLh').value=state.lineH;$('vLh').textContent=state.lineH.toFixed(2);
  $('rPad').value=state.pad;$('vPad').textContent=state.pad+' pt';
  $('rBw').value=state.borderW;$('vBw').textContent=state.borderW+' pt';
- $('rNumW').value=state.numW;$('vNumW').textContent=state.numW+'%';$('rInsSplit').value=state.insSplit;$('rInsSplit').disabled=!!state.insAuto;$('vInsSplit').textContent=state.insAuto?'Auto':state.insSplit+'%';
+ $('rNumW').value=state.numW;$('vNumW').textContent=state.numW+'%';$('rInsSplit').value=state.insSplit;$('rInsSplit').disabled=true;$('vInsSplit').textContent='Auto';
  document.querySelectorAll('#segHdr button').forEach(x=>x.classList.toggle('on',x.dataset.v===(state.hdrStyle||'classic')));document.querySelectorAll('#segInfoStyle button').forEach(x=>x.classList.toggle('on',x.dataset.v===(state.infoStyle||'table')));
  $('bwWrap').classList.toggle('hidden',state.hideLines);
  $('lineEm').textContent=state.hideLines?'lines hidden':'lines visible';
@@ -1872,6 +2229,10 @@ function doShuffle(){state.seed=state.seed%99+1;sticky={};
  sheet.classList.remove('turn');void sheet.offsetWidth;sheet.classList.add('turn');
  setTimeout(()=>{repaint();syncUI();},170);setTimeout(()=>sheet.classList.remove('turn'),640);
  toast('Unpinned questions re-drawn — Set V-'+String(state.seed).padStart(2,'0'),'info');}
+/* phone zoom: step the paper preview; the stage scrolls sideways when the paper is wider than the screen */
+function stepZoom(d){state.zoom=clamp(Math.round(state.zoom+d),40,200);state.autoFit=false;$('rZm').value=state.zoom;$('vZm').textContent=state.zoom+'%';applyZoom();}
+$('miniZoomIn').addEventListener('click',()=>stepZoom(+20));$('miniZoomOut').addEventListener('click',()=>stepZoom(-20));
+$('miniZoomFit').addEventListener('click',()=>{state.autoFit=true;fitZoom();});
 $('btnShuffle').addEventListener('click',doShuffle);$('miniShuffle').addEventListener('click',doShuffle);
 $('miniKey').addEventListener('click',()=>{state.showKey=!state.showKey;render();});
 $('btnExp').addEventListener('click',doDocx);$('topExp').addEventListener('click',doDocx);
@@ -1961,9 +2322,9 @@ document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)ret
  const all=on=>{gs.forEach(g=>apply(g,on));LS.set(GK,open);};
  $('grpAll').addEventListener('click',()=>all(true));$('grpNone').addEventListener('click',()=>all(false));})();
 /* ══════════ SETTINGS SECTIONS (icon navigation) & BLUEPRINT PANEL ══════════ */
-(function(){const nav=$('nav'),T={paper:'Paper',header:'Header',layout:'Layout',edit:'Edit',library:'Library & output'};
- const set=p=>{if(!T[p])p='paper';document.body.dataset.pane=p;$('paneTitle').textContent=T[p];nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.pane===p;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false');});LS.set('pp.pane',p);const ps=document.querySelector('#rail .panes');if(ps)ps.scrollTop=0;};
- nav.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.pane)));window.setPane=set;set(LS.get('pp.pane','paper'));
+(function(){const nav=$('nav'),T={course:'1 · Course',content:'2 · Chapters',structure:'3 · Marks and counts',header:'Header',layout:'Look and layout',edit:'Review and pin',library:'Export and library'},ORDER=Object.keys(T);
+ const set=p=>{if(p==='paper')p='course';if(!T[p])p='course';const mr=document.getElementById('navMore');if(mr&&['header','layout','edit'].includes(p))mr.open=true;document.body.dataset.pane=p;$('paneTitle').textContent=T[p];nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.pane===p;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false');});LS.set('pp.pane',p);const ps=document.querySelector('#rail .panes');if(ps)ps.scrollTop=0;};
+ nav.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.pane)));window.setPane=set;document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('[data-go]');if(g)set(g.dataset.go);});set(LS.get('pp.pane','course'));
  const bp=$('btnBP'),apply=on=>{document.body.classList.toggle('bp-open',on);bp.classList.toggle('on',on);bp.setAttribute('aria-pressed',on);LS.set('pp.bp',on);setTimeout(()=>{if(state.autoFit)fitZoom();},80);};
  bp.addEventListener('click',()=>apply(!document.body.classList.contains('bp-open')));$('btnBPClose').addEventListener('click',()=>apply(false));
  apply(LS.get('pp.bp',window.innerWidth>=1760));})();
@@ -1978,7 +2339,7 @@ document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)ret
 /* === app-runtime.js === */
 "use strict";
 /* ══════════ BUG REPORTS (every report carries its own ID + diagnostics) ══════════ */
-const APP_BUILD='v40 · 2026-11-27',ISSUES='https://github.com/Ugwattu/paper-press/issues';
+const APP_BUILD='v47 · 2026-12-02',ISSUES='https://github.com/Ugwattu/paper-press/issues';
 function bugReport(){
  const s=state,b=B(),id='PP-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
  const sch=(typeof activeScheme==='function'&&activeScheme())||{},mk=plan&&plan.marks||{};
@@ -2033,7 +2394,7 @@ const SHORTCUTS=[
  ['Ctrl / ⌘ + S','Save as .docx'],['Ctrl / ⌘ + P','Print / PDF'],['Ctrl / ⌘ + Z','Undo'],['Ctrl / ⌘ + Shift + Z','Redo'],
  ['S','Shuffle the paper'],['K','Show / hide answer key'],['B','Bilingual columns (9th/10th only) on / off'],['O','OMR sheet on / off'],
  ['E','Question edit tools on / off'],['T','Chapter tags on / off'],['+  /  −','Zoom in / out'],['0','Zoom 100%'],['F','Fit paper to width'],
- ['[  /  ]','Collapse / expand all settings groups'],['1 – 5','Settings section: Paper · Header · Layout · Edit · Library'],['L','Show / hide the Blueprint panel'],['1 2 3','Settings · Paper · Blueprint (phone layout)'],['?','Show this list'],['Esc','Close panel / dialog']];
+ ['[  /  ]','Collapse / expand all settings groups'],['1 – 7','Step: Course · Content · Structure · Header · Layout · Review · Export'],['L','Show / hide the Blueprint panel'],['1 2 3','Settings · Paper · Blueprint (phone layout)'],['?','Show this list'],['Esc','Close panel / dialog']];
 (function(){
  const dlg=$('keysDlg');
  $('keysList').innerHTML=SHORTCUTS.map(([k,d])=>`<kbd>${esc(k)}</kbd><span>${esc(d)}</span>`).join('');
@@ -2055,7 +2416,7 @@ const SHORTCUTS=[
   else if(c==='KeyE')flip('qTools','Edit tools');else if(c==='KeyT')flip('showTags','Chapter tags');else if(c==='Equal'||c==='NumpadAdd')zoomBy(10);else if(c==='Minus'||c==='NumpadSubtract')zoomBy(-10);
   else if(c==='Digit0'||c==='Numpad0')$('btn100').click();else if(c==='KeyF')$('btnFit').click();else if(c==='BracketLeft')$('grpNone').click();else if(c==='BracketRight')$('grpAll').click();
   else if(c==='KeyL')$('btnBP').click();else if(c==='Slash'&&e.shiftKey||e.key==='?')open();
-  else if(n){if(tabs){if(n<4)$('tabbar').querySelectorAll('[data-tab]')[n-1].click();else return;}else window.setPane(['paper','header','layout','edit','library'][n-1]);}else return;
+  else if(n){if(tabs){if(n<4)$('tabbar').querySelectorAll('[data-tab]')[n-1].click();else return;}else window.setPane(['course','content','structure','header','layout','edit','library'][n-1]);}else return;
   e.preventDefault();});
 })();
 /* ══════════ BOOT ══════════ */
@@ -2103,23 +2464,23 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
 (()=>{
  const tour=[
   {section:'OVERVIEW',feature:'Workspace navigation',title:'Welcome to Paper Press',body:'Paper Press turns organized question banks into printable school exam papers. Work from left to right: choose the course and syllabus, decide which chapters and content are eligible, configure the question mix, then inspect the finished paper and export it. The preview updates as you work.',tip:'The highlighted navigation is where you switch between Paper, Header, Layout, Edit and Library. This tour follows the real controls in your workspace.',target:'#nav'},
-  {section:'COURSE SETUP',feature:'Active paper identity',title:'Confirm the active paper',body:'This ACTIVE PAPER card identifies the exact class and subject currently supplying the question bank. The selected course determines which chapters, questions, syllabus rules and pairing schemes are available everywhere else in the app.',tip:'Check this card before changing paper settings. It is the quickest way to confirm that you are building the correct course paper.',target:'#selectedCourse',pane:'paper'},
-  {section:'COURSE SETUP',feature:'Grade selector',title:'1 · Choose the class',body:'The grade selector sets the school level for this paper. When you choose a grade, the subject list below changes to show the subjects registered for that grade. The selected grade is visibly marked so the first choice is easy to verify.',tip:'Choose the grade before choosing a subject. Changing the grade changes the available course options.',target:'#gradeCard',pane:'paper'},
-  {section:'COURSE SETUP',feature:'Subject and question bank',title:'2 · Choose a subject',body:'Subject cards show which course banks can be used. Available cards show the number of authored questions; unavailable courses are marked as coming soon and cannot be selected yet. Selecting a subject activates its course-specific settings and question bank.',tip:'After choosing a subject, look back at the ACTIVE PAPER card above to verify the class-and-subject combination.',target:'#courseGrid',pane:'paper'},
-  {section:'SYLLABUS',feature:'ALP / full textbook mode',title:'3 · Set the syllabus coverage',body:'Use ALP Smart Syllabus to choose the content scope. When ALP is on, the app follows the reduced-syllabus rules and respects marked exclusions. When it is off, the paper can draw from the full textbook. Where supported, individual topic or exercise overrides let you include or exclude specific items.',tip:'Set the syllabus mode before selecting chapters and topics. This keeps the rest of your choices consistent with the intended exam coverage.',target:'#alpCard',pane:'paper'},
-  {section:'CONTENT SELECTION',feature:'Chapter filter',title:'4 · Select the chapters',body:'Chapter chips are the first level of content filtering. Only selected chapters are eligible for question generation. The small MCQ, Short and Long indicators show the available question-bank coverage for each chapter. Quick actions can select all chapters, the ALP set or the chapters in the active pairing scheme.',tip:'Start broad with the chapters. The next step lets you narrow selected chapters further by individual topics and exercises.',target:'#chGrid',pane:'paper'},
-  {section:'CONTENT SELECTION',feature:'Topics and exercises',title:'5 · Narrow the content inside a chapter',body:'Expand a chapter in the content picker to see its Topics and Exercises tabs. Select individual entries, select all, clear the selection or add a custom label. The counts show how many entries are selected. These filters apply to the question pools, so generated MCQs, short questions and long questions follow the selected content.',tip:'Leaving a chapter’s topics and exercises unfiltered keeps the whole selected chapter eligible. Use these controls only when you need narrower coverage; untagged questions can be included explicitly when the option is available.',target:'#contentPick',pane:'paper'},
-  {section:'PAPER STRUCTURE',feature:'Paper section switches',title:'6 · Decide which sections to include',body:'These switches control whether the paper contains MCQs, short questions and long questions. Turning a section off removes it from the generated paper and recalculates numbering, marks and the blueprint. At least one section must remain enabled.',tip:'These switches include or remove whole question sections. The detailed controls below each section determine how many questions are printed.',target:'#grpSections',pane:'paper'},
-  {section:'PAPER STRUCTURE',feature:'MCQ configuration',title:'7 · Configure objective questions',body:'The Objective · MCQs group controls the number of multiple-choice questions and the marks assigned to each one. The availability hint reflects your active course, chosen chapters and any topic or exercise filters, helping you avoid requesting more questions than the selected pool contains.',tip:'The number here is how many MCQs will print on the paper. Check the availability hint after changing your content filters.',target:'#grpMcq',pane:'paper'},
-  {section:'PAPER STRUCTURE',feature:'Short-question configuration',title:'8 · Configure short questions',body:'The short-question group controls the number of parts, how many questions are printed in each part, marks per answer and how many students must attempt. Printed count and attempt count are different: a part can display more questions than students are required to answer.',tip:'For example, “print 6, attempt 4” means six questions appear and students answer any four. Check the attempt count for every part.',target:'#grpShort',pane:'paper'},
-  {section:'PAPER STRUCTURE',feature:'Long-question configuration',title:'9 · Configure long questions',body:'The long-question group controls how many long questions appear, how many must be attempted and the marks for each answer. The active pairing scheme and source controls determine the chapters used for long-question slots, including either/or choices where the scheme supports them.',tip:'Review both the printed count and the attempt instruction. Then confirm that the long-question chapter sources match your required paper pattern.',target:'#grpLong',pane:'paper'},
-  {section:'PAPER STRUCTURE',feature:'Pairing scheme',title:'10 · Apply a pairing scheme',body:'A pairing scheme describes the course’s chapter distribution and long-question source pattern. Choose a scheme from the list, then use Apply counts to bring its question counts into the paper configuration. The surrounding controls let you edit, create, duplicate, remove or restore schemes.',tip:'Duplicate an official scheme before making substantial changes. That gives you a custom version while keeping the original available.',target:'#schSel',pane:'paper'},
+  {section:'COURSE SETUP',feature:'Active paper identity',title:'Confirm the active paper',body:'This ACTIVE PAPER card identifies the exact class and subject currently supplying the question bank. The selected course determines which chapters, questions, syllabus rules and pairing schemes are available everywhere else in the app.',tip:'Check this card before changing paper settings. It is the quickest way to confirm that you are building the correct course paper.',target:'#selectedCourse',pane:'course'},
+  {section:'COURSE SETUP',feature:'Grade selector',title:'1 · Choose the class',body:'The grade selector sets the school level for this paper. When you choose a grade, the subject list below changes to show the subjects registered for that grade. The selected grade is visibly marked so the first choice is easy to verify.',tip:'Choose the grade before choosing a subject. Changing the grade changes the available course options.',target:'#gradeCard',pane:'course'},
+  {section:'COURSE SETUP',feature:'Subject and question bank',title:'2 · Choose a subject',body:'Subject cards show which course banks can be used. Available cards show the number of authored questions; unavailable courses are marked as coming soon and cannot be selected yet. Selecting a subject activates its course-specific settings and question bank.',tip:'After choosing a subject, look back at the ACTIVE PAPER card above to verify the class-and-subject combination.',target:'#courseGrid',pane:'course'},
+  {section:'SYLLABUS',feature:'ALP / full textbook mode',title:'3 · Set the syllabus coverage',body:'Use ALP Smart Syllabus to choose the content scope. When ALP is on, the app follows the reduced-syllabus rules and respects marked exclusions. When it is off, the paper can draw from the full textbook. Where supported, individual topic or exercise overrides let you include or exclude specific items.',tip:'Set the syllabus mode before selecting chapters and topics. This keeps the rest of your choices consistent with the intended exam coverage.',target:'#alpCard',pane:'course'},
+  {section:'CONTENT SELECTION',feature:'Chapter filter',title:'4 · Select the chapters',body:'Chapter chips are the first level of content filtering. Only selected chapters are eligible for question generation. The small MCQ, Short and Long indicators show the available question-bank coverage for each chapter. Quick actions can select all chapters, the ALP set or the chapters in the active pairing scheme.',tip:'Start broad with the chapters. The next step lets you narrow selected chapters further by individual topics and exercises.',target:'#contentPick',pane:'content'},
+  {section:'CONTENT SELECTION',feature:'Topics and exercises',title:'5 · Narrow the content inside a chapter',body:'Expand a chapter in the content picker to see its Topics and Exercises tabs. Select individual entries, select all, clear the selection or add a custom label. The counts show how many entries are selected. These filters apply to the question pools, so generated MCQs, short questions and long questions follow the selected content.',tip:'Leaving a chapter’s topics and exercises unfiltered keeps the whole selected chapter eligible. Use these controls only when you need narrower coverage; untagged questions can be included explicitly when the option is available.',target:'#contentPick',pane:'content'},
+  {section:'PAPER STRUCTURE',feature:'Paper section switches',title:'6 · Decide which sections to include',body:'These switches control whether the paper contains MCQs, short questions and long questions. Turning a section off removes it from the generated paper and recalculates numbering, marks and the blueprint. At least one section must remain enabled.',tip:'These switches include or remove whole question sections. The detailed controls below each section determine how many questions are printed.',target:'#grpSections',pane:'structure'},
+  {section:'PAPER STRUCTURE',feature:'MCQ configuration',title:'7 · Configure objective questions',body:'The Objective · MCQs group controls the number of multiple-choice questions and the marks assigned to each one. The availability hint reflects your active course, chosen chapters and any topic or exercise filters, helping you avoid requesting more questions than the selected pool contains.',tip:'The number here is how many MCQs will print on the paper. Check the availability hint after changing your content filters.',target:'#grpMcq',pane:'structure'},
+  {section:'PAPER STRUCTURE',feature:'Short-question configuration',title:'8 · Configure short questions',body:'The short-question group controls the number of parts, how many questions are printed in each part, marks per answer and how many students must attempt. Printed count and attempt count are different: a part can display more questions than students are required to answer.',tip:'For example, “print 6, attempt 4” means six questions appear and students answer any four. Check the attempt count for every part.',target:'#grpShort',pane:'structure'},
+  {section:'PAPER STRUCTURE',feature:'Long-question configuration',title:'9 · Configure long questions',body:'The long-question group controls how many long questions appear, how many must be attempted and the marks for each answer. The active pairing scheme and source controls determine the chapters used for long-question slots, including either/or choices where the scheme supports them.',tip:'Review both the printed count and the attempt instruction. Then confirm that the long-question chapter sources match your required paper pattern.',target:'#grpLong',pane:'structure'},
+  {section:'PAPER STRUCTURE',feature:'Pairing scheme',title:'10 · Apply a pairing scheme',body:'A pairing scheme describes the course’s chapter distribution and long-question source pattern. Choose a scheme from the list, then use Apply counts to bring its question counts into the paper configuration. The surrounding controls let you edit, create, duplicate, remove or restore schemes.',tip:'Duplicate an official scheme before making substantial changes. That gives you a custom version while keeping the original available.',target:'#schSel',pane:'structure'},
   {section:'PAPER DESIGN',feature:'Header design',title:'11 · Design the exam header',body:'Open Header to configure the institute name, test title, printed class, student information fields and header style. You can also choose whether the document is a single paper or separates Objective and Subjective sheets. The live preview reflects the selected header design.',tip:'Use the named header styles to change the appearance of the exam heading without changing its question content.',target:'#segHdr',pane:'header'},
   {section:'PAPER DESIGN',feature:'Page layout and typography',title:'12 · Control page layout',body:'Layout contains the document’s reading and page-fit settings: fonts and sizes, page size, margins, columns, line and question spacing, Urdu or bilingual formatting, and available OMR options. These choices affect presentation and readability rather than which questions are selected.',tip:'Keep the preview visible while adjusting layout. More columns can save space, but a long question may be easier to read in fewer columns.',target:'#segOpt',pane:'layout'},
   {section:'QUESTION REVIEW',feature:'Edit and pin questions',title:'13 · Keep the questions you want',body:'The Edit workspace lets you inspect the questions already placed in the generated paper. Pin a question to keep it in its current slot when you shuffle or regenerate. Unpinned slots can be replaced, which lets you improve individual questions without rebuilding the entire paper.',tip:'Pin the questions you want to preserve before shuffling. Unpin them later whenever you want those slots to change again.',target:'#pinN',pane:'edit'},
   {section:'REUSABLE SETUPS',feature:'Save a preset',title:'14 · Save a reusable paper setup',body:'Library lets you save the current configuration as a preset. A preset can preserve the selected course, syllabus mode, chapters, topic and exercise filters, question counts, pairing scheme and design settings, making recurring tests faster to prepare. The Library workspace also provides the available preset management and transfer controls.',tip:'Save a preset after you have finalized a common test format. Give it a name that describes the exam or unit so it is easy to find later.',target:'#btnSavePreset',pane:'library'},
-  {section:'FINAL REVIEW',feature:'Live paper preview',title:'15 · Review the actual paper',body:'The preview is the paper being assembled from your current settings. Inspect question wording, order, numbering, part instructions, marks, total marks, header, page breaks and spacing. Zoom and fit controls help you review individual pages and the overall layout.',tip:'Treat preview as your final quality check. Revisit the relevant settings if you spot missing questions, incorrect instructions or awkward page breaks.',target:'#stage',pane:'paper'},
-  {section:'FINAL REVIEW',feature:'Word export and print',title:'16 · Export or print your paper',body:'Save .docx creates an editable Microsoft Word document that you can review or adjust before printing. The browser’s Print command can also send the paper to a printer or save it as a PDF. Before sharing, verify the course, syllabus scope, chapters, question counts, marks, timing and page layout.',tip:'You can reopen this walkthrough any time with the Guide button in the top bar. Your paper settings are separate from tutorial completion.',target:'#topExp',pane:'paper'}
+  {section:'FINAL REVIEW',feature:'Live paper preview',title:'15 · Review the actual paper',body:'The preview is the paper being assembled from your current settings. Inspect question wording, order, numbering, part instructions, marks, total marks, header, page breaks and spacing. Zoom and fit controls help you review individual pages and the overall layout.',tip:'Treat preview as your final quality check. Revisit the relevant settings if you spot missing questions, incorrect instructions or awkward page breaks.',target:'#stage',pane:'edit'},
+  {section:'FINAL REVIEW',feature:'Word export and print',title:'16 · Export or print your paper',body:'Save .docx creates an editable Microsoft Word document that you can review or adjust before printing. The browser’s Print command can also send the paper to a printer or save it as a PDF. Before sharing, verify the course, syllabus scope, chapters, question counts, marks, timing and page layout.',tip:'You can reopen this walkthrough any time with the Guide button in the top bar. Your paper settings are separate from tutorial completion.',target:'#topExp',pane:'library'}
  ];
  const completionKey='pp.tutorial.v4';
  let at=0,overlay=null,target=null,previousFocus=null,layoutQueued=false;
@@ -2238,5 +2599,6 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
  if(!localStorage.getItem(completionKey))setTimeout(()=>{if(!overlay)start();},900);
 })();
 initHistory();
+esLoad();esWire();esPaint();
 /* Offline support: sw.js?v=<build> gives each release its own cache names. Needs https or localhost; failures are harmless. */
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(APP_BUILD.split(' ')[0])).catch(e=>console.warn('Service worker not registered:',e&&e.message));});}

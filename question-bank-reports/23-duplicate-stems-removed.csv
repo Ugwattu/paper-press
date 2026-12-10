@@ -1,0 +1,7 @@
+﻿course,chapter,type,id,question,keptId,reason
+10-chemistry,20,long,q-3959f77bcf5ca9,Describe the negative effects of using plastics in everyday life.,q-89658af24a9c99,same question: plastic effects; keep short version
+12-physics,17,mcq,q-7cea21fc75f60a,"An AC voltmeter has RMS value of 220 V, its peak value is",q-b873621493da00,same AC voltmeter RMS/peak-value MCQ; keep first
+9-maths,3,mcq,q-ea1c29a54fa6ab,Q ∪ Q' = ______,q-991c2f26fa249e,Q union Q-prime stem differs only apostrophe style; keep first
+9-maths,5,short,q-2ef7e82662ca77,Define H.C.F.,q-9f61143f7eeb93,same HCF definition duplicated in Ch 5; keep Ch 4
+9-maths,5,short,q-d2d60e5559beb1,Define L.C.M.,q-bede30a76fbba7,same LCM definition duplicated in Ch 5; keep Ch 4
+9-maths,2,mcq,q-97340e0fc63e9c,log 0 = ______,q-1dca98c16a9446,same log(0) stem; keep first

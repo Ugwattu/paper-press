@@ -37,20 +37,28 @@ function addContentCatalogItem(c,kind,label){const course=cid();state.contentCat
 function buildContentSelection(){
  const b=B(),course=cid(),openCh=new Set(Array.from($('contentPick').querySelectorAll('details[open]')).map(x=>x.dataset.contentCh)),activeTabs=new Map(Array.from($('contentPick').querySelectorAll('.content-tab.active')).map(x=>[x.dataset.contentCh,x.dataset.contentTab]));
  state.contentSelection=state.contentSelection||{};state.contentSelection[course]=state.contentSelection[course]||{};
- const chapters=b.chapters.map(c=>{
-  const topics=contentConfig(c).topics,exercises=contentConfig(c).exercises,sel=state.contentSelection[course][c]||{topics:[],exercises:[],includeUntagged:false};
-  state.contentSelection[course][c]=sel;
-  const selectedT=(sel.topics||[]).length,selectedE=(sel.exercises||[]).length,selected=selectedT+selectedE,activeTab=activeTabs.get(String(c))||'topics';
-  const renderItems=(kind,items)=>items.length?items.map(x=>`<label class="content-item ${state.alp&&x.alpExcluded?'is-excluded':''}"><input type="checkbox" data-content-kind="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" ${sel[kind].includes(x.id)?'checked':''} ${state.alp&&x.alpExcluded?'disabled title="Excluded by ALP"':''}><span class="item-name">${esc(x.name)}</span>${x.alpExcluded?`<span class="alp-pill" title="Excluded in ALP">ALP</span>`:''}<button type="button" class="alp-override" data-content-alp="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" title="Toggle ALP inclusion">${x.alpExcluded?'Allow':'Exclude'}</button></label>`).join(''):'<div class="content-empty">No items added yet. Use “Add” to create your list.</div>';
-  return `<details class="content-ch" data-content-ch="${c}" ${openCh.has(String(c))?'open':''}>
-   <summary><span class="chapter-summary"><b>Chapter ${c}</b><strong>${esc(b.names[c])}</strong></span><span class="chapter-meta"><span class="selection-count ${selected?'has-selection':''}">${selected?selected+' selected':'Not filtered'}</span><span class="chapter-count">${topics.length} topics · ${exercises.length} exercises</span><span class="chapter-chevron">⌄</span></span></summary>
-   <div class="content-body"><div class="content-tabs" role="tablist"><button type="button" class="content-tab ${activeTab==='topics'?'active':''}" data-content-tab="topics" data-content-ch="${c}">Topics <span>${selectedT}/${topics.length}</span></button><button type="button" class="content-tab ${activeTab==='exercises'?'active':''}" data-content-tab="exercises" data-content-ch="${c}">Exercises <span>${selectedE}/${exercises.length}</span></button></div>
-    <div class="content-panel ${activeTab==='topics'?'active':''}" data-content-panel="topics" data-content-ch="${c}"><div class="panel-actions"><button class="qb" data-content-all="topics" data-content-ch="${c}">Select all</button><button class="qb" data-content-none="topics" data-content-ch="${c}">Clear</button><button class="qb" data-content-add="topics" data-content-ch="${c}">＋ Add topic</button></div>${renderItems('topics',topics)}</div>
-    <div class="content-panel ${activeTab==='exercises'?'active':''}" data-content-panel="exercises" data-content-ch="${c}"><div class="panel-actions"><button class="qb" data-content-all="exercises" data-content-ch="${c}">Select all</button><button class="qb" data-content-none="exercises" data-content-ch="${c}">Clear</button><button class="qb" data-content-add="exercises" data-content-ch="${c}">＋ Add exercise</button></div>${renderItems('exercises',exercises)}</div>
-    <div class="content-footer"><label class="untagged-opt"><input type="checkbox" data-content-untagged="${c}" ${sel.includeUntagged===true?'checked':''}><span>Include questions without tags</span></label><button class="qb clear-chapter" data-content-clear="${c}">Reset chapter selection</button></div>
-   </div></details>`;
+
+ const tagStore=(state.questionTags||{})[course]||{};
+ const tcount=(c,kind,key,id)=>{const m=((b.questionContent||{})[c]||{})[kind]||{};let n=0;Object.keys(m).forEach(q=>{if(((m[q]||{})[key]||[]).includes(id))n++;});Object.keys(tagStore).forEach(q=>{const t=tagStore[q];if(t&&(t[key]||[]).includes(id)&&!(m[q]&&(m[q][key]||[]).includes(id)))n++;});return n;};
+ const cnt=(c,key,id)=>{const m=tcount(c,'mcq',key,id),s2=tcount(c,'short',key,id),l=tcount(c,'long',key,id);return `<span class="tcnt" title="MCQ · Short · Long questions tagged">${m}·${s2}·${l}</span>`;};
+ let totM=0,totS=0,totL=0,nCh=0,nSel=0;
+
+ const chNums=b.chapters.slice().sort((x,y)=>x-y);
+ const item=(c,sel,kind,key,x)=>`<label class="content-item ${state.alp&&x.alpExcluded?'is-excluded':''}" data-name="${esc(x.name.toLowerCase())}"><input type="checkbox" data-content-kind="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" ${sel[kind].includes(x.id)?'checked':''} ${state.alp&&x.alpExcluded?'disabled title="Excluded by ALP"':''}><span class="item-name">${esc(x.name)}</span>${cnt(c,key,x.id)}${x.alpExcluded?'<span class="alp-pill" title="Excluded in ALP">ALP</span>':''}<button type="button" class="alp-override" data-content-alp="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" title="Toggle ALP inclusion">${x.alpExcluded?'Allow':'Exclude'}</button></label>`;
+ const block=(c,sel,kind,key,label,items)=>`<div class="tree-sub"><div class="tree-subhead"><b>${label}</b><span>${(sel[kind]||[]).length}/${items.length}</span><button class="qb" data-content-all="${kind}" data-content-ch="${c}">All</button><button class="qb" data-content-none="${kind}" data-content-ch="${c}">None</button><button class="qb" data-content-add="${kind}" data-content-ch="${c}">＋ Add</button></div>${items.length?items.map(x=>item(c,sel,kind,key,x)).join(''):'<div class="content-empty">Nothing listed for this chapter yet.</div>'}</div>`;
+ const rowsHtml=chNums.map(c=>{
+  const cat=contentConfig(c),sel=state.contentSelection[course][c]||{topics:[],exercises:[],includeUntagged:false};state.contentSelection[course][c]=sel;
+  const excluded=state.alp&&b.alpEx.includes(c),on=state.chapters.includes(c)&&!excluded,k=caps(c),picked=(sel.topics||[]).length+(sel.exercises||[]).length,hasList=cat.topics.length+cat.exercises.length>0;
+  if(on){nCh++;totM+=k.m;totS+=k.s;totL+=k.l;nSel+=picked;}
+  return `<div class="pick-row ${on?'on':''} ${excluded?'excl':''}" data-ch="${c}"><button type="button" class="pick-main" data-chapter-toggle="${c}" aria-pressed="${on}" ${excluded?'disabled':''}><span class="pick-box">${on?'✓':''}</span><span class="pick-no">${c}</span><span class="pick-name">${esc(b.names[c])}</span></button><span class="tcnt" title="MCQ · Short · Long available">${k.m}·${k.s}·${k.l}</span>${hasList?`<button type="button" class="pick-topics ${picked?'has':''}" data-open-topics="${c}" ${excluded?'disabled':''}>${picked?picked+' picked':'Topics'} ›</button>`:'<span class="pick-topics none">—</span>'}</div>`;
  }).join('');
- $('contentPick').innerHTML=`<div class="content-title"><div class="content-heading"><div class="content-heading-icon">☷</div><div><b>Choose topics & exercises</b><small>Filter a chapter to the exact content you want. Chapters stay selected above.</small></div></div><button class="qb export-tags" data-content-export>Export tags</button></div><div class="content-list">${chapters}</div>`;
+ const dch=window.__topicCh,dcat=dch?contentConfig(+dch):null,dsel=dch?(state.contentSelection[course][dch]||{topics:[],exercises:[],includeUntagged:false}):null;
+ const dlg=dch?`<dialog id="topicDlg" class="topic-dlg"><div class="dlg-head"><div><small>Chapter ${dch}</small><h3>${esc(b.names[dch])}</h3></div><button type="button" class="qb" data-dlg-close>Done</button></div><input type="search" id="contentSearch" placeholder="Find a topic…" aria-label="Find a topic"><div class="dlg-body">${dcat.topics.length||!dcat.exercises.length?block(+dch,dsel,'topics','topics','Topics',dcat.topics):''}${dcat.exercises.length?block(+dch,dsel,'exercises','exercises','Exercises',dcat.exercises):''}</div><div class="content-footer"><label class="untagged-opt"><input type="checkbox" data-content-untagged="${dch}" ${dsel.includeUntagged===true?'checked':''}><span>Also include questions without a topic</span></label><button class="qb clear-chapter" data-content-clear="${dch}">Reset</button></div></dialog>`:'';
+ $('contentPick').innerHTML=`<div class="pick-sum"><b>${nCh}</b> chapters · available <b>${totM}</b> MCQ · <b>${totS}</b> short · <b>${totL}</b> long${nSel?` · <b>${nSel}</b> topics picked`:''} <button class="qb export-tags" data-content-export title="Download topic/exercise tags as JSON">Export tags</button></div><div class="pick-list">${rowsHtml}</div>${dlg}`;
+ $('contentPick').querySelectorAll('[data-chapter-toggle]').forEach(x=>x.addEventListener('click',()=>{const chip=$('chGrid').querySelector('.chip[data-ch="'+x.dataset.chapterToggle+'"]');if(chip)chip.click();}));
+ $('contentPick').querySelectorAll('[data-open-topics]').forEach(x=>x.addEventListener('click',()=>{window.__topicCh=x.dataset.openTopics;buildContentSelection();}));
+ const dl=$('topicDlg');if(dl){const close=()=>{window.__topicCh=null;if(dl.close)try{dl.close();}catch(e){}buildContentSelection();};dl.querySelector('[data-dlg-close]').addEventListener('click',close);dl.addEventListener('cancel',e=>{e.preventDefault();close();});dl.addEventListener('click',e=>{if(e.target===dl)close();});if(dl.showModal){try{dl.showModal();}catch(e){dl.setAttribute('open','');}}else dl.setAttribute('open','');}
+ const cs=$('contentSearch');if(cs)cs.addEventListener('input',()=>{const q=cs.value.trim().toLowerCase();$('contentPick').querySelectorAll('#topicDlg .content-item').forEach(it=>{it.style.display=!q||it.dataset.name.includes(q)?'':'none';});});
  $('contentPick').querySelectorAll('[data-content-tab]').forEach(x=>x.addEventListener('click',()=>{const c=x.dataset.contentCh,kind=x.dataset.contentTab,details=x.closest('details');details.querySelectorAll('[data-content-tab]').forEach(t=>t.classList.toggle('active',t===x));details.querySelectorAll('[data-content-panel]').forEach(panel=>panel.classList.toggle('active',panel.dataset.contentPanel===kind));}));
  $('contentPick').querySelectorAll('[data-content-kind]').forEach(x=>x.addEventListener('change',()=>{const c=+x.dataset.contentCh,sel=state.contentSelection[course][c],arr=sel[x.dataset.contentKind],id=x.dataset.contentId;if(x.checked){if(!arr.includes(id))arr.push(id);}else sel[x.dataset.contentKind]=arr.filter(v=>v!==id);markDirty();render();}));
  $('contentPick').querySelectorAll('[data-content-untagged]').forEach(x=>x.addEventListener('change',()=>{state.contentSelection[course][+x.dataset.contentUntagged].includeUntagged=x.checked;markDirty();render();}));
@@ -127,7 +135,42 @@ function setCourse(id){
  paintCourseUI();buildChips();render();renderPresets();if(state.autoFit)fitZoom();
  toast(`${b.name} · ${b.subject} course loaded`,'ok');
 }
-function syncUI(){
+
+const LOOKS=[
+ {id:'classic',name:'Classic board',desc:'Times 11 pt, balanced spacing',patch:{enFont:'Times New Roman',enSize:11,urSize:11,lineH:1.35,pad:4,borderW:.75,numW:10,margin:24,shade:true,zebra:false}},
+ {id:'compact',name:'Compact',desc:'10 pt, tight rows, fits more per page',patch:{enFont:'Times New Roman',enSize:10,urSize:10,lineH:1.2,pad:2.5,borderW:.5,numW:8,margin:18,shade:false,zebra:false}},
+ {id:'large',name:'Large print',desc:'13–14 pt, roomy rows',patch:{enFont:'Times New Roman',enSize:13,urSize:14,lineH:1.45,pad:5,borderW:1,numW:11,margin:28,shade:true,zebra:false}},
+ {id:'clean',name:'Clean',desc:'Arial 10.5 pt, light lines, striped rows',patch:{enFont:'Arial',enSize:10.5,urSize:11,lineH:1.4,pad:4,borderW:.5,numW:9,margin:22,shade:true,zebra:true}}
+];
+const lookActive=()=>{const l=LOOKS.find(l=>Object.keys(l.patch).every(k=>String(state[k])===String(l.patch[k])));return l?l.id:'';};
+function paintLooks(){const g=$('lookGrid');if(!g)return;const on=lookActive();g.innerHTML=LOOKS.map(l=>`<button type="button" class="look ${l.id===on?'on':''}" data-look="${l.id}" aria-pressed="${l.id===on}"><strong>${l.name}</strong><small>${l.desc}</small></button>`).join('');g.querySelectorAll('[data-look]').forEach(b=>b.addEventListener('click',()=>{const l=LOOKS.find(x=>x.id===b.dataset.look);Object.assign(state,l.patch);markDirty();syncUI();repaint();if(state.autoFit)fitZoom();toast&&toast('Look applied: '+l.name);}));}
+
+function paperChecks(){
+ const out=[];if(!built)return out;
+ const isNa=q=>q&&String(q.id||'').startsWith('na');
+ const all=[];built.mcq.forEach(q=>all.push({q,type:'MCQ'}));built.short.forEach(p=>p.items.forEach(q=>all.push({q,type:'Short'})));
+ if(built.longMode==='groups')built.longGroups.forEach(g=>g.questions.forEach(qq=>qq.parts.forEach(p=>all.push({q:p,type:'Long',label:`Q.${qq.no} (${p.label})`}))));else built.long.forEach((q,i)=>all.push({q,type:'Long',label:'Q.'+(longQ0()+i)}));
+ const empty=all.filter(x=>isNa(x.q)),real=all.filter(x=>!isNa(x.q));
+ if(!all.length)out.push({lvl:'bad',t:'The paper is empty',d:'Turn on at least one section and select chapters.'});
+ else if(empty.length){const by={};empty.forEach(x=>{const k=x.type;(by[k]=by[k]||[]).push(x.label||((slotMap[x.q._key]||{}).label)||k);});
+  out.push({lvl:'bad',t:`${empty.length} slot${empty.length>1?'s have':' has'} no question`,d:Object.keys(by).map(k=>`${k}: ${by[k].slice(0,6).join(', ')}${by[k].length>6?' …':''}`).join(' · ')+' — add chapters or questions for those chapters.'});}
+ else out.push({lvl:'ok',t:`All ${all.length} questions are filled`,d:''});
+ const mc=real.filter(x=>x.type==='MCQ'),noKey=mc.filter(x=>!(x.q.a>=0&&x.q.a<=3));
+ if(state.answerKey&&noKey.length)out.push({lvl:'warn',t:`${noKey.length} of ${mc.length} MCQs have no answer key yet`,d:'The printed key shows a dash for these. Re-roll them or fill the answers in the bank.'});
+ else if(!state.answerKey&&mc.length)out.push({lvl:'info',t:state.answerKey?'':'Answer key is off',d:noKey.length?`${noKey.length} of ${mc.length} MCQs in this paper have no key in the bank.`:'Turn it on in Layout if you want a key page.'});
+ if(state.showUrdu!==false&&typeof bilingual!=='undefined'&&bilingual){const miss=real.filter(x=>!String(x.q.ur||'').trim());if(miss.length)out.push({lvl:'warn',t:`${miss.length} question${miss.length>1?'s have':' has'} no Urdu text`,d:'They will print with an empty Urdu cell.'});}
+ if(state.noDup===false)out.push({lvl:'info',t:'Duplicate questions are allowed',d:'The same question can appear twice.'});
+ return out;}
+function paintReady(){const el=$('readyList');if(!el)return;const r=paperChecks(),worst=r.some(x=>x.lvl==='bad')?'bad':r.some(x=>x.lvl==='warn')?'warn':'ok';
+ const icon={ok:'✓',info:'i',warn:'!',bad:'✕'};
+ el.innerHTML=r.filter(x=>x.t).map(x=>`<div class="ready-item ${x.lvl}"><span class="ri">${icon[x.lvl]}</span><div><b>${esc(x.t)}</b>${x.d?`<small>${esc(x.d)}</small>`:''}</div></div>`).join('');
+ const nr=$('navReady');if(nr)nr.textContent=worst==='bad'?'Fix '+r.filter(x=>x.lvl==='bad').length+' issue(s)':worst==='warn'?'Check warnings':'Ready';const nb=document.querySelector('#nav [data-pane=library]');if(nb){nb.classList.toggle('flag-warn',worst==='warn');nb.classList.toggle('flag-bad',worst==='bad');}}
+
+function paintNav(){const set2=(id,t)=>{const e=$(id);if(e)e.textContent=t;};
+ try{const b=B();const pc=PP_COURSES.find(x=>x.courseId===cid())||{};set2('navCourse',((pc.classLabel||'')+' '+(pc.subject||'')).trim());
+ const n=state.chapters.filter(c=>!(state.alp&&b.alpEx.includes(c))).length;set2('navChapters',n+' chapter'+(n===1?'':'s'));
+ set2('navMarks',plan&&plan.marks?plan.marks.total+' marks':'');}catch(e){}}
+function syncUI(){paintLooks();paintReady();paintNav();
  const b=B(),sch=activeScheme(),t=schemeTotals(sch);buildContentSelection();
  paintCourseUI();
  $('bookEm').textContent=b.questionCount+' questions · '+b.chapters.length+' chapters';
@@ -195,7 +238,7 @@ function syncUI(){
  $('rLh').value=state.lineH;$('vLh').textContent=state.lineH.toFixed(2);
  $('rPad').value=state.pad;$('vPad').textContent=state.pad+' pt';
  $('rBw').value=state.borderW;$('vBw').textContent=state.borderW+' pt';
- $('rNumW').value=state.numW;$('vNumW').textContent=state.numW+'%';$('rInsSplit').value=state.insSplit;$('rInsSplit').disabled=!!state.insAuto;$('vInsSplit').textContent=state.insAuto?'Auto':state.insSplit+'%';
+ $('rNumW').value=state.numW;$('vNumW').textContent=state.numW+'%';$('rInsSplit').value=state.insSplit;$('rInsSplit').disabled=true;$('vInsSplit').textContent='Auto';
  document.querySelectorAll('#segHdr button').forEach(x=>x.classList.toggle('on',x.dataset.v===(state.hdrStyle||'classic')));document.querySelectorAll('#segInfoStyle button').forEach(x=>x.classList.toggle('on',x.dataset.v===(state.infoStyle||'table')));
  $('bwWrap').classList.toggle('hidden',state.hideLines);
  $('lineEm').textContent=state.hideLines?'lines hidden':'lines visible';
@@ -334,6 +377,10 @@ function doShuffle(){state.seed=state.seed%99+1;sticky={};
  sheet.classList.remove('turn');void sheet.offsetWidth;sheet.classList.add('turn');
  setTimeout(()=>{repaint();syncUI();},170);setTimeout(()=>sheet.classList.remove('turn'),640);
  toast('Unpinned questions re-drawn — Set V-'+String(state.seed).padStart(2,'0'),'info');}
+/* phone zoom: step the paper preview; the stage scrolls sideways when the paper is wider than the screen */
+function stepZoom(d){state.zoom=clamp(Math.round(state.zoom+d),40,200);state.autoFit=false;$('rZm').value=state.zoom;$('vZm').textContent=state.zoom+'%';applyZoom();}
+$('miniZoomIn').addEventListener('click',()=>stepZoom(+20));$('miniZoomOut').addEventListener('click',()=>stepZoom(-20));
+$('miniZoomFit').addEventListener('click',()=>{state.autoFit=true;fitZoom();});
 $('btnShuffle').addEventListener('click',doShuffle);$('miniShuffle').addEventListener('click',doShuffle);
 $('miniKey').addEventListener('click',()=>{state.showKey=!state.showKey;render();});
 $('btnExp').addEventListener('click',doDocx);$('topExp').addEventListener('click',doDocx);
@@ -423,9 +470,9 @@ document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)ret
  const all=on=>{gs.forEach(g=>apply(g,on));LS.set(GK,open);};
  $('grpAll').addEventListener('click',()=>all(true));$('grpNone').addEventListener('click',()=>all(false));})();
 /* ══════════ SETTINGS SECTIONS (icon navigation) & BLUEPRINT PANEL ══════════ */
-(function(){const nav=$('nav'),T={paper:'Paper',header:'Header',layout:'Layout',edit:'Edit',library:'Library & output'};
- const set=p=>{if(!T[p])p='paper';document.body.dataset.pane=p;$('paneTitle').textContent=T[p];nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.pane===p;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false');});LS.set('pp.pane',p);const ps=document.querySelector('#rail .panes');if(ps)ps.scrollTop=0;};
- nav.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.pane)));window.setPane=set;set(LS.get('pp.pane','paper'));
+(function(){const nav=$('nav'),T={course:'1 · Course',content:'2 · Chapters',structure:'3 · Marks and counts',header:'Header',layout:'Look and layout',edit:'Review and pin',library:'Export and library'},ORDER=Object.keys(T);
+ const set=p=>{if(p==='paper')p='course';if(!T[p])p='course';const mr=document.getElementById('navMore');if(mr&&['header','layout','edit'].includes(p))mr.open=true;document.body.dataset.pane=p;$('paneTitle').textContent=T[p];nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.pane===p;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false');});LS.set('pp.pane',p);const ps=document.querySelector('#rail .panes');if(ps)ps.scrollTop=0;};
+ nav.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.pane)));window.setPane=set;document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('[data-go]');if(g)set(g.dataset.go);});set(LS.get('pp.pane','course'));
  const bp=$('btnBP'),apply=on=>{document.body.classList.toggle('bp-open',on);bp.classList.toggle('on',on);bp.setAttribute('aria-pressed',on);LS.set('pp.bp',on);setTimeout(()=>{if(state.autoFit)fitZoom();},80);};
  bp.addEventListener('click',()=>apply(!document.body.classList.contains('bp-open')));$('btnBPClose').addEventListener('click',()=>apply(false));
  apply(LS.get('pp.bp',window.innerWidth>=1760));})();

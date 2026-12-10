@@ -1,0 +1,68 @@
+﻿course,chapter,removedType,removedId,retainedId,questionText
+11-computer,2,short,q-9d96c7b08cb9d6,q-513bc8455b856c,What does the * * operator do in Python?  
+11-computer,9,short,q-273eb6ee4477e9,q-b67c8d174307fc,What does iteration mean?  
+9-biology,5,short,q-9f15a674a115e9,q-843d7890e38e2b,What is homeostasis? ہومیوسٹیسس کیا ہے؟ 
+12-biology,15,short,q-1c70495a8d1990,q-1998ec4f87fbd2,What are the potential complications and risks associated with a kidney transplant?  
+12-biology,23,short,q-dde00e32ac0c73,q-ba656a28299723,What are monoclonal antibodies?  
+11-chemistry,1,short,q-9c60c8d3797d4c,q-2192898fed40b7,Why does electronegativity decrease down a group?  
+11-chemistry,11,short,q-678a0f0d896204,q-042a3a5ea4c572,What is a free radical?  
+11-chemistry,2,short,q-3e8391fd46c2f1,q-464d1d235b006f,What is the electronic configuration of a neutral fluorine atom?  
+11-chemistry,2,short,q-1ee9e2514fd1e2,q-6953b0d910bff3,What is ionization energy?  
+11-chemistry,3,short,q-9aaed9604fde81,q-45b775a93a81c0,What are intermolecular forces?  
+11-chemistry,3,short,q-f28f7f3614432a,q-98058c5b8538c0,What is electronegativity?  
+11-chemistry,11,short,q-ec7d838bf03ddd,q-45eebd124df1dc,Why is ethene more reactive than ethane?  
+11-chemistry,5,short,q-1cba80cd7696ff,q-86507686931498,What is surface tension?  
+11-chemistry,6,short,q-fb6ecb18c327ad,q-cced0b15242293,What is lattice energy?  
+11-chemistry,6,short,q-33224653d1f6a9,q-6a6abdd1222ecd,What is activation energy?  
+11-biology,6,short,q-4a4c6831df3ab1,q-c0b01fad28925a,Where is the electron transport chain located in the cell?  
+11-biology,3,short,q-05edb7186a9cca,q-40c1f32dc5d1cc,What are ribosomes made of?  
+11-biology,7,short,q-557815846c77c0,q-77ce27d9d5499a,Why is protein structure important?  
+11-biology,8,short,q-7ce2700a1d35ef,q-ea1cb4b51b8d5b,Why can't plants show locomotion like animals?  
+10-maths,1,short,q-49b130538a2078,q-47bf11ecb8a1bf,"If z1 = 2 + 7i and z2 = 4 - 3i , then verify that
+$\overline{z_{1}+z_{2}} = \overline{z_{1}} + \overline{z_{2}}$ اگر z2 = 4 - 3i اورz1 = 2 + 7iہوتو تصدیق کیجئے کہ
+$\overline{z_{1}+z_{2}} = \overline{z_{1}} + \overline{z_{2}}$ "
+10-maths,1,short,q-0e08709cfae055,q-33ca901a955ad7,"Simplify:
+$(3 + 4i) \div (5 - 7i)$ مختصر کیجئے ۔
+$(3 + 4i) \div (5 - 7i)$ "
+10-maths,5,short,q-e76cd37c7ac593,q-33ca901a955ad7,"Simplify:
+$\frac{x-2y}{4} + \frac{x+y}{6} - \frac{2x-y}{15}$ مختصر کیجئے ۔
+$\frac{x-2y}{4} + \frac{x+y}{6} - \frac{2x-y}{15}$ "
+10-maths,1,short,q-5e7623fe746f80,q-6869c17b973199,"If z1 = 3 + 4i and z2 = 2 + 3i , then verify that
+$\overline{z_{1}+z_{2}} = \overline{z_{1}}+\overline{z_{2}}$ اگرz2=2+3i اور z1=3+4i ہوں تو تصدیق کیجئے کہ
+$\overline{z_{1}+z_{2}} = \overline{z_{1}}+\overline{z_{2}}$ "
+9-maths,1,short,q-475166a175f178,q-d3394e64041084,"Simplify:
+$\left ( \frac{81}{16} \right )^{-\frac{3}{4}}$ مختصر کیجئے ۔
+$\left ( \frac{81}{16} \right )^{-\frac{3}{4}}$ "
+9-maths,1,short,q-87e439f0eef030,q-7d53b63b4dd1d4,"If $x = 3 + \sqrt{8}$ then find the value of:
+$x + \frac{1}{x}$ اگر $\sqrt{8}+ x = 3$ ہوتو قیمت معلوم کیجئے ۔
+$x + \frac{1}{x}$ "
+9-maths,2,short,q-6448c78b96eaba,q-296d6d7f4d12df,"Express in logarithmic form:
+$3-3 = \frac{1}{27}$ لوگارتھمی شکل میں لکھیے ۔
+$3-3 = \frac{1}{27}$ "
+9-maths,2,short,q-4e304a2925b84b,q-4fd5a2c7ab3a91,"Express in exponential form.
+$\log2 \frac{1}{8} = - 3$ قوت نمائی شکل میں لکھیے ۔
+$\log2 \frac{1}{8} = - 3$ "
+9-maths,6,short,q-4d3292d88fa732,q-340b71c27d70a6,"Prove the trigonometric identities.
+$\frac{cos\Theta }{\sin\Theta = \frac{1}{tan\Theta }}$ تکو نیاتی اکائی کو ثابت کریں ۔
+$\frac{cos\Theta }{\sin\Theta = \frac{1}{tan\Theta }}$ "
+9-maths,6,short,q-8440a88c5c8dd7,q-0cd02e641bd086,"Prove the trigonometric identities.
+$\frac{sin\Theta }{1-cos\Theta } = \frac{1+cos\Theta }{sin\Theta }$ تکونیاتی اکائی کو ثابت کریں ۔
+$\frac{sin\Theta }{1-cos\Theta } = \frac{1+cos\Theta }{sin\Theta }$ "
+9-maths,6,short,q-938611ae1bce76,q-369a2cd1bb5a10,"Prove the trigonometric identities.
+$\sin θ ($cosec $θ - \sin θ) = \frac{1}{sec^{2}\Theta }$ تکونیاتی اکائی کو ثابت کریں ۔
+$\sin θ ($cosec $θ - \sin θ) = \frac{1}{sec^{2}\Theta }$ "
+10-computer,4,short,q-adf1a7b26a698e,q-c63af250c66f78,What are libraries in Python? پائتھن (Python) میں لائبریریز کیا ہیں؟ 
+11-physics,5,short,q-1c8746feeea2cf,q-96d3c57a13ab3e,Why is the study of superfluids important for advancing our knowledge of low temperature physics?  
+11-maths,5,short,q-19eae1d4412ccb,q-79e2e2143210ff,Resolve into partial fractions. $\frac{7x+25}{\left (x+3\right )\left (x+4 \right )}$  
+11-maths,8,short,q-cdca8fb137640e,q-5448ec66bec466,Find the coefficient of xn in the expansion of $\frac{1-x}{\left (1+x\right )^{2}}$  
+11-maths,12,short,q-472bef0b796da1,q-0529ff9f40da6f,Evaluate limit by using algebraic technique: $\displaystyle \lim_{x \to -1} \frac{x^{3}-x}{x+1}$  
+11-maths,12,short,q-083c7e1c2ab35e,q-b5c3dbdcee48b2,Express limit in term of $e. \displaystyle \lim_{n \to +\infty } \left (1+\frac{1}{n}\right )^{2n}$  
+12-maths,3,short,q-8712998ff724e8,q-e25d69767178e1,Evaluate the integrals: $\int x (7x2 +8)9 dx$  
+12-maths,3,short,q-683841f4382fb2,q-33c8f2b1d4873d,Evaluate the integral: $\int In x dx$  
+12-maths,9,short,q-8a005750bac602,q-33c8f2b1d4873d,Evaluate the integral: $\int ex \tan-1 (ex) dx$  
+12-maths,3,short,q-197e9c7bd70bac,q-a426f7fe71bfbb,Evaluate the definite integral: $\int_{1}^{2} (x2 + x) dx$  
+12-maths,9,short,q-05669a1cfb6fd8,q-a426f7fe71bfbb,Evaluate the definite integral: $\int_{0}^{1} \tan-1 x dx$  
+12-maths,9,short,q-1381e70e2d9cf8,q-b1d688750f8ab8,Find the principal value: $\sin-1 \left ( \frac{\sqrt{3}}{2} \right )$  
+12-maths,10,short,q-f350a7ecfca182,q-b1d688750f8ab8,Find the principal value: $\sec-1 \left ( \frac{2}{\sqrt{3}} \right )$  
+12-maths,10,short,q-e70ba8a0d1e13b,q-b80434e6504878,Solve the trigonometric equation: $\sin x = \frac{1}{\sqrt{2}}$  
+12-maths,11,short,q-5352729b482554,q-e5fb40a0b104db,Find the domain and range of the vector-valued function. $r (t) = \sin (t) \hat{i} + \cos (t) \hat{j} + t \hat{k}$  

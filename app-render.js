@@ -4,7 +4,7 @@ function render(){plan=makePlan();built=build();const pg=PAGES[state.page];
  syncSheetFrame(pg);
  sheet.innerHTML=paperInner(state,'screen');
  typesetMathIn(sheet);
- bindSheet();applyZoom();paintLedger();syncUI();updatePrint();saveState();}
+ bindSheet();applyZoom();paintLedger();syncUI();updatePrint();saveState();if(typeof esPaint==='function')esPaint();}
 function repaint(){plan=makePlan();built=build();const pg=PAGES[state.page];
  syncSheetFrame(pg);sheet.innerHTML=paperInner(state,'screen');
  typesetMathIn(sheet);

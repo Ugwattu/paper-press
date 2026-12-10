@@ -2,7 +2,7 @@
 (function (root) {
  'use strict';
  const LETTERS='ABCD', fail=m=>{throw new Error(m);}, str=v=>v==null?'':String(v), obj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
- const APP_SCRIPTS=['app-core.js','app-state.js','app-schemes.js','app-long.js','app-planning.js','app-paper.js','app-docx.js','app-analysis.js','app-presets.js','app-history.js','app-render.js','app-editors.js','app-interface.js','app-runtime.js'];const APP_BUNDLE='app.bundle.js';
+ const APP_SCRIPTS=['app-core.js','app-state.js','app-schemes.js','app-long.js','app-planning.js','app-paper.js','app-docx.js','app-esheet.js','app-analysis.js','app-presets.js','app-history.js','app-render.js','app-editors.js','app-interface.js','app-runtime.js'];const APP_BUNDLE='app.bundle.js';
  const whole=v=>Number.isInteger(Number(v))&&Number(v)>=0;
  function figureRef(v,at){const x=str(v).trim();if(!x)return'';const n=x.replace(/^figures\//i,'');if(!/^[a-z0-9][a-z0-9._-]*\.(?:png|svg)$/i.test(n))fail(`${at}: figure must be a PNG/SVG filename inside figures/`);return'figures/'+n;}
  function convertLongGroups(groups,course,valid,at){
@@ -84,9 +84,9 @@
   j.chapters.forEach((ch,ci)=>{
    const no=+ch.number;if(!Number.isInteger(no)||no<1||raw[no])fail(`${label}: chapter #${ci+1} has an invalid or duplicate number`);if(!str(ch.name).trim())fail(`${label}: chapter ${no} needs a name`);
    const r={n:str(ch.name),m:[],s:[],l:[]};
-   (ch.mcq||[]).forEach((q,i)=>{const at=`${label} chapter ${no} mcq #${i+1}`;if(!Array.isArray(q.options)||q.options.length!==4)fail(`${at}: options must have exactly 4 entries`);const a=typeof q.answer==='number'?q.answer:LETTERS.indexOf(str(q.answer).trim().toUpperCase());if(a<0||a>3)fail(`${at}: answer must be A, B, C or D`);const row=[str(q.question),str(q.questionUr)];q.options.forEach(o=>row.push(str(o&&o.en),str(o&&o.ur)));row.push(a,q.alpExcluded?1:0,figureRef(q.figure,at),str(q.figureAlt));q.options.forEach((o,k)=>row.push(figureRef(o&&o.figure,`${at} option ${k+1}`),str(o&&o.figureAlt)));row.push(str(q.id||`legacy-${j.courseId}-c${no}-m${i}`));r.m.push(row);});
+   (ch.mcq||[]).forEach((q,i)=>{const at=`${label} chapter ${no} mcq #${i+1}`;if(!Array.isArray(q.options)||q.options.length!==4)fail(`${at}: options must have exactly 4 entries`);const pend=typeof q.answer!=='number'&&str(q.answer).trim()==='',a=typeof q.answer==='number'?q.answer:pend?-1:LETTERS.indexOf(str(q.answer).trim().toUpperCase());if(pend){/* answer key pending: stored as -1, printed as a dash in the key */}else if(a<0||a>3)fail(`${at}: answer must be A, B, C or D (or empty while the key is pending)`);const row=[str(q.question),str(q.questionUr)];q.options.forEach(o=>row.push(str(o&&o.en),str(o&&o.ur)));row.push(a,q.alpExcluded?1:0,figureRef(q.figure,at),str(q.figureAlt));q.options.forEach((o,k)=>row.push(figureRef(o&&o.figure,`${at} option ${k+1}`),str(o&&o.figureAlt)));row.push(str(q.id||`legacy-${j.courseId}-c${no}-m${i}`));r.m.push(row);});
    (ch.short||[]).forEach((q,i)=>{const at=`${label} chapter ${no} short #${i+1}`,row=[str(q.question),str(q.questionUr),q.alpExcluded?1:0,figureRef(q.figure,at),str(q.figureAlt)];row.push(str(q.id||`legacy-${j.courseId}-c${no}-s${i}`));r.s.push(row);});
-   (ch.long||[]).forEach((q,i)=>{const at=`${label} chapter ${no} long #${i+1}`,row=[str(q.question),str(q.questionUr),q.source==='composed'?'c':'b',q.alpExcluded?1:0,figureRef(q.figure,at),str(q.figureAlt)];row.push(str(q.id||`legacy-${j.courseId}-c${no}-l${i}`));r.l.push(row);});raw[no]=r;nums.push(no);
+   (ch.long||[]).forEach((q,i)=>{const at=`${label} chapter ${no} long #${i+1}`,row=[str(q.question),str(q.questionUr),q.source==='composed'?'c':'b',q.alpExcluded?1:0,figureRef(q.figure,at),str(q.figureAlt)];row.push(str(q.id||`legacy-${j.courseId}-c${no}-l${i}`));row.push(q.part==='a'||q.part==='b'?q.part:'');r.l.push(row);});raw[no]=r;nums.push(no);
   });
   const alp=j.alp||{},alpCh=(alp.chapters||nums).map(Number),alpEx=(alp.excludedChapters||[]).map(Number);
   alpCh.concat(alpEx).forEach(n=>{if(!nums.includes(n))fail(`${label}: ALP references chapter ${n}, which is not in chapters`);});

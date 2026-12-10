@@ -12,7 +12,7 @@ function schemeChecks(grade,expected){
  const {raw,converted}=load(grade),p=converted.patterns[0];
  check(`${grade} Computer course is English-only, 75 marks`,raw.language==='english'&&raw.marks===75);
  check(`${grade} Computer has nine named units`,raw.chapters.length===9&&raw.chapters.every((c,i)=>c.number===i+1&&c.name));
- check(`${grade} Computer has no authored questions yet`,raw.chapters.every(c=>!(c.mcq||[]).length&&!(c.short||[]).length&&!(c.long||[]).length));
+ check(`${grade} Computer retains imported questions with stable IDs`,raw.chapters.some(c=>(c.mcq||[]).length+(c.short||[]).length+(c.long||[]).length>0)&&raw.chapters.every(c=>['mcq','short','long'].every(k=>(c[k]||[]).every(q=>typeof q.id==='string'&&q.id.startsWith('q-')))));
  check(`${grade} Computer timing is ${expected.basis} 20 + 130 minutes`,raw.times.objective===20&&raw.times.subjective===130&&raw.times.basis===expected.basis);
  check(`${grade} official MCQ distribution totals 15`,Object.values(p.mcq).reduce((a,b)=>a+b,0)===15&&p.mcqMark===1);
  check(`${grade} has three short groups, each prints 9 and attempts 6`,p.short.length===3&&p.short.every(s=>Object.values(s.ch).reduce((a,b)=>a+b,0)===9&&s.attempt===6)&&p.shortMark===2);

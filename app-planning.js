@@ -90,7 +90,9 @@ function build(){
   if(st){const q=findAny(s.type,st);if(q&&(!state.noDup||!used.has(q.id))){byKey[s.key]=q;used.add(q.id);}}});
  const r=rng(state.seed*2654435761+state.grade*7919);
  slots.forEach(s=>{if(byKey[s.key])return;
-  let av=pool(s.type,s.ch).filter(q=>!state.noDup||!used.has(q.id));
+  const partOk=q=>{if(s.type!=='long'||!q.part)return true;const L=String(s.partLabel||'').replace(/[^a-z]/gi,'').toLowerCase();return !L||q.part===L;};
+  let av=pool(s.type,s.ch).filter(partOk).filter(q=>!state.noDup||!used.has(q.id));
+  if(!av.length)av=pool(s.type,s.ch).filter(partOk);
   if(!av.length)av=pool(s.type,s.ch).slice();
   if(!av.length){byKey[s.key]={id:'na'+s.key,ch:s.ch,en:'—',ur:'',o:[['—',''],['—',''],['—',''],['—','']],a:0,src:'bank'};return;}
   const q=av[Math.floor(r()*av.length)];byKey[s.key]=q;used.add(q.id);});
@@ -120,7 +122,7 @@ function serials(){const map={};
  built.mcq.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)});
  built.short.forEach(p=>p.items.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)}));
  const first=longQ0();
- built.long.forEach((q,i)=>{const no=q.no||first+i;if(q.parts&&q.parts.length){map[q._key]={no:'Q. No. '+no,ur:'سوال نمبر '+no};q.parts.forEach(p=>map[p._key]={no:'Q. No. '+no+' ('+p.label+')',ur:'سوال نمبر '+no+' ('+p.label+')'});}else map[q._key]={no:'Q. No. '+(first+i),ur:'سوال نمبر '+(first+i)};});
+ built.long.forEach((q,i)=>{const no=q.no||first+i;if(q.parts&&q.parts.length){map[q._key]={no:'Q. No. '+no,ur:'سوال نمبر '+no};q.parts.forEach(p=>map[p._key]={no:'Q. No. '+no,ur:'سوال نمبر '+no});}else map[q._key]={no:'Q. No. '+(first+i),ur:'سوال نمبر '+(first+i)};});
  return map;}
 /* Column grids. "Edges" are % positions where a cell may start or end; every row is built from cells between two edges, so a
    cell simply spans however many narrow columns it needs. That is how the "Q. No." instruction row can split at a different
@@ -148,9 +150,23 @@ let _mc=null;
 function textPt(txt,bold,pt,font){try{_mc=_mc||document.createElement('canvas').getContext('2d');_mc.font=`${bold?'bold ':''}${pt}pt \"${font}\",serif`;return _mc.measureText(txt).width*0.75;}catch(e){return 0;}}
 /* share of the table width (in %) the English instruction needs to stay on one line: text + cell padding + a little safety */
 function fitSplit(s,txt){const need=textPt(txt,s.bInstr,s.enSize,s.enFont)+2*(s.pad+1.5)+9,pct=Math.ceil(need/(PAGES[s.page].w-2*s.margin)*100);return clamp(pct||58,45,76);}
-function qEdges(s,bi,enText){
- const nw=s.numW,mid=100-2*nw,q4=mid/4,H=s.insAuto&&enText?fitSplit(s,enText):clamp(+s.insSplit||58,45,76),R=100-nw,B1=nw+mid/2,B2=nw+mid*.53;
- return{nw,q4,H,R,B1,B2,
-  mcq:bi?[0,nw,nw+q4,B1,nw+3*q4,H,R,100]:[0,nw,nw+q4,B1,nw+3*q4,R,100],
-  two:bi?[0,nw,B2,H,R,100]:[0,nw,100]};}
+function plainQ(t){return String(t||'').replace(/\$/g,'').replace(/\\[a-zA-Z]+/g,'x').replace(/[{}]/g,'');}
+/* Auto-fit for one question row: share of the table (in %) where the English cell ends and the Urdu cell begins,
+   so both sides stay on as few lines as possible. Falls back to the fixed split when text cannot be measured. */
+function rowFit(s,en,ur,nw,R,def){
+ if(!s.qAuto)return def;
+ const W=PAGES[s.page].w-2*s.margin,pad=2*(s.pad+1.5)+6,mid=R-nw;
+ const wid=(t,f,sz)=>Math.max(0,...plainQ(t).split('\n').map(l=>textPt(l,false,sz,f)));
+ const a=wid(en,s.enFont,s.enSize),b=wid(ur,s.urFont,s.urSize);
+ if(!a||!b)return def;
+ const nE=(a+pad)/W*100,nU=(b+pad)/W*100;
+ let e=nE+nU<=mid?nw+nE+(mid-nE-nU)/2:nw+mid*nE/(nE+nU);
+ e=clamp(e,nw+mid*.3,nw+mid*.7);
+ return Math.round(e);}
+function qEdges(s,bi,enText,rows,kind){
+ const nw=s.numW,mid=100-2*nw,q4=mid/4,H=enText?fitSplit(s,enText):clamp(+s.insSplit||58,45,76),R=100-nw,B1=nw+mid/2,B2=nw+mid*.53;
+ const def=kind==='mcq'?B1:B2,rb=(rows||[]).map(r=>bi?rowFit(s,r[0],r[1],nw,R,def):def),ex=bi?rb:[];
+ return{nw,q4,H,R,B1,B2,rb,
+  mcq:bi?[0,nw,nw+q4,B1,nw+3*q4,H,R,100,...ex]:[0,nw,nw+q4,B1,nw+3*q4,R,100],
+  two:bi?[0,nw,B2,H,R,100,...ex]:[0,nw,100]};}
 

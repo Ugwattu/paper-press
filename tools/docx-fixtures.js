@@ -27,6 +27,11 @@ async function buildFixtures(only) {
       ev("ensureMathJax=async()=>({tex2svgPromise:async()=>({querySelector:()=>({})})});mathSvgToPng=async(n,tex,display)=>Object.assign({},window.__fixtureMath,{display:!!display});");
       await ev('preloadMathAssets()');
     }
+    { /* Question figures are rasterised by the browser in the real app; here any figure a paper picks up gets a placeholder PNG so the DOCX image structure is still exercised. */
+      const nc = require('@napi-rs/canvas'), cv = nc.createCanvas(80, 46), g = cv.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, 80, 46); g.strokeStyle = '#000'; g.strokeRect(1, 1, 78, 44);
+      dom.window.__fixtureFig = new Uint8Array(cv.toBuffer('image/png'));
+      ev("(function(){const refs=new Set(),add=q=>{if(!q)return;if(q.figure)refs.add(cleanFigureRef(q.figure));(q.of||[]).forEach(x=>{if(x)refs.add(cleanFigureRef(x));});};built.mcq.forEach(add);built.short.forEach(p=>p.items.forEach(add));built.long.forEach(q=>q.parts&&q.parts.length?q.parts.forEach(add):add(q));refs.forEach(r=>{if(r)FIGURE_CACHE.set(r,{bytes:window.__fixtureFig,width:800,height:460});});})()");
+    }
     out[f.name] = { bytes: await ev('zipPack(buildDocx(true))'), meta: f };
   }
   dom.window.close(); return out;

@@ -1,0 +1,622 @@
+﻿id	chapter	question	A	B	C	D	answer
+q-be5f77ccd66c00	1	In ring topology, data flows in:	Random direction	Two directions	One circular direction	No direction	
+q-4a373996af30a5	1	The main purpose of data backup is to protect data from:	Printing errors	Loss or damage	Screen issues	Internet speed	
+q-990db5cbbaebaa	1	A home network allows devices to:	Share data	Store photos	Print only	Increase storage	
+q-5d4f96591c8a27	1	What does TCP/IP explain?	Data communication	Computer building	Software Installation	Website	
+q-8371aa5b7ef8e9	1	In star topology, devices are connected to:	Each other	Central hub or switch	Single cable	Satellite system	
+q-8ab760b5ed6bb3	1	IPv4 is the:	First IP version	Fourth IP version	Latest IP version	Third IP	
+q-18d8349aa14a86	1	TCP/IP is mainly used for:	File editing	Gaming systems	Internet communication	Image	
+q-ac66737640770c	1	A computer network is:	A single computer system	A group of connected computers and devices	A software program	A storage device	
+q-3a9eaeb9d0d474	1	Round Robin method distributes requests:	In order to each server	Randomly	Based on IP address	Based on file size	
+q-ac6bb83846493d	1	Ping is used to check if a device is:	Installed	Reachable	Deleted	Formatted	
+q-4ba6c17df7fbf6	1	Without an IP address, data cannot:	Reach its destination	Be stored	Be printed	Be deleted	
+q-45be3f326a4980	1	Which of the following layers makes data readable?	Physical	Session	Presentation	Network	
+q-437552833afa48	1	Which protocol translates domain names into IP addresses?	DNS	HTTP	FTP	SMTP	
+q-d9b169cc799c12	1	Which protocol provides secure web browsing?	HTTP	FTP	HTTPS	SMTP	
+q-8268baff5314a3	1	Which method sends requests one by one to each server?	IP Hash	Least Connection	Round Robin	Static Routing	
+q-2e9b21fb90ad5e	1	IPv4 uses how many bits?	64-bit	128-bit	32-bit	16-bit	
+q-5e9e3e5698bb7f	1	The main purpose of load balancing is to prevent:	Data encryption	Server overload	File sharing	Network installation	
+q-dae6c8d92704e1	1	Which of the following is a use of computer networks?	Internet browsing	Online classes	Social media apps	All of these	
+q-d9c990936bf1f4	1	Which layer manages communication sessions?	Transport	Network	Session	Physical	
+q-b33f4e30f32852	1	Network bandwidth is the:	Time delay	Data capacity	Type of cable used	File size	
+q-3a9b92ce785d96	1	Network diagnostic tools are used to check:	Connections	Printers	Display	Files	
+q-8cb5abce60d9b3	1	Which command is used for ping?	ipconfig	tracert	ssh	ping	
+q-b36ffaa4e0810b	1	A unit test focuses on:	Small code parts	Internet speed	Storage devices	Screen display	
+q-b992404cbf5755	1	What are small parts of data called in a network?	Blocks	Files	Packets	Pages	
+q-377374cd2b4b97	1	Wired networks provide:	Weak speed	Fast and stable speed	No connection	Only wireless access	
+q-c1b3e3c0e236ff	1	Access control defines user:	Hardware	Speed	Permissions	Storage	
+q-a15146f0dd33cf	1	A LAN is used in:	Home, school, or office	Whole world	Cities and countries	Satellites only	
+q-281a9dcc333028	1	A commonly used platform for online education is:	Paint	Google Workspace	Notepad	VLC Player	
+q-161cf036831326	1	Devices in a network communicate through:	Cables or Wi-Fi	Books and papers	TV signals only	Cameras only	
+q-b4cbfceaa6c1df	1	Which components are included in network architecture?	Hardware	Communication Rules	Software	All of these	
+q-44ed8f8e53c56f	1	When many devices use a network, they:	Block each other	Share bandwidth	Delete data	Increase latency	
+q-dfa2c52fa46419	1	IPv4 supports approximately how many addresses?	1 million	1 billion	4.3 billion	Unlimited	
+q-552ad2dc223327	1	A wireless access point provides:	Printing services	File storage	Wi-Fi access	Antivirus protection	
+q-0567f62becc445	1	Full backup requires:	More time and storage	Less time and storage	No storage	Internet only	
+q-6f04f35c411be8	1	The Data Link Layer creates:	Packets	Frames	Segments	Signals	
+q-eaef4a41ddaadb	1	Computer networks are divided based on:	Speed only	Devices used	Size and coverage area	Internet cost	
+q-152f3e2457b1bc	1	The device that converts digital signals for Internet transmission is:	Switch	Hub	Modem	NIC	
+q-608777a42a221a	1	The Transport Layer divides data into:	Frames	Packets	Segments	Signals	
+q-1f991cd138148a	1	Ping mainly measures:	Response time (latency)	Storage size	Screen brightness	File type	
+q-151f71aff0762f	1	Which layer directly interacts with users?	Application	Transport	Data Link	Session	
+q-c1da41c061fdae	1	The function of a switch is to:	Connect to an ISP	Store internet data	Block all signals	Connect devices	
+q-540128ee75cb02	1	Which layer transfers data between directly connected devices?	Network	Session	Data Link	Application	
+q-95188d5addbbf5	1	Which of the following layer performs routing?	Transport	Physical	Network	Session	
+q-3d9aec3e458589	1	Incremental backup is based on:	First file only	Random files	Last backup changes	Deleted files	
+q-1fc91603cae7db	1	Which is an advantage of the Internet?	Global communication	No communication	Limited access	No data sharing	
+q-b5a4b33b90820d	1	Only authorized users can read encrypted data using:	Internet speed	Correct key	Firewall	Router	
+q-fc0f2b184b09ee	1	IPv4 uses which symbol to separate numbers?	Comma	Dash	Slash	Dots	
+q-ae2ad272923fd3	1	Which protocol is mainly used to view web pages?	FTP	HTTP	DNS	TCP	
+q-e158ea54806554	1	Which of the following layers ensures reliable delivery?	Application	Transport	Physical	Session	
+q-4f7dedc6c638e1	1	What can cyberattack cause?	More memory	Data loss	Faster computers	Better security	
+q-425853e9c445c1	1	The OSI model has _____ layers.	5	6	7	8	
+q-6e5d6356edc41c	1	Which of the following protocol is safer?	UDP	TCP	FTP	DNS	
+q-67015bb4737840	1	Which of the following layers encrypts data?	Session	Network	Presentation	Physical	
+q-059d582f80a357	1	Good network performance results in:	Slow speed	Fast transfer	No connection	High errors	
+q-2751df2e5d3b19	1	SSH ensures communication is:	Encrypted and secure	Slow	Open	Offline	
+q-c05e0a4099ac64	1	Making a system too simple can reduce:	Security	Speed	Storage	Usability	
+q-275a0c59e9c2af	1	Which device converts digital signals for internet transmission?	Modem	Hub	Switch	NIC	
+q-d7446badb26d58	1	The Physical Layer sends data as:	Frames	Bits	Packets	Segments	
+q-1a15b0d5139130	1	One common way to restore data is using:	Internet browser	Backup files	Keyboard settings	Firewall	
+q-80f45538911f43	1	Tree topology is a combination of:	Ring and mesh	Bus and mesh	Star and bus topology	Star and ring	
+q-0cf85bf28b101b	1	Network troubleshooting means:	Networking	Problem solving	Programming	Installing	
+q-94d6d172d595b6	1	AI is a branch of:	Biology	Computer science	Chemistry	Physics	
+q-ea1b41b353aa1d	1	The protocol mainly used to view web pages is:	FTP	DNS	TCP	HTTP	
+q-c4633e70716244	1	Which device connects a computer to a network?	Router	NIC	Modem	Switch	
+q-6233c3b1b88a9d	1	Which technology is used by the Physical Layer?	Wi-Fi	SMTP	IP Address	TCP	
+q-2ef2059e9b2d73	1	The purpose of a firewall is to:	Delete files	Block harmful network traffic	Play games	Slow down the computer	
+q-be9473e0bca386	1	IPv6 addresses are written in:	Decimal form	Binary form	Text form	Hexadecimal form	
+q-e02533b4cbcd9f	1	Hardware issues in routers or switches can cause:	Better performance	Network delays	Faster internet	More security	
+q-c814519a2802de	1	In severe cases, data can be recovered by:	Data recovery experts	Users only	Printers	Browsers	
+q-c33c7dfc2fe063	1	DNS stands for:	Transfer files	Protect data	Convert domain names into IP addresses	Connect hardware devices	
+q-92012dfa8a1f8f	1	In a wired network, devices are connected using:	Wi-Fi signals	Bluetooth	Cables	Infrared	
+q-682a969a732318	1	Regression testing checks:	New hardware	Existing features	Network cables	Screen settings	
+q-64c48d6ddf8706	1	The OSI model contains:	Five layers	Six layers	Seven layers	Eight layers	
+q-0b31b15111f8fc	1	Which of the following devices works mainly at the Network Layer?	Router	Printer	Scanner	Speaker	
+q-204c7417bcab79	1	Network security ensures that data remains:	Public	Shared	Safe and private	Deleted	
+q-ae5779fedb9ea4	1	A gateway is usually a:	Switch	Modem	Router	Printer	
+q-7f26cb7408f755	1	What is the function of TCP in communication?	Ensures data delivery	Assign IP addresses	Open websites	Create web pages	
+q-5f7ab6c1e46c90	1	What is used for wired connections?	Cables (Ethernet cables)	Wi-Fi	Bluetooth	Radio signals	
+q-bd9b1efd136d36	1	What does TCP do in data transmission?	Deletes data packets	Divide data into packets	Designs networks	Stores data	
+q-1a1b229360f0e4	1	Which command shows full network details?	ping	tracert	ipconfig /all	ssh	
+q-0a87355598ca94	1	Which threat secretly collects user information?	Worm	Spyware	Firewall	Backup	
+q-ee12979ae3c314	1	Poor-quality cables can cause:	Faster speed	Network delay	More bandwidth	Better performance	
+q-3c3d0fa39fe380	1	The topology that provides the highest reliability is:	Bus topology	Ring topology	Star topology	Mesh topology	
+q-57aa9071c7f16c	1	The topology that uses a central hub or switch is:	Bus Topology	Ring Topology	Star Topology	Mesh Topology	
+q-240812c598b578	1	Which protocol is faster?	TCP	HTTP	SMTP	UDP	
+q-449e280f5c73cd	1	The device used to connect a computer to a network is:	Monitor	Keyboard	Network Interface Card (NIC)	Printer	
+q-a55d70c405537a	1	Router web interface is accessed through a:	Mobile app only	Cable	Printer	Web browser	
+q-89267265f59010	1	Which devices can be connected in a network?	Computers only	Mobile phones only	Printers only	Different devices	
+q-af3d437cf5efce	1	Access control ensures that only:	Authorized users	Hackers	Guests	All users	
+q-770285a766f1c9	1	Applications like gaming need:	High latency	Low bandwidth	No network	Low latency	
+q-bb0b23f74fa008	1	Differential backup saves data since the:	Last system update	Last login	Last full backup	First installation	
+q-0efc419daf2153	1	IPv4 uses NAT to:	Save IP addresses	Increase speed	Encrypt data	Delete packets	
+q-e1d01923948b6d	1	The tool that adds an extra layer of login security is:	Screensaver	Two-factor authentication	Wallpaper	Search engine	
+q-db15a32478c31e	1	The Network Layer uses:	MAC Address	IP Address	Email Address	Port Number	
+q-055f13a943b039	1	Long distances in a network increase:	Speed	Storage	Data travel time	Screen quality	
+q-0d1ca790513343	1	What does IP provide in the TCP/IP model?	Data encryption	Addressing for packets	File storage	Browser services	
+q-e18f5d21d5efea	1	Data recovery helps to minimize:	Internet usage	Data loss	Storage size	Screen delay	
+q-76db58ebe5bc2c	1	Which is Layer 1 of the OSI model?	Network	Data Link	Transport	Physical	
+q-6e3106b3134d64	1	In subnetting, a large network is divided by splitting the:	Host part of IP address	MAC address	DNS record	Router table	
+q-44646012b71bca	1	IPv6 generally does not require NAT.	IP	Router	NAT	DNS	
+q-64fea6c3c8d4e7	1	Unit testing checks:	Entire system	Individual units	Network devices	Hardware parts	
+q-51107b48d93eab	1	What is the main job of a firewall?	Store files	Block threats	Increase speed	Create backups	
+q-82f68e97be62aa	1	Which protocol is used for email transfer?	DNS	TCP	FTP	SMTP	
+q-9d1d212c1d43a6	1	When data returns, NAT sends it to the:	Router	Server	Correct device	Website	
+q-67335b52a95b61	1	Banks use computer networks for:	Playing games	Watching movies	Online banking	Drawing images	
+q-2c9f806a012e0d	1	The symbol ∃ means:	For all	There exists	None	Every	
+q-8a4a1ce91d2653	1	Traditional programming output depends on:	Internet	Predefined rules	Random guessing	Sensors	
+q-5efc8fea1e1a92	1	Which topology is most reliable?	Bus	Star	Ring	Mesh topology	
+q-9e75a525051f9b	1	Which encryption method is weak?	WEP	WPA3	WPA2	HTTPS	
+q-26a59e56265760	1	A disadvantage of wireless networks is that they can be:	Too fast	Too strong	Weak or interrupted	Fully wired	
+q-20961892ea76d6	1	Which device is used in a home network?	Speaker	Scanner	Router	Projector	
+q-a1853ee458efed	1	Poor network performance causes:	Delays and slow internet	Faster speed	Better gaming	More storage	
+q-0c91f416e4efbd	1	Load balancing improves network:	Reliability	Size	Color quality	File format	
+q-cf4bcdd17a84ae	1	What happens when a website name is entered?	It is deleted	DNS finds its IP address	It is encrypted	It is stored in cache	
+q-f3dcdc8e05e172	1	In bus topology, all devices are connected to:	Central hub	Ring cable	Single main cable	Wireless antenna	
+q-2931680ab9eb0f	1	What is a vulnerability?	Backup copy	Security tool	System weakness	Network cable	
+q-c8747144634b5d	1	What is the purpose of network models?	Programming	Data communication	Accounting	Designing websites	
+q-deecf3b670cdba	1	Latency is measured in:	Milliseconds (ms)	Mbps	GHz	KB	
+q-7b6ad471ec36e5	1	IPv6 is the:	First version of IP	Latest version of IP	Third version of IP	Old version of IP	
+q-3e920de296c8b3	1	High latency causes:	Faster speed	Better connection	Lag and delays	More bandwidth	
+q-4531e42f149150	1	Why are regular backups important?	Data recovery	Faster browsing	Better graphics	More memory	
+q-14b3cf68ff15e1	1	Which security tool detects suspicious network activity?	Antivirus	Firewall	IDS	Browser	
+q-87a9ded8ee3718	1	A router is used to:	Print documents	Connect networks	Connect printers	Increase RAM	
+q-4f4c7cd463814b	1	A network that covers a small geographical area such as a school or office, is:	WAN	MAN	LAN	Internet	
+q-d790402eae8534	1	The Data Link Layer uses:	IP Address	Email Address	URL	MAC Address	
+q-c1cab3b19bd34d	1	IPv6 uses how many bits?	32-bit	64-bit	128-bit	16-bit	
+q-74fb22fa81f962	1	The Internet is an example of:	LAN	Personal Area Network	MAN	Public WAN	
+q-7a44f93f1e2342	2	In computer science, logic helps in understanding information in a:	Clear way	Complex way	Confusing way	Hidden way	
+q-e01e73fe421330	2	Computational thinking improves:	Entertainment	Gaming skills only	Problem-solving skills	Typing speed only	
+q-242fa6f9b24e2d	2	A truth table lists:	One value only	Only true values	Only false values	All truth values	
+q-c151092cd87ecf	2	Predicate logic is an extension of:	Computer memory	Propositional logic	Arithmetic	Algorithms	
+q-1b4144b00c0f75	2	Quantifiers in predicate logic are used to show:	How many objects	Computer speed	Memory size	File type	
+q-47d592ba6a8bd5	2	A proposition that is true for at least one case is called:	Unsatisfiable	Invalid	Satisfiable	Equivalent	
+q-e733454e5b72f4	2	A sequence of steps to solve a problem is called:	Code	Algorithm	File	Program	
+q-569f0038abc9a9	2	Decomposition helps to make problems:	Easier to understand	Harder	Longer	Impossible	
+q-4e105a1d74e2dd	2	Logic is the science of:	Random thinking	Correct reasoning	Drawing pictures	Writing code	
+q-01ac97035296cf	2	Logical inference ensures reasoning is based on:	Opinions	Guessing	Images	Facts	
+q-109d81948f62ba	2	In logical inference, known facts are called:	Conclusions	Rules	Premises	Outputs	
+q-a4e93391cc922c	2	Predicates are used to show:	Computer speed	File types	Memory size	Relationships	
+q-84af58ce14d0c7	2	A proposition that is true for all possible cases is called:	Unsatisfiable	Invalid	Equivalent	Satisfiable	
+q-6771c7394716b7	2	Predicate logic helps in reasoning by:	Ignoring facts	Random guessing	Using facts	Deleting rules	
+q-6953e8749c02f4	2	Computational thinking helps solve problems:	Randomly	Systematically	Slowly without logic	Without steps	
+q-04c7d8fa97ec3f	2	A proposition is satisfiable if:	Always false	True for some values	Always true	No truth values	
+q-58b271efa6b8c1	2	The first step in problem-solving is:	Identifying the problem	Finding solution	Writing code	Test solution	
+q-cde37938571ba8	2	The final column in a truth table shows:	Logical result	Input values	File name	Memory size	
+q-df242aec4842bc	2	If a problem is not understood properly, the solution may be:	Faster	Incorrect	Perfect	Easier	
+q-0cfd6891831a9d	2	Propositional equivalence means two expressions have the same:	Structure	Length	Meaning	Symbols	
+q-09a3b7ceaf0199	2	Truth tables help us understand:	Computer hardware	Logical expressions	Internet speed	Storage devices	
+q-db4372babeb27d	2	Breaking a large problem into smaller parts is called:	Abstraction	Decomposition	Evaluation	Automation	
+q-f2bba90a34d9a0	2	Questions and commands are:	Propositions	Not propositions	Logical connectives	Variables	
+q-b0c5cba3c98cfc	2	Truth values are represented as:	True/False	Yes/No	½	High/Low	
+q-ef696ab2790076	2	Propositional satisfiability checks whether a statement can be:	Always false	Never true	Always true	True in at least one	
+q-d3e20d17790bda	2	Predicate logic is used to solve real-world problems in a:	Random way	Systematic way	Confusing way	Slow way	
+q-c6ffb6c87502c5	2	Logic helps computers in:	Playing games only	Printing only	Decision-making	Typing only	
+q-b7377a91530d8b	2	Truth tables are mainly used in:	Drawing	Propositional logic	Typing	Gaming	
+q-c20c94270c4124	2	Identifying a problem clearly helps to find:	Wrong solution	Right solution	No solution	Random answer	
+q-e419ead2df0471	2	Expression P AND NOT P is:	Satisfiable	Sometimes true	Unsatisfiable	Always true	
+q-adeb9ee383e382	2	Problems are solved in logic by:	Step-by-step process	Skipping steps	Random guessing	Ignoring rules	
+q-5dbc155d3c01e3	2	Predicate logic is widely used in:	Artificial intelligence	Cooking	Drawing	Sports only	
+q-efa407ec1f5c3c	2	A step-by-step solution to a problem is known as an:	Program	Flowchart	Algorithm	Function	
+q-c09e1d39f7b689	2	Truth tables are used to show:	Program speed	Truth values	File size	Memory use	
+q-510604301b104f	2	Propositional logic deals with statements that are:	Either true or false	Always true	Always false	Both true and false	
+q-b23189f9e28584	2	Logic in computer science means using:	Logical rules	Random rules	Images	Files	
+q-4e33960c63ef6f	2	One step of identifying a problem is:	Ignoring details	Skip steps	Guessing answer	Read carefully	
+q-cdd5484402e085	2	Deduction is a type of reasoning that moves from:	Specific to general	General to specific	Random to fixed	False to true	
+q-faa5213dfd3c56	2	In propositional logic, each statement is:	Sometimes true	Either true or false	Always unknown	Always complex	
+q-ad16ebe8ffb543	2	Propositional equivalence is usually checked using:	Truth tables	Calculator	Graphs	Memory	
+q-894f0a57b81ca7	2	A compound proposition is:	(P)	(Q)	(P∧Q)	True	
+q-119b61d55eab6b	2	The logic that uses only true or false values is:	Predicate logic	Fuzzy logic	Propositional logic	Natural logic	
+q-574a13ece0a007	2	A proposition is a statement that is:	Question or command	Either true or false	Always confusing	Always long	
+q-a47f0b4f550e57	2	Which of the following is a compound proposition?	p	p AND Q	Q	True	
+q-b92d24cbd3da00	2	Predicate logic is more:	Powerful and detailed	Simple	Limited	Random	
+q-73298e56dc329c	2	Two expressions are equivalent if they produce the same:	Numbers	Truth values	Letters	Codes	
+q-3df965338df051	2	Each row in a truth table represents:	No case	Two cases	One possible case	Random case	
+q-8895dec109e445	2	Computational thinking helps us understand:	Complex problems	Simple problems only	Only computer parts	Only games	
+q-c4e9f93236d615	2	Computational thinking increases:	Confusion	Delay	Efficiency in tasks	Errors	
+q-1ebc94b10064eb	2	In computational thinking, a large problem is divided into:	Bigger problems	Smaller parts	Random parts	No parts	
+q-e635d0e7e44304	2	Predicate logic is mainly used:	Draw diagrams	Represent relationships using variables	Store numbers	Design networks	
+q-05381be55a8097	2	Computational thinking is mainly used for:	Playing computer games	Solving problems in a logical way	Writing essays	Drawing pictures	
+q-328544f6572dff	2	In deduction, if the premises are true and the reasoning is valid, the conclusion is:	False	True	Not guaranteed	Random	
+q-ebe84dedb38495	2	Satisfiable expressions have at least one:	True result	False result	Empty result	Random result	
+q-19a24a4eee36f2	2	Propositions are usually represented by:	Letters like p, q, r	Numbers	Symbols only	Words only	
+q-6b229c73bee79c	2	Computational thinking is a method of solving problems in a:	Random way	Logical way	Difficult way	Slow way	
+q-53183a60bc2ee4	2	Decomposition means:	Joining problems	Break into parts	Ignore problem	Writing program	
+q-9529dfd23c0634	2	Logic-based reasoning is a way of thinking that uses:	Logical rules	Random guesses	Images	Colors	
+q-8204f7d5e1ab4d	2	Quantifiers make predicate logic:	Less powerful	More powerful	Simple only	Unusable	
+q-0c028e95d74908	2	Computational thinking is important because it helps in:	Increasing confusion	Random guessing	Avoiding tasks	Problem-Solving	
+q-fad65653daf519	2	Expression P ∨ Q is:	Always false	Satisfiable	Unsatisfiable	Invalid	
+q-c5ddf528fbdf11	2	Problem-solving using computational thinking is a method of solving problems in a:	Random way	Slow way	Confusing way	Logical way	
+q-f0f0e4306658ec	2	The purpose of a truth table is:	Write programs	Store data	Evaluate logical expressions	Design algorithms	
+q-a1370ade7121e1	2	Logic helps in selecting actions based on:	Colors	Conditions	Pictures	Random choice	
+q-3b357f74e58aa7	2	Propositional logic deals with:	Variables and objects	Relationships	Statements	Programming only	
+q-1dee80c9cb9f2d	2	Algorithms help computers to:	Perform tasks	Draw pictures	Play music only	Print files only	
+q-382356351743f4	2	Computers use logic mainly to decide:	Size	True or false	Color	Speed	
+q-bed59e82fef76f	2	Logical reasoning means:	Guessing answers	Step-by-step thinking	Random thinking	Skipping steps	
+q-536fb1791999ac	2	AI works using:	Books	Algorithms	Pens	Maps	
+q-d31b21f4ca7a04	2	Computational thinking helps in making:	Wrong decisions	Better decisions	No decisions	Random decisions	
+q-13a5c1762750c2	2	Computational thinking helps people think:	Emotionally	Randomly	Quickly only	Logically	
+q-339945750bc841	2	If truth values match in all rows, expressions are:	Different	Equivalent	False	Unknown	
+q-f97c9d2234f4a2	2	Unsatisfiable proposition means it is:	Sometimes true	Always true	Always false	Sometimes false	
+q-aa906ac57017c2	3	A class is like a:	Variable	Blueprint	Function	Loop	
+q-f32a07b7860ee9	3	Which method runs automatically when an object is created?	display()	init()	start()	create()	
+q-93e224617caf46	3	Which OOP concept improves code reusability?	Debugging	Inheritance	Printing	Compilation	
+q-42be9dce721f1d	3	A parent class is the class:	Inherits	Creates objects	Provides properties	Deletes objects	
+q-0eccd3785f84e1	3	Multilevel Inheritance forms a:	Circle	Chain of inheritance	Loop	Table	
+q-2bddcc582dbbda	3	Scalability in OOP helps programmers:	Add features	Reduce size	Delete classes	Avoid coding	
+q-e765f390a52efb	3	Reusability means:	Rewrite code	Avoiding classes	Delete code	Reuse classes	
+q-c65eba852207e3	3	Which keyword is used to define a class in Python?	class	def	function	object	
+q-aecabf9317c21b	3	Inheritance in OOP means:	Reusing and extending functionality from a parent class to a child class.	Hiding data in a class.	Creating multiple instances of the same class.	Managing polymorphic behavior of classes.	
+q-67731eba405aca	3	Which OOP concept makes programs more flexible and easier to manage?	Polymorphism	Looping	Typing	Scanning	
+q-6bd647f635670a	3	Protected members are written with:	No underscore	Double underscore	Triple underscore	Single underscore (_)	
+q-2c56e8547da074	3	Inheritance allows a class to:	Hide its data only.	Inherit attributes and methods from another class.	Define multiple functions only.	Create objects without a class.	
+q-921da54c8e7d7b	3	Polymorphism in OOP is best defined as:	Allowing an object to take multiple forms through method overriding.	Hiding data inside a class for security	Using multiple inheritance to extend classes.	Ensuring that each object has only one method.	
+q-e262af4ccd5e7e	3	OOP programs are easier to update because of:	Complexity	Easy Maintenance	Large size	Slow execution	
+q-0e82050992a9ad	3	The keyword used to define a class in Python is:	def	class	function	Object	
+q-9577069d531db0	3	Private members are written with:	No underscore	Single underscore (_)	Double underscore (__)	Triple underscore	
+q-f8f68e2e2bbab8	3	Multiple Inheritance means:	One parent	Methods only	No inheritance	Many parents	
+q-5ab578e9e52bb9	3	OOP divides a program into smaller parts called:	Variables	Classes	Operators	Files	
+q-d6b3926f3d15fb	3	Encapsulation is best described as:	Combining data and methods into a single unit and controlling access to data.	Combining multiple classes into one class.	Inheriting methods from other classes.	Allowing objects to have multiple forms.	
+q-cd43160678e396	3	In Single Inheritance, a child class inherits from:	Two parent classes	One parent class	Three parent classes	No parent class	
+q-d05cfa2cdf5587	3	Which of the following is an OOP concept?	Encapsulation	Compilation	Debugging	Linking	
+q-b64021b1683db0	3	An example of inheritance in Python is:	Creating two classes with similar attributes.	A child class inheriting attributes and methods from a parent class.	Using private variables within a class.	Modifying a method inside the same class.	
+q-f4e0afc231c5ad	3	Classes and objects in Object-Oriented Programming are best described as:	Classes are real-world entities, and objects are methods.	Classes are blueprints, and objects are instances of those blueprints.	Classes are used for data storage, and objects are used for functionality.	Objects define functionality, and classes store data.	
+q-b6876fde2685a7	3	The purpose of polymorphism in programming is:	To create reusable functions with multiple parameter types.	To allow a function or method to have different implementations.	To combine different classes into a single class.	To manage the flow of control in a programme.	
+q-e34c9bb9579698	3	The OOP concept that hides data inside a class is:	Inheritance	Polymorphism	Encapsulation	Abstraction	
+q-65f8082d2d9d96	3	Which concept hides data inside objects?	Encapsulation	Inheritance	Polymorphism	Abstraction	
+q-5f307e05a35f5f	3	In Python, self refers to:	Class name	Function name	Current object	Variable name	
+q-b575f8a5371493	3	Compile-time polymorphism is commonly associated with:	Method overriding	Encapsulation	Method overloading	Inheritance	
+q-0d2717f0f26425	3	Polymorphism allows the same method to:	Behave differently	Same behavior	Stop execution	Delete objects	
+q-aa07fbbaad1452	3	Which of the following is a benefit of OOP?	Complexity	Confusion	Reusability	Duplication	
+q-9f1f79464b588b	3	If even one object fails, ∀ statement becomes:	True	Undefined	Random	False	
+q-4d9f348a872122	3	Polymorphism means:	One form	Many forms	No form	Fixed form	
+q-2511a7ff292209	3	OOP uses ______ to create programs.	Classes and objects	Variables	Files	Functions	
+q-a191a13bc17906	3	OOP improves teamwork because it:	Disorganizes code	Organizes code	Removes classes	Stop teamwork	
+q-73a7d0071b9f08	3	Modularity in OOP means:	One file	Small classes	Delete code	Running code faster	
+q-bc59c2ac917246	3	Runtime polymorphism is achieved using:	Encapsulation	Method Overriding	Constructors	Variables	
+q-7e7117042e4c54	3	The main idea behind encapsulation in OOP is:	To hide data inside a class and prevent unauthorized access.	To create a flexible and adaptable programming.	To reuse code from other classes.	To allow multiple inheritance in classes.	
+q-a51692f793481f	4	Unit testing focuses on:	Testing the entire application	Testing individual components or functions	Testing the user interface	Testing database connections	
+q-9576b610bd5676	4	cProfile helps developers find:	Screen size	Function runtime	Internet speed	Database size	
+q-709c8d9de38db7	4	Which widget creates a menu bar?	Frame	Canvas	Menu	Entry	
+q-94636ab49177f1	4	An exception is an:	Input device	Database table	Unexpected event	Network cable	
+q-5e2414d60e3105	4	Which Python library is built-in for SQLite databases?	sqlite3	NumPy	Pandas	Tkinter	
+q-0f3df73499cf43	4	Which method is used to set the window size?	title()	geometry()	pack()	grid()	
+q-bc526112819c45	4	Which widget displays popup messages?	Listbox	Canvas	Entry	Messagebox	
+q-d66a81b9637b48	4	A responsive interface:	Fixed size	Adjusts automatically	Uses only buttons	Fit different screens	
+q-4c331897e3c7f6	4	Databases help to:	Increase duplication	Create hardware	Delete records	Manage data	
+q-d28597e6ccbca6	4	Python's built-in GUI toolkit is:	wxPython	Tkinter	PyQt	Kivy	
+q-19449c831171c0	4	Which layout manager places widgets at specific positions?	pack()	grid()	place()	format()	
+q-d0dfd2fc420cc7	4	Which of the following is an attribute of a Student entity?	Course	Teacher	Library	Student Name	
+q-88a5ae384f6044	4	Which layout manager arranges widgets in rows and columns?	pack()	place()	align()	grid()	
+q-11b500d50ac3a5	4	Which method sets the title of a window?	size()	pack()	mainloop()	title()	
+q-f3c754f7cb4c0f	4	Which widget is used to draw graphics and shapes?	Entry	Canvas	Button	Frame	
+q-51ce57eb0810a5	4	Tkinter is:	External library	Database tool	Web browser	GUI toolkit	
+q-88251c7874874b	4	Which widget performs an action when clicked?	Label	Frame	Menu	Button	
+q-fb7592da2646a5	4	SQL is primarily used to:	Manage databases	Create graphics	Design hardware	Browse websites	
+q-330cd6aa4f9e1a	4	A Primary Key is used to:	Connect networks	Store images	Identify records	Create databases	
+q-02f7ac978afb46	4	Which widget adds scrolling capability?	Canvas	Label	Scrollbar	Menu	
+q-e2fdfac1174823	4	GUI allows users to interact through:	Commands	Buttons and menus	Code	Hardware	
+q-a962c2df1bace0	4	Which of the following is Python's built-in GUI toolkit?	wxPython	PyQt	Tkinter	Kivy	
+q-641141695cbe8d	4	The Tkinter widget used to get user input is:	Label	Button	Entry	Listbox	
+q-3c05ab7dcbfa0e	4	What does mainloop() do?	Creates window	Closes windows	Runs the GUI	Creates button	
+q-deed6e1f315bfa	4	Which widget allows only one selection from a group?	Checkbutton	Menu	Radiobutton	Listbox	
+q-5a322d0d0d80a6	4	One major advantage of GUI is:	Difficult use	Easy interaction	More commands	More coding	
+q-68f02c33c75a1b	4	Which CRUD operation removes unwanted records?	Create	Read	Update	Delete	
+q-b989c3cf1a071d	4	Event-driven programming in Tkinter means:	Writing code that runs without user input	Writing code that responds to user actions such as clicks or key presses	Writing code to manage database queries	Writing code to handle network requests	
+q-09a3dce8983856	4	A good GUI should be:	Complex	Text-based only	User-friendly	Command-line	
+q-e72187f40537e4	4	Which widget allows multiple selections?	Radiobutton	Checkbutton	Label	Entry	
+q-30cff6c682f624	4	The main purpose of a GUI in Python programming is to:	Create a user-friendly interface for interacting with software	Manage files in Python	Handle network operations	Store and retrieve data from databases	
+q-5cbbbab0b77095	4	An entity is:	Database command	Table row	Real-world objects	Relationship	
+q-12b460b16eabe1	4	A relationship shows:	Data types	Entity connections	Table size	Database speed	
+q-9462c2ecbc4fe6	4	A row in a table is also called a:	Field	Column	Entity	Record	
+q-f7240d00671a5a	4	Which Python library is used to create GUIs?	NumPy	Pandas	Tkinter	Matplotlib	
+q-b6c023c9764ae6	4	The Tkinter option that connects a button click to a function is:	bind()	configure()	command()	execute()	
+q-19c7deb27807ff	4	What widget is used to accept user input in Tkinter?	Label	Button	Entry	Listbox	
+q-bf8739cbc59982	4	A Foreign Key is used to:	Delete records	Links tables	Create forms	Display data	
+q-8fce165d6153fc	4	Proper layout management helps applications:	Use more memory	Become slower	Remove widgets	Fit different screens	
+q-9869fe20081928	4	An identifier is used to:	Delete records	Create tables	Identify records	Store images	
+q-0927d90fef1f02	4	In a login form, the Entry widget is used to:	Show images	Accept input	Draw shapes	Close window	
+q-41a88b06f12cb7	4	An attribute is:	Table	Record	Property	Connection	
+q-b3ccd9a1710ddb	4	The 'pack()' method in Tkinter is used to:	Align widgets vertically or horizontally	Organise widgets in rows and columns	Set widget sizes manually	Create pop-up windows	
+q-bacd8909a15f11	4	Which widget displays a list of selectable items?	Label	Listbox	Button	Frame	
+q-5edc3444b3396f	4	Which widget allows multiple lines of text?	Entry	Label	Text	Button	
+q-a43df0ade3db5a	4	Which CRUD operation is used to view data?	Read	Create	Update	Delete	
+q-000e8cdb72aab4	4	The Tkinter layout manager that allows precise positioning of widgets using coordinates is:	pack()	grid()	place()	align()	
+q-66b144dada859a	4	The Tkinter widget used to display text is:	Button	Label	Entry	Listbox	
+q-7169bfad56a3d0	4	Which framework is popular for Python testing?	Tkinter	SQLite	pytest	NumPy	
+q-5957d1d4b5a646	4	Which layout manager arranges widgets one after another?	grid()	place()	pack()	arrange()	
+q-2b3965b170527c	4	CRUD operations in databases stand for:	Create, Retrieve, Update, Delete	Create, Run, Upload, Delete	Copy, Retrieve, Upload, Download	Create, Remove, Update, Manage	
+q-3a1aeea9e5ca38	4	The methods used to organise widgets in Tkinter include:	grid()	pack()	place()	All of the above	
+q-f53bc5f166cb45	4	The command parameter of a Button is used to:	Resize window	Create labels	Call a function	Create menus	
+q-300c7fc1112403	4	Which widget displays text on the screen?	Button	Entry	Frame	Label	
+q-06aaa9e6da89fd	4	Which attribute can act as an identifier for students?	Name	Age	Class	Roll Number	
+q-8e68ac7af19ecf	4	Which method retrieves all records from a query result?	commit()	connect()	execute()	fetchall()	
+q-baa3fc2e25682d	4	A column in a table is also called a:	Record	Row	Field	Key	
+q-988f9bf9aac6dd	5	The Python keyword pair used for exception handling is:	try-except	try-finally	try-catch	handle-throw	
+q-1cc54ae8492909	5	Testing is essential for reliable applications because it helps to:	Optimise code performance	Identify and fix bugs	Reduce the programme size	Make code run faster	
+q-7b96827cf5301b	5	Exception handling helps a program:	Crash quickly	Continue safely	Delete data	Stop permanently	
+q-4557105731ad5a	5	What is profiling in programming?	Writing code	Finding errors	Creating databases	Measuring performance	
+q-5b7261c4a2113b	5	Profiling helps measure a program's:	Screen size	Internet speed	CPU usage	File size	
+q-2d711a7afd6847	5	What is the purpose of team discussions?	Waste time	Play games	Learn from mistakes	Delete files	
+q-07781d698d9285	5	The main purpose of using testing tools like unittest and pytest:	To increase program size	To verify code works correctly	To design layouts	To compile programs	
+q-5de3a12e9e60b9	5	Which resource can be reduced through optimization?	CPU usage	Memory usage	Execution time	All of these	
+q-dc65f8bbcc5bdb	5	Which function becomes the performance bottleneck in the example?	fast_sum()	slow_sum()	sum()	main()	
+q-10c10379b1ca12	5	A runtime error occurs:	Before execution	During execution	After testing	During printing	
+q-afc174e5e07d9e	5	Breakpoints in debugging are used to:	Run the programme faster	Skip certain code sections	Pause the programme at specific points and inspect its state	Optimise the code	
+q-0e43a8d397de36	5	Step-by-step debugging is used to:	Run the programme faster	Increase the programme's performance	Execute code one line at a time for easier error identification	Compile the code	
+q-63cf649ed14570	5	Which Python module is commonly used to measure execution time?	os	sys	timeit	csv	
+q-436141961e7464	5	Debugging mainly helps to:	Remove errors	Increase RAM	Create folders	Design hardware	
+q-8c03c6a6879fb9	5	Which Python module is used for testing?	numpy	matplotlib	unittest	OS	
+q-a387dfe6ce790a	5	Which of the following is NOT measured by profiling?	CPU usage	Memory usage	Run time	Typing speed	
+q-7682c132116555	5	Bandwidth is usually measured in:	GHz	KB	Mbps	Pixels	
+q-b36093c7082fea	5	What is the main purpose of software testing?	Writing code	Finding errors	Installing software	Designing websites	
+q-8ad20379ddb776	5	Which Python module supports unit testing?	random	unittest	turtle	math	
+q-62ff26631e17bf	5	Optimization is usually performed:	Before coding	After profiling	During installation	After deleting files	
+q-6a4c4cd67f801c	5	The raise keyword is used to:	Create loops	Import modules	Open files	Generate exceptions	
+q-253cc09201beb5	5	A syntax error occurs because of:	Wrong logic	Low memory	Invalid syntax	Slow internet	
+q-6ac569267ddf7d	5	Watch expressions in debugging are used to:	Change variable values	Monitor variable values during programme execution	Pause the programme	Display output messages	
+q-2485c2a8b2c560	5	Profiling reports help developers identify:	Slow functions	Repeated operations	Inefficient code blocks	All of these	
+q-03b5112f179236	5	The purpose of unit testing is to:	Improve graphics	Increase storage	Verify correctness	Detect errors automatically	
+q-5aa26d91535fed	5	The Python module used for unit testing is:	numpy	matplotlib	unittest	os	
+q-aeba631bf8e353	5	Which error causes incorrect output?	Syntax error	Network error	Hardware error	Logic error	
+q-5453c2bf16b801	5	Which keyword is used for exception handling?	except	try-finally	try-catch	handle-throw	
+q-eb637bc8c91dc3	5	Automated testing mainly:	Saves time	Uses more memory	Slows execution	Deletes files	
+q-78e1576a42a89e	5	A breakpoint is used to:	Pause execution	Delete code	Save files	Restart computer	
+q-595ce9897da863	5	Which keyword starts exception handling?	while	class	try	import	
+q-c629adc937c1da	5	Which keyword always executes?	return	finally	global	pass	
+q-c7d43e900a81cd	5	Which of the following is a benefit of optimization?	Better response	Faster execution	Better memory usage	All of these	
+q-6e1882a92e6c09	5	In programming, equivalent expressions make code:	Longer and complex	Slower	Confusing	Simpler	
+q-cb778eb7c472d9	5	timeit is mainly used to:	Create loops	Find syntax errors	Measure code time	Managing files	
+q-b283b109e027c8	5	Software testing helps make programs:	Reliable	Slower	Larger	Expensive	
+q-ccd0b4472074d1	5	Common types of programming errors include:	Syntax error	Logic error	Runtime error	All of the above	
+q-25dfc5228c8e9d	5	Stepping through code helps to:	Print output	Trace execution	Delete variables	Close program	
+q-c8f223f17cb31b	5	Which block runs when no exception occurs?	else	except	finally	try	
+q-36f46bb93fd424	5	A performance bottleneck is a part of a program that:	Improves speed	Stores data	Slows the program	Creates reports	
+q-fcb4cfdf784c4b	5	Slow sections of code identified through profiling are called:	Variables	Modules	Performance bottlenecks	Parameters	
+q-7c0b36d46bffb7	5	What is the main purpose of profiling?	Create programs	Find slow code	Design interfaces	Remove errors	
+q-5352ae81638af5	5	Optimization helps make programs:	Slower	Larger	Faster and more efficient	More colorful	
+q-483a7d3e47ba2c	5	Profiling in programming is used to:	Improve the user interface design	Measure performance and identify bottlenecks	Optimise memory usage only	Test for security vulnerabilities	
+q-83254d624d6909	5	Which activity comes first in improving performance?	Optimization	Coding	Profiling	Deployment	
+q-646a3020537e74	6	Encapsulation means:	Separating data	Data hiding	Remove methods	Copy classes	
+q-2813c6b3f7780c	6	A predictive model is used to:	Delete files	Store data	Predict future results	Draw images	
+q-55202183fd6506	6	An example of unstructured data is:	Tables	Spreadsheets	Images and videos	Databases	
+q-4ad487eb654327	6	A validation dataset should be:	Noisy	Incomplete	Duplicate	Clean and accurate	
+q-702cd5d857c58c	6	AI bias usually occurs because of:	Fast computers	Biased training data	Good programming	Large storage	
+q-0e171ef4b326f1	6	Machine learning improves performance without:	Data	Direct programming	Internet	Memory	
+q-4fa07bc9f8d86f	6	Data organised in rows and columns is called:	Unstructured data	Structured data	Raw data	Random data	
+q-647c4c302e49aa	6	Which SQL command is used to retrieve data?	INSERT	DELETE	SELECT	UPDATE	
+q-8cf9f7346a76e3	6	If (p-value < α), the decision is to:	Accept (h_0)	Reject (h_0)	Ignore data	Recalculate the mean	
+q-3c3530b260ebb5	6	The model learns from validation data.	True	False	Sometimes	Always	
+q-47befdfc174b5d	6	Which of the following layers compresses data?	Transport	Application	Data Link	Presentation	
+q-1555a42b76774a	6	Questionnaires are used for:	Data deletion	Collecting data	Playing games	Printing	
+q-fe9742a0025fac	6	Visual representations make data:	a) Easier to interpret	b) More complicated	c) Less reliable	d) Unstructured	
+q-dc310e4e126315	6	Data science is mainly concerned with:	Designing hardware	Extracting useful information from data	Writing only code	Creating websites	
+q-9b2c0dd5f0450b	6	Data Science is an:	Single field	Interdisciplinary field	Programming field	Only math field	
+q-29150247d51b38	6	Robust models can handle:	Large files	Small data changes	Slow internet	More users	
+q-d05c8b0dfb7e31	6	Unstructured data includes:	Tables	Images and videos	Spreadsheets	Databases	
+q-310173a532c8e2	6	Microsoft Excel organizes data in:	Images and videos	Rows and columns	Random files	Programs only	
+q-88cb96a44455af	6	Why do businesses collect user data?	To reduce storage	To slow systems	To improve AI services	To delete records	
+q-23900b0811d1a3	6	Building a machine learning model means:	Code only	Hardware design	Print data	Learn from data	
+q-d245811d4dfb9a	6	Which SQL command is used to remove data?	SELECT	INSERT	UPDATE	DELETE	
+q-fa9ab8966c559f	6	With more data, machine learning becomes:	Slower	Confused	More accurate	Useless	
+q-5aca0d377dc933	6	Machine learning in education helps in:	Cooking	Student performance	Driving	Printing books	
+q-b66ecbaf1d559a	6	Reinforcement learning works on:	Fixed rules	No data	Trial and error	Manual input only	
+q-d7f13c9bbc6995	6	F1-score combines:	Accuracy and error	Precision and recall	Data and code	Training and testing	
+q-198dcd37832da6	6	When is validation performed?	Before training	During training	After training	Before testing	
+q-ea70eb7c384f16	6	AI learns from:	Books	Data	Paper	Plastic	
+q-4f9a76255bf1a4	6	Data science mainly helps in:	Decision making	Games	Writing poems	Designing hardware	
+q-d2320272a00a75	6	Mathematics in data science is used for:	Cooking	Drawing	Gaming	Calculations	
+q-8432dfcbe28ccf	6	Data analysis means:	Ignoring data	Deleting files	Studying data	Printing images	
+q-3edf0c254d801b	6	Accuracy measures:	Correct predictions	Wrong predictions	Model size	Training speed	
+q-8b776440835aac	6	Which Python tool is used for detailed performance analysis?	random	math	tkinter	cProfile	
+q-e69c31f4557fe4	6	A validation dataset is used to:	Train the model	Test hardware	Store data	Evaluate the model	
+q-4c65b635e1e5d4	6	Computer science helps in:	Dancing	Data processing	Singing	Gardening	
+q-80a05c48e80522	6	Supervised learning requires:	No data	Random rules	Labeled data	Hardware only	
+q-f2cd83ef9a1d9e	6	First step in Data Science workflow:	Modeling	Decision making	Data collection	Visualization	
+q-1e33f0cf8d1095	6	Prediction means:	Train model	Predict output	Clean data	Remove errors	
+q-02818cd2d1d8c2	6	Histograms are used to show:	a) Correlation	b) Categories	c) Distribution	d) Time trends	
+q-bb9105daf63877	6	Supervised learning is used for:	Drawing images	Hardware design	Prediction	Data deletion	
+q-bafc2e2787a016	6	Which of the following is unstructured data?	Attendance sheet	Marks table	Audio recording	Excel sheet	
+q-9090f0bc641a26	6	Biased data means:	Correct data	Balanced data	Unfair representation	Random data	
+q-e48fdebf9461b4	6	In machine learning, data is given to a:	Printer	Database	Keyboard	Model	
+q-ae4d536badeb45	6	Accuracy is expressed in:	Bytes	Seconds	Pixels	Percentage	
+q-cffbcf712df41a	6	Which SQL command is used to modify existing data?	SELECT	UPDATE	INSERT	DELETE	
+q-10c6ceec819364	6	Which tool supports real-time document editing?	Paint	Calculator	Google Workspace	Notepad	
+q-deddd70364be02	6	The machine learning method that learns through rewards and penalties is:	Supervised learning	Unsupervised learning	Reinforcement learning	Rule-based learning	
+q-341fe9b5cba162	6	Machine learning systems learn from:	Commands only	Software updates	Electricity	Examples (data)	
+q-7331e874664f23	6	Event-driven programming means:	Ignores events	Responds to events	Runs automatically	Stores data	
+q-cb4dde47f73019	6	Machine learning allows systems to:	Work without data	Only store data	Learn from data	Replace databases	
+q-e713fe54a94b72	6	Model evaluation uses data that is:	Training data	Empty data	Random data	Unseen data	
+q-befdcc8ec7e84d	6	Model evaluation is used to:	Train model	Check performance	Delete data	Create datasets	
+q-16a8b09697f529	6	Encapsulation helps in:	Data protection	Increasing errors	Deleting data	Slowing programs	
+q-f32776ef072179	6	What does fairness in AI mean?	Equal treatment	Fast processing	Using more data	Lower costs	
+q-9af9f2425c0b16	6	Ethical issues in data science mainly concern:	Data Size	Speed	Storage	Fair data use	
+q-f5bedf474f7cbb	6	The p-value is used to measure:	Sample size	Evidence against Ho	Mean difference	Data error	
+q-f4d04bd1b6ab35	6	Predictive models mainly use:	Random data	Historical data	No data	Images only	
+q-2bd394adcffd62	6	Data science improves:	Noise	Decision making	Confusion	Errors	
+q-dfc9bd136ce784	6	Microsoft Excel is easy to:	Break	Ignore	Learn and use	Delete	
+q-9b9fb8f366d1d0	6	Data science is used in:	Only schools	Only hospitals	Many real-life fields	Only games	
+q-9a3bdd067096d6	6	Which platform is commonly used for online meetings?	Zoom	Excel	WordPad	Paint	
+q-404f4a1e1af36e	6	Error rate shows:	Correct predictions	Data size	Incorrect predictions	Features used	
+q-dcb2ef0b66c373	6	Data is used for:	Gaming only	Entertainment only	Drawing images	Decision making	
+q-e43e07b8b38c2c	6	Unsupervised learning uses:	Labeled data	Unlabeled data	No data	Only rules	
+q-f1baf57bd33597	6	Data collection means:	Deleting data	Gathering data	Hiding data	Copying code	
+q-4c33268341f648	6	Machine learning is a branch of:	Computer hardware	Data science	Networking	Operating systems	
+q-0a4e294fd23853	6	Model training is used to:	Train model	Delete data	Print reports	Store images	
+q-5f452e5983a9cd	6	Testing data is used for:	Delete data	Check performance	Train model	Feature selection	
+q-0c0af5ae4ad732	6	Encryption is used to:	Delete data	Make data readable to everyone	Convert data into a secure form	Upload data automatically	
+q-303bbdbc299078	6	Feature engineering is used to:	Delete data	Improve data for better model performance	Store data	Visualise data	
+q-58dbdb9709014d	6	Evaluation is used to:	Delete model	Print data	Collect data	Check accuracy	
+q-bc2b181077e3ef	6	Which feature helps users understand videos?	Subtitles	Filters	Icons	Themes	
+q-e6e31c0793bb8c	6	Machine learning improves daily life by:	Harder tasks	Easier tasks	Removing technology	Stopping systems	
+q-58a1079299eac3	6	What does accountability in AI mean?	Hiding decisions	Increase speed	Taking responsibility	Store data	
+q-b681d0deffc774	6	Supervised learning uses:	Unlabeled data	Labeled data	No data	Random data	
+q-641eaadd969e54	6	Which of the following is an example of structured data is?	Email	Video	Student marks sheet	Social media post	
+q-1fc77b1367e4ca	6	Which of the following can improve program performance?	Better algorithms	Fewer calculations	Less repeated work	All of these	
+q-678cdea3773515	6	Automatic data collection uses:	Humans only	Sensors	Paper forms	Books	
+q-dd806c1f8e02aa	6	Which SQL command is used to add new data?	SELECT	UPDATE	DELETE	INSERT	
+q-cb5c8b806b4d10	6	Machine learning in healthcare is used for:	Writing books	Designing websites	Playing games	X-rays analysis	
+q-7bf6a82aa2963d	6	The metric that measures the overall correctness of a model is:	Precision	Recall	Accuracy	F1-score	
+q-7e0b5f0540192e	6	Unlabeled data means:	Has labels	Only images	No labels	Only numbers	
+q-19833f7b46edbc	6	Robustness means the model:	Trains faster	Uses less memory	Handles data changes	Stores more data	
+q-1d34f0c92358d0	6	Machine learning is widely used in:	Gaming only	Many fields	Programming only	Hardware only	
+q-eeeca1a4794087	6	Prediction is based on:	Cause and effect	Past data patterns	Random events	Hardware	
+q-23155e06cd8584	6	Why is cryptography used?	Edit files	Protect data	Delete data	Speed up systems	
+q-612c19396a4ab5	6	The type of machine learning that uses labeled data is:	Unsupervised learning	Reinforcement learning	Supervised learning	Rule-based learning	
+q-ade964a21c90ec	6	A smaller p-value indicates:	Stronger evidence	Weak evidence	No evidence	Data error	
+q-d5df162bdd7f40	6	Which of the following is a data source?	Compiler	Surveys	Keyboard only	Printer	
+q-7da626e7902e4b	6	The symbol used for equivalence is: b) ≠ c) ≡ d) + Data preparation includes:	Print data	Delete model	Clean data	Drawing graphs	
+q-32acbd5dad2183	6	Feature selection means:	Removing model	Choose features	Adding noise	Guess randomly	
+q-1247fc0aad5a12	6	Data science is used to:	Destroy systems	Gain useful insights	Slow computers	Create errors	
+q-c894b6f1163f65	6	Interviews are a method of:	Data collection	Coding	Processing	Deleting data	
+q-9faf45395eeda7	6	Manual data collection is done by:	Computers only	Robots only	Humans	AI only	
+q-6e8d3e541559a6	6	Labeled data means:	No answers	Correct labels	Random data	Deleted data	
+q-3e24fd218b18d2	6	One step in evaluation is:	Ignore errors	Skip checking	Test the solution	Random selection	
+q-e27819e884538a	6	Which metric measures overall correctness of a model?	Precision	Recall	Accuracy	F1-score	
+q-4fdb48351ce793	6	Line graphs are best used to show:	a) Trends over time	b) Categories	c) Percentages	d) Single values only	
+q-eb042cffaf999c	6	Train-test split is used to:	Delete data	Divide data for training and testing	Store data	Visualise data	
+q-5f0a1f8c51ce92	6	Rule-based learning uses:	Fixed rules	Data patterns	Random learning	No rules	
+q-2475f7c3d34f27	6	A table stores data about a specific:	Program	Entity	Query	Command	
+q-db700dec2b3f25	6	First step in building a model is:	Evaluation	Data collection	Prediction	Training	
+q-c778966f26ac68	6	In healthcare, machine learning helps in:	Cooking food	Drawing images	Disease detection	Printing reports only	
+q-9e5aa7d83f91ad	6	Which concept keeps data and methods together?	Looping	Encapsulation	Compilation	Debugging	
+q-9acd10da9640eb	6	A predictive model is NOT always:	Useful	Fast	100% correct	Data-based	
+q-46aa307c82fbf5	6	A commonly used tool for machine learning and data analysis is:	MS Word	Python	PowerPoint	Notepad	
+q-29a2d719b78a07	7	AI mainly helps in:	Painting	Decision-making	Cooking	Sewing	
+q-1b96cbec0570ba	7	One key point in interpreting results is to:	Sample sizes	p-value and α	Graphs	Assumptions	
+q-eee52835033dfe	7	If there is not enough evidence, the null hypothesis is:	Accepted permanently	Replaced	Not rejected	Modified	
+q-12a64edd9bc272	7	If p-value is less than α, we:	Accept Ho	Ignore results	Reject Ho	Increase sample	
+q-fa5858f4e4a308	7	An example of a test statistic is:	Mean	t-value	Mode	Median	
+q-291bca9eeab926	7	Data visualization strengthens hypothesis testing by:	a) Removing statistical	b) Increasing errors	c) Improving decision	d) Lowering quality	
+q-f882d6e7e77c1b	7	A hypothesis is usually developed from the:	Research question	Final result	Database	Graph	
+q-448d6af9d395a6	7	The symbol used for the null hypothesis is:	(h_1)	(h_2)	(h_0)	(h_x)	
+q-f32363818c0641	7	The null hypothesis is also known as:	Research claim	Alternative claim	Experimental result	Default assumption	
+q-098612ef73df14	7	A debugger is used to:	Browse websites	Find errors	Store files	Create graphics	
+q-dbd20226030971	7	The alternative hypothesis is represented by:	Ho only	H2	H1 or Ha	Ho and H2	
+q-35dc245b57e21f	7	The critical region is the:	Safe area	Rejection area	Data range	Sample space	
+q-dabcaa55a03c0c	7	An assertion compares:	Files and folders	Expected results	Input devices	Memory sizes	
+q-a0bbdab1fb67df	7	Findings should be presented in:	Be unclear	Avoid visuals	Use simple language	Hidden format	
+q-1498dbe921f9e2	7	One benefit of hypothesis testing is that it improves:	Accuracy	Resolution	Speed	File compression	
+q-c41320ee25cb6f	7	Which of the following is NOT a guideline for forming hypotheses?	Define variables	Make it testable	Match the question	Be vague	
+q-79ccc55e56e701	7	The F-test is used to compare:	a) Means	b) Variances	c) Medians	d) P-values	
+q-2b9a37e75133a1	7	In the F-test, the larger variance is placed in the:	a) Denominator	b) Middle	c) Numerator	d) Outside	
+q-9f8c72e109bd49	7	What is the main purpose of hypothesis testing?	Prove H0	Test H0	Ignore data	Write questions	
+q-be5caf13a9e3b2	7	A correctly formulated hypothesis should be:	Complex	Clear and testable	Vague	Unrelated	
+q-cbc2f93e0446a4	7	Decision making uses:	Random guessing	Drawing	Music	Data results	
+q-7f59f4a70e3fc1	7	Scatter plots are used to show:	a) Percentages	b) Frequency	c) Single values	d) Relationship	
+q-c4456c857cbf3d	7	If a test statistic falls in the critical region, we:	Reject Ho	Keep Ho	Ignore results	Increase sample	
+q-614d9dbe90ddbc	7	Which test uses a x² value?	T-test	Z-test	ANOVA	Chi-square test	
+q-9ef9afc0f70f69	7	Hypothesis testing provides a:	Database	Program	Framework	Device	
+q-7c3d350c2d23b7	7	Hypothesis testing helps determine whether results are:	Printing	Significant	Graphically	Stored safely	
+q-f61018b3a55b18	7	Data visualization is used to:	Store data	Present results clearly	Delete data	Calculate the mean	
+q-65d8136e06c27f	7	If p-value > α, we:	Reject Ho	Keep Ho	Increase sample	Change Ho	
+q-5b77e8e954e7a0	7	A p-value is used for:	Measuring accuracy	Testing a hypothesis	Measuring variance	Data storage	
+q-25c7c527f25bdc	7	R is useful for:	Hardware repair	Statistical analysis	Printing only	Gaming	
+q-a7723f2aba0e68	7	The critical region is determined before:	Data collection	Report writing	Graphing	Testing	
+q-d3b9ef2a99144c	7	Researchers should avoid:	Clear reporting	Misleading graphs	Transparency	Stating limits	
+q-6627c58d470ddb	7	Hypothesis testing is widely used in:	Research	Business	Science	All of these	
+q-cded87540fe238	7	Hypothesis testing increases the:	Size	Variables	Credibility	Cost	
+q-ad28204c5277e7	7	Pie charts are used to represent:	a) Relationships	b) Proportions	c) Time series data	d) Outliers	
+q-54b7a38d4063cc	7	Bar charts are mainly used to:	a) Show trends	b) Compare categories	c) Show distributions	d) Show relationships	
+q-bbbfd2b4cf66c4	7	The alternative hypothesis is opposite of:	Research question	Sample data	Null hypothesis	Data analysis	
+q-181113f578561e	7	Common values of significance level include:	a) 0.5 and 1.0	b) 0.05 and 0.01	c) 5 and 10	d) 1 and 2	
+q-05b6aa7b53f805	7	An ethical issue in AI systems is:	Data bias in decision-making	Using colorful interfaces	Quality data analysis	Saving battery power	
+q-c4ec6ff73f3ef3	7	The null hypothesis is denoted by:	H0	H1	Ha	Hx	
+q-36ed5a1867b205	7	Which of the following is a characteristic of the null hypothesis?	Expected results	No effect	It is always true	It predicts results	
+q-0fd69446b5f89c	7	Which of the following is an example of an entity?	Age	Student	Roll Number	Name	
+q-b831e4f54c3983	7	Hypothesis testing is:	Language	Database	Method	Algorithm	
+q-4b2419447d81f3	7	The F-test is commonly used in:	a) T-test	b) Chi-square test	c) Regression only	d) ANOVA	
+q-49db1fad12f1e3	7	The main purpose of hypothesis testing is to:	Store data	Test Claims	Design websites	Create charts	
+q-d4407cda53a90e	7	Statistics helps in:	Data analysis	Music	Painting	Hardware design	
+q-53a11c0ea27fa2	7	A chart used for comparison is:	Pie chart	Bar chart	Table	Text	
+q-36c463fe948ce1	7	A hypothesis is:	A final result	A test value	A proposed explanation	A dataset	
+q-7ac8b39e237375	7	The first step in hypothesis testing is:	a) Collect data	b) Find p-value	c) State hypotheses	d) Draw conclusion	
+q-acd03894c2e2bd	7	The null hypothesis represents:	An alternative idea	No effect or no difference	A final conclusion	A prediction model	
+q-04ad83e070b490	7	The main purpose of a test statistic is to:	Collect data	Replace Ho	Increase sample	Test Ho	
+q-f65337643b1a5f	7	The alternative hypothesis states that:	No difference	Invalid Data	No relationship	A difference exists	
+q-22b58ca9b566ba	7	Bias in data collection may result from:	Poor sampling	Proper sampling	Large datasets	Correct analysis	
+q-3c29050411e498	7	Which of the following is a test statistic?	Mode	Mean	t-value	Median	
+q-2c9f0b8bb906e9	7	Data visualization helps researchers mainly to:	a) Increase sample	b) Replace testing	c) Find Patterns	d) Remove statistics	
+q-82be450f0d5052	7	A bar chart can be used to show:	a) Group differences	b) Time trends	c) Correlations	d) Distributions only	
+q-621289fbdcc2ab	7	The final step in hypothesis testing is to:	a) Collect data	b) Calculate variance	c) Draw a conclusion	d) Set α	
+q-99b858b48e4ef4	7	Common significance levels include:	0.20, 0.30, 0.40	1, 2, 3	0.05, 0.01, 0.10	5, 10, 15	
+q-4fcbe2e3eea4a4	7	If p-value ≤ α, we:	Accept Ho	Increase α	Ignore results	Reject Ho	
+q-86a52b0819d69d	7	Conclusions in research should be based on:	Opinions	Guesswork	Evidence	Assumptions	
+q-eda3a8c0e33183	7	Conclusions should be connected to:	Hypothesis	Data collection	Graphs	Sample size	
+q-8074696d6c1bb6	7	Final step in workflow:	Data collection	Coding	Decision making	Testing	
+q-56142a29e12976	8	Which technology helps detect crop diseases?	IoT	Cloud Computing	Blockchain	AI	
+q-783b9ec78a932a	8	Cultural awareness in AI design ensures:	Faster algorithm performance	Respect for local values and norms	Reduced data collection	Larger system databases	
+q-0be8c71b036f1b	8	AI governance helps protect people:	Vehicles	Buildings	Rights	Roads	
+q-ae03c19c6d017e	8	Email spam filtering is used in:	Daily life	Education	Agriculture only	Gaming	
+q-7be41f023e9cc9	8	Which technology is mainly used for smart decision-making?	IoT	Cloud Computing	Blockchain	AI	
+q-c51e421074959f	8	Collaboration across disciplines helps create:	Weaker systems	Balanced solutions	More problems	Slower technology	
+q-07250e717a85d5	8	Who are the main stakeholders in AI systems?	Teachers only	Doctors only	Developers and users	Students only	
+q-cdeb4b7b161f65	8	The Internet of Things (IoT) is mainly used for:	Allow devices to communicate automatically	Store documents securely	Manage Internet connections	Create digital art	
+q-bcdecb97451ce6	8	Transparency in agriculture supply chains can be improved using:	Blockchain and cloud computing	HTML and CSS	GPS and WiFi	Python and Excel	
+q-8028f35698e681	8	Which technology is used to collect real-time data?	AI	Blockchain	IoT	Cloud Computing	
+q-cac888f05c6dbb	8	An example of cloud computing is:	Google Drive	Microsoft Word	Smartwatch	USB flash drive	
+q-1767d359e0fef3	8	Which factor should developers consider during responsible innovation?	Human welfare	Social impact	Environmental impact	All of these	
+q-8b0f1ba6e8a142	8	Which technology helps reduce business costs and improve efficiency?	Chalkboard	Cloud computing	Paper files	Manual registers	
+q-78dd2ccbb6bae7	8	What does AI help predict in smart agriculture?	Soil color	Weather conditions	Road traffic	Internet speed	
+q-63494b119786c0	8	Which technology keeps farming records secure?	AI	IoT	Cloud Computing	Blockchain	
+q-d33d7ab0dcb718	8	In computer science, large programs are divided into:	Images	Single file	Smaller modules	Documents	
+q-3e16dcd88437d7	8	The purpose of AI governance policies is to:	Increase automation speed	Protect privacy and ensure responsible use	Reduce programming errors	Promote entertainment content	
+q-0b6917710a6f79	8	Which technology provides secure and transparent records?	Blockchain	AI	IoT	Cloud Computing	
+q-3df94ecfbc880e	8	AI governance helps ensure AI is:	Unfair	Ethical	Unsafe	Uncontrolled	
+q-24b72b3197822d	8	Rule-based systems are updated:	Automatically	Manually by humans	By AI only	Never updated	
+q-fbc9300ab615f5	8	Responsible technology development should:	Focus only on business profit	Ensure fairness and accountability	Avoid community input	Limit global access	
+q-98a6ffb9346eba	8	Agriculture, IoT and AI can work together to:	Automate soil and crop monitoring	Create social media advertisements	Manage financial transactions	Generate artwork	
+q-2f555251d5d404	8	Security protects systems from:	Printers	Hackers and viruses	Monitors	Keyboards	
+q-14ef114f577cff	8	Blockchain is mainly used for:	Gaming	Drawing	Secure records	Typing	
+q-929f1e23eb14c5	8	Responsible innovation focuses on:	Profit only	Benefits to society	Faster internet	None of these	
+q-c4be86ab369332	8	What is the primary role of AI developers?	Use AI	Make laws	Sell products	Build AI	
+q-efe65560d7c113	8	What is a major benefit of smart agriculture?	More pollution	Higher crop production	Less technology	Lower education	
+q-3140a9f251f1e5	8	Which is an emerging technology?	AI	Printer	Scanner	Keyboard	
+q-1ec374456fc289	8	The long-term goal of responsible innovation is to:	Benefit society	Increase costs	Reduce learning	Stop development	
+q-c23d786f413898	8	Which technology directly monitors soil moisture to reduce water waste?	AI only	IoT sensors	Blockchain only	Cloud storage	
+q-2cf5e7f380f9b1	8	What do IoT sensors monitor in farms?	Screen brightness	Battery level	Soil moisture	Sound quality	
+q-a13f2ddc861c9c	8	Which national challenge can emerging technologies help solve?	Healthcare	Education	Agriculture	All of these	
+q-979af58a531248	8	Blockchain technology is known for:	Decentralized and secure records	Temporary file storage	High-speed networking	Real-time video editing	
+q-653ed10130fa0b	8	Artificial Intelligence (AI) is best described as:	A system that connects devices to the Internet	A program that performs human-like tasks	A method of storing files online	A social media algorithm	
+q-04af07b83b011d	8	Blockchain improves the agricultural:	Weather system	Supply chain	Internet connection	Mobile network	
+q-0260a1d8aaff36	8	Chatbots are used in:	Customer support	Healthcare only	Music apps only	Offline systems	
+q-096fa45880e11f	8	Which technology stores large amounts of farm data?	AI	IoT	Sensors	Cloud Computing	
+q-a9dff3cb2b10c1	8	AI systems should support different languages to:	Improve graphics	Save memory	Help everyone	Reduce costs	
+q-78263fb82222d9	8	AI recommendation systems are used by:	MS Paint	YouTube	Notepad	Calculator	
+q-a027117112f6f7	8	Emerging technologies improve:	Efficiency	Productivity	Waste	Both a and b	
+q-7311b0af82a8bd	8	Which technology provides online data storage?	AI	IoT	Blockchain	Cloud Computing	
+q-f079c10ee041ec	8	Who designs and builds technology systems?	Artists	Farmers	Journalists	Technology experts	
+q-4b5e83e263ac36	9	The main danger of downloading unknown software is:	Faster browsing	Getting rewards	Malware infection	Extra storage	
+q-0cd9f37919dfd2	9	Which attack uses fake emails or messages?	Virus	Phishing	Spyware	Firewall	
+q-eb174ba1c0e8d1	9	Which security method uses fingerprints?	Firewall	Antivirus	Password manager	Biometrics	
+q-8fd7e094fd64cb	9	Which law deals with cybercrime in Pakistan?	Copyright Act	Traffic Act	Education Act	PECA 2016	
+q-a95bc568ffc89b	9	What is the purpose of Two-Factor Authentication (2FA)?	Faster login	Bigger storage	Extra security	Virus removal	
+q-656dec722f9aa2	9	What helps online teams communicate effectively?	Silence	Clear communication	Guesswork	Isolation	
+q-f17c9d63ba120c	9	Why is task management important in teamwork?	Creates passwords	Deletes files	Increases memory	Keeps work organized	
+q-41a434a3e21b6c	9	Why is online safety important for internet users?	Better gaming	More storage	Prevent cyber threats	Installs software	
+q-f8d7a3d4c918d3	9	What do users mainly want regarding their personal data?	Privacy and control	Public sharing	More advertisements	Lower speed	
+q-0a06cb174abcfe	9	What does an IDS do?	Detect intrusions	Encrypt files	Remove viruses	Create passwords	
+q-eb729d3d3edcc3	9	Ethical data use requires:	Ignoring privacy	Secret Collection	Public Sharing	Respecting privacy	
+q-11f62a191f9639	9	PECA 2016 helps prevent:	Air pollution	Road accidents	Hacking and online fraud	Water shortages	
+q-63004c516136a8	9	Technology helps solve real-world problems by making work:	Harder	Slower	Costlier	Faster and more efficient	
+q-0560bfcc4880fb	9	Which quality is important for a successful entrepreneur?	Laziness	Creativity	Carelessness	Fear of change	
+q-2d25d60d65f567	9	Strong encryption helps protect data from:	Teachers	Hackers	Printers	Browsers	
+q-694465909fcdf8	9	Hackers can steal what from weak networks?	Hardware	Software	Personal data	Printers	
+q-caf355407f957c	9	Ping helps detect:	Printer errors	Packet loss	Software updates	Keyboard issues	
+q-949e04203c82bd	9	Intellectual property includes:	Software and music	Furniture	Electricity	Food items	
+q-9387ba4faf00b5	9	Why are multiple language options included in applications?	Reduce storage	Improve accessibility	Increase speed	Add graphics	
+q-09b90fe36719b6	9	What is the main benefit of real-time collaboration tools?	Reduce storage	Work together instantly	Increase battery life	Remove viruses	
+q-1bd7069332f408	9	E-waste means:	Clothes	Electronic garbage	Materials	Food waste	
+q-fb9a5c4563d124	9	Digital etiquette means:	Sharing information freely	Using rude language online	Safe and polite online behavior	Ignoring team members	
+q-b63b074de48a90	9	Strong security helps keep information:	Public	Slow	Private and safe	Deleted	
+q-6949c2e31564ff	9	What is the purpose of troubleshooting?	Fix problems	Create software	Install hardware	Browse faster	
+q-b074ee706e0319	9	Which malware locks files for payment?	Virus	Spyware	Trojan	Ransomware	
+q-4236641512a79d	9	Which combination provides better protection?	Weak passwords	Public Wi-Fi	Unknown software	Firewall + Antivirus	
+q-d5222384359f67	9	Responsible technology should be:	Harmful	Biased	Fair and inclusive	Expensive	
+q-a5ed38dd73b4c2	9	Digital entrepreneurship in Pakistan is growing mainly because of:	Better internet access	Less internet use	Fewer businesses	Less technology	
+q-fe372e1c448d9d	9	Classes and objects help represent:	Only numbers	Only text	Only files	Real-world entities	
+q-840e6a6984e3fd	9	Which feature improves accessibility for visually impaired users?	Wallpapers	Screen readers	Emoji	Passwords	
+q-5f4718964c963a	9	Ethical application design should be:	Biased	Expensive	Fair and inclusive	Complex	
+q-d1f21fab2ff49e	9	What is the main danger of downloading unknown software?	Malware infection	Faster browsing	Getting rewards	Extra storage	
+q-1cc71ec4badf97	9	Which career is part of technology entrepreneurship?	Farmer only	Bus driver only	App developer	Tailor only	
+q-156d0a6cbc617a	9	Which practice improves computer security?	Weak passwords	Unknown downloads	Shared accounts	Regular updates	
+q-79b17b04ee4a81	9	Ethical use of technology helps to:	Increase cybercrime	Build trust and safety	Spread viruses	Break laws	
+q-d82a1c2d361b81	9	Who provides guidance on moral issues in technology?	Lawyers	Scientists	Ethicists	Teachers	
+q-0bacfc3eef583d	9	Copying someone's work without permission is:	Recommended	Safe	Unethical	Required	
+q-c3e2f317979e8c	9	Which regulation protects personal data in the European Union?	HTML	SQL	GDPR	HTTP	
+q-c8aa72c52a8cab	9	Cloud computing provides:	File printing	Online storage	Hardware repair	Paper storage	
+q-65b644f42a9e0d	9	What does equity in computing promote?	Faster computers	More games	Higher internet speed	Equal digital access	
+q-5af46e8f4b5e1b	9	Why should students use trusted online collaboration platforms?	To play games	To watch videos	To share files securely	To increase storage	
+q-142c38506664fd	9	∃ x, Book(x) ∧ Available(x) means:	No books	One book exists	All books	Deleted Books	
+q-ba848a35cbbc29	9	Why are communities important in AI?	Write programs	Protect values	Make hardware	Sell software	
+q-aa9056ffd1e8a2	9	Who ensures technology follows laws and regulations?	Legal experts	Teachers	Doctors	Farmers	
+q-3668e15702596b	9	∀ x, Student(x) → Borrows(x, Book) means:	Some students	No students	All students	No Books	
+q-575ab0ab1fde90	9	Who studies the social impact of technology?	Engineers	Sociologists	Doctors	Accountants	
+q-3fb0fd1063b5ba	9	Which field benefits from digital entrepreneurship?	Healthcare only	Education only	Agriculture only	All of these	
+q-ee3a66f99764b1	9	Which Microsoft tool supports online collaboration?	Access	Publisher	Microsoft Teams	Paint	
+q-ed223c62d0729f	9	Which platform is mainly used to promote products online?	Calculator	Paint	Social media	Notepad	
+q-22d4ce78d42bfc	9	Which access level can be accessed from anywhere?	Private	Public	Protected	Hidden	
+q-5b3696526e9f8e	9	One social challenge of technology is:	Better learning	Faster communication	Digital divide	Online banking	
+q-0d983279455361	9	What quality strengthens teamwork the most?	Competition	Secrecy	Isolation	Cooperation	
+q-ede634d591fe70	9	What is accessibility in computing?	Internet speed	Data storage	Easy access for all users	Software updates	
+q-f7048de310a10e	9	The cyber threat that tricks users into giving personal information is:	Phishing	Anti-virus	Encryption	Backup	
+q-90dc738c92a2e4	9	The following helps keep online accounts secure:	Weak passwords	Strong passwords	Sharing passwords	Simple passwords	
+q-8768213f704b64	9	What does a DDoS attack mainly target?	Passwords	Files	Websites	Printers	
+q-8fb375b03ff3ef	9	GDPR mainly protects:	Hardware	Software	Personal data	Networks	
+q-8e32c499be11b0	9	In troubleshooting, which of the following is checked?	Software only	Hardware only	Cables and settings	Speed only	
+q-e1f811ed45d150	9	What is the main goal of inclusive application design?	Better graphics	Faster downloads	Usability for everyone	Lower storage use	
+q-ac73f6b56f2546	9	An object represents a:	Language	System	Compiler	Real-world entity	
+q-ca5396cc2149e4	9	Improving a solution makes it:	Harder	Efficient	Slower	Confusing	
+q-11b42c506bfafa	9	Which global regulation protects user privacy?	HTML	GDPR	SQL	HTTP	
+q-9fa8ceb09c4856	9	AI image recognition is used for:	File sharing	Face detection	Web browsing	Typing	
+q-a7907e4f109635	9	The international law that protects user privacy is:	HTML	GDPR	CPU	LAN	
+q-f42f8065423461	9	Which software helps detect and remove malware?	Firewall	Antivirus	Browser	Search Engine	
+q-86131a12b588f9	9	What is the main purpose of online safety?	Entertainment	Protect data	Faster internet	Create websites	
+q-30b2110228d665	9	What is the main purpose of GDPR?	Increase taxes	Build websites	Protect personal data	Sell software	
+q-552db0eb64cb25	9	What helps prevent misunderstandings in a team?	Clear communication	Ignoring messages	Working alone	Delaying tasks	
+q-126a3171075e5d	9	What is the purpose of antivirus software?	Increase storage	Improve graphics	Remove malware	Compress files	
+q-00980df5571cc9	9	Which is an example of unethical digital behavior?	Learning online	Cyberbullying	Video calling	Searching information	
+q-5f7a189a9233f1	9	Why should applications support local languages?	To serve more people	To increase cost	To reduce storage	To improve graphics	
+q-0659fdcb5bdeec	9	Proper e-waste management helps to:	Increase pollution	Waste resources	Damage health	Protect the environment	
+q-90f3427cf52da0	9	Teamwork in startups depends on:	Arguments	Clear communication	Working alone	Ignoring ideas	

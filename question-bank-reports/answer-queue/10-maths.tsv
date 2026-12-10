@@ -1,0 +1,773 @@
+﻿id	chapter	question	A	B	C	D	answer
+q-2eaad450ddd121	1	If Z = 1 - i, then |Z| = ___________	0	$\sqrt{2}$	2	None of these	
+q-53bbc283890e10	1	Conjugate of a complex number Z = x + iy is defined by $\overline{Z} =$	x + iy	x - iy	- x + iy	- x - iy	
+q-84d8f6c2a23b70	1	(4 - 3i) - (2-5i) = ______	2 + 2i	2 - 3i	6 - 5i	- 2 - 2i	
+q-0777007a48e3d1	1	$If z = 13 + 7i, then |\overline{z}| = _________________$	13 - 7i	169	812	218	
+q-78bc2335187ed0	1	Which of the following is a complex number?	7	$\sqrt{7}$	x + yi	x2 -1	
+q-4ea4066cad2ac7	1	The idea of complex numbers first emerged in:	15th century	16th century	17th century	18th century	
+q-6b2bf86992a3e3	1	The complex number 1 + i is _______________ of complex number 1 - i.	additive inverse	multiplicative inverse	conjugate	none of these	
+q-2f4501c690fc66	1	In the complex number Z = x + iy, i = ____	-1	$- \sqrt{-1 }$	$\sqrt{-1 }$	None of these	
+q-94969045f8c83f	1	x2 +1 = 0 has real solution.	one	two	no	three	
+q-cead46400c3280	1	Perimeter of a square is given by P = 4ℓ, then we can write ℓ in terms of P as ℓ =	4P	$\frac{4}{P }$	$\frac{P}{4 }$	Not possible	
+q-b6f9d72e8c5598	1	Which is the associative property of complex numbers?	z1 (z2 z3) = (z1 z2 ) z3	z1 + z2 = z2 + z1	z + 0 = z	z - z = 0	
+q-c85559df67c16d	1	$For z1 = 4 + 3i, z2 = 5 - 2i we have \overline{z_{1}+z_{2}} = ______________$	9 - i	9 + i	5 + 5i	4 - 5i	
+q-469b4619eed232	1	Imaginary part of (2 - i)(2+i) is:	0	1	7	9	
+q-ec9b9690385cb3	1	Closure property means that	If Z₁, Z₂ are complex numbers, then Z₁ + Z₂ is a complex number	If Z₁, Z₂ are complex numbers, then Z₁Z₂ is a complex number	i is a complex number such that i2 = -1	Both (a) and (b)	
+q-73f88ec2cdc4ae	1	A complex number Z = x + iy is purely imaginary if ____	x = 0, y = 0	x ≠ 0, y = 0	x = 0, y ≠ 0	None of these	
+q-f3e844ad5288a7	1	$Z\bar{Z} =$	0	1	|Z|2	none of these	
+q-9fa8a96fde0614	1	$If Z = 3 - 2i then \bar{\bar{Z}} =$	3 - 2i	-3 + 2i	3 + 2i	-3 - 2i	
+q-661c1944125ee2	1	The imaginary part of (5x - 7i) is:	5	-7	x	i	
+q-e1dbde52126a12	1	Real part of (2 - 3i) (2 + 3i) is:	-3	1	4	13	
+q-3fa6034c240c7a	1	If Z = x + iy, then Z - Z̄ = ____	2x	- 2x	2yi	- 2yi	
+q-039ed4135274a9	1	(1 + i) - (1 - i) = ______ (i - 1) - (1 + i)	0	2	2i	2 + 2i	
+q-c91c99e67f7460	1	Which order pair represents the complex number z = 8?	(0, 8)	(8, 8)	(8, 0)	(8, i)	
+q-5a7a92ceeb8700	1	If y = 0, the complex number is said to be:	real	imaginary	even	prime	
+q-9b83791ddf3a5a	1	What is the conjugate of -4 + 4i?	4 - 4i	-4 + 4i	-8i	-4 - 4i	
+q-df686599a59135	1	If z is a complex number then Im(z) = ________	(z - z̄)/2i	(z - z̄)/2	(z + z̄)/2	(z + z̄)/2i	
+q-a2c099c14cef69	1	For any two complex numbers z1 and z2 we have overline $\overline{z_{1}z_{2}} = ___________$	$\overline{z_{1}z_{2}}$	$\overline{z_{1}-z_{2}}$	z̄1 + z̄2	z1z2	
+q-ec0dfb8c435ffd	1	x + iy will be pure imaginary number, when:	y = 0	x = 0	i = 0	x = 0, y = 0	
+q-2e1ab72db6a100	1	$If z = -3 + 7i then \overline{z} = ___________$	-3 - 7i	3 - 7i	- 3 + 7i	7 - 3i	
+q-7b08f5895e097b	1	What is the simplified form of (a3 + b3) $\div (a + b) ?$	a3 - b3	(a2 - ab + b2)	(a2 + ab + b2)	(a2 - ab - b2)	
+q-e5ae29f09181a9	1	If z and w are multiplicative inverse of each other then zw = ______________	0	1	i	-i	
+q-197b4760b6f6b9	1	What is additive inverse of 5 - 2i?	5+2i	-5-2i	5-2i	-5+2i	
+q-12223b17358347	1	The product of a complex number with its conjugate is a:	real number	complex number	even number	odd number	
+q-a01010b8673dd0	1	For any two complex numbers z1 and z2:	z1 z2 = z1+ z2	$z1+ z2 = \frac{x_{1}}{x_{2}}$	z1 + z2 = z2+z1	$z1 - z2 = \frac{z_{1}}{z_{2}}$	
+q-3e7734531ff1b4	1	The real part of (8 + 2i) - (4 - 3i) is:	8	4	2i	i-4	
+q-a85fe7af7e27c5	1	The conjugate of a complex number a + bi is expressed as:	-a - bi	a - bi	-a + bi	a + bi2	
+q-0186231ef7f3d4	1	If z is a complex number then Re(z) = ________	$\frac{z-\overline{z}}{2i}$	$\frac{z+\overline{z}}{2i}$	$\frac{z+\overline{z}}{2}$	z.z̄	
+q-85ceb96fd68c97	1	Additive inverse of 1 + i is	-1 - i	$\frac{1}{1 + i}$	1	0	
+q-8b5f4d61c01e53	1	What is multiplicative inverse of z=1+i?	1-i	i	$\frac{1}{2}-\frac{1}{2} i$	$- \frac{1}{\sqrt{2}} +$	
+q-0736d5df9e88a1	1	(- i)4 = ______	1	i3	- 1	4	
+q-5a86a02b7417fa	1	$If Z = x + iy then Z + \overline{Z} =$	2x	2y	- 2y	2x+2iy	
+q-f8df39ca63c741	1	$\overline{\left(\frac{{Z_1}}{{Z_2}}\right)} = ______ \overline{\left(\frac{{Z_1}}{{Z_2}}\right)}$	Z1 Z2	$\frac{Z_2}{Z_1}$	$\frac{\bar{Z}_1}{\bar{Z}_2}$	$\frac{\bar{Z}_2}{\bar{Z}_1}$	
+q-182086e83a45d1	1	What is the simplified form of a2 - y2 $\times \frac{4x}{a-y} $	4x (a + y)	4x + (a -	$\frac{\left ( a+y\right )}{a-y}$	$\frac{4}{a-y}$	
+q-8a81de38ddafa7	1	If z = z + yi then - 5z = _____________	5z = - 5z + yi	- 5x - 5yi	x - 5yi	5x + 5yi	
+q-98c10af3b422dc	1	ZZ̄ = ______	Z2	|Z|2	- Z2	None of these	
+q-59ee7c606e7718	1	If z = 3 - 7i then z̄.z = ____________	3-21i	57i	58i	21-9i	
+q-03eef6a3e3ffd1	1	The complex numbers has the clouser property and:	Division	Subtraction	Only addition	Addition and multiplication	
+q-a5ad6ff5bddf17	1	(1 + 2i)(1 - 2i) = ______	3	3i	5	5i	
+q-94740f5b538f4f	1	$If z = 4 - 3i, then z\overline{z} =$	3	9	16	25	
+q-2110a84e7839c2	1	The multiplicative identity of complex numbers is:	(1+0i)	(0, 0i)	(1, 1i)	(-i, i)	
+q-4206bf7d5dd27f	1	|Z| = ______ |Z|	|- Z|	$|\bar{Z}|$	$|-\bar{Z}|$	all of these	
+q-91fc322f2b6ff2	1	$If z = - \sqrt{3} - \sqrt{5}i then |z| = ______________$	8	$\sqrt{34}$	$\sqrt{3} + \sqrt{5}$	$\sqrt{8}i$	
+q-8948e3a9ba1c36	1	If Z = - i, then |Z| = __________	-1	1	i	Does not exist	
+q-db4b9f17e81e8b	1	Which of the following is not a complex number?	0	i	-i	None of these	
+q-af43f124c81872	1	If (x - 2)(x - 3) = 6, then we can write:	x - 2 = 6	x - 3 = 6	x + 6 = 6	None of these	
+q-400e3c3122d4e5	1	$\overline{Z_{1}+Z_{2}} = ______ \overline{Z_{1}+Z_{2}}$	Z1 + Z2	- Z1 - Z2	Z1 - Z2	none of these	
+q-dd5f83401294fb	1	The complex plane is named in honour of:	Jean Argand	Leonhard Euler	Newton	Cavl	
+q-936fa4fd6f6922	1	If z is a complex number then z.z̄ =	|z|²	z + z̄	z̄.z̄	z - 2z̄	
+q-5782cda1daa3a8	1	If Z = x + iy, then |Z|2 = ____	x2 + y2	x2 - y2	|x| + |y|	None of these	
+q-d6ace9e8104f8a	1	If Z = x + iy, then ____	Both x and y are real numbers	Both x and y are imaginary numbers	x is real and y is imaginary	x is imaginary and y is real	
+q-e55a0aa14f1127	1	$\frac{1+i}{1-i} in the form of a + bi is:$	1 + i	- i	- 1	i	
+q-5574023801801e	1	The number (2 - 7i) is equivalent to:	(2, -7)	(2 + 7)	(-2 + 7i)	(2 - 7, i)	
+q-f21e05a6a480d3	1	The property A + (B + C) = (A + B) + C is called ______ under matrix addition.	Associative law	Commutative law	Distributive law	None of these	
+q-b6a339ca156b12	1	The associative property under multiplication is defined by, if Z₁, Z₂, Z₃ are complex numbers then	Z₁Z₂ = Z₂Z₁	(Z₁)(1) = (1)(Z₁) = Z₁	Z₁(Z₂Z₃) = (Z₁Z₂)Z₃	none of these	
+q-8fb921d918bb8c	1	If (2 + i)i = x + 2i, then x =	-1	0	1	i	
+q-08a987b0960da5	1	A complex number ω is called the multiplicative inverse of a complex number z if	ω z = zω = 1	ω + z = z + ω = 0	ω z = zω	ω + z = z + ω	
+q-a6fb246f2e2cf7	1	(1 + i)(1 + i) = (i + 1)(1 + i) =	2i	2 + 2i	-2i	2 - 2i	
+q-d985a8fe5eb07e	1	If A = πr2 then we can write r =	$\frac{A}{\pi }$	$\sqrt{\frac{A}{\pi }}$	$\sqrt{A\pi }$	Aπ	
+q-e4d9eb271af2bc	1	(1 + 3i) + (2 - i) = (i - 2) + (1 + 3i) =	3 + 3i	-1 + 4i	1 + 2i	3 + 2i	
+q-1bd957d1c88cc6	1	The imaginary unit is represented by:	α	i	β	ω	
+q-0d25174f6e3c58	1	If Z₁, Z₂, Z₃ are complex numbers, then the distributive property is written as	Z₁(Z₂Z₃) = (Z₁Z₂)Z₃	Z₁ + (Z₂ + Z₃) = (Z₁ + Z₂) + Z₃	Z₁(Z₂ + Z₃) = Z₁Z₂ + Z₁Z₃	Z₁ + (Z₂Z₃) = (Z₁ + Z₂)(Z₁ + Z₃)	
+q-b87f6ee2c175c5	1	If z = 5 + 4i, then |z| =	9	25	41	$\sqrt{41}$	
+q-ae81e2335b89d5	1	$If z = 4 + 4i , then z + \overline{z} =$	8	8 + 8i	8i	0	
+q-62466c8eb4bc01	1	Real solution of the equation x2 + 1 = 0 is:	{1}	{-1}	{-1, 1}	No real solution exists	
+q-b474a82f5d9b42	1	Conjugate of 9-4i is:	-9-4i	9+4i	9+9i	4-9i	
+q-3851b881502274	1	The conjugate of -11i is:	11i	-11	-11i	11i2	
+q-6e9cef1e3a2a65	1	(5+2i) + (3-7i) = ______	2 - 5i	15 - 9i	8 - 5i	8 + 9i	
+q-a3b12f6e21fe6a	1	(x3 - y3) ÷ (x - y) in simplified form is:	x2 - xy + y2	x2 + xy + y2	x2 - y2	x2 + y2	
+q-6511f9d4f1042a	1	The number 0 = 0 + 0i is called	additive identity	multiplicative identity	additive inverse	none of these	
+q-9a77776f735137	1	The addictive inverse of (7 - 2i) is:	(-2 + 7i)	(-7, 2i)	(0, 0)	(- 7 + 2i)	
+q-a572b3b89faa02	1	Which is the additive identity of complex numbers?	(1, 1)	(0, 0i)	(1, 0i)	(1, i)	
+q-b04c63282cb7d1	2	Which of the following equations has exactly two solution.	∣x∣+5=5	∣3x∣=−1	∣x−8∣=4	∣x−2∣+5=2	
+q-ee84f3acca89e6	2	Sum of roots of the quadratic equation x2 + 5x + 6 = 0 is:	- 5	5	6	- 6	
+q-2f8f6fe20c28d3	2	Discriminant of the quadratic equation ax2 + bx + c = 0, a ≠ 0, is the expression:	b2 - 4ac	$\sqrt{b^2-4ac}$	$\frac{-b+\sqrt{b^2-4ac}}{2a}$	$\frac{b+\sqrt{b^2-4ac}}{2a}$	
+q-3fab99a4c4c23b	2	3 and 2 are the roots of:	x2 + 6x + 5 = 0	x2 + 5x + 6 = 0	x2 - 5x + 6 = 0	x2 + 6x - 5 = 0	
+q-2b5119b5f1e1b3	2	If the roots of a quadratic equation are identical, the form of quadratic equation may be:	x2 - 2αx + α2 = 0	x2 + 2αx + α2 = 0	x2 - α2 = 0	Both a and b	
+q-1636d68c0f0805	2	The equation 2x2 - x + 1 = 0 is:	Linear	Quadratic	Pure quadratic	Cubic	
+q-1e8c8baf2c4af7	2	Given sum of roots S = 2 and product of roots P = 1, then required quadratic equation is:	x2 + 2x + 1 = 0	x2 + 2x - 1 = 0	x2 - 2x - 1 = 0	x2 - 2x + 1 = 0	
+q-31dca57c35c805	2	For object moving in a straight line with uniform acceleration, Vf = ____?	$\frac{1}{2} at²$	vi² + 2as	vi + at	vi − at	
+q-f2dba0dbb4b7bd	2	If Vf = 0, Vi = 20, and g = -10, then solving Vf2 = Vi2 + 2gS for S gives S =	- 20	-10	10	20	
+q-29221b998ab1fb	2	Linear factors of 3x2 + 10x + 3 = 0 are:	(x + 3) (3x + 1)	(x + 3) (3x - 1)	(x - 3) (3x + 1)	(x - 3) (3x - 1)	
+q-1e5fa2d2964e57	2	The product of the roots for 2x²+5x − 7 = 0 is:	$\frac{5}{2}$	$- \frac{5}{2}$	$\frac{7}{2}$	$-\frac{7}{2}$	
+q-40a48d8d6032ba	2	Product of roots of the quadratic equation x2 - 1 = 0 is:	-1	0	1	None of these	
+q-02ce278e962f1b	2	The type of the equation 2x2 - x + 1 = 0 is:	quadratic	linear	third degree	Pure quadratic	
+q-1432373be8f0b1	2	If b² − 4ac > 0 and is a perfect square, the roots are:	rational, real and unequal	irrational and equal	imaginary and unequal	rational and equal	
+q-916ba4674abfaf	2	Quadratic Formula to solve the quadratic equation px2 + qx + r = 0 is x =	$\frac{-b\pm\sqrt{b^2-4ac}}{2a}$	$\frac{-q\pm\sqrt{q^2-4pr}}{2p}$	$\frac{pqr}{p+q+r}$	None of these	
+q-e35eb7bc82ac58	2	The quadratic equation having roots -1 and 2 is:	x2 - x + 2 = 0	x2 - x - 2 = 0	x2 + x + 2 = 0	x2 + x - 2 = 0	
+q-2f2ce834ebe40e	2	What is the standard form of a quadratic equation in one variable x?	ax+b=0	ax²+bx²+c=0	ax²+bx+c=0	a²+x=c	
+q-6ba50f504e559c	2	What are the roots of (x - 3)(x + 3) = 0?	3, -3	3, 3	-3, -3	9, 0	
+q-ec073df93bd734	2	The critical points of equation x² − 5x + 6 = 0 are:	x = 1, x = 2	x = 2, x = 3	x = 3, x = 4	x = 4, x = 5	
+q-4dcd32e3f32dac	2	The imaginary part of (7 - 4i) is:	2	16	3	- 4	
+q-1cbb3d11bdcdb7	2	Points of intersection of the function y = x2 and y = 1 are:	{(-1, 0), (1, 0)}	{(-1, 1), (1, 1)}	{(-1, 2), (1, 2)}	{(-2, 3), (2, 3)}	
+q-66f10f829f2f07	2	Solution of a quadratic equation ax2 + bx + c = 0 is x-coordinate of the point of intersection of the graph of f(x) = ax2 + bx + c and:	x-axis	y-axis	Both A and B	None of these	
+q-7010c32d8ee6a4	2	Maximum (or minimum) of a quadratic function f(x) = ax2 + bx + c exists at x =	$-\frac{b}{2a }$	$- \frac{b}{a }$	$\frac{b}{a }$	$\frac{b}{2a }$	
+q-e71ec0953b39b2	2	Reduced quadratic equation form of 3x4 - 11x2 + 5 = 0 is:	$\frac{3x^{4}}{x} - \frac{11}{x} - 5 = 0$	3y2 + 11y - 5 = 0	3y2 + 11y = 5	3y2 - 11y + 5 = 0	
+q-7976dca5b9251c	2	Quadratic equation having sum of roots S and product of roots P is:	x2 + Sx + P = 0	x2 - Sx - P = 0	x2 - Sx + P = 0	x2 + Sx - P = 0	
+q-549a09464bd134	2	For what value of m, the equation mx2 − 8x + 1 = 0 has equal roots:	4	8	16	64	
+q-e38163124c01b0	2	Making x as the subject of the equation y = mx + c, we can write x =	my + c	my - c	$\frac{y-c}{m }$	$\frac{y}{m } - c$	
+q-0f1e0749ab6dcb	2	If the height of a projectile is given by h(t) = - 4t2 + 24t, then the projectile reaches its maximum height when t =	2	3	4	6	
+q-b3dc903b861c25	2	A quadratic equation has at most ___________ roots?	1	2	4	10	
+q-5c18ddc917d7e0	2	The real part of - 3 + 4yi is:	4	y	i	- 3	
+q-e5c836d62c8708	2	An equation of the form 5x + 64.5-x - 20 = 0 is called.	radical equation	exponential equation	reciprocal equation	fractional equation	
+q-01412682ecfb53	2	The linear factors of 2y2 - 11y + 12 = 0 are:	(y + 11) (y + 2)	(y - 3) (y - 4)	(2y - 3) (y - 4)	(2y + 12) (y + 3)	
+q-21afcf945b8232	2	Which is a fractional equation?	$x²+\frac{3}{2}x+4=0$	ax²+bx+c=0	$\frac{2x}{5}+\frac{6}{x}+4=0$	x+3=0	
+q-e2881f62856e07	2	If α and β are roots of 7x²−4x−8=0 then α+β is:	$\frac{8}{7}$	$- \frac{4}{7}$	$\frac{4}{7}$	$-\frac{8}{7}$	
+q-e2bcf71cba61c4	2	Which of the following is irrational and real root according to discriminant?	$\sqrt{25}$	5	$\sqrt{7}$	$\frac{4}{3}$	
+q-da758cc9070b27	2	Two distinct points are needed to draw the graph of ______ function:	Linear	Quadratic	Cubic	None of these	
+q-6e466a3e498b72	2	Graph of quadratic function f(x) = ax2 + bx + c is called:	Circle	Line	Parabola	Hyperbola	
+q-f5953dfe7e640d	2	Which formula represents sum of root of equation ax²+bx+c=0?	$\frac{b}{a}$	$- \frac{b}{a}$	$\frac{a}{b}$	$\frac{c}{d}$	
+q-8516400376c9a4	2	Two support beams, A and B are holding of a combined load of 100 kN. Twice the load on beam A and three times the load on beam B equals 240kN. Support x is the load on beam A and y is the load on beam B. Write system of equation in x and y according to these condition.	x + y = 100; 2x + 3y = 240	x + y = 100; 3x + 2y = 240	2x + 3y = 100; x + y = 240	3x + 2y = 100; x + y = 240	
+q-36ec2b1b7f97ef	2	Second equation of motion is:	S = vt	Vf = vi + at	$S = Vi t + \frac{1}{2 }at2$	2aS = Vf2 + Vi2	
+q-1e204644d45a07	2	If x + iy = i(1 + i) then	x = 1, y = 1	x = 1, y = -1	x = -1, y = 1	x = -1, y = -1	
+q-eee0d1f9205e95	2	For object moving in a straight line S = ____?	$vi t + \frac{1}{2} at²$	vi + at	vi − 2as	vi t + at²	
+q-ef8a782435332a	2	If the roots of ax2 + bx + c = 0 are rational, then b2 - 4ac must be:	Negative	Positive	Perfect square	None of these	
+q-d6a0d0f61921a6	2	If a = 0 in the equation ax² + bx + c = 0, the equation becomes:	a linear equation	a quadratic equation	a pure quadratic equation	a cubic equation	
+q-09c7be9fc98a48	2	Point of intersection of y = 2x + 4 and y-axis is:	(0, 4)	(-2, 0)	(2, 0)	(-2, 4)	
+q-cbc1d0e7cb693d	2	If b2 − 4ac = 0 then roots of the quadratic equation ax2 + bx + c = 0 are:	Real and distinct	Real and equal	Complex	None of these	
+q-0dd434d80f0e03	2	Solution of the equation x2 + 2x + 1 = 0 is:	{1}	{-1}	{-1, 1}	None of these	
+q-777e0b496cf5a3	2	(AB)-1 = ______ 1-(AB)	A-1 B-1	AB	BA	B-1 A-1	
+q-74d2fb8640a995	2	If the roots are complex conjugates, the discriminant must be:	positive	zero	negative	perfect square	
+q-b1a1a98abd7ace	2	The linear factors of y2 - 24y + 128 = 0 are:	(y-16)(y-8)	(y + 8) (y + 16)	(y - 16) (y + 16)	(y + 9) (y + 6)	
+q-34bf420c9c14da	2	Intersection points of y = 0 and y = x2 + 1 are:	{(0, 1), (0, −1)}	{(1, 0), (−1, 0)}	{(−1, 1), (1, −1)}	Graphs do not intersect	
+q-15114e66c6ef2c	2	Product of roots of the quadratic equation x2 + 5x + 6 = 0 is:	$\frac{6}{5 }$	$\frac{5}{6 }$	6	5	
+q-e5a237ebb3c2f8	2	Using formula vf = vi + at, if vi = 30, vf = 0, a = -2 then t = ____?	15	10	0	30	
+q-0e02fdc8fe7f71	2	Roots of the equation ax2 + bx + c = 0 are complex if:	b2 - 4ac < 0	b2 - 4ac = 0	b2 - 4ac > 0	None of these	
+q-d51e8a19670213	2	In equation 5x² − 6x+1=0, the sum of roots is equal to:	$\frac{6}{5}$	$- \frac{6}{5}$	$\frac{1}{5}$	$- \frac{1}{5}$	
+q-64a21a2d949095	2	Given system of equations is AX = B with |A| ≠ 0, then it's solution is X =	A-1B	At	$\frac{\text{Adj}\,A}{\vert{}A\vert{}} B$	both a and c	
+q-556b9008e79d4c	2	If the roots of ax² + bx + c = 0 are rational, b² − 4ac must be a:	zero	perfect square	negative	cube	
+q-b38c37db46d773	2	When b² − 4ac = 0, the roots are:	imaginary	irrational and unequal	real and equal	real and unequal	
+q-7743f1896244a3	2	"Subject ""c"" of x - 2c = b is:"	x + b	b - x	$\frac{x-b}{2}$	$\frac{b-x}{2 }$	
+q-f9c7381c82be48	2	If S is selling price and C is cost then profit is given by P = S - C. Making S as subject, we can write:	S = P - C	S = P + C	C = S - P	C = P - S	
+q-732ba8999f10a1	2	If b2 - 4ac > 0 and is a perfect square, then the roots of ax2 + bx + c = 0 are:	equal	unequal	imaginary	irrational	
+q-b3b94f93d009a9	2	The nature of the roots of the equation x2 - x - 1 = 0 is:	Complex	Rational	Real and equal	Real and distinct	
+q-9aaf6dd0c76a6a	2	A quadratic equation is a polynomial equation of degree.	one	two	three	zero	
+q-3ca503801c8b7a	2	Equation for horizontal motion is:	x = vxt	x = - vxt	y = - vyt	y = vxt	
+q-33dd9fa93d16ee	2	The graph of a quadratic equation is called:	parabola	hyperbola	ellipse	circle	
+q-52eb4f6f101a7d	2	The formula for finding simple interest is I = PRT. Making T the subject, we can write:	I = PRI	$T = \frac{I}{PR }$	P = TRI	$P = \frac{I}{TR}$	
+q-7facf7fb0519c3	2	The real roots of x6 - 9x3 + 8 = 0 are:	1, 3	0, 1	1, 2	3, 5	
+q-178da7d08d98bc	2	The reduced ax2n + bxn + c = 0 in to quadratic equation we put:	x2n = y	xn = y	x = y2n	y = nx	
+q-99b60f0ae688fc	2	"The ""Zero Product Property"" states that if a, b∈R and ab = 0 then:"	Both a and b must be zero	Either a = 0 or b = 0	a must be equal to b	a+b must be zero	
+q-75b6c3f5dabd71	2	Roots of y2 - 24y + 128 = 0 are:	8, -16	-8, 16	8, 16	-8, -16	
+q-5338f6d1284c3e	2	To point intersection of y=2x+4 with x-axis graphically is:	(−1,0)	(−2,0)	(−3,0)	(−4,0)	
+q-2cbc3a32e2a2f3	2	The vertex form of a quadratic function is:	ax² + bx + c = 0	$x = − \frac{b}{a}$	a(x−h)²+k	(x−h)(x−k)	
+q-0947e5ace40933	2	To solve x² − 5x + 6 > 0, set the quadratic expression equal to zero to find the:	square	cube	roots	y - intercept	
+q-4a800db09eab9e	2	Which of the following expression is a quadratic equation in standard form?	2x2 = 3x + 1	$\frac1{x+1}+\frac1{x+2} = 2$	$x2 + \frac{1}{x^{2}} = 2$	None of these	
+q-bb3e40391a90f8	2	(1 + i)(i) = ______ (i)(i + 1)	1 + i	1 - i	-1 + i	-1 - i	
+q-f1d32ecacc2fe2	2	2x - 5.22x + 3 = 0 is called:	Radical equation	Linear equation	Exponential equation	Simple equation	
+q-16aac5ff48815c	2	If b2 - 4ac = 0, then the roots of ax2 + bx + c = 0 are:	unequal	irrational	imaginary	equal	
+q-a26adb7a47e043	2	If roots of a quadratic equation are of the form α and - α, then the quadratic equation is of the form:	ax2 + 2acx + c = 0	ax2 - 2acx + c = 0	ax2 + bx = 0	ax2 + c = 0	
+q-2f85581c735427	2	Discriminant of the equation 5x2 - 2x + 1 = 0 is:	-24	-16	16	24	
+q-fd71948032c554	2	Discriminant of the equation x2 - 1 = 0 is:	-1	1	-4	4	
+q-9fa93764e51cfe	2	Equation for vertical motion is:	x = vxt	$y = vvt - \frac{1}{2} gt2$	y = vyt	None	
+q-c74e3f530dd438	2	The expression ax2 + bx + c = 0 is a quaratic equation if:	a ≠ 0	b ≠ 0	c ≠ 0	a ≠ 0, b ≠ 0, c ≠ 0	
+q-840866938177bb	2	An example of scalar quantity is:	Mass	Force	Acceleration	Velocity	
+q-6e5fb3e38e07f1	2	Nature of roots of the equation x2 + 6x + 9 = 0 is:	Real and equal	Real and distinct	Complex	Pure imaginary	
+q-c1363c1120b265	2	An expression of the form $\frac{5x}{3 } + \frac{2}{x } = \frac{1}{2 } is called ______ equation$	Polynomial	Quadratic	Linear	Fractional	
+q-48a0bd628eb81b	2	Solutions of the equation x2 + 1 = 0 are	-i	i	$\sqrt{i}$	both (a) and (b)	
+q-f7574b0396cda9	2	Product of the roots of 3x2 + 5x - 12 = 0 is:	-4	3	4	5	
+q-645555bba6dfec	2	The discriminant of the equation x2 + 5x - 5 = 0 is:	- 20	20	25	45	
+q-466979e98dab98	2	The corresponding equation to inequality: 3x² − 5x + 7 ≤ 0 is:	3x² + 5x = - 7	3x − 5x² − 7 = 0	3x² − 5x + 7 = 0	3x² = - 5x + 7	
+q-c45326ec0d51b4	2	Maximum number of real roots every quadratic equation has?	two	three	zero	one	
+q-adc4494a784919	2	If the solutions of the associated equation are x = 2 and x = 3, then the intervals on the real line are:	(2, 3)	(- ∞, 2), (3, ∞)	(- ∞, 2), (2, 3), (3, ∞)	None of these	
+q-3c67fc847efc00	2	-1 and 1 are roots of the equation:	x2 - x + 1 = 0	x2 - x - 1 = 0	x2 + 1 = 0	x2 - 1 = 0	
+q-c5e25235dff1ee	2	The point of intersection for x+y=6 and 3x+y=12 graphically is:	M(2, 6)	M(0, 6)	M(3, 3)	M(0, 12)	
+q-b9d5c5de42a4ef	2	To make coefficient of x2 unity in 3x2 − 32= −10x, you must:	subtract 3 from both sides	divide every term by 3	multiply every term by 10	square the number of 3	
+q-23d835d83fa5ab	2	What is the discriminant of x2 + 5x - 5 = 0?	-20	20	25	45	
+q-56be9d0a565b6c	2	Sum of the roots of 3x2 + 5x - 12 = 0 is:	$\frac{5}{3 }$	$- \frac{5}{3 }$	$\frac{12}{3 }$	$\frac{3}{5 }$	
+q-4badd8d0bbac0c	2	Which equation has roots 4 and 5?	x² − 9x + 20 = 0	x² + 9x − 20 = 0	x² − 9x − 20 = 0	x² + 20x + 9 = 0	
+q-c1d3210641c44e	2	The discriminant of 4x² + 4x + 1 = 0 is:	0	4	17	16	
+q-434fb264859a72	2	The maximum height attained by a ball thrown upward with velocity v is given by h = $\frac{v^{2}}{2g }. Rearranging for v gives v =$	$\frac{h}{2g }$	$\sqrt{\frac{h}{2g }}$	2gh	$\sqrt{2gh }$	
+q-11ac313ecb4391	2	The intersecting point of x-axis and y-axis is:	(0,0)	(0,1)	(1,0)	(1,1)	
+q-85148366d578e1	2	(AB)-1 = ______	(BA)-1	B-1A-1	AB	(A+B)n d)	
+q-f848cb232decd0	2	The formula to form a quadratic equation is:	x²+ Sx + P = 0	x² − Sx − P = 0	x² − Sx + P = 0	x² + Sx − P = 0	
+q-7da475509cfc5b	2	The expression b² − 4ac in a quadratic equation ax2 + bx + c = 0, is known as:	variable	constant	coefficient	discriminant	
+q-e361a268cfed2e	2	Critical points in the solution of inequality x2 + x − 6 < 0 are:	{(-3, 0), (2, 0)}	{(-3, 0), (3, 0)}	{(-2, 0), (2, 0)}	{(-3, 2), (3, -2)}	
+q-685f22e58818b8	2	Discriminant of the quadratic equation 4x2 + 4x + 1 = 0 is:	0	16	32	64	
+q-de851f703b643a	2	To draw a straight line, it is essential to have at least two distinct:	lines	origins	equations	points	
+q-fd73b48de01eaa	2	An equation the form ax2 + bx + c = 0 becomes pure quadratic when:	a=0	x=0	c=0	b=0	
+q-9f5dfcb121bd50	2	Product of roots of the quadratic equation ax2 + bx + c = 0 is:	$-\frac{b}{a }$	$\frac{b}{a }$	$\frac{c}{a }$	$- \frac{c}{a }$	
+q-ac87185f97d7d8	2	Roots of the equation (x + 3)(x + 3) = 0 are:	3, -3	- 3, - 3	3, 3	- 9, 0	
+q-8ae4ee575b41a1	2	Point of intersection of y = 2x + 4 and x-axis is:	(0, 4)	(-2, 0)	(2, 0)	(-2, 4)	
+q-b3862f2dd9dba4	2	A quadratic equation can be solved by using the method of:	Factorization	Completing sequence	Quadratic formula	All of these	
+q-c09c2545397ddb	2	Sum of roots of the quadratic equation ax2 + bx + c = 0 is:	$- \frac{b}{a }$	$\frac{b}{a }$	$\frac{c}{a }$	$- \frac{c}{a }$	
+q-47691dfbf77b93	2	Point of intersect of the straight lines y = x + 1 and y = - x + 1 is:	(0, 1)	(-1, 0)	(1, 0)	$(\frac{1}{2 }, \frac{1}{2 })$	
+q-bfae1548df75b1	2	If 3x = 1 then x equals:	- 3	2	0	- 1	
+q-a99340efb6cb23	3	$If Q= \begin{bmatrix} 2& -3\\ 0& -4\\ \end{bmatrix} , then −4Q is$	$\begin{bmatrix} -8& 12\\ 0&16 \\ \end{bmatrix}$	$\begin{bmatrix} 8&-12 \\ 0& 16\\ \end{bmatrix}$	$\begin{bmatrix} 8& 12\\ 16&0 \\ \end{bmatrix}$	$\begin{bmatrix} 8& 9\\4 & -12\\ \end{bmatrix}$	
+q-1171f7f7a7c485	3	Adjoint of the matrix A = $\begin{bmatrix} a & b \\ c & d \end{bmatrix} is:$	$\begin{bmatrix} a & b \\ c & d \end{bmatrix}$	$\begin{bmatrix} d & -b \\ -c & a \end{bmatrix}$	$\begin{bmatrix} -a & c \\ b & -d \end{bmatrix}$	ad - bc	
+q-7f67ad139787da	3	$If A = \begin{bmatrix} 4\\4 \end{bmatrix} and B = [2 5] then AB =$	[28]	$\begin{bmatrix} 4& 4\\2 &5 \end{bmatrix}$	$\begin{bmatrix} 8& 20\\8 &20 \end{bmatrix}$	not possible	
+q-2d8acefeb057bb	3	What is the type of the matrix B= $\begin{bmatrix} 4&-7 \\ 2& 3\\ \end{bmatrix}?$	square	row	null	column	
+q-122c192220cd05	3	For matrices A and B which is always true?	A − B = B − A	(A−B)t=At − Bt b)	(A−B)t =At Bt c)	AB = I	
+q-335fdbb515aa5a	3	If A = $\begin{bmatrix}3&1&3\\2&0&2\\ \end{bmatrix}, then order of At is:$	2-by-3 a)	3-by-2 b)	3-by-3 c)	2-by-2 d)	
+q-aad5d9459e1b34	3	The matrix [0] is of the type:	null matrix	identity matrix	scalar matrix	both (a) and (c)	
+q-3edfad6c8edcf3	3	Which is a null matrix?	$\begin{bmatrix} 2&0 \\ 0&0 \\ \end{bmatrix}$	$\begin{bmatrix} 0\\0 \end{bmatrix}$	$\begin{bmatrix} 1& 0\\0 &1 \\ \end{bmatrix}$	$\begin{bmatrix} 7\\ 0\end{bmatrix}$	
+q-d2a96e3c85287d	3	Inverse of the null matrix $\begin{bmatrix} 0 & 0 \\ 0 & 0 \end{bmatrix} is:$	$\begin{bmatrix} 0 & 0 \\ 0 & 0 \end{bmatrix}$	$\begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}$	$\begin{bmatrix} 1 & 1 \\ 1 & 1 \end{bmatrix}$	does not exist	
+q-75a89cc37eda56	3	Which of the following is a non-singular matrix?	$\begin{bmatrix} 3& 2\\ 9& 6\\ \end{bmatrix}$	$\begin{bmatrix} 6& 12\\2 &4 \\ \end{bmatrix}$	$\begin{bmatrix} 3& 7\\4 &2 \\ \end{bmatrix}$	$\begin{bmatrix} 5& 20\\ 2& 8\\ \end{bmatrix}$	
+q-97af0d88270ae5	3	________matrix is a special case of a diagonal matrix.	square	null	scalar	all of these	
+q-8d87243f26a62f	3	Third row of the matrix $\begin{bmatrix} 2 & 0 & 0 \\ 1 & -1 & 3 \end{bmatrix} is:$	[2 0 0]	[1 -1 3]	$\begin{bmatrix} 0\\3 \end{bmatrix}$	matrix does not have 3rd row.	
+q-5d57147c8e6600	3	Which of the following doesn't hold in general for multiplication of matrices?	AB = BA	A(BC) = (AB)C	A(B + C) = AB + AC	none of these	
+q-900587f9d115b9	3	$If A= \begin{bmatrix} 4& 5\\3 & 2\\ \end{bmatrix} and B= \begin{bmatrix} 1& 7\\2 &0 \\ \end{bmatrix}, then A−B is:$	$\begin{bmatrix} 3& -2\\ 1& 2\\ \end{bmatrix}$	$\begin{bmatrix} 3& 2\\ 1&0 \\ \end{bmatrix}$	$\begin{bmatrix} 3& 2\\ 1& 2\\ \end{bmatrix}$	$\begin{bmatrix} 5& 2\\ 3& 2\\ \end{bmatrix}$	
+q-ce1af4593b5c40	3	A matrix A is called singular if:	|A| = 0	|A| = 1	|A| = -1	none of these	
+q-7a32f91d9d6446	3	If B = $\begin{bmatrix} a&b \\c &d \\ \end{bmatrix}, then |B| will be$	ab - cd	ad - bc	cb - ad	ac - bd	
+q-c822ebaf9eb490	3	Which of the following is a rectangle matrix?	$\begin{bmatrix} 2 & 3 & 4 \\ 5 & 6 & 7 \end{bmatrix}$	b)	[3 5 9]	all of these	
+q-ee2b24988fc456	3	A matrix B is called multiplicative inverse of the matix A if:	A + B = 0	B = At	B = Adj A	AB = BA = I	
+q-0c02eb66aa668c	3	$The matrix \begin{bmatrix} 8& -10& 11 \end{bmatrix} has:$	1 row and 1 column	1 row and 3 columns	3 rows and 1 column	3 rows and 3 columns	
+q-5e9e965969295d	3	$If \begin{bmatrix} x - 1 & 3 \\ 2 & x + 1 \end{bmatrix} = \begin{bmatrix} -2 & 3 \\ 2 & -0 \end{bmatrix} then x =$	0	-1	1	not possible	
+q-cbea135267eb37	3	The Adjoint of matrix D = $\begin{bmatrix} a& b\\c & d\\ \end{bmatrix} is:$	$\begin{bmatrix} d& -b\\ -c& a\\ \end{bmatrix}$	$\begin{bmatrix} a& c\\ b& d\\ \end{bmatrix}$	$\begin{bmatrix} -a& c\\ b&-d \\ \end{bmatrix}$	$\begin{bmatrix} a& d\\b &c \\ \end{bmatrix}$	
+q-5e8e22010d00aa	3	If A= $\begin{bmatrix} 2\\5 \end{bmatrix}, then 3A − A will be:$	$\begin{bmatrix} 4\\10 \end{bmatrix}$	$\begin{bmatrix} 6\\15 \end{bmatrix}$	$\begin{bmatrix} 10\\4 \end{bmatrix}$	$\begin{bmatrix} 0\\ 5\end{bmatrix}$	
+q-401e9e45794937	3	Which of the following is a diagonal matrix?	a)	b)	c)	both a and c	
+q-86c87c25f144ed	3	The associative law of multiplication of matrices is:	AB = BA	AB = I	AB+C = AB+AC	(AB)C=A(BC)	
+q-78605187481c44	3	If A = [a b c] and B = [d e f] then order of AB is:	1-by-1	1-by-3	3-by-3	could not be defined	
+q-850a032960bae1	3	A matrix where every element is zero is called.	Identity	skew	row	null	
+q-bd41ef8ba39e89	3	What are the entries of the second row of matrix $\begin{bmatrix} 1&2 \\3 &4 \\ \end{bmatrix}?$	1, 3	2, 4	1,2	3, 4	
+q-f6debfe03da0c0	3	If 2A= $\begin{bmatrix} 10& 4\\6 & 8\\ \end{bmatrix}, then matrix A is?$	$\begin{bmatrix} 8&2 \\ 4&6 \\ \end{bmatrix}$	$\begin{bmatrix} 5&3 \\2 & 4\\ \end{bmatrix}$	$\begin{bmatrix} 20&8 \\ 12&16 \\ \end{bmatrix}$	$\begin{bmatrix} 5&4 \\ 6& 4\\ \end{bmatrix}$	
+q-d2070d7338724b	3	$M = \begin{bmatrix}1&0&0\\0&1&0\\0&0&1\\ \end{bmatrix} is a/an ______ matrix$.	rectangular	identity	column	row	
+q-cae8c6bf2c7b9e	3	What is the type of the matrix C=[-1 2]?	row	square	null	rectangular	
+q-6f8c664916b2fb	3	$If k = -1 and A = \begin{bmatrix} -3& -1\\-1 & 0 \end{bmatrix}, then kA =$	$\begin{bmatrix} -3& -1\\-1 & 0 \end{bmatrix}$	$\begin{bmatrix} -3& 1\\ 1& 0 \end{bmatrix}$	$\begin{bmatrix} 3& 1\\1 &0 \end{bmatrix}$	$\begin{bmatrix} 3& -1\\ -1&-1 \end{bmatrix}$	
+q-87b529bba90926	3	$\begin{bmatrix} 1& 3& 5\\2 &4 &6 \end{bmatrix}+\begin{bmatrix} 1& 3\\2 &5 \\ 4& 6 \end{bmatrix} = \begin{bmatrix} 1& 3& 5\\2 &4 &6 \end{bmatrix}+\begin{bmatrix} 1& 3\\2 &5 \\ 4& 6 \end{bmatrix} =$	$\begin{bmatrix} 2& 6\\ 4&9 \end{bmatrix}$	$\begin{bmatrix} 2& 6& 4\\ 4&9& 6 \end{bmatrix}$	c)	Not possible	
+q-6725362e6130d4	3	If At = -A, then A is ______ matrix.	symmetric	row	rectangular	skew-symmetric	
+q-2e239fc4e0044e	3	Which of the following is a scalar matrix?	a)	b)	c)	all of these	
+q-14e5deacb89195	3	Which of the following is an identity matrix?	a)	$\begin{bmatrix} 0&0 \\0 & 0 \end{bmatrix}$	[1]	both (a) and (c)	
+q-ea638964b309b6	3	If $\begin{vmatrix} 9& 6\\3 &k \\ \end{vmatrix} = 0, what is the value of k?$	4	2	5	0	
+q-396de77743614c	3	The matrix $\begin{bmatrix} 2\\1 \\3 \end{bmatrix} is of the type:$	row matrix	column matrix	null matrix	square matrix	
+q-7e32f76a94e3fd	3	If A = $\begin{bmatrix} 5& 3\\3 &4 \\ \end{bmatrix} , then |A| will be$	29	0	11	16	
+q-8acdc0bec47ebe	3	Order of the matrix $\begin{bmatrix} 1\\0 \end{bmatrix} is:$	1-by-1	2-by-1	1-by-2	3	
+q-a65b6f5e3b93b2	3	Identify the order of the matrix B = [7 8 9]	3 - by - 3	3 - by -1	1- by - 3	1- by -1	
+q-de6b7f8d56e231	3	Commutative law of addition of matrices is:	A + B = A − B	A + B = B + A	A + B = AB	A + B = 0	
+q-e3b1dc20028f76	3	Which of these is not a singular matrix?	$\begin{bmatrix} 4& 7\\2 &9 \\ \end{bmatrix}$	$\begin{bmatrix} 21& 9\\ 7& 3\\ \end{bmatrix}$	$\begin{bmatrix} 2& 2\\ 1& 1\\ \end{bmatrix}$	$\begin{bmatrix} 12& 8\\6 &4 \\ \end{bmatrix}$	
+q-534d9677b0c16d	3	The matrix $\begin{bmatrix} 3& 5& 2\\-1 &0 &2 \end{bmatrix} has ______ rows:$	1	2	3	none of these	
+q-c84edcb8c58c3f	3	I₂ = ______	$\begin{bmatrix} 1& 0\\0 &1 \end{bmatrix}$	$\begin{bmatrix} 1& 1\\1 & 1 \end{bmatrix}$	$\begin{bmatrix} 2& 0\\0 &2 \end{bmatrix}$	$\begin{bmatrix} 2& 2\\2 &2 \end{bmatrix}$	
+q-83f43251d6a191	3	$If A =\begin{bmatrix} 5& 9\\4 &8 \end{bmatrix} and B = \begin{bmatrix} 3& 6\\2 &1 \end{bmatrix} , then A - B =$	$\begin{bmatrix} -3& -6\\-2 &-1 \end{bmatrix}$	$\begin{bmatrix} -5& -9\\-4 & -8 \end{bmatrix}$	$\begin{bmatrix} 8& 15\\6 &9 \end{bmatrix}$	$\begin{bmatrix} 2& 3\\2 & 7 \end{bmatrix}$	
+q-d4a5ca996b9f06	3	$If A= \begin{bmatrix} 1&2 \\ 3&4 \\ \end{bmatrix} and B= \begin{bmatrix} 5& 6\\ 7&8 \\ \end{bmatrix}, then A+B is$	$\begin{bmatrix} 8&2 \\ 4& 6\\ \end{bmatrix}$	$\begin{bmatrix} 5& 2\\ 3&4 \\ \end{bmatrix}$	$\begin{bmatrix} 6& 8\\10 & 12\\ \end{bmatrix}$	$\begin{bmatrix} 5&4 \\ 6& 4\\ \end{bmatrix}$	
+q-8f362117106dcc	3	Which is the example of skew symmetric matrix?	$\begin{bmatrix} 0&-7 \\ 7&0 \\ \end{bmatrix}$	$\begin{bmatrix} 1& 2\\ 3&4 \\ \end{bmatrix}$	$\begin{bmatrix} 2&5 \\ 5&7 \\ \end{bmatrix}$	$\begin{bmatrix} 1& 0\\ 0& 1\\ \end{bmatrix}$	
+q-35165b63045e2e	3	The commutative law of addition of matrices is:	A + O = O + A	A + (-A) = (-A) + A = O	A + B = B + A	A + (B + C) = (A + B) + C	
+q-2adff0b6540353	3	What is the type of the matrix B = $\begin{bmatrix} 4\\9 \\9 \end{bmatrix}?$	Identity	Square	column	row	
+q-45821823e15740	3	What is the type of the matrix A= $\begin{bmatrix} 5&0 \\ 0&5 \\ \end{bmatrix}?$	row	scalar	null	rectangular	
+q-8226615ae9f1cb	3	A = [3 5 0] is a ______ matrix.	row	square	column	null	
+q-69cb09a684c96e	3	$If A = [5 3] and B = \begin{bmatrix} -2\\1 \end{bmatrix} then AB =$	[-7]	[-13]	[7]	[13]	
+q-fa62bd0e3197f7	3	If A = [3 5] then which of the following B is such that AB is possible?	$\begin{bmatrix} 1\\1 \end{bmatrix}$	$\begin{bmatrix} 1& 2\\1 &2 \end{bmatrix}$	c)	All of these	
+q-14ed583483bfd2	3	What is the order of the matrix $\begin{bmatrix} 1&0 \\ 0& 1\\ 1& 1\\ \end{bmatrix}?$	3-by-2	3-by-3	2×2	6	
+q-e276724c41a0a3	3	If A = $\begin{bmatrix} -1& 2\\0 &-5 \end{bmatrix} , then its additive inverse is -A =$	$\begin{bmatrix} 1& -2\\0 &5 \end{bmatrix}$	$\begin{bmatrix} -1& -2\\0 &-5 \end{bmatrix}$	$\begin{bmatrix} 1& 2\\ 0& 5 \end{bmatrix}$	$\begin{bmatrix} -1&2/5 \\0 &-1/5 \end{bmatrix}$	
+q-4287a9ebdb724e	3	If A = [a b c] and B = $\begin{bmatrix} d\\e\\f \end{bmatrix} then order of BA is:$	3-by-3	1-by-1	1-by-3	3-by-1	
+q-6c73de0932b506	3	$\begin{vmatrix} 3 & 8 \\ 0 & 2 \end{vmatrix} = ______ \begin{vmatrix} 3 & 8 \\ 0 & 2 \end{vmatrix}$	0	6	8	13	
+q-13c851727abcb5	3	Inverse of the identity matrix I = $\begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix} is:$	$\begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}$	$\begin{bmatrix} -1 & 0 \\ 0 & -1 \end{bmatrix}$	$\begin{bmatrix} 0 & -1 \\ -1 & 0 \end{bmatrix}$	$\begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}$	
+q-6ca8ea8e927bff	3	A matrix has order 3 by 2. How many elements are in each column?	3	2	1	4	
+q-e866dceac199e0	3	$\begin{bmatrix} 2\\-1 \end{bmatrix} =$	[2 -1]	$\begin{bmatrix} -1\\2 \end{bmatrix}$	$\begin{bmatrix} 1 + 1 \\ 1 - 2 \end{bmatrix}$	both b and c	
+q-d89883187b4014	3	What is the value of $\begin{vmatrix} 0& -3\\ -2& 4\\ \end{vmatrix} ?$	4	10	6	-6	
+q-5a27a52f6900bf	3	If A = $\begin{bmatrix} a & c \\ b & d \end{bmatrix} then its determinant is |A| =$	ad + bc	ad - bc	a + b + c + d	none of these	
+q-bee18c00b084f7	3	$If A = \begin{bmatrix} 4\\4 \end{bmatrix} and B = [2 5] then BA =$	[28]	[-12]	[12]	$\begin{bmatrix} 8& 20\\ 8& 20 \end{bmatrix}$	
+q-c7e10ca2869579	3	The matrix [0] is:	identity matrix	square matrix	null matrix	both b and c	
+q-ff82b074a834ba	3	$B = \begin{bmatrix}2\\3\end{bmatrix} is a ______ matrix$.	identity	square	row	column	
+q-896a52d6614436	3	$If \begin{bmatrix}a+2\\3\end{bmatrix} = \begin{bmatrix}7\\3\end{bmatrix} , then a =$	3	7	5	6	
+q-d7fc5397741ff0	3	If matrix A is of size 3×2 and matrix B is of size 3×2, what is the size of resulting matrix A+B?	3×2	6×4	2×3	3×3	
+q-d9713642213e2c	3	Formula to find inverse of the matrix A is A-1:	$\frac{1}{\vert{}A\vert{}}Adj.A$	$\frac{1}{\vert{}A\vert{}}At$	At	Adj.A	
+q-97c0ad018d1bf8	3	Which of the following is a null matrix?	[0]	$\begin{bmatrix} 0\\0 \end{bmatrix}$	$\begin{bmatrix} 0& 0\\0 &0 \end{bmatrix}$	all of these	
+q-4a754ae8b1101d	3	Which pair of matrices is conformable for multiplication?	$\begin{bmatrix}1&2\\3&4\\ \end{bmatrix} [3 4]$	$\begin{bmatrix}2&3\\4&3\\ \end{bmatrix}$	$[1 2] \begin{bmatrix}1&2\\3&4\\ \end{bmatrix}$	$[1 2 3] \begin{bmatrix} 1\\2 \\3 \end{bmatrix}$	
+q-1fd30eabf28502	3	Which of the following is skew symmetric?	$\begin{bmatrix} 1 & 2 \\ -2 & -1 \end{bmatrix}$	$\begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}$	$\begin{bmatrix} 0 & 2 \\ -2 & 0 \end{bmatrix}$	none of these	
+q-aacc36c9eb5151	3	The additive inverse of [5 -7] is:	$\begin{bmatrix} -5\\7 \end{bmatrix}$	$\begin{bmatrix} 5\\-7 \end{bmatrix}$	[5 -7]	[-5 7]	
+q-9a94e01784a144	3	$\begin{vmatrix}3&1\\0&4\\ \end{vmatrix} =$	-11	13	12	11	
+q-14b7461fb2dba8	3	Which of these is a 2×2 matrix?	[1 2]	$\begin{bmatrix} 1&2 \\4 & 0\\ \end{bmatrix}$	$\begin{bmatrix}1&3&5\\2&4&6\\ \end{bmatrix}$	$\begin{bmatrix} 1\\ 2\end{bmatrix}$	
+q-8f34655a5fa569	3	A matrix A is called skew-symmetric if:	Aᵗ = A	Aᵗ = -A	$Aᵗ = \frac{1}{A }$	$Aᵗ = \frac{-1}{A }$	
+q-fc32be688bf10d	3	$If A = \begin{bmatrix} 3 \\ 4 \end{bmatrix}, B = \begin{bmatrix} -4 \\ -3 \end{bmatrix} then A + B =$	$\begin{bmatrix} -1 \\ -1 \end{bmatrix}$	$\begin{bmatrix} 1 \\ 1 \end{bmatrix}$	$\begin{bmatrix} -1 \\ 1 \end{bmatrix}$	$\begin{bmatrix} 1 \\ -1 \end{bmatrix}$	
+q-f9a313647d282a	3	Transpose of the matrix A= $\begin{bmatrix} -7\\ 3\\ 2\end{bmatrix} is:$	[-7 3 2]	[2 -7 3]	$\begin{bmatrix} 2\\ 3\\ -7\end{bmatrix}$	$\begin{bmatrix} 2& 3\\ 3&-7 \\ \end{bmatrix}$	
+q-c51f2bb9b33c01	3	Which of the following is an algebraic operation on matrices?	Multiplication of a matrix by a scalar	Addition or subtraction of two matrices	Multiplication of two matrices	All of these	
+q-99f08c18cec27b	3	Negative of the matrix $\begin{bmatrix} 2& -2 \end{bmatrix} is:$	[2 2]	[-2 -2]	[-2 2]	$\begin{bmatrix} \frac{1}{2} &\frac{-1}{2} \end{bmatrix}$	
+q-60f27131728cc8	3	Determinant of the matrix A = $\begin{bmatrix} 2 \\ 3 \end{bmatrix} is:$	1	5	6	could not defined	
+q-c9503e814333e1	3	$If A = \begin{bmatrix} 3& 5\\ -3& -5 \end{bmatrix} and O = \begin{bmatrix} 0& 0\\ 0& 0 \end{bmatrix} , then A + O =$	$\begin{bmatrix} 3& 5\\ -3& -5 \end{bmatrix}$	$\begin{bmatrix} 6& 10\\ -6& -10 \end{bmatrix}$	$\begin{bmatrix} -3& -5\\ 3& 5 \end{bmatrix}$	$\begin{bmatrix} -6& -10\\ 6& 10 \end{bmatrix}$	
+q-970fa886a6e07f	3	$If A= \begin{bmatrix} 5& 7\\ 0& -4\\ \end{bmatrix} and B= \begin{bmatrix} 1& 0\\0 & 1\\ \end{bmatrix} , then AB is$	$\begin{bmatrix} 7& 5\\4 &0 \\ \end{bmatrix}$	$\begin{bmatrix} 0& -4\\ 5& 7\\ \end{bmatrix}$	$\begin{bmatrix} 5& 7\\0 &-4 \\ \end{bmatrix}$	$\begin{bmatrix} -5& -7\\ 0& 4\\ \end{bmatrix}$	
+q-3f0c88c81282c3	3	Determinant of the matrix A = $\begin{bmatrix} 3 & 0 \\ 0 & 0 \end{bmatrix} is:$	0	1	3	could not defined	
+q-17a93cce5c42c2	3	Transpose of the matrix [2] is:	[2]	[1]	[0]	$\left [ \frac{1}{2 } \right ]$	
+q-9cf2c64f1cda83	3	$If A = \begin{bmatrix} 2& 3\\4 &1 \end{bmatrix} and I = \begin{bmatrix} 1& 0\\ 0& 1 \end{bmatrix} then AI =$	$\begin{bmatrix} 2& 3\\4 &1 \end{bmatrix}$	$\begin{bmatrix} 2& 0\\0 &1 \end{bmatrix}$	$\begin{bmatrix} 3& 3\\4 &2 \end{bmatrix}$	none of these	
+q-eb1f15969c339f	3	Which of the following is a singular matrix?	$\begin{bmatrix} 4& 10\\ 2& 5\\ \end{bmatrix}$	$\begin{bmatrix} 1&2 \\5 & 7\\ \end{bmatrix}$	$\begin{bmatrix} 4& 3\\10 & 5\\ \end{bmatrix}$	$\begin{bmatrix} 1& 0\\ 0& 1\\ \end{bmatrix}$	
+q-445b75c5a8f32c	3	$If A = \begin{bmatrix} 6& -2\\ 0& 3\end{bmatrix}, then Aᵗ =$	$\begin{bmatrix} 6& -2\\ 0& 3\end{bmatrix}$	$\begin{bmatrix} 3& -2\\0 &6 \end{bmatrix}$	$\begin{bmatrix} 6& 0\\-2 &3 \end{bmatrix}$	$\begin{bmatrix} 3& 0\\-2 &6 \end{bmatrix}$	
+q-1404cf13fff4c2	3	The additive inverse of matrix A = $\begin{bmatrix} 1& 0\\-3 &2 \\ \end{bmatrix} is$	$\begin{bmatrix} 2& 0\\3 &1 \\ \end{bmatrix}$	$\begin{bmatrix} -1& 0\\3 &-2 \\ \end{bmatrix}$	$\begin{bmatrix} -1& 2\\3 &0 \\ \end{bmatrix}$	$\begin{bmatrix} -1& 0\\+3 &2 \\ \end{bmatrix}$	
+q-53dbf1b0c0af14	3	Which of the following is a square matrix?	[1 1]	[1]	$\begin{bmatrix} 1\\1 \end{bmatrix}$	none of these	
+q-51fc0f7bd5be5c	3	Order of the matrix $\begin{bmatrix} 5 & 2 & 1 \\ 0 & -1 & 2 \end{bmatrix} is:$	6	2-by-3	3-by-2	5	
+q-26732604506c0d	3	In the matrix A = [1 2 3], how many columns are there?	1	2	3	4	
+q-5c0cb413270cce	3	Adjoint of a matrix A = $\begin{bmatrix} 1 & -1 \\ 2 & 0 \end{bmatrix} is:$	$\begin{bmatrix} 1 & -1 \\ 2 & 0 \end{bmatrix}$	$\begin{bmatrix} 2 & 0 \\ 1 & -1 \end{bmatrix}$	$\begin{bmatrix} 1 & 2 \\ -1 & 0 \end{bmatrix}$	$\begin{bmatrix} 0 & 1 \\ -2 & 1 \end{bmatrix}$	
+q-51802e55e6ddab	3	$If \begin{bmatrix} a + 2 \\ 2 + 1 \end{bmatrix} = \begin{bmatrix} 7 \\ 3 \end{bmatrix} then a =:$	3	5	both a and b	not possible	
+q-c25676ffea821e	3	Which of the following is a row matrix?	$\begin{bmatrix} 2\\1 \end{bmatrix}$	[3 5 1]	$\begin{bmatrix} 2& 1& 5\\-1 &-1 &0 \end{bmatrix}$	both a and b	
+q-e1bc5ab2c968d0	3	Which of the following is not a matrix?	$\begin{bmatrix} 2& 4\\ -1& 7\end{bmatrix}$	$\begin{bmatrix} 3& 7& 0\\-2 &1 &-1 \end{bmatrix}$	$\begin{bmatrix} 5& 2\\ 3 \end{bmatrix}$	both (b) and (c)	
+q-947a0ca410ef2f	3	$If A =\begin{bmatrix} 2& 1\\ 3& 7 \end{bmatrix}, then 2A =$	$\begin{bmatrix} 4& 2\\ 3& 7 \end{bmatrix}$	$\begin{bmatrix} 2& 1\\ 6& 14 \end{bmatrix}$	$\begin{bmatrix} 4& 2\\ 6& 14 \end{bmatrix}$	Both (a) and (b)	
+q-e50d50fe00150e	3	What is the type of the Matrix A = [-7 0 4]?	row	square	null	column	
+q-850e825e72e6b2	3	If A =$\begin{bmatrix} 3& 5\\1 &2 \\0 & 0 \end{bmatrix} , then which of the following is conformable for addition with A?$	$\begin{bmatrix} 2& 1\\ 3& 5 \end{bmatrix}$	b)	c)	All of these	
+q-f749756010217d	3	The matrix $\begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix} is of the type:$	diagonal	scalar	identity	all of these	
+q-08c6cb2cb6f62e	3	Which of the following is a symmetric matrix?	$\begin{bmatrix} 3 & 4 \\ -4 & 1 \end{bmatrix}$	$\begin{bmatrix} 0 & 4 \\ -4 & 0 \end{bmatrix}$	$\begin{bmatrix} 3 & 4 \\ 4 & 1 \end{bmatrix}$	all of these	
+q-da7b01dde0ed0e	3	If A = [a b c] and B = $\begin{bmatrix} d\\e\\f \end{bmatrix} then order of AB is:$	3-by-3	1-by-1	1-by-3	3-by-1	
+q-21fba6a444fb78	3	What is the additive inverse of $\begin{bmatrix}3\\4\end{bmatrix}?$	$\begin{bmatrix}-1\\1\end{bmatrix}$	$\begin{bmatrix}3\\4\end{bmatrix}$	$\begin{bmatrix}-3\\-4\end{bmatrix}$	$\begin{bmatrix}-3\\4\end{bmatrix}$	
+q-0fd9a8405c1c0a	3	Transpose of the matrix $\begin{bmatrix} a& b\\c &d \end{bmatrix} is:$	$\begin{bmatrix} a& b\\c &d \end{bmatrix}$	$\begin{bmatrix} a& c\\b &d \end{bmatrix}$	$\begin{bmatrix} d& b\\c &a \end{bmatrix}$	$\begin{bmatrix} d& c\\b &a \end{bmatrix}$	
+q-a41f1d83249e99	3	$A = \begin{bmatrix} x & 6 \\ 5 & 15 \end{bmatrix} is singular if x =$	0	1	2	not possible	
+q-4c5285b0a44130	3	What is the entry of the first row and second column of matrix $\begin{bmatrix} 1&7 \\ 4&3 \\ \end{bmatrix}?$	7	1	4	3	
+q-277801c3197edc	3	If A is of order m-by-n and B is of order n-by-f then AB is of order:	n-by-n	f-by-m	m-by-f	none of these	
+q-5412dcca698d2b	3	Which is the order of a rectangular matrix?	1 × 3	3 × 3	2 × 2	1 × 1	
+q-76eb4991bb2b01	3	Which of the following is the additive identity for a 3-by-3 matrix?	[ 0 ]	$\begin{bmatrix} 0& 0\\ 0& 0 \end{bmatrix}$	c)	[0 0 0]	
+q-1d3e6e70f12d47	3	How many columns are in a 2 by 3 matrix?	2	3	1	4	
+q-ef85c22a659c49	3	Find the value of a if $\begin{bmatrix} a+b\\2 \end{bmatrix} = \begin{bmatrix} 7\\2 \end{bmatrix} and b=3$	2	4	7	9	
+q-7f84436ebc2ba0	3	If A=[-3 7] and B= $\begin{bmatrix} -4\\ -11\end{bmatrix}, the order of AB will be:$	1 by 2	2 by 2	1 by 1	2 by 1	
+q-46994aa3fa2eca	3	Multiplicative identity of matrix $\begin{bmatrix} 2& 3\\4 &5 \\ \end{bmatrix} is$	$\begin{bmatrix} 1& 0\\ 0&1 \\ \end{bmatrix}$	$\begin{bmatrix} -2& -3\\-4 & -5\\ \end{bmatrix}$	$\begin{bmatrix} 5& -3\\ -4& 2\\ \end{bmatrix}$	$\begin{bmatrix} 2& 2\\ 0&0 \\ \end{bmatrix}$	
+q-5447ec96577164	3	In the matrix $\begin{bmatrix} 1&2 \\3 &4 \\ 5&6 \\ \end{bmatrix}, how many rows are there?$	6	3	2	4	
+q-38a8d6d9a3352f	3	For which multiplicative inverse is not possible?	$\begin{bmatrix} 1& 2\\ 3&4 \\ \end{bmatrix}$	$\begin{bmatrix} 5& 6\\7 & 8\\ \end{bmatrix}$	$\begin{bmatrix} 7& 14\\ 2& 4\\ \end{bmatrix}$	$\begin{bmatrix} a& d\\ c& d\\ \end{bmatrix}$	
+q-da4706dbaee25c	3	$If A = [5 3] and B = \begin{bmatrix} -2\\1 \end{bmatrix} then BA =$	[-7]	$\begin{bmatrix} 5& 3\\ -2& 1 \end{bmatrix}$	$\begin{bmatrix} -10& -6\\5 &3 \end{bmatrix}$	none of these	
+q-eb824c30fc01d1	3	Which is the order of a square matrix?	1 × 3	3 × 2	3 × 3	3 × 1	
+q-8e8c9cfaff46b4	3	$AA-1 = _______ if A = \begin{bmatrix} 4& 9\\ 2& 5\\ \end{bmatrix}$	$\begin{bmatrix} 1&0 \\0 & 1\\ \end{bmatrix}$	$\begin{bmatrix} -4& -9\\-2 & -5\\ \end{bmatrix}$	$\begin{bmatrix} 1& 1\\1 &1 \\ \end{bmatrix}$	$\begin{bmatrix} 5& -9\\ -2&4 \\ \end{bmatrix}$	
+q-a0ee0073e7cdf1	3	What is product of [1 2] $\begin{bmatrix} 5\\0 \end{bmatrix} ?$	[0]	[7]	[5]	[5 0]	
+q-207bbfdc26b671	3	$If \begin{bmatrix} x&5 \\ 0& 2\\ \end{bmatrix} = \begin{bmatrix} 3& 5\\ 0&y \\ \end{bmatrix}, what is x?$	0	5	1	3	
+q-eaa637969f5ddb	4	If f(x) = x² + 3x + 1, what is the value of f (-2)?	1	-1	11	0	
+q-cb48e0dd391347	4	Who introduced the word 'function' in a mathematical context?	Isaac Newton	Rene Descartes	Gottfried Wilhelm Leibniz	Albert Einstein	
+q-f3ddfc4d1a6572	4	How is a function from set X to set Y mathematically written?	f = X + Y	f: Y → X	f: X → Y	f: X - Y	
+q-b4d0fb3e772c99	4	A function f from X to Y is represented by.	f: XY	f: X →Y	f: Y → X	$f : \frac{X}{Y}$	
+q-ec2c0c4f5116cc	4	What is the name given to the set X in the function f: X → Y.	Range	Co-domain	Domain	Variable	
+q-1c7bdfa8584002	4	The point where the graph changes direction is called.	Domain	Range	vertex	function	
+q-34231f2b6cab7a	4	If f(x) = x3+1, then f −1(9) will be.	3	730	8	2	
+q-be710d5f5b9646	4	If f(x) = 2x + 3 and g(x) = x + 1, then f(x) + g(x) =	3x	3x + 4	4	2x2 + 3	
+q-6aeb11a158720a	4	If f(x) = x + k and g(x) = − 3 − x, what is value of k if f(x) + g(x) = 4.	12	7	9	−3	
+q-d2bc93aedbf71f	4	What is the value of f($\sqrt{3}) for function f(x) = (x+1)²?$	$(\sqrt{3})2$	$4+2\sqrt{3}$	$3+4\sqrt{2}$	$3+\sqrt{3} \sqrt{2}$	
+q-5a773b0e9bf876	4	The solution of ∣3x∣=15 is:	x = 5, x = − 5	x = 15	x = 5	x = 18, x = 12	
+q-9956bca2c89907	4	If f(x) = x² and g(x) = 2x − 1, the value of (f − g) (x) is:	x² + 2x + 1	− x² + x +1	x² − 2x − 1	x² − 2x + 1	
+q-fe75177fcd242c	4	If f(x) = x² − 1 and g(x) = x + 1, what is value of ($\frac{f}{g})(x)?$	x² − x	x+1	x − 1	x³ − 1	
+q-8d208572330a92	4	Domain of f= _______________.	f ⁻¹ (x)	inverse (fx)	Range of f −1	x = y	
+q-7cda3c19c09d86	4	The solution set of 3x2 - 9 = 0 is:	{3}	{±3}	${\pm\sqrt{3}}$	${\sqrt{3}}$	
+q-6f9e5eb5862085	4	$If (x) = x2 - 4 , g(x) = x + 2 , x \neq -2 , then =$	a)	b)	x - 2	x + 2	
+q-107ee7559d06a3	4	If f(x) = x³ + y³ and g(x) = x + y, what is value of $\frac{f\left ( x\right )}{g\left ( x\right )}?$	x² + xy + y²	x² − xy + y²	(x + y)³	(x − y)³	
+q-d378a92bd997c8	4	The solution of equation ∣x∣=7 is:	-7 only	7 only	7 and −7	No solution	
+q-d27ff141f0a274	4	If f(x) = 5x + 2, h(x) = 2x - 2, then f(x) - h(x) =	3x	5x2 - 4	3x + 4	-3x - 4	
+q-d93b6eb80ccfc2	4	$If f(x) = 10x³ and g(x) = 5x, what is \frac{f(x)}{g(x)}?$	2x²	10x⁴	50x⁴	10x²	
+q-a95d717bf13f89	4	If f(x) = 3x + 2 and g(x) = x − 5, what is (f + g) (x)?	3x² − 13x − 10	2x + 7	4x − 3	4x + 3	
+q-f565e463b79213	4	If f(x) = - 3x - 7, g(x) = x3, then what is (fog) (x)?	3x + 7	x³ - x -7	-3x³ - 7	3x³ + 7	
+q-459105fb08e3e4	4	If f(x) = $\frac{5x-6}{3}, then what is the value of f(3) ?$	- 1	3	9	15	
+q-35b27de80d3d30	4	If f(x) = x3, then f(-2) =	-8	8	4	-6	
+q-bd207368e3f494	4	Graph of the function f(x) = ax2 + bx + c is of the form of ∪ if:	a < 0	a = 0	a > 0	Both A and B	
+q-1be62ac6b3f3db	4	Which ordered pair is not correct for the graph of function f(x) = |x-1|	(3, 2)	(-5, 6)	(− 9, 10)	(- 6, - 7) d)	
+q-e3138c647186b7	4	If f(x) = x + 4 and g(x) = x − 4, what is (f·g) (x)?	x² − 16	2x	x²+16	2x² − 8x − 16	
+q-b9380d73919538	4	Domain of f −1= ________________.	Domain of f	Range of f	Domain f −1	Range of (y)	
+q-48da62b1ed683e	4	It g(x) = x2, then value of (gog) (x)?	x³	x⁵	x⁴	x⁶	
+q-4166e5faf2fca2	4	The solution set of ∣3x−6∣≥9	x<1 or x<−5	x=1,5	x < 1 or x > -5	x≤−1 or x>5	
+q-59746deaa0037a	4	Solution for: 2∣x∣−4<6 is:	x<5	− 5 < x < 5 b)	x<1 or x>5	−1<x<1 d)	
+q-156a471c1c9d4f	4	If f(x) = 5x+1 and g(x) = - 3x + 7. Then value of f(x) + g(x) is:	2x + 8	8x + 8	2x − 8	15x + 8	
+q-4cc3664e65538c	4	If f(x) = x+5, then value of (fof) (x) is:	x + 10	x - 10	x - 25	x + 25	
+q-8ee5c965d11f2b	4	If f(x) = x3 and g(x) = x2+4, the value of (gof) (x) is:	x3 + 3	x6 - 6	x2 - 4	x6 + 4	
+q-ca95f92a8a9cab	4	(fog) (x) =	(f + g) (x)	(f - g) (x)	f(g(x))	$f(x) \div g(x)$	
+q-4c35e7f7026c41	4	If f(x) = 3x + 1, g(x) = 2x, then g(x) × f(x) =	6x + 2x	5x2 + 1	x + 1	6x2 + 2x	
+q-a6580e49c8681a	4	If f(a) = 5 the 5 is called ____________ of the function.	f⁻¹	domain	image	power	
+q-423d10a181c13f	4	If f(x)=2x+3, g(x)=x2, then value of (fog) (x) is:	2x² + 3	2x + 3	x² + 3	2 - x + 3	
+q-be50446b1543b3	5	If a function is both one-to-one and onto, then it is called:	single function	bijective function	negative function	into function	
+q-53712593e1d0af	5	One-to-one function is also called:	injective	bijective	negative	continuous	
+q-9407274b1446c1	5	Which is the vertex form of an absolute value function?	g(x)= - a∣hx∣	g(x) = - a |x| + k	g(x) = a |x - h| + k	$g(x) = |x - h| \times k$	
+q-eb9220c84c2a7e	5	The inverse of the function f(x)=2x−5 is:	$f -1 (x) = \frac{1}{2x-5}$	$f - (x) = \frac{x-5}{2}$	f - (x) = 5X + 2	$f -1 (x) = \frac{x+5}{2}$	
+q-370bad364af01a	5	What is the simplified form of $\frac{1}{15a^{2}c^{2}} \times \frac{3ac}{4l} ?$	20 acl	$\frac{1}{20acl}$	$\frac{3ac}{9acl}$	$\frac{15a^{2}c^{2}}{12ac}$	
+q-85153b52f92bb5	5	Lowest form of $\frac{4a}{a^{3}-a} is$	$\frac{4}{a^{2}+1}$	$\frac{4}{a^{2}-1}$	$\frac{4a}{a+1}$	$\frac{1}{\left ( a+1\right )\left ( a-1\right )}$	
+q-3f785af7a12002	5	Lowest form of $\frac{x^{2}+7x+10}{x^{2}-4} is:$	$\frac{x+5}{x+2}$	$\frac{x-5}{x-2}$	$\frac{7x+10}{x+2}$	$\frac{x+5}{x-2}$	
+q-010820d6356c8c	5	There is no inverse of B if.	|B| = -1	|B| = 4	|B| = 0	|B| = 10	
+q-f60471422e43e5	5	Lowest form of $\frac{3a^{2}b}{24b} is:$	$\frac{8a^{2}b}{a}$	$\frac{a^{2}}{8}$	$\frac{15}{16} b$	$\frac{24a}{8b}$	
+q-4daf8159760105	5	A function has an inverse if and only if it is:	only onto	only into	only one to one	one to one and onto	
+q-5698094bf5dbe3	5	Lowest form of $\frac{m^{2}-n^{2}}{m+n} is:$	m3 - n3	(m+n)(m−n)	m−n	$\frac{\left ( m-n\right )\left ( m-n\right )}{m+n}$	
+q-575c117144af15	5	What is the lowest form of $\frac{a+11}{a^{2}-121}$	(a+1)(a−1)	$\frac{1}{a+11}$	$\frac{1}{a-11}$	$\frac{a+1}{a-11}$	
+q-8f2825099ea8b0	5	$\frac{27x^{2}y}{2x+4y} is a type of expression$	an algebraic fraction	polynomial	equation	inequality	
+q-2d3dce4d9ddb39	5	What is the shape of the graph of an absolute value function?	U-shaped	V-shaped	L-shaped	M-shaped	
+q-f2b4e311f29618	5	Lowest form of $\frac{18a^{2}bc^{2}}{12ac} is$	$\frac{3}{2}$	$\frac{18b}{12}$	$\frac{3abc}{2}$	$\frac{9abc}{6}$	
+q-83addae4f81216	5	$The expression \frac{2x-1}{x^{2}+4} is$.	a polynomial	an algebraic fraction	a numerical fraction	an equation	
+q-af6ed7884b6158	5	Which of these is an algebraic fraction?	ax + b = 0	$\frac{3x}{x-x}$	$\frac{3y}{x}$	ax2 - bx +c = 0	
+q-18a73acaa61bb9	5	What is the lowest form of $\frac{6x^{2}y+8xy}{2xy} ?$	3x + 4	$\frac{3xy+4xy}{2}$	$\frac{2xy}{2xy}$	6x+8y	
+q-1a369ca84f6873	5	What is the lowest form of $\frac{c^{3}-d^{3}}{c-d}$	$\frac{\left ( c+d\right )\left ( c-d\right )}{c-d}$	(c - d)2	c - d	c2 + cd + d2	
+q-cad701f72753cd	5	What is the simplified form of $\frac{3x^{2}-3xy}{z} \div \frac{3x}{m} ?$	$\frac{3x-4y}{zm}$	$\frac{12x^{2}y}{mz}$	$\frac{m\left ( x-y\right )}{z}$	$\frac{9xy - x}{m}$	
+q-1c701c1281fa9c	6	Simplify $\frac{5x+10}{x+2} provided$	5	x + 5	10	5x	
+q-1436c2eb4e7c84	6	The new vertex of point A(-4,2) by a translation vector 7i + 2j is:	(-3, -4)	(3,4)	(-4, 2)	(7,2)	
+q-7dc5c24438f0d1	6	Magnitude of a null vector is:	0	1	2	3	
+q-fdd695ff0dc125	6	The position vector of point P(3, -2) with respect to O is:	3i + 2j	3i - 2j	-3i + 2j	2i - 3j	
+q-56e22ef3273330	6	What is the simplified forn $\frac{3x}{4y}\div \frac{3x}{8y} ?$	$\frac{9x^{2}}{32y^{2}}$	$\frac{3x}{8y}$	$\frac{x}{y}$	2	
+q-37030d3be36481	6	$\frac{1}{1 + i} = ______ \frac{1}{1 + i}$	$\frac{1 + i}{2}$	$\frac{1 - i}{2}$	$\frac{-1 - i}{2}$	$\frac{-1 + i}{2}$	
+q-04385c1d51ea36	6	If the distance travelled by a toy car is given by d = t2 - 0.5t, then the distance travelled when t = 1 is d =	0	0.5	1	1.5	
+q-57c825630c3f18	6	Degree of the polynomial 3x2 + 5x3 − 2x + 1 is:	2	3	5	None of these	
+q-e8598df66462df	6	If two vectors a and -a are added, then resulting vector is:	Null vector	Unit vector	Position vector	Negative of vector	
+q-3c795166b2240d	6	$If A= \frac{1}{2} hb then h = ___________?$	$\frac{A}{2b}$	$\frac{2A}{b}$	2Ab	$\frac{b}{2A}$	
+q-9d8a7b11d79c78	6	If y = 3x − 5 then x is:	3y + 5	$\frac{y-5}{3}$	$\frac{y+5}{3}$	$\frac{y}{3} + 5$	
+q-60377016536852	6	Translation of a vector gives us a ________?	Vector	Scalar	Null vector	Unit vector	
+q-d36fad191e8bc8	6	If a, b and c are the three sides of a triangle, then S for area is:	$s = \frac{a+b-c}{2}$	$s = \frac{a+b+c}{2}$	2s = a-b+c	$s = \frac{-a+b+c}{2}$	
+q-4d7e9c74e7fcfe	6	$\frac{2}{c}+\frac{3}{f} = ______$	$\frac{5}{c+f}$	$\frac{2c-3f}{cf}$	$\frac{2f+3c}{cf}$	$\frac{6}{c+f}$	
+q-1d23607c674405	6	If Z = 2 + 3i then 4Z =	8 + 3i	2 + 12i	8 + 12i	2 + 3i	
+q-999d3b08bf08b3	6	If A (4, 7), B (3, 9), then slope of AB is:	2	$\frac{7}{2}$	- 2	$\frac{2}{3}$	
+q-15e4fa79a0970d	6	An equation of the form $\frac{5}{x}+\frac{1-x}{3} = \frac{1}{6x} is called$	radical equation	reciprocal equation	fractional equation	exponential equation	
+q-12d56a2097cd27	6	If A = [3 4], B = [7 8], then A + B =	[11 11]	[10 12]	[24 28]	[21 32]	
+q-638db96ccf1910	6	By adding (4 + 5i) and (- 6 + 7i). we get:	- 6 + 12i	- 10 + 12i	10 + 12i	- 2 + 12i	
+q-afd3d9628d147b	6	If A=[2 3 -7] and B=[4 5 -3], then B − A is	[2 1 10]	[2 2 4]	[3 4 5]	[2 2 -5]	
+q-4e2be5d0ae4b4b	6	Which value of x makes $\frac{x-5}{x^{2}-5} undefined?$	5 only	- 5 only	5 and - 5	0	
+q-5443783bc18d01	6	Simplified form of $\frac{3x+1}{5}+\frac{2x+3}{5} is$	5x + 4	$\frac{5x+4}{25}$	$\frac{5x+4}{5}$	$\frac{5x+4}{10}$	
+q-fa380308e6f248	6	If A = [2 5] and B = [3 4] then A - B =	[5 9]	[-1 1]	[1 -1]	[-5 -9]	
+q-e800edfccc452e	6	In which direction is a bearing always measured?	Counter – Clockwise	Towards nearest pole	Clockwise	Depend on position	
+q-18975feafe4376	6	$If x2 = \frac{3}{2} then x = ______________ ?$	$\frac{3}{2}$	$+ \sqrt{\frac{3}{2}}$	$- \sqrt{\frac{3}{2}}$	$\pm \frac{\sqrt{6}}{2}$	
+q-f767ce241b441e	6	If Σx² = 100, n = 20 and x̄ = 2, then σ² =?	1	2	3	4	
+q-74be256aed6105	6	A quantity having magnitude only is called:	Scalar	Vector	Non-Physical	None	
+q-5fb2eb478f5651	6	Which of the following is a liner equation?	3x + 4y = 1	$x - \frac{1}{2 }y + 25z = 3$	xy = 1	both a and b	
+q-d6d89d3caa1b82	6	Vector from point P(3, 4) to origin is:	3i + 4j	-3i + 4j	-3i - 4j	3i - 4j	
+q-4b14cce544a156	6	Degree of the polynomial 4x3 + 5x2 + 2x⁻1 is:	4	3	-1	This is not a polynomial	
+q-7fa29b4be3eb65	6	If f(x) = $\frac{x^{2}+x}{6} , what is the value of f(3)?$	2	3	9	6	
+q-d7d4ece28606bd	6	w = ____? if V= u + aw:	V - u - a	$\frac{a}{V-u}$	$\frac{V+u}{a}$	$\frac{V-u}{a}$	
+q-6e1874ab8ef3ec	6	If a=λb, then a and b are in opposite direction if:	λ<0	λ>0	λ=1	λ=0	
+q-f97d26bbcf6775	6	The lowest form $\frac{x^{2}-16}{x^{2}+8x+16} is:$	$\frac{1}{8x}$	-1	$\frac{x-4}{x+4}$	$\frac{x+4}{x-4}$	
+q-22c2d423e02b16	6	If z = 3 + 5i then 3z = __________________	9 + 15 i	6 + 8i	3 - 5i	9 + 25i2	
+q-b42bcdce3ba58d	6	i2 + i4 = ____	-1	0	1	2	
+q-db7b212ee61050	6	An example of vector quantity is:	Velocity	Mass	Time	Volume	
+q-b131893b09a728	6	If I = PRT, then T is:	IPR	$\frac{IR}{P}$	PRT	$\frac{I}{PR}$	
+q-d9961c59bbd3f1	6	A vector having magnitude 1, is called:	equal vector	parallel vector	unit vector	zero vector	
+q-9a13a94ff079cb	6	If α = 70°, β = 40° then γ = –?	80°	70°	60°	90°	
+q-e48bc408fd6a07	6	What is the value of tan0°?	1	- 1	0	$\frac{1}{2}$	
+q-6f98aaf14b43ef	6	"Which of the following is considered a ""cardinal direction"""	East (E)	NE	SE	NW	
+q-018c4d5304f05e	6	If y² = 4ax then x is:	y² = 4a	$\frac{y^{2}}{4a}$	$\frac{y^{2}}{a} = 4$	4ay² = 0	
+q-336f68770438a5	6	P(4, -4) lies in ______ quadrant.	first	second	third	fourth	
+q-73a51fe08ca2b8	6	$\frac{4}{x-3} - \frac{2}{x+1} = ______$	$\frac{2x+10}{\left ( x-3\right )\left ( x+1\right )}$	$\frac{2x-2}{\left ( x-3\right )\left ( x+1\right )}$	$\frac{2}{\left ( x-3\right )\left ( x+1\right )}$	$\frac{2x+2}{x^{2}-2x-3}$	
+q-7101710767fda2	6	$\frac{1}{i } = ______ \frac{1}{i }$	-i	i	$\sqrt{i}$	1	
+q-2e095fbe2f65cb	6	The formula to calculate mean is:	$\frac{\sum \left (x-\overline{x}\right )^{2}}{n}$	$\frac{\sum x^{2}}{n}$	$\frac{\sum x^{2}}{n}-\left ( \frac{\sum x}{n} \right )^{2}$	$\frac{\sum x}{n}$	
+q-5979f4f0cb9b6e	6	The lowest form of $\frac{xy}{x^{3}y-xy^{3}} is :$	$\frac{1}{x^{2}-y^{2}}$	$\frac{x^{3}y}{xy}$	$\frac{x}{x^{2}-y^{2}}$	$\frac{\left ( x-y\right )^{2}}{x+y}$	
+q-3bfab24620e0f2	6	The x-axis and y-axis meet at a point called:	Abscissa	Ordinate	Origin	Vertex	
+q-f630bff0d0760a	6	$If f(x) = \frac{1}{x}, what is f -1(x)?$	x2	$\frac{1}{x}$	- x	x	
+q-c7177c7809205b	6	If P = 2 (l+w), then w is?	$\frac{P-21}{2}$	l - w	$\frac{PI-w}{2}$	PIW	
+q-dad7e199997df8	6	If (3x+2)+4i=14-yi then x and y will be:	x = 4, y = 3	x = - 4, y = 4	x = 3, y = 4	x = 4, y = - 4	
+q-62190af19e501d	6	$2 - \sqrt{-4 } =$	2 + 2i	2 - 2i	2 + 4i	2 - 4i	
+q-fb273fb434ae32	6	If a = λb, then a and b are:	equal	parallel	perpendicular	non-parallel	
+q-7800707440c9ac	6	f −1(x) of f (x) = x2+3 is:	$\frac{x-3}{2}$	$\sqrt{x-3}$	$\sqrt{x+3}$	$\sqrt{\frac{x-3}{2}}$	
+q-4b2ff4dcdf6f4f	6	In which quadrant only tanθ and cotθ are positive?	I	II	III	IV	
+q-2261f090256317	6	A point lying in Quad-III is:	(- 2, 1)	(- 4, -1)	(2, 1)	(3, -1)	
+q-55d9b17737af55	6	Translation vector shows:	deformation	rotation	movement	enlargement	
+q-1b33a7ee4110fe	6	$\left ( \frac{5z-3i}{3-i} \right )^{-2} = ______$	$\left ( \frac{5z+3i}{3-i} \right )^{-2}$	$\left ( \frac{5z-3i}{3-i} \right )^{2}$	$\frac{3-i}{5z-3i}^{2}$	$\left ( \frac{3+i}{5z-3i} \right )^{-2}$	
+q-f60e33dd4638ef	6	Two vectors a and b having same length and direction are called:	Equivalent vectors	Equal vectors	Same vectors	Parallel vectors	
+q-8d28c8e5efa012	6	|At| = ______ |At|	|A|	-|A|	1	0	
+q-7727086cb05b41	6	i2 + i4 = ______ i2 +i4	-1	0	1	2	
+q-80ed2551c629ee	6	If [a b] = [3 7] then	a = 3, b = 7	a = 7, b = 3	a = 3, b = 3	a = 7, b = 7	
+q-9b6d1f9ac8f7b7	6	Which is not an rational expression:	$\frac{3x^{-2}}{y}$	$\frac{2x}{3y}$	$\frac{x+y}{x^{2}-y^{2}}$	$\frac{5ab}{10b}$	
+q-b243191109a2e9	6	$If P= \frac{1}{2} m(v₁² − v₂²) + mgt then t is:$	$\frac{2p-m\left ( v_{1}^{2}-v_{2}^{2} \right )}{2mg}$	$\frac{P}{mg} - \frac{1}{2}\left ( v_{1}^{2}-v_{2}^{2} \right )$	$\frac{2P+m\left ( v_{2}^{1}-v_{2}^{2} \right )}{2mg}$	$\frac{P-m\left ( v_{2}^{1}-v_{2}^{2} \right )}{mg}$	
+q-eb10b9ea64124f	6	Which of the following is not a polynomial?	$3x3 + 2x + \frac{1}{7 }$	$x2 + \frac{1}{x^{2}} + 2$	5x2y + yx2 + x1/2 y1/2	Both B and C	
+q-1f6c4ab749fd78	6	If the height of a projectile is given by h(t) = - 4t2 + 24t, at what values of t is it at ground level?	0	4	6	Both a and c	
+q-4223cbe22bdf58	6	"Which of the following is considered an ""ordinal direction""?"	North (N)	South (s)	West (w)	Sout – west (SW)	
+q-5c890ec68c705a	6	Magnitude of vector a=xi+yj is:	$\sqrt{x^{2}-y^{2}}$	$\sqrt{x^{2}+y^{2}}$	x² − y²	$\sqrt{x^{2}\underline{i}+y^{2}\underline{j}}$	
+q-c8175bf224a5d6	6	A reciprocal equation remains unchanged when x is replaced by:	$\frac{1}{x}$	$- \frac{1}{x}$	$\frac{1}{x^{2}}$	- x2	
+q-152e99c5281a7a	6	Magnitude of a unit vector is:	1	2	3	4	
+q-f86b91a4c5f151	6	$\frac{adj}{opp} = ______$	cotθ	tanθ	$\frac{1}{cot\theta }$	$\frac{1}{sin\theta }$	
+q-2c9aae31896cc3	6	$\frac{1}{a}-\frac{1}{b} = ______$	$\frac{a+b}{ab}$	$\frac{b-a}{ab}$	$\frac{1}{ab}$	$\frac{a}{b}\times \frac{b}{c}$	
+q-fec6fa08565ec3	6	The position vector of point P(-1,4) with respect O is:	-i + 4j	i - 4j	-i - 4j	i + 4j	
+q-ea418b52dd4c47	6	$If \overline{OB} = b, \overline{OA} = a, then \overline{AB} is:$	b - a	a - b	b + a	a + b	
+q-aa7c4f58b4d16c	6	(2 + 3i)2 = ____	25	13 − 12i	- 5 + 12i	-1	
+q-3ed57369b8e710	6	The point P(- 2, 1) lies in:	Quad-I	Quad-II	Quad-III	Quad-IV	
+q-2d0ec8990fdeca	6	(Aᵗ)ᵗ = ______ (Aᵗ)ᵗ	- A	- Aᵗ	A	I	
+q-6ab85f667eb159	6	$If A (x1, y1) and B (x2, y2) the slope of \overline{AB} is?$	$\frac{y_{2}-y_{1}}{x_{2}-x_{1}}$	$\frac{y_{2}+y_{1}}{x_{2}-x_{1}}$	$\frac{y_{2}-y_{1}}{x_{2}+x_{1}}$	$\frac{y_{2}-y_{2}}{y_{1}-y_{2}}$	
+q-cdba24e1aa8f40	6	If S = 2a +(n−1)d, then d is?	$\frac{S+21}{n}$	$\frac{3-2d}{-1}$	$\frac{S-2a}{n-1}$	$\frac{S+2a}{n-1}$	
+q-da860745cf86f3	6	The solution set of equation 2x² −11x+12=0 is:	$\left\{ \frac{3}{2},4\right\}$	{0,4}	$\left\{ -3,\frac{1}{3}\right\}$	{1,-5}	
+q-fe5741a24ccf61	6	If Σ(x-x̄)² = 35 and n = 7, then σ² =?	7	35	42	5	
+q-2f53a5dc515571	6	Im(Z) can be expressed as ____	$\frac{Z+\overline{Z}}{2}$	$\frac{Z-\overline{Z}}{2}$	$\frac{Z+\overline{Z}}{2i}$	$\frac{Z-\overline{Z}}{2i }$	
+q-bab96d42e7c165	6	If A = [3 4], B = [7 8], then B - A =	[-4 -4]	[4 4]	[11 11]	[10 12]	
+q-ad61538cdb031e	6	If A and B are negatives of each other, then:	A + B = O	A - B = O	A = B	Aᵗ = B	
+q-3df1f325a4eab5	6	An equation which remains unchanged when variable is replaced by its reciprocal is called:	Reciprocal equation	Exponential equation	Radical equation	Simple equation	
+q-5fade64a129add	6	If a=λ b, then a & b are in same direction if:	λ<0	λ>0	λ=1	λ=0	
+q-a5477ac258b5f3	6	A vector whose magnitude is 1 is called:	Null vector	Unit vector	Position vector	Negative vector	
+q-d3ffdab811c776	6	Two or more vectors lying in the same plane are called:	Equal vectors	Coplanar vectors	Equivalent vectors	Parallel vectors	
+q-e3ede6cf184e86	6	What is the simplified form of $\frac{5x+1}{y}-\frac{4}{y} ?$	$\frac{5x-3}{y}$	$\frac{ax+1}{y}$	0	$\frac{20x + 4}{y^{2}}$	
+q-28f14e30b1e559	6	Which equation is always true?	P(A) = P(A')	P(A) + P(A') = 0	P(A) × P(A') = 1	P(A) + P(A') = 1	
+q-ba59cdc7528c32	6	i7 = ______	i	1	- 1	- i	
+q-648f10c2f5f603	6	If b = 3i − 4j, |b| =?	$\sqrt{-25}$	$\sqrt{-7}$	$\sqrt{7}$	5	
+q-21a70a5674d8aa	6	i7 = ______ i7	-1	1	i	-i	
+q-068a6973a0f925	6	A vector having magnitude zero is:	Unit vector	Null vector	Negative vector	Position vector	
+q-573591380807e0	6	$\frac{x+5}{x+2} is a :$	polynomial	equation	surd	rational expression	
+q-84179090a76a3c	6	i- 25 = ______	i	- i	1	- 1	
+q-16587869cd0c79	6	z = -7i can be represented as:	(7 - i)	(1 - 7i)	+7i	(0, -7)	
+q-b4cf4bf6713260	6	Lowest form of $\frac{15xyz}{10} is$	xyz	$\frac{xyz}{2}$	$\frac{3}{2}$	$\frac{3xyz}{2}$	
+q-8d5d00b66126c7	6	If a is a unit vector then |a| is:	1	2	3	4	
+q-8a656942af01d1	6	$(AB)ᵗ = ______$	AᵗBᵗ	Aᵗ + Bᵗ	BᵗAᵗ	none of these	
+q-60affdfbbd1867	6	$a4 - b4 \times \frac{1}{a+b} = ______$	$\frac{a^{2}+b^{2}}{ab}$	$\frac{a^{3}-b^{2}}{a+b}$	$\frac{a^{2}-b^{2}}{a+b}$	(a2 + b2) (a - b)	
+q-c07e5d4f455f48	6	If 4x = 2 then x equals:	$- \frac{1}{2}$	2	- 2	$\frac{1}{2}$	
+q-665b66abb916cf	6	If a graph represents a function, then every vertical line must intersect it at:	4 points	3 points	2 points	1 points	
+q-b138786d346c2c	6	Two vectors a and b can be added by:	Triangle Law of Addition	Head to tail Rule	Parallelogram Law of Addition	All of above	
+q-45203490695569	6	If a = -i + j and b = 2i + 2j, then a + b = ________?	- i + 3j	i + 3j	3i + 3j	- 3i + 3j	
+q-ffd5c177f89c28	6	Bearing is measured from:	East	West	North	South	
+q-de9d524c89d5b5	6	By taking square root of both sides of $\left ( x+\frac{5}{3} \right )^{2}= \frac{121}{9} , result is:$	$x + \frac{5}{3} = \frac{11}{3}$	$x + \frac{5}{3}=\pm \frac{11}{3}$	$x² = \frac{121}{9}$	$x + \frac{25}{9} = \frac{11}{3}$	
+q-1078f7e3fe1019	6	Magnitude of a vector is also known as ___________ of vector:	Norm	Length	Both (a) and (b)	None	
+q-edaa9b0af04210	6	(4 + 3i)-2 = ________ 2-(4+3i)	(4 + 3i)2	(-4 - 3)-2	$\sqrt{\left ( 4\right )^{2}+\left ( 3\right )^{2}}$	$\frac{1}{\left ( 4-3i\right )^{2}}$	
+q-2b73d14e1b570c	6	Which is the example of an algebraic fraction?	$\frac{5}{y}$	$\frac{3x+4}{5x}$	$\frac{a+b}{a-b}$	All of them	
+q-f726ccc9cfff09	6	In which quadrants is cosθ negative	I and III	II and III	I and IV	III and IV	
+q-4698598308e853	6	$If Z =\frac{1}{1 + i}, then \overline{Z} =$	$\frac{1 + i}{2}$	$\frac{1 - i}{2}$	$\frac{1}{1 - i}$	none of these	
+q-0e0e209a04b395	6	i-3 =	-i	i	-1	1	
+q-f871b73522462d	6	First equation of motion in vector form is:	Vi = Vf + at	at = Vf + Vi	Vf = Vi + at	$\underline{V}_{f}^{2} - \underline{V}_{i}^{2} = 2aS$	
+q-c2d98a57f4ec73	6	ax²+bx+c=0 can equivalently be expressed as:	a²+bx= - c	$2x²+\frac{b}{a}x+c$	$x²+\frac{b}{a} x + \frac{c}{a} = 0$	$\frac{a}{b} x²+bx+c = 0$	
+q-f3e2746f00a72f	6	We can also find vertex by:	$x = \frac{b}{a} , y = \frac{c}{a}$	x = 2b, y = f	$x = \frac{h}{c} , y = hb$	$x = \frac{-b}{2a} , y$	
+q-2996230104e416	6	If x = yi = 5 - 9i the y = _____________	9	- 9	x + 5	yi	
+q-ce0ba179f4448c	6	$\frac{\frac{1}{x}}{\frac{1}{y}} = ______$	$\frac{y}{x}$	$\frac{1}{xy}$	$\frac{x}{y}$	$\frac{xy}{1}$	
+q-f24b451cd0097f	6	A vector equal in magnitude but opposite in direction is known as:	Unit vector	Null vector	Negative vector	Position vector	
+q-8bd5ef4ac86f60	6	cosec θ is positive in:	I & III-quadrants	II & IV-quadrants	I & II-quadrants	I & IV-quadrants	
+q-835b8ac0f23a62	6	i = ______	$\sqrt{-1}$	$\pm 1$	0 i	0	
+q-f646519b15ebe6	6	Which is correct ordered pair for the graph of f(x)=∣x−5∣	(-4, 9)	(4, -9) b)	(3,8)	(−1,−6) d)	
+q-0f2ce265210e5b	6	In $\bigtriangleupOPM \overline{PM} which side is hypotenuse?$	θ	$\overline{OM}$	$\overline{OP}$	$\overline{MP}$	
+q-72e9edc3dffd05	6	x-axis and y-axis divide a coordinate plane into ______ parts.	one	two	three	four	
+q-a6759a3b66752e	6	If critical points are (-3, 0) and (2, 0) then intervals on the real line will be:	(-3, 0), (2, 0)	(-∞, -3), (-∞, 2), (2, ∞), (-3, ∞)	(-3, 0), (2, 0), (0, 2), (0, -3)	(-∞, -3), (-3, 2), (2, ∞)	
+q-9f934a3b9a5269	6	The difference of two vectors is a ________?	Scalar	Vector	Constant	Magnitude	
+q-225f55f9d99e26	6	$Simplify \frac{24x^{2}}{5c}\times \frac{10c}{48y} is:$	x2	240 xy	y2	$\frac{34}{5xy}$	
+q-3351e1d5f8f51e	6	If a is a non-zero vector, its unit vector is:	a = λa	â	$â = \frac{\underline{a}}{\left | \underline{a}\right |}$	$â = \frac{\left | \underline{a}\right |}{\underline{a}}$	
+q-542743fc94f6da	6	Simplified form of $\left ( \frac{x^{2}-y^{2}}{x+y} \right ) (x - y) is$	(x - y)2	x - y	x2 - y2	(x + y)2	
+q-2191c0eafc4247	6	If 2a + (b - 1) i = 10 + 4i then a = ____________________	5	10	2a + 10	2a - 10	
+q-df5ea6f8cb24c5	6	A vector whose initial point is origin O(0,0) is:	Null vector	Unit vector	Position vector	None	
+q-10aa5a766078fe	6	The correct ordered pair for the graph of g(x) = |x| + 3 is:	(−6,−3) a)	(0,4)	(5, 8)	(3,-6) d)	
+q-de82c4d8781cd7	6	Area of ΔABC = - is:	$\sqrt{s\left ( s+a\right )\left ( s+b\right )\left ( s-c\right )}$	$\sqrt{s\left ( s+a\right )\left ( s+b\right )\left ( s+c\right )}$	$\sqrt{s\left ( s-a\right )\left ( s-b\right )\left ( s-c\right )}$	$\sqrt{\left ( a-b\right )\left ( a-c\right )\left ( a+b\right )}$	
+q-d7395a4349de64	6	If f{(2, a), (5, b)} the f −1 is:	{(− 2,	{(a, 2), (b, 5)}	{(a, b), (b, 5)}	{(a, 5), (b, 2)}	
+q-61ab53cb768b3e	6	For equation 3x²+7x−6=0, which is correct?	a = 7, b = 3, c = 0	a = 3, b = 6, c = 7	a = 6, b = 7, c = 3	a = 3, b = 7, c = − 6	
+q-7d0ecff370b2d7	6	$If f(x) = x − 3 and g(x) = x² − 9, what is \frac{f\left ( x\right )}{g\left ( x\right )}?$	x+3	x − 3	$\frac{1}{x-3}$	$\frac{1}{x+3}$	
+q-e065c1e5a62d74	6	If two vectors having equal x and y components are subtracted, then the result is a ________?	Scalar	Unit vector	Zero vector	Position vector	
+q-acc052f5be35d8	6	If - 5x + yi = - 10 then y = ________________.	10	- 5	0	- 2	
+q-ac18bf1fe9d20a	6	A quantity having both magnitude and direction is called:	Scalar	Vector	Non-Physical	None	
+q-ce33ed86ee80b2	6	Sum of two vectors is:	a triangle	a vector	a scalar	a length	
+q-1470ad39a51c51	6	$What is the LCM for \frac{1}{x}+\frac{1}{x+2}?$	x(x+2)	x2+2	x(x - 2)	x2−2	
+q-09c183fc9aa775	8	Sin 105° = ______	cos 50°	sin 75°	sin 95°	– 2	
+q-aa02b4e74de289	8	Which of the following is equivalent form of Law of sines?	a sin α = b sin β	$\frac{sin\alpha }{a}=\frac{sin\beta }{b}=\frac{sin\gamma }{c}$	$\frac{a}{b}=\frac{sin\alpha }{sin\gamma }$	a² b² + c² – 2 bc cos β	
+q-681dd52fd20087	8	In 4th quadrant:	sin θ > 0	tan θ < 0	cot θ > 0	sec θ < 0	
+q-d07ed36c6b95dd	8	Which is true about law of cosines?	$cos β = \frac{c^{2}+a^{2}-b^{2}}{2ca}$	$cos β =\frac{c^{2}+a^{2}-b^{2}}{2ab}$	$cos β = \frac{a^{2}+b^{2}-c^{2}}{2abc}$	$cos γ = \frac{a^{2}+b^{2}-c^{2}}{2ab}$	
+q-61ddd8ea8719d4	8	The law of sines is:	$\frac{a}{sin\alpha }=\frac{c}{sin\beta }=\frac{b}{sin\gamma }$	$\frac{b}{sin\alpha }=\frac{a}{sin\beta }=\frac{c}{sin\gamma }$	$\frac{a}{sin\alpha }=\frac{a}{sin\beta }=\frac{a}{sin\gamma }$	$\frac{a}{sin\alpha }=\frac{b}{sin\beta }=\frac{c}{sin\gamma }$	
+q-4bcdcd92c75cd5	8	tan (1800 - θ) =	tan θ	cot θ	- cot θ	- tan θ	
+q-1b50a30169ce59	8	In 2nd quadrant.	sin θ < 0 and cot θ > 0	sin θ > 0 and cos θ < 0	tan θ > 0 and cot θ < 0	cos θ > 0 and tan θ < 0	
+q-d1af5614a7ecdb	8	What is the value of cosec 90°?	1	-1	0	$\frac{1}{2}$	
+q-9058538c32472c	8	Sin θ = ______	tan θ	$\frac{1}{cot\theta }$	$\frac{1}{cosec\theta }$	$\frac{1}{cos\theta }$	
+q-ce1b369d53b167	8	What is the value of sec 180°?	1	0	$\sqrt{3}$	- 1	
+q-e29ce9e5214494	8	What is the value of sin 180o?	$\frac{1}{\sqrt{2}}$	0	$\sqrt{\frac{3}{2}}$	$\sqrt{2}$	
+q-a133932b9cf8f2	8	What is the maximum value a three- figure bearing can rach before resetting?	090°	180°	270°	360°	
+q-e0f3012e3c68c0	8	Which is not true for area of a triangle:	$\frac{b^{2}sin\alpha sin\beta }{2sin\beta }$	$\frac{b^{2}sin\alpha sin\gamma}{2sin\beta }$	$\frac{c^{2}sin\alpha sin\beta }{2sin\gamma }$	$\frac{a^{2}sin\beta sin\gamma }{2sin\alpha }$	
+q-189cb0b59a735e	8	What is true about sin (180° – θ)?	– cosθ	cos θ	- sin θ	sin θ	
+q-7cff59d891ebf0	8	What is the value of an tan 45o.	$\sqrt{3}$	$\frac{2}{\sqrt{3}}$	$\frac{1}{2}$	1	
+q-90d0048b371ce9	8	What is true about tan (90° + θ)?	– cotθ	cot θ	– tan θ	– sinθ	
+q-8660b0a3f82ee7	8	What is the value of cot 600?	0	1	$\sqrt{3}$	$\frac{1}{\sqrt{3}}$	
+q-da43cc39ccef9d	8	Tan θ = ______	$\frac{sin\theta}{cos\theta }$	$\frac{cos\theta }{sin\theta }$	$\frac{sin\theta }{tan\theta }$	$\frac{1}{cos\theta }$	
+q-c2b76536ee31c2	8	Area of ΔABC =	$\frac{1}{2}ac sin β$	$\frac{1}{2} sin γ$	$\frac{1}{2} bc sinβ$	$\frac{1}{2} ab sin α$	
+q-86a66b48f56657	8	Perpendicular from the centre of a circle on a chord ______ it:	bisect	equal	greater	less	
+q-4058348078d017	8	The law of sines is useful for solving a triangle, when you are given:	Three sides only	Two angles and one side	The area and one angle	Two sides and one angle	
+q-23b6969dcc0f12	8	If the radius of a circle is 5 cm and the chord is 8 cm long. What is perpendicular distance from centre to the cord?	2 cm	3 cm	4 cm	5 cm	
+q-1e46e771dce4dd	8	Which is not true about law of sines?	$\frac{a}{sin\alpha } = \frac{b}{sin\beta }$	$\frac{a}{sin\alpha }=\frac{c}{sin\gamma }$	$\frac{b}{sin\beta }=\frac{c}{sin\gamma }$	$\frac{a}{sin\beta }=\frac{b}{sin\alpha }$	
+q-8cbc0a88741690	8	In a circle if two chords are equal then corresponding arcs will be:	equal	not equal	greater	less than	
+q-db00d5f3657a29	8	The law of cosines is:	$cos\beta=\frac{c^{2}+b^{2}-a^{2}}{2cb}$	$cos\alpha=\frac{b^{2}+a^{2}-c^{2}}{2cb}$	$cos\gamma=\frac{ca^{2}+b^{2}-c^{2}}{2cb}$	$cos\gamma=\frac{a^{2}+b^{2}-c^{2}}{2cb}$	
+q-9d293ca08da602	8	$\frac{\sqrt{3}}{2} is the value of:$	sin 60o	cot 60o	cos 45o	tan 180o	
+q-b8dd7c432d690e	8	In a circle, if two central angle are congruent, then their corresponding arcs are:	supplementary	perpendicular	parallel	congruent	
+q-b589b3f0b3e76e	8	What is true about sec (180° – θ)?	sec θ	- sec θ	cot θ	sin θ	
+q-4bf45a2e85528d	8	Which of the following not correct for area of a triangle	$\frac{1}{2} bc sin α$	$\frac{1}{2} ac sin β$	$\frac{1}{2} ac sin α$	$\frac{1}{2} ab sin γ$	
+q-6181c36f5f9af6	8	Cot θ = ______	$\frac{1}{sin\theta }$	$\frac{1}{cos\theta }$	$sin θ \frac{1}{cosec\theta }$	$\frac{1}{tan\theta }$	
+q-8ac6e2ee7870e9	8	What is true about sec (90°+θ)?	–sin θ	–cosecθ	cosθ	cotθ	
+q-c8dc7bc8d3fe05	8	sin (900 + θ) =	sin θ	-sin θ	cos θ	- cos θ	
+q-dfb46b1685ac96	8	In 3rd qyadrant:	cot θ < 0	sec θ > 0	tan θ < 0	sin θ < 0	
+q-41a287eff28354	8	In $\overline{PM} is oppostie to θ. How is cos θ calculated?$	$\frac{\overline{OM}}{OP}$	$\frac{\overline{PM}}{OP}$	$\frac{\overline{OP}}{OM}$	$\frac{\overline{OP}}{\overline{PM}}$	
+q-0672ab9d457115	8	All trigonometric ratios are positive in:	I-quadrant	II-quadrant	III-quadrant	IV-quadrant	
+q-3041d9e7a6198f	8	Bearing is written as a:	1 figure	2 figures	3 figures	4 figures	
+q-da5882cbcb40be	8	There are ___________ types of arcs.	2	3	4	5	
+q-cf8a65bd20859d	8	Value of cot 180° is:	1	-1	undefined	-2	
+q-e1f839d820f985	8	Which is not true for law of cosines?	b² = c²+a²–2ca cos B	c² = a² + b² – 2 ab cosγ	$cos γ = \frac{a^{2}+b^{2}-c^{2}}{2ab}$	$cos β = \frac{c^{2}-a^{2}+b^{2}}{2ca}$	
+q-5dbe03aa7284d3	8	Chords equidistant from the centre of a circle are ______:	parallel	perpendicular	equal in length	bisecting each other	
+q-fe800918d7be03	8	Which is correct formula for area of a triangle when two sides and their included angles are given?	$\frac{1}{2} bc sin α$	$\frac{1}{2} bc sin β$	$\frac{1}{2} ac sin α$	$\frac{1}{2} ac sin γ$	
+q-25c7378ee21037	8	If a point y is at a bearing of 200 from x, how would you calculate the bearing of x from y?	200°+180°	200°–180°	360°–180°	360°–200°	
+q-e9368e31950cb2	8	cosec (180° – θ) = ______	cosec θ	– sec θ	tan θ	- tan θ	
+q-5473d5dd302eb8	8	Which is true about law of sines.	a sin β = bc	a sin α = b	b sin γ = c sin β	c sin d = b sin γ	
+q-3fcc865e64dc8c	8	Value of sin 0° is:	0	1	-1	$\frac{-1}{-2}$	
+q-15bccce137d8ce	8	a² = b² + c² – 2bc cos α is called:	Law of sines	Law of cosines	Law of tangent	Law of cotagent	
+q-33b4978becf930	8	0 is the value of:	cos 45o	sin 30o	tan 90o	tan 180o	
+q-95c785e7dc264c	8	For which tha value is undefined?	tan 45o	tan 90o	tan 0o	tan 30o	
+q-e65c0475376dca	9	A sector of a circle is a region bounded by two radii and corresponding.	diameter	radius	arc	chord	
+q-c09922deb70218	9	What is the radius of a circle when an arc of length 6π is subtended by a central angle of π radians.	3	6	12	6π	
+q-ad2ce3c5db1c7f	9	At least how many chords are needed to locate the centre of the circle?	1	2	3	4	
+q-031d03bc2e703d	9	The vertex of central angle is always on:	circumference	chord	centre	secant	
+q-a651c647c2f1fd	9	In the figure if the m∠APB = 30° then m∠AQB will be of:	70°	90°	60°	30°	
+q-27fd35312a78d1	9	Find the arc length if radius is 10cm and central angle is 2 radians.	5cm	10cm	20cm	20π cm	
+q-01fef30dce1936	9	In the figure m$\overline{AB}=m\overline{CD}, if m\overline{OM} is 5 cm, what is the m\overline{OL}$	2 cm	3 cm	4 cm	5 cm	
+q-8fecb3ed278136	9	Two equal tangents from a point to a circle can be drawn when the point is ________ the circle.	on	inside the circle	outside the circle	at centre of the circle	
+q-f92f0b7e514ba8	9	In figure, the circle is passing through the points.	A, O, B	B, C, F	A, B, F	A, B, C	
+q-8ef36faf42e678	9	In the given figure, major arc is.	$m\widehat{AB}$	$m\widehat{BC}$	$m\widehat{BDC}$	$m\widehat{AD}$	
+q-ced1bd9eedec3c	9	A circle whose radius is zero is called:	semi-circle	point circle	major circle	minor circle	
+q-8400996a96813f	9	If r = 6 cm and θ = 2 radians, then arc length is:	12 cm	8 cm	6 cm	3 cm	
+q-4cdb7152c234c7	9	In figure , which is equal to $\overline{OR} :$	$\overline{OD}$	$\overline{OF}$	$\overline{PD}$	$\overline{OQ}$	
+q-aa7c2a61631c3d	9	$In the figure the m \overline{OO'} = __________$	$m\overline{OP} + m\overline{OO'}$	$m\overline{OP} - m\overline{O'P}$	$m\overline{O'P} - m \overline{OP}$	$m\overline{AP} - m\overline{BP}$	
+q-7a4d31c5ed15c5	9	In circle, radius and tangent are:	parallel	equal	perpendicular	zero	
+q-e44735792264b2	9	A chord passing through the centre of the circle is called:	radius	diameter	secant	circumference	
+q-b04acbaebc2eba	9	The sum of the measures of central angles of a circle is:	900	1800	2700	3600	
+q-7ec00001059712	9	In the figure A, the m∠AOC is:	180°	140°	150°	90°	
+q-e50e1d1df5a9ca	9	In figure, which is note radius of the circle:	$\overline{AB}$	$\overline{OA}$	$\overline{OB}$	$\overline{OC}$	
+q-8c2719f5247f86	9	In the adjacent figure, is:	a chord	an arc	a tangent	a secant	
+q-9b5d5029652664	9	$In the figure , the m\overline{LM}=m\overline{PQ} the m∠POQ is:$	40∘	65∘	90∘	60∘	
+q-d6a60d1bc47ff9	9	What is the maximum number of points at which two distinct circles can intersect:	one	two	three	four	
+q-a2617c7f5f4312	9	To draw a tangent at middle point of an arc, first step is to:	join endpoints of an arc	draw radius	draw a line perpendicular to chord	draw an angle	
+q-930ee6f15e2d2e	9	In the given figure, what is AB?	diameter	tangent	chord	arc	
+q-c4a24f4219a5f4	9	In the figure, length of diameter is:	2cm	4cm	6cm	8cm	
+q-35b53d7e91f8f4	9	Tangent PA touches the circle at A. if ΔPAO is an isosceles right triangle, ∠ APO must be:	30°	45°	60°	90°	
+q-a48e584ee49c41	9	Radii of same circles are:	all unequal	all equal	half of each chord	double of the diameter	
+q-a8b118bf9cced6	9	In figure , chords of arc $\overline{PQR} are:$	$\overline{QR},\overline{PR}$	$\overline{PD} , \overline{OR}$	$\overline{GF}$	$\overline{DF}$	
+q-f7f39e72ba462b	9	Which term describes the set of all points in a plane that are at the same distance from a fixed point.	diameter	chord	circle	radial segment	
+q-e75712fb24b4c6	9	Perpendicular bisector of a chord always passes through the ______ of circle.	arc	radius	centre	circumference	
+q-12eec89731a677	9	Which is the mathematical formula for circumference (c) of a circle?	c=πr2	2πr	$c = \frac{2}{\pi }$	πr2	
+q-078602f9fe3014	9	In figure, which is true.	$\overline{OT}\bot \overline{OT}$	$\overline{OT} = PT$	$\overline{PT}\bot \overline{OT}$	$\overline{OM}$	
+q-71229f492742da	9	In the figure if m∠PRQ = 35° then m∠POQ is:	70°	60°	180°	100°	
+q-1bc52915e1afa2	9	__________ tangents can be drawn to a circle from a point outside the circle.	one	two	three	many	
+q-d03a16ded9bb9d	9	In figure , right bisector of $\overline{CD} is:$	$\overline{AB}$	$\overline{CD}$	$\overline{RS}$	$\overline{BC}$	
+q-36a1281222956c	9	What is called a figure bounder by a diameter and circumference cut by the diameter?	arc	major arc	semi-circle	radius	
+q-9589378d89db79	9	Circles with same centre are called:	semi-circles	open circles	congruent circles	concentric circles	
+q-6b3ba3a109bbf9	9	If the measure of the central angle of a circle is 80° the measure of the angle subtended by the corresponding major are is:	80°	100°	60°	40°	
+q-f227940ef0c6e9	9	Any two angles in the same segment of the circle are:	supplementary	complementary	equal	zero	
+q-db3f86f58ce836	9	______ circle(s) can pass through the three non-collinear points.	one	two	three	many	
+q-845eaa2e52208c	9	$In figure if the m\overline{AB} = 10 cm the m\overline{CD} is:$	5 cm	7 cm	9 cm	10 cm	
+q-162c0c72094ab4	9	The angle in a segment less than a semi-circle is greater than a:	Right angle	Equal angle	Acute angle	obtuse angle	
+q-3294e8426c9551	9	In figure the end point of arc is:	T	A	L	M	
+q-64aec26310051e	9	If an arc is smaller than a semi-circle, it is called:	major arc	minor arc	sector	radius	
+q-e9860352d4b702	9	In the figure $\overline{AB} is called:$	chord	diameter	centre	radius	
+q-966fedc0b421aa	9	In figure the midpoint of arc AB is:	C	D	L	P	
+q-fb8cba6803ef5e	9	An arc whose central angle exactly measures 180o is called:	sector	minor arc	major arc	semi-circle	
+q-1959e249a38631	9	The radii of two circles are 8cm, 10cm. What is the distance between their centres if they touch externally?	18cm	180cm	2cm	80cm	
+q-e109482efcaee8	9	The radii of two circles are 15cm, 9cm. what is the distance between their centres they touch internally.	24 cm	35 cm	6 cm	135 cm	
+q-8f7c4a36ff3f92	9	In the figure, what is a circumscribed angle?	∠ACB	∠CBA	∠AOD	∠DOF	
+q-72a35e717d39ca	9	In figure, radial segment is:	$\overline{AP}$	$\overline{PB}$	APD	$\overline{DP}$	
+q-653b716cc7d1a2	9	$In the figure m \overline{OO'} is:$	$m\overline{OP} + m\overline{OM}$	$m\overline{MQ} + m\overline{MP}$	$m\overline{O'O} + m\overline{OP}$	$m\overline{OM} + m\overline{MO'}$	
+q-c72e7e3f7f5835	9	It $\overline{OC} is the radial segment in a circle, \overline{MN} is a tangent, them$	$\overline{OC} ⊥ \overline{MN}$	$\overline{OC} > \overline{MN}$	$\overline{OC} < \overline{MN}$	$\overline{OC} = \overline{MN}$	
+q-2a270988907507	9	Area of the sector of the circle = _____________	$\frac{3}{2} rθ$	$\frac{1}{2} r2 θ$	$\frac{3}{2} r2 θ$	$\frac{1}{2} rθ$	
+q-917e3feb141ade	9	The angle between the radius and a tangent at the point of contact is:	300	600	900	1200	
+q-2e074fb78b71f7	9	A secant cuts the circumference of a circle at:	one point	two distinct points	three points	not any point	
+q-89f03d93ffb2a7	9	In figure , the tangent of arc $\overline{AB} is:$	$\overline{CPD}$	$\overline{LPM}$	$\overline{AB}$	$\overline{LPD}$	
+q-6431d56f25f05f	9	An arc whose central angle measures greater than 180o is called:	major arc	minor arc	semi-circle	segment	
+q-12e1d76a90c9a5	9	In the figure m∠OZY is:	22°	27°	28°	26°	
+q-5f39ceb7dad338	9	If g(y) = 3x² + 5x, what is the value of g(5)?	45	25	75	100	
+q-5837ace2967319	9	In figure , $\overline{PQ} is the right bisector of:$	$\overline{AB}$	$\overline{CD}$	$\overline{RS}$	$\overline{BC}$	
+q-fa94e76193b0b2	9	What is angle formed between the tangent and the radius at point between the tangent and the radius at point of tangency.	45°	90°	180°	60°	
+q-128880419763ba	9	The angle subtended by the arc at the centre of the circle is called:	acute angle	central angle	right angle	complete angle	
+q-45f86c98e4dd7c	9	A major arc is an arc greater than the:	semi-circle	segment	diameter	radius	
+q-3ea038685b8929	9	__________ tangents can be drawn to a circle from centre of the circle.	zero	one	two	three	
+q-45fb309051569e	9	The point where two tangents meet outside a circle forms:	a semicircle	a diameter	a radius	an angle	
+q-a455d0ab9095a7	9	Tangent is a line that touches the circumference of the circle at:	many points	three points	two points	one point	
+q-674541bd08d0d1	9	Two tangents are drawn to a circle. If the length of one tangent is 10 cm. then the length of other tangent is:	$\frac{10}{2} cm$	15cm	$\frac{15}{3} cm$	10cm	
+q-c65731d05607e4	9	What is the value of |3i + 4j|?	3	4	5	7	
+q-26a186b33a99e8	9	The point where a tangent meets the circle is known as:	Point of union	End point	Point of tangency	Origin	
+q-16812ca290307a	9	Find the radius if arc length is 24 and the area of the sector is 48.	2	4	8	12	
+q-6ff02bc7bf74dc	9	If area of a sector is 25π and r = 10 what the central angle in radians?	$\frac{\pi }{4}$	$\frac{\pi }{2}$	π	2π	
+q-fca592367b8652	9	If two circles have three points in common, what can be concluded about them?	They are concentric	They are tangent	They coincide	They are non-collinear	
+q-e81c2058374c6d	9	A circular running track subtends angle of 65° at the centre. What angle does it subtend at a point on the boundary.	30	90	32.5o	32o	
+q-64bdab978215e5	9	If arc length is 10π and the θ = 120° what is radius?	10	15	20	30	
+q-c05962a6104446	9	Any part of a circumference is called:	chord	diameter	radius	arc	
+q-158c2f05d6b952	9	In figure $\overline{RTQ} is a tangent at the end of point:$	circle	diameter	arc	$\overline{AL}$	
+q-87d1aca3217274	9	In a cyclic quadrilateral, the sum of the opposite angles is:	90°	180°	270°	36°	
+q-97bbfcad9a1ce9	9	In figure, m∠AOC =	m∠OAC	m∠PBA	m∠BOC	m∠CPB	
+q-3d96f244f06342	9	Find the radius of a sector with an area of 50 units² and Q is 4 radian.	5 units	10 units	25 units	50 units	
+q-6135309d3a544d	9	For area of a sector of a circle θ is measured in:	π	degree	d	radians	
+q-40a9cda817674a	9	In the figure then m∠BCD is:	100°	180°	175°	360°	
+q-c8f3c4b8943e1d	9	If $\overline{PM} and \overline{PQ} are two tangents of a circle from a point outside the circle then m \overline{PM} - m \overline{PQ}$	$\neq$	<	=	>	
+q-e501f03d5944b5	9	In the figure m ∠x is:	12°	30°	90°	40o	
+q-687b5445e31f3a	9	Point p is 13 cm from the centre of a circle, if the radius in 4cm, what is length of tangent from p to circle.	8cm	10cm	12cm	18cm	
+q-5bc3613420b346	9	Right bisector of the chord of a circle always passes through the:	diameter	non-collinear points	radius	centre	
+q-c8df9e50c225d0	9	We can complete a circle without finding centre, when a part of __________ is given.	centre	chord	diameter	circumference	
+q-0161d471c7d29c	9	In figure, intersecting point of both right bisectors is:	O	A	P	Q	
+q-1092ae9cfce618	9	What is the measure of an angle inscribed in a semi-circle?	450	600	900	1200	
+q-9548af04f709c3	9	In figure M is the midpain of:	$\overline{OP}$	$\overline{AB}$	$\overline{OT}$	$\overline{PT}$	
+q-67ea514df85d6d	9	A circle has only one:	chord	centre	diameter	secant	
+q-9eb5d2c03b03a6	9	An angle in a segment greater than a semicircle is __________ angle:	an acute	right	an obtuse	straight	
+q-ef74e8165b0e17	9	What will be the area of a sector with a radius of 6cm and central angle is 1 radian.	3 cm²	6 cm²	18 cm²	36 cm²	
+q-d6d66419325838	9	Tangents drawn from a single external point to a circle are:	unequal in length	perpendicular to each other	equal in length	inside the circle	
+q-aef4ca79bbb6ba	9	Find the central angle if ℓ = 15m and r = 5m.	3rad	0.33rad	3π rad	30 rad	
+q-f24f3d7a8775d9	9	Distance of a point on the circumference to the centre of the circle is called:	radius	arc	chord	tangent	
+q-34e7789d840d4d	9	The boundary of the circle is called:	chord	segment	circumference	diameter	
+q-1b624970e8592b	9	In figure m∠ATR = _____________.	m∠AMO	m∠MTO	m∠MAT	m∠AMT	
+q-0cbd3796d492f9	9	$In figure , \overline{AB} is _____________ on \overline{DP} :$	=	>	$\bot$	<	
+q-c3bc2072a06906	9	An arc whose central angle measures less than 180∘ is called:	major arc	minor arc	semi-circle	segment	
+q-2e8fb9284df12e	12	Which is not a valid probability value?	$\frac{2}{3}$	2.3	0.3	0.5	
+q-e73c6e2a9404c8	12	If one coin is tossed and one dice is rolled, then the number of sample point are:	3	6	2	12	
+q-f4f6eea98d62c3	12	Two dice are rolled. What is the probability of the sum of outcomes is less than 13:	1	$\frac{12}{36}$	$\frac{13}{36}$	0	
+q-1ddd8ffa8fb68d	12	If events A an B are dependent, What is correct for multiplication law:	P(A ∩ B) = P(A) × P(B|A)	$P(A∩B) = \frac{P\left (A\right )}{P\left (B \right )}$	P(A∩B) = P(A) × P(B)	P(A/B) = P(A) × P(B)	
+q-cd3b74fccb1d52	12	Rolling a dice, What is the probability of rolling a number greater than 4:	$\frac{3}{6}$	$\frac{2}{6}$	$\frac{4}{6}$	$\frac{1}{6}$	
+q-18a26e92d7c464	12	Positive square root of variance is called:	mean	median	standard deviation	range	
+q-9227ccb3d853a2	12	The range of f(x) = (x + 1)² is:	set of negative numbers	set of integers	set of all non-negative real numbers	equal to domain	
+q-9418b8076dc9c3	12	__________ is used to get the cumulative frequencies.	Addition	square root	multiplication	division	
+q-6ff89acd954828	12	Notation used to represent variance:	σ	σ²	x̄	$\tilde{x}$	
+q-e7d0e5f6853c3c	12	The formula to calculate S.D of ungrouped data is:	$\frac{\sum \left (x-\overline{x}\right )^{2}}{n}$	$\frac{\sum fx}{\sum f}$	$\sqrt{\frac{\sum \left (x-\overline{x}\right )^{2}}{n}}$	$\sqrt{\frac{\sum x^{2}}{n}}$	
+q-cd55fe34d4acc4	12	A card drawm from a deck of 52. What is the probability it is a King or Queen:	$\frac{4}{52}$	$\frac{1}{13}$	$\frac{2}{13}$	$\frac{8}{51}$	
+q-d3ca785e07d0e3	12	The event is certain if:	P(E) = 1	P(E) = 0	P(E) > 1	P(E) < 0	
+q-2d56a795501ef2	12	If P(A∩B) = 0.2 and P(A) = 0.5, What is P(B|A)?	2.5	0.4	0.7	0.1	
+q-f40117648da8e4	12	If variance (σ²) = 225, then S.D (σ) = ________?	5	10	15	20	
+q-adffa7ecd71a4f	12	What is the complement event of an impossible event:	certain event	greater event	mutually event	no event	
+q-a60eaf9baaa488	12	A cumulative frequency polygon is also known as:	Ogive	Table of Cumulative Frequencies	Cumulative Frequency Distribution	Frequency Distribution	
+q-c6d1ba1900bc1b	12	Scatter diagram represents a relationship between __________ variables.	five	two	three	four	
+q-fcafd22443db85	12	Lines extending from the box to minimum and maximum values are called:	Box	Median	Whiskers	IQR	
+q-a3b4f5ee8cf3b2	12	In a deck of 52 cards. You draw two cards without replecement. What is the probability that both are Aces?	$\frac{4}{52} + \frac{3}{52}$	$\frac{4}{52} × \frac{3}{52}$	$\frac{4}{52} × \frac{3}{51}$	$\frac{1}{13} × \frac{1}{13}$	
+q-878e4c45715553	12	The median of the dataset 2, 3, 4, 5, 6 is:	2	3	4	5	
+q-c7ef9bc833e98c	12	Which word is commonly associated with the Addition Law of Probability?	Given	AND	NOT	OR	
+q-b49b3f493dea55	12	While comparing two datasets, S.D tells us:	Average Performance	Consistency	Middle Value	Max Value	
+q-2d28431a93f768	12	An ogive helps to estimate:	Medians	Quartiles	Deciles	All of these	
+q-5da83995510dae	12	What is called a visual representation to show all possible outcomes:	a free diagram	a tall diagram	sample diagram	a tree diagram	
+q-7fcb4920997d8d	12	Variance of first 10 natural numbers is:	9.5	7.5	5	8.25	
+q-e1215e67e47ef5	12	The range of a dataset cannot be ________?	Prime number	Even Number	Negative Number	Positive Integer	
+q-16780c17a5854c	12	The box in Box-and-Whisker Plot represents:	Q1	Q2	Q3	IQR	
+q-3bcd06d531f054	12	(4+i)(4-i) = ______	20	17	15	16	
+q-535256b8bec6b8	12	If P(A) = 0.6 and P(B) = 0.5 What is P(A∩B)?	0.3	0.83	0.1	1.1	
+q-73316f967a58fa	12	No of categories of correlation is:	1	2	3	4	
+q-dd19744eea580a	12	If there is not a consistent patteren between two variable then it is called:	No correlation	Positive correlation	Negative correlation	none	
+q-f17bef352ec9d2	12	Two dice are rolled together, if the A be the event of getting same number, the n(A) is:	36	6	$\frac{1}{36}$	$\frac{18}{36}$	
+q-0caa58893b94ee	12	The formula to calculate variance of ungrouped data is:	$\frac{\sum x}{n}$	$\frac{\sum fx}{\sum f}$	$\frac{\sum \left (x-\overline{x}\right )^{2}}{n}$	$\frac{\sum \left (x-\overline{x}\right )}{n}$	
+q-8dbff4662b77cf	12	"In tossing a coin, the event ""Head"" and event ""tail"" are:"	same events	complementary events	real events	impossible events	
+q-6ca13e3a6cfdb4	12	If ∑fx2 =1670, ∑fx = 90 and ∑f = 5, then σ² = ________?	5	10	15	20	
+q-f558c802700998	12	If P(A) = 0.3, P(B) = 0.4 A and B are mutually exclusive, What is P(A∪B) =?	0.2	0.7	1 - 0.3	1 - 0.4	
+q-3172c28bb8c847	12	If the probability of rain is 0.3, what is the probability that it will no rain.	0.7	0.0	0.1	1	
+q-4da20bc87cc2c6	12	Which formula is correct about addition law of probability?	P(A∪B) = P(A) - P(B)	P(A∪B) = P(A) × P(B)	P(A∪B) = P(A) + P(B) - P(A∩B)	P(A∪B) = P(A) - P(B) + P(A∩B)	
+q-bdab7e10adb38a	12	Flipping a coin multiple times each flip is ________ of others.	Dependent	Mutually	Independent	Possible	
+q-08de84992c3126	12	IQR = ______	Q3 - Q1	Q2 - Q1	Q1 - Q3	Q1 - Q2	
+q-42851107c9f716	12	Which do help us understand how likely something is to happen:	outcome	probability	event	square	
+q-e1787fd9181c06	12	The probability value always lies from:	0 to 1	1 to 2	1 to 1	2 to 6	
+q-75826e6046d7f2	12	The formula $\frac{\sum x^{2}}{n}-\left ( \frac{\sum x}{n} \right )^{2} is used to calculate:$	Mean	Median	Variance	S.D	
+q-2e95d78c8a2040	12	If you toss a coin twice, how many sample points are in the sample space S?	2	8	6	4	
+q-510065063dc118	12	The absolute value of a number is always:	negative	only prime number	non-negative	only even number	
+q-050f048e3371bf	12	What is the probability of getting a head when a fair coin is tossed once?	0	0.25	0.5	1	
+q-7ff153d29988ea	12	For the interval (0.5, 2), we can take the test point x =?	0	0.5	1	Both b and c	
+q-cd83e9f30167bb	12	Events A and B are said to be mutually exclusive if:	A∪B = B	A∩B = A	A∩B = φ	A∩B = U	
+q-8ad9134cee3e9f	12	If P(E) = 0.07, then the probability of 'not E' is:	0.95	0.89	0.93	0.90	
+q-d4b756ae3b5403	12	__________ is not measure of dispersion.	range	arithmetic mean	variance	standard deviation	
+q-5b29902036f1ff	12	The probability of impossible event is:	0	1	2	-1	
+q-03a5e0fe57a349	12	The middle most value in a dataset arranged in ascending or descending order is known as:	Mode	Median	Quartile	Decile	
+q-5c25ae174086b1	12	If P(A∪B) = 0.9, P(A) = 0.6 and P(B) = 0.5. What must be P(A∩B) = ________?	1.1	0.3	0.4	0.2	
+q-f52a91b0c20286	12	A box contain 5 red balls, 3 blue balls and 2 green balls. What is probability of picking a red or a blue ball.	0.6	0.2	0.17	0.8	
+q-fc1f2f9474cfc8	12	Second quartile represents:	mean	mode	median	variance	
+q-ab7ca72fb360eb	12	A line within the box represents:	Q1	Median	Q2	IQR	
+q-1b1f7440810ec5	12	While comparing two datasets, mean tells us:	Average Performance	Consistency	Middle value	Spreadness of datasets	
+q-2260485c53b560	12	The sample space of roling a dice once:	{2, 4, 6}	1 - P(A)	{4, 5, 6}	{1, 2, 3, 4, 5, 6}	
+q-0809ba8b2f6bb9	12	__________ is measure of dispersion:	mean	median	mode	variance	
+q-28c2e65020297d	12	Difference between the highest and the lowest values is called:	mean	variance	range	standard deviation	
+q-3050475ed37fc4	12	Variance of the data 8, 8, 8, 8, 8, 8 is:	0	8	48	16	
+q-442f62271ee65d	12	The distance between the first quartile Q1 and the 3rd quartile Q3 is known as:	IQR	Median	Mode	Mean	
+q-284aa115b0340e	12	Which of the following is called distributive law?	2(B + C) = 2B + C	B + C = C + B	A(B + C) = AB + AC	both a and b	
+q-737dac28c139e3	12	The range is the ________ of min. Value of a data set:	Product	Sum	Difference	Mean	
+q-6a613b1d0e6fa7	12	If one variable increases as the other increases, then it is:	No correlation	Positive correlation	Negative correlation	None	
+q-173c702517f3d5	12	If an event E consists of only one outcome, then it is called:	single event	an elementary event	an exclusive event	mutually event	
+q-8bfbed45a2ce54	12	A fair coin is flipped twice, What is the probability of getting heads on the first flip and heads on second flip?	$\frac{3}{4}$	$\frac{1}{4}$	1	$\frac{1}{2}$	
+q-476fdabda48677	12	If P(A) = 0.6 and P(B) = 0.7. What is the minimum possible value for P(A∩B):	0.3	0.1	0	0.6	
+q-633abf1aae4ecf	12	The quartile named as lower quartile is:	Q1	Q2	Q3	Q4	
+q-c547d9c9deafef	12	If P(A) = $\frac{1}{6} then P(A') will be:$	1.6	0.6	$\frac{5}{6}$	$\frac{6}{5}$	
+q-1e470b5ade8d25	12	Two events are said to be mutually exclusive if:	they can happen at the same time	one affects the other	they cannot happen together	they are always equal	
+q-d0a912654425af	12	If P(A) = 0.5, P(B) = 0.3 and P(A∩B) = 0.1 then find P(A∪B).	0.7	0.2	0.5	0.9	
+q-94449e0fe841ec	12	Two fair dice are rolled. What is the probability of getting 6 on the first dice and 6 on the second dice?	$\frac{2}{6}$	$\frac{1}{2}$	$\frac{1}{36}$	$\frac{1}{6}$	
+q-b976a9bae02779	12	A table of cumulative frequenceis, also known as:	Ogive	Cumulative Frequency Polygon	Cumulative Frequency Distribution	Frequency Distribution	
+q-d06240e4943fa2	12	Out of 100 students, 60 like Math, 40 like science, 20 like both. What is probability a random student likes Math or Science:	0.8	0.6	0.4	0.2	
+q-50a87c8a9311b4	12	First quartile divides the data into __________ equal parts.	Two	Three	four	ten	
+q-87d53753849e07	12	The median divides an arranged data into ________ equal parts:	1	2	3	4	
+q-d88f5b0c7e324a	12	If ∑x=54 and n = 9 for a dataset, then xˉ =?	6	45	63	75	
+q-8af7de47ac88ad	12	If one variable increases as the other decreases, then it is:	No correlation	Positive correlation	Negative correlation	None	
+q-d773a9c1aa2ca1	12	Range of first 20 natural numbers is:	30	19	10	20	
+q-992a6f427d2303	12	Number of methods for construction of an ogive:	1	2	3	4	
+q-46afb06239174a	12	The P(A) = 0.4, P(B) = 0.5, If A and B are independent, What is P(A∪B)?	0.2	0.1	0.7	0.9	
+q-c5dbb80b1fa375	12	Mean of a dataset cannot be ________?	Negative	Positive	Integer	None of these	
+q-a0f14d06bdfc78	12	Variance of a dataset cannot be ________?	Negative	Positive	Even	Odd	
+q-7c6ea8e7429f94	12	If IQR = 200, Q1 = 25, then Q3 = ________?	25	200	225	250	
+q-37747dc12ca4ca	12	A scatter diagram is a graphical tool used to display the relationship between ________ variables:	1	2	3	4	
+q-8a474beca61d87	12	If A = [2x 1] = [10 1], then what is x?	20	1	5	10	
+q-44cf2f5adbe017	12	Roll a dice, What is the probability of getting an even number or a number greater than 4:	$\frac{3}{6}$	$\frac{4}{6}$	$\frac{5}{6}$	$\frac{6}{6}$	
+q-683e953fd63a77	12	The sum of probabilities of all possible outcomes of an experiment is:	0.5	0.25	1	0.4	
+q-9c21bd76659d63	12	Deciles divide an arranged data into ________ equal parts:	2	4	10	100	
+q-31146fd4427fc7	12	The probability of getting a number greater than 6 on dice is:	0.33	1	0	0.5	
+q-7e643e6c8a5bde	12	In a random experiment, each possible outcome is called:	an event	sample space	probability	rolling a dice	
+q-7a5c806e228ca6	12	__________ outcomes are possible when we draw a card from deck of cards.	13	1	52	26	
+q-e3898f4e8c14ed	12	________ is a measure of dispersion from the following:	Range	Correlation	Mean	Median	
+q-60287bb08a8e7f	12	The set of all possible outcomes in a random experiment is called:	sample space	trail	coin	point	
+q-e73bde19fbfcd1	12	The range of first 10 odd numbers is:	1	9	18	27	
+q-8856d0f1ada298	12	If P(A) = 0.6, then the probability of event A not happening is:	0.4	0.6	1	1.6	
+q-134c65c7d7af5e	12	Each element of a sample space is called:	event	sample point	outcome	random	
+q-3bf08951ea2ea9	12	If Q3 = 75 and Q1 = 25, then IQR = ________?	75	25	100	50	
+q-e36b3365c869fa	12	Percentiles divide an arranged data into ________ equal parts:	2	4	10	100	
+q-4be701151bb658	12	What is the probability of sure event?	1	0	$\frac{2}{3}$	$\frac{4}{5}$	
+q-42451adbf78312	12	What is the degree of polynomial − x + 5x2 − 7?	1	2	5	−7	
+q-b8c4bee61601b8	12	S.D is the positive square root of ________?	Mean	Median	Variance	Quartiles	
+q-26a132b7089a37	12	Range (R) = ________?	H x L	$\frac{H}{L}$	H+L	H - L	
+q-c4723500acf1f1	12	Two dice are rolled, what is the probability of the sum of outcomes is 17:	1	$\frac{17}{36}$	0.17	0	
+q-f9b1aaad3cd739	12	The formula $\frac{\sum fx^{2}}{f}-\left ( \frac{\sum fx}{\sum f} \right )^{2} is used to calculate:$	Mean	Median	Variance	S.D	
+q-0900e2db3205dd	12	Which pairs of events are mutually exclusive:	During a red card and drawing an ace	It is raining and carrying an umbrella	Rolling a 3 and rolling an event number on a dice	Being a student and being a math lover	
+q-903f7644f387dc	12	If Range (R) = 50, Highest value (H) = 80, then lowest value (L) = ________?	30	50	80	130	
+q-be0da558c0abfc	12	The quartile named as upper quartile is:	Q1	Q2	Q3	Q4	
+q-030f7190007476	12	Median = $\left ( \frac{n+1}{2} \right )^{th}value, if n is:$	Even	Odd	Prime	Rational	
+q-04ea66347501e0	12	The formula to calculate mean for grouped data is:	$\frac{\sum x}{n}$	$\frac{\sum fx}{f}$	$\frac{\sum x^{2}}{n}$	$\frac{\sum fx^{2}}{fx}$	

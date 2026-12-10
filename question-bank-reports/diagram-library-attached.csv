@@ -1,0 +1,126 @@
+﻿bank,questionId,type,diagram,question
+10-biology.json,q-7741e1be6c732d,short,neuron-labelled,What are the major parts of neuron?
+10-biology.json,q-cbf04b0ae2f18d,short,neuron-labelled,What is the function of myelin sheath in neuron?
+10-chemistry.json,q-f6284577666576,short,heating-curve,How can you define heating or cooling curve?
+10-chemistry.json,q-aa8957d6d37150,short,heating-curve,What is the cooling curve?
+10-chemistry.json,q-9a43c0379b78d9,short,heating-curve,What is the condensation point or liquefaction point in the cooling curve?
+10-chemistry.json,q-d10649a9684c34,short,heating-curve,What is a heating curve? Explain its significance in understanding change of state.lxxxiv) (Heating Curve)
+10-chemistry.json,q-46e7aab943bcc0,short,heating-curve,Describe the heating curve of water with suitable temperature values.
+10-chemistry.json,q-8c39850156c77a,short,heating-curve,What does the horizontal part of a heating curve represent?
+10-chemistry.json,q-c15ef21f8e1153,long,heating-curve,Explain heating and cooling curves with an example of water?
+10-chemistry.json,q-18bb1ba77b1819,short,daniell-cell,What is the function of a porous partition in a galvanic cell?
+10-chemistry.json,q-e129bed506368d,short,electrolytic-cell,What is an electrolytic cell?
+10-chemistry.json,q-4a32a9a208123e,short,electrolytic-cell,Describe the role of the battery in an electrolytic cell.
+10-chemistry.json,q-071a170bdf8f02,long,electrolytic-cell,Define Electrolytic Cell? Describe its construction and Working?
+10-chemistry.json,q-91ddd2876be4e3,long,daniell-cell,What is Daniel Cell? Describe its construction and working? Or what is a galvanic cell? Describe its construct
+10-chemistry.json,q-92d4e8a83afe3a,long,daniell-cell,How can the reactivity of metals be compared using voltage produced in a galvanic cell? Explain with an exampl
+10-chemistry.json,q-e77a8e74437475,long,electrolytic-cell,Define electrolysis and electrolytic cell. Write its construction and working.
+10-chemistry.json,q-18566f4d072a0e,short,simple-distillation-apparatus,What is distillation?
+10-chemistry.json,q-69a42b0d785d25,long,simple-distillation-apparatus,"Discuss distilled water and explain the process of distillation. Discuss its composition, pH, electric propert"
+10-maths.json,q-5581ff7252a9cb,short,argand-diagram,What is an Argand Plane?
+10-maths.json,q-21a8ac432dc58a,short,argand-diagram,Define the Argand plane (complex plane).
+10-physics.json,q-1c760fefa76174,short,transverse-wave,Define transverse waves and longitudinal waves.
+10-physics.json,q-cc8d8c86cef0a4,short,convex-lens-ray-diagram,Describe briefly how a convex lens forms a real or virtual image.
+10-physics.json,q-b18da88b8e7f45,short,reflection-of-light,Define reflection of light.Explain by drawing a shape.
+10-physics.json,q-01c79fc2ba146e,long,reflection-of-light,What is reflection of light? Define different terms related to reflection of light.
+10-physics.json,q-124bb4c3385417,long,convex-lens-ray-diagram,Describe image formation by a convex lens when object is placed at different positions.
+10-physics.json,q-5871754aa8bb1b,short,series-circuit,What is the formula for calculating the equivalent resistance of resistors connected in series?
+10-physics.json,q-9fd38323a0f550,short,parallel-circuit,What is parallel circuit of resistors? Write down two advantages of parallel circuit?
+10-physics.json,q-bbc0ed386ffc25,short,logic-gate-symbols,What does a NOT gate do in a digital circuit?
+10-physics.json,q-57e2c784faf554,short,logic-gate-symbols,What is the role of an AND gate in digital circuits?
+10-physics.json,q-6fd42c369ef6dc,short,logic-gate-symbols,Define logic gates and logic states.
+10-physics.json,q-62946f23e6cc7b,long,logic-gate-symbols,What are logic gates? Describe the working of NAND and OR gates with the help of truth tables and circuit symb
+10-physics.json,q-737663fbd03237,long,logic-gate-symbols,How can a burglar alarm be designed using a NAND gate and an LDR? Explain.
+10-physics.json,q-ea89fd8404c339,long,logic-gate-symbols,"What are logic gates and truth table? Describe the working of AND, OR, NOT, NAND and NOR gates with the help o"
+11-biology.json,q-9dee1032191c80,short,mitochondrion-labelled,What is the structure of a mitochondrion?
+11-biology.json,q-cdd77ffeac992d,short,plant-cell-labelled,What is the main function of chloroplasts in plant cells?
+11-biology.json,q-e86fdb28fb4f38,short,plant-cell-labelled,What is the main function of the central vacuole in plant cells?
+11-biology.json,q-02a27c3c419a58,long,mitochondrion-labelled,"Describe the basic structure of a mitochondrion, from outside inward."
+11-biology.json,q-9800ad790d6c37,long,mitochondrion-labelled,"What are mitochondria? Explain their structure, unique features, and role in energy production."
+11-biology.json,q-e59ca4ce9434a2,short,heart-labelled,What are the three layers of the heart wall?
+11-biology.json,q-0427e2ed48f2aa,short,heart-labelled,How many chambers are there in the human heart and what is their function?
+11-biology.json,q-ec693ac82b478f,long,heart-labelled,Describe the structure of the walls of heart and rationalize the thickness of the walls of each chamber.
+11-biology.json,q-74b64d312a0348,long,heart-labelled,Describe the flow of blood through heart as regulated by the valves.
+11-chemistry.json,q-cf951e81a559f9,long,s-and-p-orbital-shapes,Explain all the shapes of atomic orbitals.
+11-chemistry.json,q-adf101893294a6,short,molecular-orbital-diagram-h2,Explain the molecular orbital diagram for the hydrogen molecule (H₂).
+11-chemistry.json,q-efb7915765e875,short,maxwell-boltzmann-distribution,Define Maxwell-Boltzmann distribution.
+11-chemistry.json,q-f318170b376a9a,short,maxwell-boltzmann-distribution,Why is the peak of the Maxwell-Boltzmann curve important?
+11-chemistry.json,q-1bb828d1c534cc,long,maxwell-boltzmann-distribution,Explain the effect of temperature and catalyst on the rate of reaction using the Maxwell-Boltzmann distributio
+11-chemistry.json,q-3096a0f5b798e4,short,catalyst-energy-profile,Explain the shape of the energy profile curve in presence of a catalyst.
+11-chemistry.json,q-67641438f022f7,short,daniell-cell,What are the advantages of salt bridge in a galvanic cell?
+11-chemistry.json,q-f9f1ef60183001,short,daniell-cell,What is the function of the salt bridge in a galvanic cell?
+11-chemistry.json,q-f8f7765288ce88,short,electrolytic-cell,Describe electrolysis process.
+11-chemistry.json,q-f3112af3d82d76,long,daniell-cell,What is meant by the construction and working principle of the Zn-Cu Galvanic cell.
+11-chemistry.json,q-54af1ad4090843,long,electrolytic-cell,Explain the construction and working of an electrolytic cell.
+11-chemistry.json,q-47c2a223f74382,long,daniell-cell,Describe the construction and working of a galvanic cell using Cu²⁺/Cu and Zn²⁺/Zn half-cells. Explain how the
+11-chemistry.json,q-965935edfc53af,short,simple-distillation-apparatus,What is simple distillation used for?
+11-chemistry.json,q-68cbf3a086a952,short,simple-distillation-apparatus,What is the purpose of using boiling chips in distillation?
+11-chemistry.json,q-f0d42fca31208b,short,simple-distillation-apparatus,What is the function of the condenser in a distillation setup?
+11-chemistry.json,q-9b0486fd26700e,short,hazard-warning-symbols,What does the “corrosion” hazard symbol warn about?
+11-computer.json,q-ca3128c94aa5de,short,use-case-online-banking,Explain the purpose of a Use Case Diagram in software development.
+11-computer.json,q-e9f2e741ce189b,short,sequence-food-delivery,"Compare and contrast a Sequence Diagram with an Activity Diagram, highlighting the key differences."
+11-computer.json,q-50c5e034db1f35,short,waterfall-model,What is the main characteristic of the Waterfall Model?
+11-computer.json,q-a301084bd4e5b5,short,sequence-food-delivery,What is the purpose of a sequence diagram?
+11-computer.json,q-8b9919544c2a37,long,waterfall-model,Explain the main phases of the Waterfall Model and describe what happens in each phase.
+11-computer.json,q-2a2807d6ecd89c,long,use-case-online-banking,Explain the steps involved in identifying use cases for a software system.
+11-computer.json,q-8cbb46c22a1e5a,long,sequence-food-delivery,Explain how sequence diagrams help in understanding the interactions between objects in a system.
+11-computer.json,q-2c70c12ba39041,short,stack-and-queue,"Define a stack and explain the Last-In, First-Out (LIFO) principle."
+11-computer.json,q-1bce8a18fd3332,long,binary-tree,Explain the structure and properties of a tree data structure. How does it differ from linear data structures 
+11-computer.json,q-f3a592f76b4f8a,long,stack-and-queue,"Explain how lists are used in implementing stack and queue data structures, including their practical uses in "
+11-physics.json,q-be68def432bf02,short,electric-field-opposite-charges,What is the origin and end point of electric field lines?
+12-biology.json,q-ed346d30e1a668,short,neuron-labelled,What are the three basic components of a neuron?
+12-biology.json,q-2cab867ffb8668,short,neuron-labelled,What are Nissl's granules found in the cell body of a neuron?
+12-biology.json,q-e7f970b0c2f34e,short,neuron-labelled,What is the function of dendrites in a neuron?
+12-biology.json,q-a4a9ba73760931,short,action-potential,What is hyperpolarization and what causes it?
+12-biology.json,q-1533cd5bd44509,long,neuron-labelled,Explain the structure of a neuron.
+12-biology.json,q-73e391dac0dcae,long,action-potential,"Describe polarization, depolarization and hyperpolarization of neuron membrane."
+12-biology.json,q-4fe2e38d2b6925,long,neuron-labelled,"Describe the detailed structure of a neuron, explaining the specific functions of the cell body, dendrites, an"
+12-biology.json,q-af44bafea403c3,long,action-potential,Describe the generation and transmission of an action potential.
+12-physics.json,q-64825fd1c5f46b,short,rc-charge-discharge,What is time constant? Give its definition.
+12-physics.json,q-f26413ee10ac34,short,rc-charge-discharge,What is an RC circuit and what is its purpose?
+12-physics.json,q-4db61ea67f6b0d,short,rc-charge-discharge,Define the time constant of an RC circuit and state its formula.
+12-physics.json,q-1aa0a0e7f6732d,short,rc-charge-discharge,Define the time constant specifically for a charging capacitor.
+12-physics.json,q-ff53feaf07754e,short,rc-charge-discharge,Define the time constant specifically for a discharging capacitor.
+12-physics.json,q-a512add39634aa,short,rc-charge-discharge,What does a small time constant versus a large time constant indicate about a circuit's performance?
+12-physics.json,q-5a001b2214371e,short,rc-charge-discharge,What is meant by the time constant of an RC circuit?
+12-physics.json,q-ed27b89d117760,long,rc-charge-discharge,Explain the charging and discharging of a capacitor by drawing circuit diagrams and graphs between charge vers
+12-physics.json,q-d4a8c52d4ba1c3,short,ac-phasors-r-c-l,Define rms values of voltage and current with their phasor diagrams.
+12-physics.json,q-a15dc83d1ef87a,short,ac-waveform,What is the physical significance of the RMS value of alternating current?
+12-physics.json,q-795014c25b91af,short,ac-phasors-r-c-l,What are phasors and how are they visually represented in vector diagrams?
+12-physics.json,q-15c9cd9cd1a5c3,short,ac-phasors-r-c-l,Explain why current leads the voltage by $90^\circ$ in a purely capacitive AC circuit.
+12-physics.json,q-a414890eddf345,short,impedance-triangle,Write the expression for the phase angle in a series RC circuit and state which quantity leads.
+12-physics.json,q-b55fb6bcff7bec,short,half-wave-rectifier,Explain half-wave rectification.
+12-physics.json,q-c32dbdcb6de155,short,ac-waveform,What is meant by a sinusoidal alternating current? Give its mathematical expression.
+12-physics.json,q-6c94bfb95accad,short,ac-waveform,Explain the significance of the Root-Mean-Square (RMS) value in alternating current circuits.
+12-physics.json,q-837c73a97a1006,short,impedance-triangle,"In an RC series circuit, what is the phase relationship between the applied voltage and the current?"
+12-physics.json,q-87d1cd6217376e,short,impedance-triangle,What is the phase difference between voltage and current in an RL-series circuit?
+12-physics.json,q-bcf85eb534884e,short,half-wave-rectifier,Explain why the output of a half-wave rectifier is pulsating DC.
+12-physics.json,q-2d730ecce4effa,short,half-wave-rectifier,What is the use of a single diode for the half-wave rectification of an alternating current?
+12-physics.json,q-d209c436948f66,short,half-wave-rectifier,Is the frequency content of the output of a half wave rectifier and full wave rectifier the same? Explain brie
+12-physics.json,q-d3e3d4cef4dac1,long,ac-phasors-r-c-l,Explain the behaviour of a capacitor in an AC circuit. Derive the expression for capacitor reactance and discu
+12-physics.json,q-09a8df2d4103fc,long,ac-phasors-r-c-l,Explain the behaviour of an inductor in an AC circuit. Derive the expression for inductive reactance and expla
+9-biology.json,q-f2bb7dafe6fe47,short,plant-cell-labelled,What are the three layers of the plant cell wall?
+9-biology.json,q-be0416fd0df2e3,short,animal-cell-labelled,Explain why lysosomes are more common in animal cells than plant cells.
+9-biology.json,q-c6c5fce35494d1,short,mitochondrion-labelled,Describe the structure of mitochondria.
+9-biology.json,q-533cc690cc3a64,short,plant-cell-labelled,What is the significance of the central vacuole in plant cells?
+9-biology.json,q-c51332c0845d27,short,plant-cell-labelled,What are the structural advantages of the plant cell's cell wall and chloroplasts?
+9-biology.json,q-a4d6fb01455133,short,animal-cell-labelled,What is the significance of centrioles in animal cells?
+9-biology.json,q-d5f5dc3b65cdf3,long,mitochondrion-labelled,Describe structure and function of the Mitochondria.
+9-chemistry.json,q-0cfdf93ee6f50d,long,bohr-atom-model,Using Bohr's atomic theory explain shell and sub-shell.
+9-chemistry.json,q-9af3d3425d0fc6,long,bohr-atom-model,Explain the Bohr Atomic Model?
+9-chemistry.json,q-810b9f66e0c2e5,short,hazard-warning-symbols,What is the purpose of displaying warning signs in laboratory?
+9-chemistry.json,q-32922c771089de,short,hazard-warning-symbols,What do you know about Hazard symbols?
+9-chemistry.json,q-364510c3682c34,short,maxwell-boltzmann-distribution,What is the distribution of kinetic energies among reactant molecules?
+9-chemistry.json,q-8ace056a1f29d9,long,hazard-warning-symbols,Explain the importance of warning signs and symbols to avoid any accident in the lab.
+9-chemistry.json,q-372ac704461009,long,hazard-warning-symbols,What is Hazards Signs? Explain different types of Hazard Sign?
+9-chemistry.json,q-4e66d0b4b6aac1,long,catalyst-energy-profile,What is catalyst? Descirbe its role in chemical reastion. How does the addition of a catalyat change the energ
+9-computer.json,q-94e3fcf83c35e8,short,flowchart-symbols,Explain the purpose of the diamond symbol in a flowchart.
+9-computer.json,q-d0204b510bd8a1,long,flowchart-symbols,"Explain the different flowchart symbols used to represent a process, along with their meanings and functions."
+9-maths.json,q-0bc63e80ad1226,short,venn-two-sets,What do you know about Venn diagram?
+9-physics.json,q-47011ddcda9e6b,short,free-body-diagram,What is free body diagram?
+9-physics.json,q-294ae838dfc2c5,long,free-body-diagram,Explain free-body diagram by means of a suitable example.
+9-physics.json,q-9620bc606cfa47,long,free-body-diagram,How forces are represented by free-body diagram? Explain.
+9-physics.json,q-8a0bbdffc9d695,short,bar-magnet-field,What are magnetic lines of force?
+9-physics.json,q-1d515495c5203d,short,bar-magnet-field,What is magnetic field lines?
+9-physics.json,q-d35b12a912f342,long,bar-magnet-field,Describe the strength of a magnetic field in terms of magnetic lines of force. Explain it by drawing a few dia
+9-physics.json,q-d5f4ec85b1b5ef,long,bar-magnet-field,What is meant by magnetic lines of force and magnetic field strength?

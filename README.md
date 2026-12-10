@@ -1,3 +1,15 @@
+## v47 textbook-grounded exercise filtering
+
+Non-Maths exercise assignments were checked against the corresponding class/subject TXT textbook supplied in `Books in text form.zip`. Only questions whose normalized wording occurs in the corresponding book text retain an exercise tag. Questions without a source-text match remain in the bank and retain their topic classification; only the inferred exercise tag is removed. The four Maths banks are byte-for-byte unchanged from v46.
+
+- Non-Maths questions checked: 37,829.
+- Non-Maths questions retaining a textbook-text exercise match: 2,217.
+- Inferred exercise tags removed: 35,612.
+- Audit: `question-bank-reports/24-book-exercise-assignment-audit.csv`.
+- Per-course coverage: `question-bank-reports/25-book-exercise-coverage.csv`.
+
+**Source limitation:** the supplied TXT files are OCR-derived. Matching is conservative exact normalized wording against the entire corresponding textbook text, not a page-aware exercise-section parser. Therefore, a legitimate exercise question whose wording is corrupted or missing in OCR may lose its exercise tag. It remains available through its topic. The audit records each decision.
+
 # Paper Press — PECTAA Board Paper Studio (Classes 9–12)
 
 Paper Press is a static web app for building PECTAA / BISE ALP question papers. It creates a live paper preview and exports a `.docx` file. It runs in the browser; it does not upload question-bank content.
@@ -30,7 +42,7 @@ Then open <http://localhost:8000/>. Avoid opening `index.html` directly from the
 | `banks/<class>-<subject>.json` | One schema-v2 bank per course |
 | Legacy Computer Science snapshot files are no longer retained |
 | `banks/_template.json` | Schema-v2 authoring template with rich-text, LaTeX and figure examples |
-| `figures/` | Local PNG/SVG question figures referenced from question or option JSON |
+| `figures/` | Local PNG/SVG question figures referenced from question or option JSON; v46 includes reusable topic schematics |
 | `tools/` | Bank validator and regression tests |
 | `icons/`, `manifest.webmanifest` | Browser and home-screen icons |
 
@@ -126,3 +138,8 @@ The chapter picker supports finer filters. Add per-chapter `contentCatalog` entr
 
 ## v37 — Paper format dropdown fix
 - The Paper format field in Header now clearly renders as a dropdown, not a textbox. Native select affordance and pointer/focus styling are explicitly restored.
+
+
+## v46 topic-based diagram library and verification repair
+
+The diagram-needed list contains 335 questions and now has 335 matching question IDs with figures embedded. The reusable library has 123 original topic SVG schematics plus 14 retained question-specific figures (137 SVG files total). All are precached for offline use and handled by the DOCX exporter. The v45 package accidentally replaced Class 9 Computer with a placeholder; v46 restores its 1,480-question bank and embeds its JavaScript flowchart figure. Six repeated/near-identical question records were removed. See `question-bank-reports/VERIFICATION-v46.md`, the diagram gallery and assignment audits. These are conceptual schematics—not textbook-exact illustrations—and topic relevance has not been teacher-verified for every figure.

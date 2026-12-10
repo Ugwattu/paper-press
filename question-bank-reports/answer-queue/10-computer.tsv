@@ -1,0 +1,792 @@
+﻿id	chapter	question	A	B	C	D	answer
+q-1121fbec76339b	1	Use of virtual memory can reduce:	Cost	Performance	Execution time	Processing	
+q-f47d2e36da40ca	1	Architecture of computer was designed by?	Charles Babbage	Bill Gates	Von Neumann	J. J. Thomson	
+q-689e27411e601a	1	Which of the following is a feature of thread?	Ensure stability	Faster execution	Manage speed & execution	Operate independently	
+q-a158313fa571c9	1	Which of the following layer directly work with hardware devices?	Upper layer	Middle layer	Lower layer	OS layer	
+q-90f653189379c8	1	Main purpose of operating system is:	Ensuring smooth work	Secure interaction between hardware & user	Provide multi-user environment	All above	
+q-efe0fcca16912f	1	As compare to Linux & MacOS, Windows use ____ system calls:	1000	2000	3000	400	
+q-4b4cdf1489b7a7	1	The core part of an operating system (OS) is called?	Shell	Kernel	Driver	Library	
+q-f450eeada0513c	1	Computer become slow due to:	Maximize usage of RAM	Heavy data traffic between different components	Virtual memory existence	All above	
+q-84a8b1d7c3d4d3	1	Which key feature display free or reserved memory?	CPU Tab	Memory Tab	Disk Tab	Network Tab	
+q-cb45e2c33a32b2	1	How many types of shells are there?	1	2	3	4	
+q-122a8e69662995	1	Memory in a computer is used to?	Store data and instruction	Display output	Control hardware	Print documents	
+q-1d332dd40c1efb	1	Which OS is beneficial for sharing resources?	Real Time OS	Mobile OS	Embedded OS	Network OS	
+q-a16c4c3fcb79e9	1	Process of finding & removing errors:	Test	Debug	Find	Acknowledge	
+q-7c9ba24903a705	1	Multi-user environment means:	One user system	Many users using one system	No user system	Offline system	
+q-df52fec0308f59	1	Which device uses an embedded OS?	Desktop Computers	Washing Machine	Laptop	Server	
+q-b48ae5a810aff4	1	Why Some system do not make correct decisions?	Biased	Technical failure	Both a & b	None of them	
+q-173768e33d31f4	1	In which process step OS frees the resources so they can be used by others?	Creation	Termination	Execution	Storage	
+q-6acc1459147f46	1	Virtual memory is created when?	Programs are deleted	Hard disk is empty	CPU is full	RAM is full	
+q-f8dadcf2d31bf4	1	When task performed by more than one processor it is called?	Multitasking	Multiprocessing	Multithreading	Multi management	
+q-c8d5d6660bb4fc	1	Layered design makes the system?	Easier to manage and improve	More Complex	Hard to Repair	Slower	
+q-5ae1e18460456d	1	Concurrency means:	Only one process runs	Processes run truly at the same time	Multiple processes appear to run at the same time	No process runs	
+q-4c10c3929528cc	1	Operating system converts user actions into:	Signals	Instructions for hardware	Images	Text	
+q-7c655a6b2c5e55	1	Which of the following will use multithreading more as compared to others?	Web browser	MS Word	Video games	Music App	
+q-5ac39752879a7a	1	Threads within the same process share:	Same memory and resource	Different memory	Different CPU	No resources	
+q-36498e8a19722d	1	The outer part of OS is:	Kernel	Shell	CPU	RAM	
+q-c8f33d501a1d6d	1	The main purpose of file system is to:	Manage and organize data	Play videos	Design software	Create Hardware	
+q-447ece22391b81	1	Threads are part of:	Hardware	Process	RAM	Disk	
+q-1f39dad40475f7	1	In the present digital era, what are smart systems able to do?	Only store and process files	Think, learn, and help us in making better decisions	Replace all human workers	Only connect to the internet	
+q-0a1388871d6816	1	Which memory is the fastest?	Hard Disk	SSD	RAM	Virtual Memory	
+q-60e04ec531678f	1	Device drivers are used for:	Running Programs	Managing Users	Communicating with hardware	Storing Data	
+q-2ba12f1c2a214a	1	Which OS is designed for smartphones?	RTOS	Embedded OS	Mobile OS	Network OS	
+q-53907aa7f050af	1	Efficient use of resources in multithreading occurs because:	Threads use separate memory	Threads stop processes	Threads share resources	Threads reduce CPU	
+q-f16e4bb814f564	1	In a contract, Acceptance means:	One side offers a service	The other side agrees to the offer without changes	Money is paid immediately	The contract is written in English	
+q-feae581c5a61df	1	Processes are isolated to ensure:	Speed only	Storage	Networking	Security and stability	
+q-ebef100b219cc9	1	Metadata includes:	Only file content	Hardware details	File size and creation date	internet settings	
+q-ee0b77d5a5a7d8	1	Natural Language Processing (NLP) helps computers to:	Calculate numbers	Understand human language	Draw pictures	Store files	
+q-f0eb56833b9d5a	1	Which is called smallest unit of execution?	Process	Thread	Bit	Byte	
+q-2893a024cb6d0f	1	Which of the following is a scheduling technique?	RR	FIFO	LIFO	FCFS	
+q-fa06be35a5283c	1	The system can manage files in:	SSD	RAM	Flash drives	All above	
+q-795834955b7926	1	The core part of OS is:	Kernel	Shell	Windows	Anti-virus	
+q-f146a0b27df2e7	1	Which of the following is the correct definition of AI?	A method where computers learn from past data	The ability of a machine to perform tasks that normally require human thinking and ability	A program that only stores data	A type of computer hardware	
+q-24341f6ad5c94b	1	Multi-user OS is one who?	Install softwares	Manage hardware	Secure each user's file and information	Utility program	
+q-74faf8b49d49f5	1	The convoy effect occurs in?	Round Robin	Priority Scheduling	FCFS	Multitasking	
+q-87072573e5d01c	1	Which of the following is not used for virtual memory?	Hard Drive	SSD	NVMe	CPU	
+q-ae07f57a27209c	1	Which of the following is NOT an operating system?	Windows	Linux	Android	MS Word	
+q-aafc493e868c98	1	Which allow people to use computer without knowing working of hardware?	Desktop	Icons	Control Panel	Start Menu	
+q-1e12d139515772	1	Which of the following is NOT a stage of process life cycle?	Creation	Execution	Termination	Compilation	
+q-362e4d885e994e	1	Which is NOT an example of an operating system?	Linux	Windows	Photoshop	macOS	
+q-e443b2cbfb1822	1	Which of the following is a disadvantage of FCFS?	Short processes may wait longer	Difficult to use	Not fair	No scheduling	
+q-effcbfe2887de0	1	Smart LEDs used OS:	Embedded	Mobile	Real Time	Network	
+q-5c6cc098904c0b	1	File which access by macros:	FAT32	NTFS	APFS	EXT4	
+q-6d74f8bda025d1	1	A thread is a:	Physical component	Virtual component	Unit of software	None of these	
+q-93a701338afc12	1	Which system call is used to create a new process?	Open	Read	Write	Fork	
+q-ea7d86416f7fe9	1	Which of the following is a system call?	Compile	Execute	Open	Save	
+q-9676bceb0777cb	1	Which of the following has its own memory, execution & CPU time?	Task	Thread	Process	Schedule	
+q-2e8892842f7ba6	1	The processes running at the same time are called:	Concurrency	Multitasking	Process management	Execution	
+q-06751fda8c8b14	1	AI monitoring should be used carefully because watching people without reason can harm:	Money	Freedom and privacy	Speed	Memory	
+q-a98dea081bdb36	1	Types of OS which is used in multi user databases:	Network OS	Mobile OS	Windows	Linux	
+q-0c6368bfe40819	1	Operating system ensures user privacy by:	Sharing files	Deleting files	Creating separate accounts	Ignoring users	
+q-7d10573566896a	1	A graphical shell allows the user to:	Type commands only	Click icons and use menus	Interact only via code	Access only the BIOS	
+q-aa6d1bbe1f577b	1	Which of the following is needed to create a user account?	Username	Password	Account type	All of these	
+q-68be9a1753cb63	1	Why RAM is called volatile memory?	Fast access	High speed	Temporary nature	Permanent nature	
+q-2f2cb5664e849e	1	The act as a bridge between user and the kernel:	System Process	System Resources	System calls	System ports	
+q-0e1d7ef19b2b69	1	Which layer provides user interface?	Lower Layer	Middle Layer	Upper Layer	Hardware Layer	
+q-787617c9007f30	1	System call act as a bridge between:	User program and kernel	CPU and RAM	Input & Output	User & Hardware	
+q-df1b87d1957291	1	Online websites collect user clicks which are called?	Hyperlinks	Cookies	Files	Downloads	
+q-321726d7b5fd32	1	How many types of system calls?	1	2	3	4	
+q-a64af6b3dda260	1	Which type of Memory is also called RAM?	Secondary Memory	Cache Memory	Primary Memory	Virtual Memory	
+q-8316ae4c0d5030	1	Fundamental software that manage hardware and user interaction:	System software	Operating system	Windows	Linux	
+q-2c8e79a6229938	1	Which of the following is an advantage of First Come First Serve?	Shorter task delayed	Less ready time	Last executes first	None	
+q-126614be62e659	1	When a program runs in an OS, it is called?	Fetching	Decoding	Storing	Process	
+q-baa4487f3d8430	1	Act as translator between user and hardware:	Windows	Linux	Android	All	
+q-dabaf2a15e179a	1	POST stands for:	Power Operating System Test	Power-On Self-Test	Program Output System Test	Process Operation Setup Tool	
+q-11c53f61c6c06f	1	The lower layer of OS works with?	Applications	Users	Files Only	Hardware	
+q-b864710d3c3956	1	Which system call type send data files & output devices?	Open	Write	Close	Fork	
+q-2309d13c20c3b0	1	Which types of OS cannot be changed or cannot be general purpose computing?	Real Time OS	Embedded OS	Network OS	Mobile OS	
+q-672e5a7bef05b8	1	A new account can be created by:	Desktop	Icons	Control Panel	Start Menu	
+q-e6abdaed4927a2	1	Operating System is a type of:	Application Software	System Software	Utility Software	Programming Software	
+q-6c67f011311dda	1	Which of the following is an unnecessary file?	System software	Temporary internet files	Installed applications	Device drivers	
+q-102c0b0dab6f14	1	Process life cycle contains steps:	1	2	3	4	
+q-db8275b88218fc	1	Which of the following type of system call that open file for writing?	Open	Read	Write	Fork	
+q-64a4de2ad782dc	1	Operating system controls:	Memory	Devices	Tasks	All of these	
+q-5a78ca4955e001	1	Which of the following interacts directly with the user?	Kernel	CPU	Shell	RAM	
+q-5e66971e358e1e	1	Resources like RAM or CPU registers are managed by:	Kernel	Shell	Windows	OS	
+q-2dc17957193aac	1	A file is:	A hardware Device	A collection of related data	A type of operating system	A folder	
+q-4fdf7d9ca215a2	1	Central controller of computer is?	Windows	OS	Application software	Device drivers	
+q-eeaa3198d3dffa	1	Which of the following is not the task of OS?	Manage user accounts	Share resources	Manage cash	Protect access	
+q-84a00d2724d37b	1	Who provide a structure way to manage program & data?	File system	System calls	Kernel	Shell	
+q-82ca6dd1e6c313	1	Which of the following is a voice assistant?	IoT sensors	IoT System	Alexa	Chatbot	
+q-809e8e2529b6d5	1	Smallest unit of memory is:	Bit	Byte	Process	Thread	
+q-f2a10d7f617e72	1	Which program or instructions allow OS to communicate with hardware?	Upper layer	Middle layer	Lower layer	OS layer	
+q-25e9506b9ed49a	1	Which is not a benefit of multithreading?	Increase Memory usage	Better performance	Efficient resource use	Improved responsiveness	
+q-c26da52e8f15e2	1	Threads and other memory resources are handled by:	Kernel	Shell	Operating System	Application Software	
+q-02a09e98badf5a	1	Which of the following is an example of Graphical shell?	Windows Desktop	Terminal	Command Prompt	BIOS	
+q-824c33ef1abf30	1	FCFS scheduling is used when user does:	Multitasking	Execution by itself	Download file	Listen music	
+q-948052028e9320	1	Symbian OS used in:	IBM Computers	Nokia phones	BlackBerry Phones	ATMs	
+q-12dfd6b99deb86	1	We can identify a file type by its:	Name	Size	Extension	Location	
+q-e69c02e41ee77b	1	A running program in a computer is called?	File	Process	Thread	Memory	
+q-af8777d3c47793	1	For installation user need to run ____ file?	.dat	.exe	.doc	setup	
+q-f39432e4118002	1	A key feature of Embedded OS is:	High power consumption	Complex interface	Large storage	Low memory usage	
+q-2b3d3834a09b18	1	First computer IBM 5150 was designed in:	1981	1974	1998	2010	
+q-243ee4df33bad2	1	FCFS scheduling processes tasks based on:	Shortest time	Arrival order	Priority	Memory Size	
+q-f7278f34557071	1	Command prompt or terminal is also known as:	Graphics shell	Graphic kernel	Command line shell	Command line kernel	
+q-72a85e36e2f68c	1	NVMe is used in:	RAM	ROM	External USB	SSD or HDD	
+q-51706e89722bc3	1	The most important job of an operating system:	Running protocols	Ensure all processes run smoothly	Manage memory	Scan virus	
+q-66772e1e4fb87a	1	Industrial temperature control OS is an example of:	Real Time OS	Embedded OS	Network OS	Mobile OS	
+q-53cb759f2d874e	1	Think of AI as the brain, and ML as the:	Computer screen	Hardware of the system	Experience that teaches brain how to improve	Internet connection	
+q-471db9f3e90153	1	Commands received from user process by:	Kernel	Shell	Both	None	
+q-be8267302abfbe	1	Which of the following is a feature of Multithreading?	Each thread has same execution	Each thread perform same task	Each thread perform a different task	All above	
+q-92cd538a227f8f	1	Without system calls, programs would be:	Faster	Safer	Smaller	Unsafe & complex	
+q-405177578bdbae	1	The core part of the OS that interacts directly with hardware is the:	Shell	Kernel	Device Driver	System Library	
+q-0e637381a02a60	1	Today's technology is not about machine, it is about:	Electronic systems	Electric system	Smart system	All above	
+q-623c87c1a894e6	1	File system ensure:	Files are secure from being hacked	Files free from virus	Files easily retrievable	Files are free to move	
+q-cf09a13536aba1	1	Which of the following is a file system?	Windows	Linux	MS Word	NTFS	
+q-f3bdf9483d9db9	1	Which tab allow user to show all active programs?	Processes Tab	Activities Tab	Fewer Details	Performance Tab	
+q-1441b4168a5051	1	MBR supports upto:	2TB of size and 2 partitions	2TB of size and 3 partitions	2TB of size and 4 partitions	2TB of size and 6 partitions	
+q-ec5a031f4f7005	1	Mobile operating system is optimized for:	Touch screen devices	Servers	Supercomputers	Industrial machines	
+q-aae6218f38db4d	1	Which stage of process life cycle involves running tasks?	Execution	Creation	Termination	Waiting	
+q-323575432c4d8c	1	A folder is used to?	organize files and folders	Delete files	Run programs	store hardware	
+q-d2ed9f3b79e6ff	1	Provide user interface and other screen features?	Upper layer	Middle layer	Lower layer	OS layer	
+q-8f30a68c1d1946	1	Inside which shares and ensures stability?	Task	Process	Thread	All	
+q-39730095d2174d	1	Network operating system is used for?	Managing Networks	Playing Music	Editing Photos	Running games	
+q-2f8a32462fe4f8	1	Threads in the same process:	Have separate memory spaces	Share the same memory and resources	Run on different OS	Cannot run simultaneously	
+q-8bb1d0bdb181df	1	In multi-user OS, which one of the following is not advantage:	Every user has its own printer	Every can access resources	Every user has its own setting	All above	
+q-94b754fb83901b	1	ML is defined as:	The ability to mimic human appearance	A method where computers learn from past data to predict or decide something	A type of computer memory	A programming language	
+q-390c709547899c	1	Without system hardware directly control by program?	Un-safe	Reliable	Both	None	
+q-587343d57a30b0	1	Computer will beep continuously when:	SSD is not plugged	Power cable loss	Graphic Card is missing	RAM is missing	
+q-06559e7a8b8153	1	Which of the following is a advantage of multithreading?	Improve speed	Improve efficiency	Improve responsiveness	All above	
+q-94594aec28cbb1	1	In multi-user environments, the OS ensures:	Equal access and data privacy	All users share the same files	Hardware is never used	Internet speed is increased	
+q-20ea0e27bd8e87	2	Documentation helps to:	Slow down the system	Make system harder to use	Manage and troubleshoot system	Delete files	
+q-7b90b0b0aef21f	2	When it is necessary to open fewer programs & files, window used?	Task Manager	Resource Monitor	Event Viewer	Safe Mode	
+q-9d74d8fe8a3f62	2	Which tool provides detailed information about CPU, memory, disk, and network usage?	Task Manager	Event Viewer	Device Manager	Resource Monitor	
+q-612dde9b4caf28	2	What is checked during POST?	Internet connection	Software updates	Hardware components	User files	
+q-e9160e009619d2	2	Chatbots are:	Mobile apps	Computer app	Websites	All above	
+q-37a93a31a9e185	2	Which of the following is used to start the computer?	GPT	BIOS	MBR	UFT	
+q-b024ab48ebc588	2	Which keyword is used to open Event Viewer?	resmon	%temp%	recent	eventvwr	
+q-a6fd68c64477af	2	A restore point is:	A backup of games	A software update	A virus	A snapshot of system settings	
+q-2f2e7d434ca735	2	Which tool is used for advanced troubleshooting?	Paint	Command Prompt	Calculator	Notepad	
+q-a93ffecf794b3a	2	Partition style can be checked using:	Disk Management	Task Manager	Control Panel	File Explorer	
+q-edc4c7873b1a76	2	Which of the following is UEFI based?	GPT	MBR	BIOS	SSD	
+q-8fcdd045e35201	2	What is one effect of not updating the system?	Security risks	Better performance	Faster speed	More storage	
+q-4b3bffbfdb4832	2	What is the shortcut key to open Task Manager?	Ctrl + Alt + Del	Alt + Tab	Windows + R	Ctrl + Shift + Esc	
+q-ed436ec0fa2fc8	2	Boot order refers to:	Sequence of loading devices	Speed of booting	Type of operating system	BIOS version	
+q-dddab922e417d6	2	Preventive maintenance helps to:	Damage the computer	Avoid future problems	Delete operating system	Install viruses	
+q-cc36327dbbc4e0	2	Which tool help to remove file safely?	Recycle Bin	File History	Disk Cleanup	Disk Manager	
+q-b0bc5c68b64d74	2	Why troubleshooting is important?	Avoid same problem in future	Check physical connections regularly	Scanning virus or spywares	None of them	
+q-ee333b1b7c61b7	2	Which tools can give current state of computer components?	Health Tools	Diagnostic Tools	Security Tools	All above	
+q-586724910ac100	2	When a system freeze, the main cause?	App not installed properly	App not update properly	Compatibility issue	None of them	
+q-60f648bb243f78	2	When should third-party tools be used?	When files are safe	When files are open	When computer is new	When built-in tools fail	
+q-31b4f822453f44	2	Which Tab responsible for reading or writing from hard drive in Resource Monitor?	CPU Tab	Network Tab	Disk Tab	Memory Tab	
+q-90e05c968704c4	2	What is the purpose of data recovery techniques?	To delete files	To restore lost files	To format drives	To install software	
+q-757050be1e5fbd	2	Which of the following is not the field of AI?	Health care	Transportation	Online shopping	Build a hardware	
+q-8128c6213a7313	2	Where are deleted files stored temporarily?	Desktop	Documents	Recycle Bin	Hard Drive	
+q-4815cd808648cb	2	Restore points are created automatically before:	Playing games	System updates	Opening files	Shutting down	
+q-014ebedce30b26	2	Which short key is used to open Disk Management?	Windows + R	Window + X	Windows + P	Windows + F4	
+q-797b1f8e4ec8b0	2	Resource Monitor is helpful when:	Apps stop responding	Memory needs to clear	System is overheating	RAM responds slowly	
+q-ae306e2181cbc7	2	Which software is mentioned for recovery?	Paint	Notepad	Tenorshare	Chrome	
+q-38946ffd24f0a3	2	Which is the process firmware does after computer is turned on?	FCFS	LIFO	POST	UEFI	
+q-853f5a964865ea	2	Which app recommends videos using ML?	Google Maps	Microsoft Paint	YouTube	Windows Media Player	
+q-af37b584e7c2c6	2	Firmware is stored in:	Hard drive	RAM	Motherboard	USB	
+q-41ad09a89b9430	2	Keeping proper records in important for:	Playing games	Computer system maintenance	Watching videos	Typing documents	
+q-69b3a807d8ce31	2	Recovery success depends on:	Screen size	Time and overwriting	1	Keyboard type	
+q-2c80378ff9b5c1	2	By focus on most important decisions we save:	Time	Cost	Both	None	
+q-94e9392e118ceb	2	When app or system are not properly update it can cause?	Efficiency	Data loss	Security Risk	Hardware Damage	
+q-2c0cc19da33813	2	Which option is select for modern technology when used Rufus?	GPT	MBR	BIOS	None of them	
+q-81ffce26b076d8	2	System Restore option is also called:	Reset	Recover	Protection	Both a, b	
+q-0ab0465e29bb91	2	Application updates are used for:	Software improvement	Hardware repair	System shutdown	File deletion	
+q-6e9c38e4922ffa	2	Rufus is used to:	Create bootable USB	Scan viruses	Browse internet	Edit files	
+q-f4c12ae2b05e50	2	Which tool helps to close unresponsive applications?	Task Manager	Event Viewer	Resource Monitor	Control Panel	
+q-dd840f232638bb	2	How can you define maintenance?	Safe Mode Setting	Troubleshooting	Security Checking	All above	
+q-e6092fa49c9241	2	Where is boot order changed?	Control Panel	Desktop Settings	BIOS/UEFI Boot menu	Task Manager	
+q-d71ff4eadbc776	2	AI should be used in a way that helps:	Only rich people	Only educated groups	All people equally, including poor and disabled people	Only city people	
+q-b4066394c9d04e	2	What is the purpose of post-troubleshooting maintenance?	To restart the system	To prevent future problems	To install new hardware	To delete all files	
+q-7ddbd6c01b422d	2	What can cause hardware damage?	Software updates	Dust and overheating	Antivirus programs	Backups	
+q-4997143abdcadd	2	Restore point is saved in:	System's Hard Drive	System's Setting	System's RAM	System's ROM	
+q-e1b6fb46978029	2	Matplotlib is a:	Compiler	IDE	Interpreter	Built-in Library	
+q-d381bc5917dc36	2	System recovery options are used to:	Install new software	Restore computer to working state	Play games	Increase RAM	
+q-8190db73d01ae0	2	System Recovery is done using ______ device?	CD	USB Flash Drive	SSD	All above	
+q-7aba6e06a243c8	2	Which command is used to open Resource Monitor?	taskmgr	eventvwr	resmon	cmd	
+q-3e2885dd9be316	2	Which tool records system errors and warnings?	Event Viewer	Resource Monitor	Disk Cleanup	Task Manager	
+q-c4bea28c5df836	2	IoT devices like smart watches or temperature sensors are useful in:	Writing manual paper forms	Health, safety, and environmental monitoring	Standardizing spelling mistakes	Deleting repeated entries	
+q-71e7bc78a6578c	2	Privacy means keeping personal information:	Shared publicly	Safe and not sharing it without permission	Posted on social media	Open for everyone	
+q-db642ed0950086	2	In UEFI systems, a bootable USB must be created in	NTFS format	MBR style	GPT style	Sending emails	
+q-5c813a5df4a580	2	AI improvement depends upon:	Windows updates	Software update	Data	Technology	
+q-6e0652d2baf710	2	AI can help in:	Surgeries	Fighting heavy items	Help disable persons	All above	
+q-2a1a883e7ae897	2	Guess the output of 10 % 3? b) 3 b) 3 c) 1 c) 1 d) 10 d) 10 File History helps to	Track website history	Save copies of personal files	Install apps	Scan for malware	
+q-66f8497d43c195	2	Task Manager is helpful when:	Computer perform efficiently	Internet speed goes down	Application stop responding	Uninstall application	
+q-da91a707b45397	2	Which key is pressed for Safe Mode with Networking?	F2	F4	F8	F5	
+q-75a4dfc7f931c6	2	Bootable recovery media is:	A software update	An external device with system files	A game	A browser	
+q-b4118b615ab6b5	2	Why AI is popular now a day?	Easier to use	Difficult to handle	Costly	All above	
+q-f6eebdc4c865a9	2	Startup Repair is used to:	Install software	Clean viruses	Fix booting problems	Update drivers	
+q-a6c571f6a66e28	2	A chatbot maybe misunderstood the command:	If language is not clear	Network is too slow	Software is not update	None of them	
+q-3574f3e98ba749	2	MBR stands for:	Main Boot Record	Master Boot Record	Memory Boot Record	Multiple Boot Record	
+q-fabea40298cdf4	2	Which is act as temporary storage?	Recycle Bin	Cache	File History	None of them	
+q-839189444f3bc7	2	BIOS mainly uses:	Mouse only	Keyboard only	Touch screen	Voice control	
+q-e5bd4980afc8a5	2	Which tool use to help user to monitor performance?	Startup	Task Manager	Virus & threats protection	Settings	
+q-60f077f12b6bde	2	Which setting can be changed in BIOS/UEFI?	Screen brightness	Date and time	Wallpaper	Volume	
+q-cdce07e7957e13	2	Which key is used to open BIOS setting in HP Models?	F2	F4	F10	F12	
+q-ec0b3ff093be4c	2	Which key is commonly used to enter BIOS/UEFI?	Ctrl	Alt	F2	Shift	
+q-2dfe2976da78c2	2	Which option is used to create a restore point?	System Protection	Recovery	Device Manager	Task Manager	
+q-6fd8a0c83d61a0	2	Detailed logs of system is monitored by:	Event Viewer	Resource Monitor	Control Panel	Task Manager	
+q-c75db8598cf784	2	Bootable USB drives are used for	Installing games	System repair and recovery	Watching videos	Sending emails	
+q-cee6bd00385c31	2	Which tab in Resource Monitor shows internet activity?	CPU	Disk	Network	Memory	
+q-273c568f7ffae8	2	Types of Tools available in Microsoft Windows:	1	2	3	4	
+q-e9d71d81e3c395	2	Which key used to open logs?	F4	F8	F1	F12	
+q-08864fe8c6a6a9	2	AI helps computers make smart decisions without being told what to do:	By chance	Randomly	Step by step / without step-by-step instructions	Using books	
+q-a40bb6d41a4d37	2	System need ______ to work properly:	Regular Backups	Regular Cleaning	Regular installations	Regular updates	
+q-773537808c8d8b	2	If No updates regularly, it can cause computer's?	Security	Cleaning	Reliability	Speed	
+q-6514d0090214b7	2	System Restore is used to:	Delete personal files	Install new software	Restore system to earlier state	Increase storage	
+q-7ddbce695e26be	2	In Windows, user accounts can be created via:	Task Manager	Control Panel or Settings	Disk Management	BIOS settings	
+q-c0280e7b7ea7ce	2	When we use bootable media we need to run ______ option?	Safe mode	System Restore	Repair or reinstall	System Backups	
+q-dc9bc198e6d69d	2	Which of the following is newer firmware?	BIOS	UEFI	DOS	POST	
+q-1c3e1827a205a7	2	Which scan checks the whole system?	Quick Scan	Full Scan	Smart Scan	Fast Scan	
+q-617d7ef0accf9c	2	Tenorshare is a tool used to	Play videos	Recover lost files	Create charts	Monitor CPU	
+q-ec00bf2ae96752	2	Which keyword is used to open Resource Monitor?	temp	resmon	%resmon%	Window + R	
+q-8e164f28afbb83	2	Which bootable media is most preferred to save system restore point?	USB	CD	DVD	SSD	
+q-d4ed0a2727741b	2	A maintenance calendar helps to:	Play music	Schedule maintenance tasks	Browse internet	Edit videos	
+q-87736ed3f3e39f	2	Unwanted files mainly affect:	Screen size	Sound quality	System performance	Keyboard function	
+q-954027270f1084	2	Which program provide a detailed information about background services?	Task Manager	Control Panel	Start Menu	Resource Monitor	
+q-aaa17eddebf95e	2	What is the short key to restart computer?	F4	Ctrl + F4	Alt + F4	F1	
+q-8dbdb7621cd6b0	2	Windows Defender is used for:	Typing documents	Playing games	Virus protection	Printing files	
+q-200603878ea888	2	What option is used to restore BIOS/UEFI settings?	Restart System	Load Setup Defaults	Save Changes	Exit Without Saving	
+q-056f44323c9f22	2	Special built-in software to control hidden steps:	Firmware	System Software	Utility Program	Freeware	
+q-b0792deea10c7d	2	Safe Mode disables:	Background programs	Hardware	Internet	Screen	
+q-8561c5a30ffd43	2	Temporary files can ______ the system:	Crash	Unsecure	Unreliable	Slow down	
+q-70c7827da888cf	2	Recommendation system give suggestion based on:	User history	Download files	Web browsing	All above	
+q-39d88cdfda2098	2	Post troubleshooting means:	Identify Problem	Check Connectivity	Learn what action is taken	Complete the troubleshoot	
+q-5ffcca3964f1be	2	What is required to enable File History?	External storage device	Internet connection	Printer	Monitor	
+q-0430a36eff51f6	2	What is the full form of POST?	Power On Service Test	Power On Special Test	Power On Self Test	Power On Surface Test	
+q-814547233e32d2	2	Disk Cleanup is used to:	Remove unnecessary files	Install software	Format the computer	Create new files	
+q-18fb7d3a2b9e34	2	Built-in tools can help?	Check system activities in background	Resolve issues manually	Drive security	None of them	
+q-7c1e199bf1a750	2	Why AI making unfair decisions?	Wrong update of software	Use of unreliable source	Both a & b	None of the above	
+q-4d241bbc8ba7d6	2	Which of the following is a backup feature of Windows?	Recycle Bin	File History	Previous Versions	None of them	
+q-5fd93749abff7e	2	Inner if block is runs only when:	Both conditions are false	Both conditions are true	Both conditions are equal	none of them	
+q-a8c40b1b94f91d	2	System health monitoring helps to:	Delete files automatically	Install games	Replace hardware	Detect small issues early	
+q-fd6b50d32edd61	2	Which is a built-in tool in Windows?	Tenorshare	Recycle Bin	Antivirus	Photoshop	
+q-04b2ea309a4818	2	Process to check system's performance regularly is called:	Troubleshooting	Diagnostic Techniques	Health Monitoring	Updating	
+q-8260b3197df3b4	2	Which short key is used to open Run command in Windows?	Alt + R	Ctrl + R	Shift + R	Window + R	
+q-4cc8f76add7afd	2	Keeping important records is important because:	Installing software	Fixing issues	Performing updates	All above	
+q-fd4534b105f546	2	GPT is used for:	Old PCs	Modern PCs	Mobile phones	Tablets	
+q-f1380feabab6df	2	UEFI supports:	Graphical interface	Text-only menu	No interface	Command line only	
+q-3e42f9cfffb9a9	2	Which feature restores earlier versions of files?	Previous Versions	File Explorer	Task Manager	Control Panel	
+q-f2438fefd2a732	2	Which option in Windows use to open & set safe mode?	Updates & Security	Start Menu	App unwanted	Control Panel	
+q-c83495818004af	2	Smartphones can now unlock using your voice, no need to:	Use internet	Touch anything	Pay money	Download apps	
+q-e7d838b041cfbf	2	Important activities related to security monitored by:	Resource Monitor	Control Panel	Event Viewer	Task Manager	
+q-4e932ce6a03d33	2	Files commonly used in Linux:	FAT32	NTFS	APFS	EXT4	
+q-510c1839afc692	2	A very long waiting time can affect the:	Time limit	Efficiency	Cost	All above	
+q-e2a79909a78089	2	The Power-On Self-Test (POST) is performed	During system shutdown	After login	At system startup	When installing software	
+q-e03994012e6e64	2	The main purpose of updates is to:	Play games	Fix bugs and improve security	Delete files	Stop internet	
+q-13f81afa3155dc	2	Where do you go to use System Restore?	Control Panel → Recovery	Settings → Apps	File Explorer	Browser	
+q-0a271ef1274732	2	Which of the following is a temporary file?	Windows updates	Recover files	Virus scan files	System cache	
+q-2818739ed5195b	2	Which tab in Task Manager shows graphs of system performance?	Processes	Details	Performance	Startup	
+q-aab4c4084347ff	2	Safe Mode is useful when the system:	Is running fast	Is working normally	Keeps crashing or freezing	Is turned off	
+q-b33b5f3e968f36	2	Which key is used to enter Safe Mode in older systems?	F8	F2	F3	F12	
+q-00b6ad96e6e220	2	Which device can Tenorshare scan?	Printer	Keyboard	USB drive	Speaker	
+q-19df17fab0f2b0	2	What does the Scan option do?	Deletes files	Searches for lost files	Copies files	Renames files	
+q-c729338fc7ed61	2	Which is NOT a maintenance task?	Virus scanning	System cleaning	Software updating	Playing games	
+q-a2d9d6d833f912	2	What happens if a computer is not maintained regularly?	It becomes faster	It uses less memory	It may face performance and security issues	It deletes viruses automatically	
+q-1d3cdbc6c6683e	2	Which condition may prevent file recovery?	File saved recently	System working properly	Hard drive damage	File copied	
+q-29c3f6566b7986	2	Which option is used to set restore point?	System Setting	System Updates	System Protection	Task Manager	
+q-0b0783b660e82f	2	Which of the following is a built-in tool to recover deleted files?	Junk cleaner	Recycle Bin	Trash	Tenorshare	
+q-2ba56d445d9ddc	2	Which of the following is a result of poor maintenance?	Slow performance	Improved security	Fast processing	Increased storage	
+q-04bc33dc994265	2	Windows Defender provides	File compression	Virus protection	Disk formatting	Music playback	
+q-2a5491f36d8b53	2	Files may be permanently lost if:	They are saved	Recycle Bin is emptied without backup	Computer is on	File is opened	
+q-a62186726e6dcf	2	Which tool shows real-time system performance?	Event Viewer	Task Manager	Control Panel	File Explorer	
+q-93e58371a6fa3e	2	What is the advantage to remove unnecessary files?	Computer become slow in working	Computer performance become smooth	Easy to troubleshoot problems	Regular update becomes easy	
+q-39d7695cebf83e	2	Task Manager is mainly used to	Monitor running applications	Clean up disks	Scan for viruses	Manage files	
+q-c5fcc8ddb3bc3d	2	What is the full form of UEFI?	Unified External File Interaction	Unified Extensible Firmware Interface	Unified Extensible File Interface	Unified External Firmware Interface	
+q-c4fbd8b9d2bdb1	2	Software updates are also called:	Programs	Patches	Files	Tools	
+q-7b2131631e5c0e	2	Safe Mode helps to:	Speed up games	Delete files permanently	Install OS	Fix software issues	
+q-72387e1506974a	2	Task Manager is a:	Utility Program	System Software	Application Software	Device Driver	
+q-b67d963d1367c5	2	RTOS is mainly used where:	Entertainment is needed	Time is not important	Immediate response is critical	Only games are played	
+q-c0b655818411c0	2	When you want to use online tools open safe mode as?	Backup	Recovering	Networking	Restore	
+q-0ff8a7dc3f7110	2	Which option allows internet access in Safe Mode?	Basic Mode	Safe Mode with Networking	Recovery Mode	Boot Mode	
+q-f245bb36be0fb6	2	Which tool helps monitor system activity?	Calculator	Paint	Built-in OS tools	Notepad	
+q-58f1736c7abb77	2	What is checked during system health monitoring?	Internet speed only	Memory and processing usage	Keyboard layout	Screen brightness	
+q-d35e2f3e9a5646	2	GUID is referred to:	MBR	SSD	BIOS	GPT	
+q-3d518eaf041ff2	2	Which tool is built into Windows for cleaning files?	Notepad	Calculator	Paint	Disk Cleanup	
+q-acd0f84622632e	2	FAT32 is commonly used in:	Mobile Apps	USB Flash drives	Printers	CPUs	
+q-9b70127a98a8d9	2	BIOS was first developed in?	1960s	1950s	1970s	1980s	
+q-7a2b9e991d2ba2	2	Which of the following is not included in System Maintenance?	Disk Cleanup	Virus Scan	Windows Installation	Updates	
+q-12e246693d0b35	3	Which function is used to display output in Python?	input()	display()	print()	show()	
+q-98b7b73fea4e84	3	Which activity helps programmers find and fix errors in Python programs?	Printing	Debugging	Downloading	Scanning	
+q-1d6c889a9c1095	3	What are operators used for in Python?	Storing data	Performing operations on operands	Creating variables	Printing output	
+q-e90b4a22f84221	3	Python latest version is compatible for:	Window	MacOS	Linux	All	
+q-0db6a588870047	3	Triple quotes in Python are commonly used for:	Multiline comments	Integer input	Variable naming	Output display	
+q-738a615c02d60b	3	Which assignment operator adds and assigns a value?	-=	*=	+=	/=	
+q-ef09dedf87fe31	3	What is the output of 10 // 3?	3.33	3	1	10	
+q-9afbd4028dc054	3	Python use ____ translator:	Assembler	Compiler	Interpreter	All	
+q-a004fa1c2c7ea4	3	Computer programming means creating ________ for a computer.	Games	Instructions	Hardware	Networks	
+q-656c876d3cb4f5	3	To handle numeric input we use:	int()	float()	Both a, b	None of them	
+q-a61af36fee6de2	3	Which operator is used for exponentiation?	%	//	**	+	
+q-cbaba58d52e34c	3	What should you do when installing Python to run it from the command line more easily?	"Uncheck ""Add Python to PATH"""	Choose a different IDE	"Check ""Add Python to PATH"""	Install only the IDE	
+q-b1fc1e44218898	3	In input function, if data-type of variable is not mentioned, then Python considered it as ____ type?	int	float	string	bool	
+q-c886a8318773df	3	Which website is used to download Python?	google.com	python.org	microsoft.com	colab.com	
+q-1a8d173328f7b3	3	What is the output of (3 + 2) * 4?	11	14	20	24	
+q-4a469aae760e1d	3	What defines the structure and scope of the Python code?	Variables	Comments	Indentation	Keywords	
+q-58ad1fc3ccaae1	3	Which icon is used in PyCharm to add interpreter?	New Project icon	Gear icon	New Script icon	None of them	
+q-51d529d6f5caec	3	In linear regression graph, y-axis shows:	input	output	patterns	line	
+q-a15b53ce48508f	3	Which operator performs floor division?	/	%	//	**	
+q-20c5380a0ca576	3	A variable can have alphabets, digits and ____:	symbol	characters	reports	underscore	
+q-a37ceb5bf8caee	3	In python value 'ayan' and 'Ayan' are:	Same	Different	Both	None	
+q-06e8a9fb01f6b4	3	Which option should be checked during Python installation?	Install Games	Safe Mode	Delete Files	Add Python to PATH	
+q-48f344b5fbe993	3	Google Colab is a ________ platform.	Desktop-based	Cloud-based	Offline-only	Gaming	
+q-798b9f30a55d79	3	Python libraries are similar to:	Games	Toolboxes	Pictures	Variables	
+q-2d3a6787867ec3	3	Popular Python IDE is:	PyCharm	VS Code	IDLE	All above	
+q-90f7c957230f2f	3	What does the input() function return?	Integer	Float	String	Boolean	
+q-28a76dc9feee38	3	Which of the following steps is NOT part of the basic programming process?	Write Code	Compile/Interpret	Execute	Ignore Errors	
+q-4f6a1389bd520d	3	Python is a ________ programming language.	Low-level	High-level	Machine	Assembly	
+q-d43274344be995	3	Which of the following Python Programming have?	Complex structure	Ability to handle complex structure	Beginners language	Professional language	
+q-4c9d1cd4ee8286	3	Which short key is used to run script in both PyCharm and IDLE?	F1	F5	F2	F9	
+q-0ae015773fbed2	3	The result of 10 < 5 in Python:	5	10	True	False	
+q-a4301d49a5d88d	3	Python variable names are:	Case-Sensitive	always uppercase	always lowercase	Not case-sensitive	
+q-dd3029413618ee	3	Which operator has the highest precedence in Python?	Addition (+)	Multiplication (*)	Exponentiation ()	Parentheses ()	
+q-bedf3f2563a924	3	Comparison operator gives answer in:	Integer form	Exponential form	Floating point	Boolean form	
+q-e14750f75c7a20	3	Which of the following is a valid variable name?	2age	my-name	class	age_1	
+q-8bdc0c059f375c	3	Which of the following is paid professional edition for Python?	PyCharm	VS Code	IDLE	Above all	
+q-bffbacc80bf566	3	Which of the following is a reserved keyword in Python?	age	marks	student	while	
+q-b3461254b3ba5f	3	Which function converts string integer?	str()	int()	float()	input()	
+q-eb0c88125a4985	3	Which of the following stores a whole number?	int	float	str	input	
+q-dfe75fdfe28cb6	3	Python is popular due to:	Simplicity	Readability	Easy understanding	All above	
+q-321aa1d2d659bf	3	Why is Python ideal for beginners?	It requires advanced hardware	It has simple and easy-to-read syntax	It can only be used by professionals	It does not support debugging	
+q-b5630dbfc3856b	3	In Python int() is a:	Data type	Keyword	Function	Syntax of integer	
+q-665a753a013e59	3	Which of the following is an output function?	print()	input()	int()	float()	
+q-e99c04ba0be1bf	3	Installation directory refers to:	Python Library	Python Directory	Saving Python source code location	None of them	
+q-d26254e57e9032	3	Why python more successful now a days?	It is easy to understand	Difficult to handle complex problems	Versatile applications	Professional Language	
+q-3f9a4b91cbf6ac	3	Which function converts input into a decimal number?	int()	float()	str()	input()	
+q-68352b0d505bc1	3	If the app makes suggestions, understands your voice, answers you, or learns your habits, it uses:	Basic programming	AI	Only the internet	A database only	
+q-b9eb0ee5624eb9	3	If a=10, b=3. What is the output of a=b?	100	1000	10000	100000	
+q-1601a81d9a1cce	3	In Python, print() is a:	Function	Keyword	Variable	Library	
+q-2cafd7327b668e	3	Prepare Computer to run and debug Python code is called:	Running Python	Setting Python	Development Environment	Debugging Python	
+q-42387984023a87	3	What is the purpose of comments in Python?	To execute code	To store data	To explain code	To print output	
+q-2b3d02e4f54a59	3	Symbol of integral division:	/	//	%	**	
+q-77514fc9f02a55	3	Which of the following is a use of Python?	Web development	Data analysis	Artificial intelligence	All of these	
+q-ea3ac34d9ee8c5	3	What is the Advantage of development environment?	Make running & creating code efficient	Help developer to easy debug	Help to handle large projects	Above all	
+q-2bf28a163b81bc	3	In comparison operator!= is called:	Not equal	Equal	Small equal	Large equal	
+q-f45a70ce381efc	3	String in Python are marked with:	Single quotes	Double quotes	Triple quotes	Both a, b	
+q-c63af250c66f78	3	What are libraries in Python?	Errors in programs	Collection of pre-written codes	Types of Variables	Loops in Python	
+q-4a1cd1022b6ee6	3	Which of the following have highest precedence?	**	*	/	%	
+q-8db6d39658324c	3	What is used to display output in Python?	print()	input()	type()	run()	
+q-623a003fc6b807	3	AI help doctors to:	Find patients	Give instructions	Find diseases	All above	
+q-165eb18a7fe5d6	3	Which quotation marks can be used for strings in Python?	Only single quotes	Only double quotes	Both single and double quotes	Brackets only	
+q-1a732833bb8ec2	3	Multi-line comment is also called:	Multiline string	Multiline string literals	Multiline command	None of them	
+q-3a78ec5a711047	3	Which of the following is not a variable?	variable11	11variable	Var	Air	
+q-f6f9896082e517	3	Logical operators are used to:	Solve expression	Analyze results	Combine multiple expression	None of them	
+q-26067c1d839092	3	Which makes it easier to run Python from command line?	Source code	Add Python to Path	Object code	Add Python Library	
+q-6cdef066708bfb	3	Who is latest version of Python is?	Python 3.11x	Python 3.12x	Python 3.13x	Python 3.14x	
+q-ddc2e90ff1ec9b	3	Google Colab provide ____ environment:	MatPlotLib	IDE	Jupyter Notebook	None of them	
+q-f9c318f8e10296	3	In Python programming age and Age are:	Two different variable	Two same variables	Consume same memory	Have different data type	
+q-263d49b30e2998	3	Which type of comments need to closed?	Single line	Multiline	Both	None	
+q-ed688739951064	3	Python is famous for its ________.	Complexity	Speed only	Simplicity and readability	Hardware control	
+q-a92b9821f6c60c	3	As compare to other languages Python is:	More complex	Easy to Debug	Quickly to Execution	Efficient Language	
+q-7918063d451bfe	3	What is Python mainly known for?	Complex syntax	High cost	Simplicity and readability	Hardware design	
+q-944ba04fbaf155	3	output of n=1 while n < 4: Print(n)	0 1 2	1 2 3 4	1 2 3	2 3 4	
+q-d3142f072a87d7	3	Google Colab is a:	Search engine	Cloud base platform	Web browser	Python IDE	
+q-e800ab1e8424cb	3	Which of the following is a power operator?	/	//	%	**	
+q-894cbb412847ea	3	Which of the following is the best tool for conduct online survey?	Social Media	Google Form	MS Word	Google colab	
+q-fd7b2965e8de06	3	Output of if temp > 30 is:	True	False	Error	30	
+q-e97939eb196dd3	3	PDB is a:	Python Translator	Python Module	Python Debugger	None of them	
+q-92a55962d56dd6	4	Types of Debugging Techniques:	1	2	3	4	
+q-ec673477e4c619	4	What is the purpose of control structures in programming?	Only to make code longer	To manage decision-making and repetition of tasks	To create variables	To import libraries	
+q-a14fa07ca980f9	4	Control Structure is essential because:	Help us to manage Decision Making	Hwlp us to manage Repetition task	Help us to manage complex programs	All of above	
+q-abe588d9290b8b	4	Which type of testing check single part separately?	unit	Integration	Functional	Regression	
+q-46487d433263d8	4	What is the main advantage of using libraries?	They make code longer	They stop programs	They save time and effort	They create errors	
+q-1255aeeef7199a	4	Which type of testing check different parts works together?	unit	Integration	Functional	Regression	
+q-2cfa4f904ec1ca	4	Loop inside another loop is called:	while	Do-while	Nested	For	
+q-53972875507b3c	4	As compare to humans AI is:	Make decision like humans	Have think like humans	Faster & more consistent	All above	
+q-378c4af05dd677	4	List is a:	Array	Function	Modulus	Data Structure	
+q-de946d79f49b87	4	What is the purpose of the range() function?	To create a list of numbers	To generate a sequence of numbers	To calculate the range of values	To sort numbers	
+q-a5d53016f5553c	4	What is the purpose of decision making in programming?	To create variables	To perform calculations only	To choose actions based on conditions	To stop the program	
+q-613b6d6ca3a93a	4	When total number of iterations are not known, we use _______ loop	while	do-while	Nested	For	
+q-0317ebce8d9a6a	4	Which keyword is used to add libraries in Python?	Matplotlib	Random	import	Add	
+q-8e12d2bf1e9f01	4	Which testing validates software from the user’s perspective?	Functional testing	Integration testing	Unit testing	Debugging	
+q-964c67e799fa49	4	We can access element in a List by its:	value	Name	index	All	
+q-30bc48d179177b	4	Syntax of if statement:	if condition then: Block	if condition: Block	if block: condition	if condition do: Block	
+q-b598f412ba73a9	4	if statement within in if statement:	Multiple if	if-elif-else	if-else	Nested if	
+q-15d9e0a7686c7e	4	In print statement written inside double quotes is called:	Message	String	Paragraph	Syntax	
+q-9ce4bc84310f62	4	The purpose of debugging is:	To create loops	To import libraries	to find and fix errors	to print output	
+q-1a43eb9363f905	4	What does the range() function generate?	strings	variables	A sequence of numbers	conditions	
+q-f8e588aefcdba8	4	Statistics.mean(data) in this line of code data is a:	Function	Library	List	Array	
+q-05cccefcb40b7c	4	Binary code of A is:	(01000001)2	(10100001)2	(01111111)2	(01111110)2	
+q-89e5ecaa0b6dda	4	Which module is commonly used for unit testing in Python?	Unit test	random	statistics	math	
+q-fe303dbeadf224	4	What is testing in programming?	Writing code only	Running code to check correctness	Deleting errors	creating variables	
+q-09d22e823fa9c6	4	How many Types of conditional statement?	1	2	3	4	
+q-d407a630c56437	4	How many Types of loop used in Python	1	2	3	4	
+q-b697edc6e2a6e4	4	Repetition structure is also called:	iteration	loop	Both a, b	None	
+q-2614939a5831fb	4	Which loop uses List for iteration	while	Do-while	for	Nested	
+q-72ceebd096dfe9	4	What does the sort() method do?	Reverses the list	Deletes the list	sorts the list in ascending order	Adds an item to the list	
+q-dd782a06fbe1b6	4	What does the range() function do in Python?	Generates a list of numbers	Creates a sequence of numbers	Calculates the sum of numbers	Prints a range of numbers	
+q-d9502589c648fa	4	In range function step performs:	Addition	Subtraction	Multiplication	Depends upon input	
+q-38d8083d2de95f	4	Which testing ensure that new changes don't affect the functionality?	unit	Integration	Functional	Regression	
+q-0208f8a4c06ad3	4	_______ function is used to get or generate sequence of numbers?	input function	output function	range function	Built-in function	
+q-c4e53f127e1b3a	4	In a List starting index number is:	1	2	0	-1	
+q-a6a9b3a829048b	4	What is the purpose of loops in Python?	To stop the program	To repeat actions	To import Libraries	To define Variables	
+q-26b46ebb039b81	4	What does list.append() do?	Removes the first item	Adds an item to the end	Sorts the list	Reverses the list	
+q-33de280c9ecd09	4	AI is mostly used for:	Handwriting notes	Making phone calls	Charging phones	Smart decision making and automation	
+q-78cbaf7b73b5fa	4	Which function is used to arrange items in a specific order?	append()	remove()	sort()	reverse()	
+q-0db6d43d457787	4	Cheetay uses ML to:	Create new products	Suggest items you often buy and predict which items are needed in which city	Train chatbots for banks	Control traffic lights	
+q-01d46c1a74ba1c	4	List can contain:	Same items	Single items	different items	None of them	
+q-2eb4dbdf0dbe08	4	In a List, every element have:	index	value	access	position	
+q-1b37caae11aeb2	4	What is pdb in Python?	A loop	A debugging tool	A variable	A testing error	
+q-e8a970eceb517a	4	Process to create set of instructions:	Software	Programming	Execution	Debugging	
+q-898dd9bef1bec2	4	The else keyword is used to display:	True statement	False statement	Parallel to it	Perpendicular to it	
+q-6a811c4cc93620	4	Randint() is a:	Function	Library	Modulus	compiler	
+q-8de070d226c8b7	4	In Python _______ define structure or block of your code:	syntax	operator	Block	Indentation	
+q-e9a15fb44dc867	4	What is a data structure?	A loop statement	A type of Library	An output statement	A way to organize and store data	
+q-02c79ce55591bc	4	Range function uses _______ syntaxes:	1	2	3	4	
+q-791819beb1f100	4	The if-else statement executes:	One block for true and another for false	Multiple Loops	Only one block of code	Only false conditions	
+q-5de881978c5ecc	4	output of the following code: for i in range(3): Print(i)	0 1 2 3	0 1 2	1 2 3	3 2 1 0	
+q-cc1b382a7e8511	4	Why are control structures important in programming?	They increase computer size	They help manage decisions and repetition in programs	They only store data	They only create graphics	
+q-da674aea18a000	4	Which statement is used to execute code when a condition is false?	if	elif	else	while	
+q-3fff39cf1fadd0	4	What does importing a library allow to do?	Use pre-built program	Delete the program	Create errors	stop execution	
+q-6c0ee5e284cd69	4	Output of if (5 > 7): is using if statement structure:	True	False	No output	Yes	
+q-ff12261e70f580	4	Random is a:	Function	Library	Modulus	compiler	
+q-0d515fcfad8930	4	Which statement is used to execute code when a condition is true?	else	if	while	break	
+q-8249e05fb9349c	4	If outer loop ends in 3 iteration and inner loop has range(5) then total number of iterations are:	3	5	15	12	
+q-30a43e71f7866a	4	Libraries are _______ Modules:	Built-in	user-define	compiler define	Function	
+q-f83bebc335dcd5	4	What can the statistics library calculate?	Mean	Median	Mode	All of Above	
+q-5c66c869bc0bba	4	What is the output of the below code? count = 0 for i in range(2): for j in range(3): count += 1 print(count) count = 0: for i in range(2): for j in range(3) count += 1 print(count)	4	5	6	7	
+q-416795c3852ccf	4	Which testing method checks individual parts of code?	Functional testing	Integration testing	Unit testing	Regression testing	
+q-2f6f8e2f76adbf	4	_______ loop repeat until condition becomes False:	while	For	Do-while	All	
+q-1497ddb704c71b	4	In Smart homes, people control devices by:	Touch control	Gestures	Voice	Remote	
+q-4ef8cf351a7c76	4	What is nesting in Python?	Repeating loops	Writing comments	Using conditions inside another condition	Importing libraries	
+q-9fcc6301be6a0a	4	Types of Testing:	1	2	3	4	
+q-155758e5886cf3	4	What is the purpose of the end parameter in print()?	To stop the loop	To add conditions	To change the ending character	To create variables	
+q-7adb109b903001	4	A programmer wants a program to perform different actions based on different conditions. Which control structure should be used?	Looping	Decision Making	Printing	Compilation	
+q-a1c1e386497590	4	What are nested loops?	Loops within conditions	infinite loops	Loops with errors	Loops inside another loop	
+q-8eaf61d4ef1e08	4	Which library is used to generate random numbers?	Datetime	statistics	random	math	
+q-28b0497a83896a	4	Install software means:	Configuring necessary tools	Configuring necessary tools & libraries	Configuring necessary libraries	Configuring OS libraries	
+q-d3c43dc6123b15	4	Decision making allow programmer to choose different action based on:	Condition	Expression	Evaluation	Loop	
+q-1fc2a9064d79e6	4	What will the while loop check before each iteration?	condition	sequence	output	Variable type	
+q-0df3c383bd8891	4	How many conditions are represent using nested conditions?	1	2	3	Any number	
+q-44f59d4a50a8a4	4	What defines the structure of the code?	semicolon	brackets	comments	indentation	
+q-62e5ee1dd15011	4	Which function is used to add element in List?	append()	remove()	sort()	reverse()	
+q-65301a79d086bb	4	Which function is used to change the order of List?	append()	sort()	reverse()	both b, c	
+q-85aef4ff9a5bbe	4	Which method is used to add an item at the end of the list in Python?	insert()	append()	add()	extend()	
+q-f739ce10359de7	4	Which control structure is used to repeat a set of instructions multiple times?	Decision Making	Looping	Variable	Function	
+q-e4471b831d73be	4	Finding problems in Python code is called:	Test	Debug	Checking	None of them	
+q-25a26c048a2dad	4	Which method adds an item in the end of a list?	remove()	append()	reverse()	sort()	
+q-d940bf9e487b08	4	Which function is used delete elements from List?	append()	remove()	sort()	reverse()	
+q-e49adfc50d3191	4	_______ loop uses sequence or range:	while	do-while	For	All	
+q-a8161e1a942317	4	Which statement is used when a condition is false?	if	else	for	import	
+q-84fe5f917e6240	4	When total number of iteration are known _______ loop is used?	while	do while	Nested	For	
+q-25e7cb22a61ec8	4	Which debugging technique involves adding output statements?	Unit testing	Print statements	Error messages	Integration testing	
+q-5c94256df61f3e	5	Redundancy handling is done in:	Data Collection	Data Analyzing	Data cleaning	Data visualizing	
+q-5a2b57cd9dc5b6	5	AI systems can make mistakes if they are trained on:	Too much data	Fast data	Incomplete or biased data	New data	
+q-91d1210c288eb3	5	DDR5 RAM can transfer data at rate of:	10 Gbps	20 Gbps	30 Gbps	50 Gbps	
+q-aee756e236e73d	5	Quantity of data in AI refers to:	How correct the data is	How fast data is collected	How much data is available	How old the data is	
+q-e84977e1d9e996	5	Why is it important to choose a unique name and get it approved by SECP?	To make it sound more expensive	To ensure it is official and doesn't conflict with other names	To avoid having to pay any taxes	To get free advertising from the government	
+q-b6dde2be8244f9	5	Storing and organizing Data is called:	Data Gathering	Database	Data collection	storage	
+q-8152867f7d0dc3	5	In a database, a 'Field' refers to:	A single row of data	A group of related tables	A specific piece of information (column)	An entire database	
+q-659ebf74f183b5	5	When a system Learn from data and make decisions, it is called:	ML	AI	DL	None of them	
+q-77a91638a9060c	5	Method in which we asked question and record answers:	IoT and sensor data	APIs source	Surveys	Web scraping	
+q-cc5c60b3752264	5	Data is the most important part of AI because:	AI stores data in books	AI learns from data to improve	AI only needs hardware	Data makes computers look good	
+q-de60cb75475d82	5	What does the SQL condition WHERE do?	Deletes all data	Filters records based on a condition	Adds new columns	Creates a new database	
+q-7b5a0a8046524b	5	The correctness of data is called:	Accuracy	Reliability	Quality	All above	
+q-1bc5857208afe8	5	Which of the following is used as a tool for Analysis?	MS Word	CorelDraw	Google sheet	Google Form	
+q-65f9e82da0a465	5	AI is the broader concept of machines acting smart, while ML is when machines:	Only store data	Display images on screen	Connect to the internet	Learn from data to make predictions or decisions	
+q-1a2982cffc6684	5	Which project size is Google Sheets / Excel best suited for?	Extremely large projects with millions of records	Small to medium-sized projects	Only government projects	Projects that require no data	
+q-f476ab5062b7b9	5	What is bias in AI?	A computer error	Equal results for everyone	Unfair results due to bad data	Fast performance	
+q-30d692b9556f98	5	Which of the following allow user to focus on Project?	Identity Problem	Setting clear object	Both a, b	None of them	
+q-7351d05f10b351	5	What must a business do before collecting data for targeted advertisements?	Nothing, data is public	Obtain clear permission and explain how the info will be used	Only do it if the customer is over 18	Only do it if the customer has purchased before	
+q-ff1c17fb999f0e	5	Data in charts and graphs are inserted through:	Tables	images	Paragraphs	Reports	
+q-fa1de45e10ecf7	5	Final step of DSLC method:	Data visualization	Data Interpretation	Data Analysis	None of them	
+q-8e9c9fa6147659	5	A chatbot might misunderstand a question if the language is:	Too long	Unclear	In English	Too short	
+q-ca705098fb0b3e	5	When YouTube shows you 'videos you may like,' that is AI:	Guessing randomly	Learning your interests	Making mistakes	Storing data	
+q-42b81b7cf060a8	5	Mobile phones collect which types of data automatically?	Colors and fonts	Location, usage, and search history	Music and videos only	None of the above	
+q-12d3cf1d50860a	5	What type of data helps AI make better decisions?	Short and weak data	Only images	Large and good quality data	Data without labels	
+q-15d025840f8334	5	Which of the following is a data science technique?	organizing	Analyzing	Visualizing	All above	
+q-9094549eae8880	5	How many type of Data validation techniques are there?	1	2	3	4	
+q-7679ed4f75c6c7	5	Which of the following is an example of a Spreadsheet tool?	MySQL	SQLite	Google Sheets	Microsoft Access	
+q-77dab5b898e362	5	Database store Data in the form of:	Reports	Tables	images	Paragraphs	
+q-fcb700e53b299f	5	Which one is an example of a data source?	YouTube	Survey form	Whiteboard	Slide show	
+q-c9e198d8fe1932	5	If we only survey boys about their favorite sports, the results will be:	Complete and correct	Unfair or biased toward boys	Representative of all students	Automatically cleaned	
+q-a6aad0d545be66	5	Which of the following is NOT a reason to use spreadsheets for creating charts?	Easy to use	No installation needed for Google Sheets	Good for small to medium-sized projects	Only works on expensive computers	
+q-a1f5e837363581	5	Data Science Algorithms are used to:	Control systems	Computer updation	Fraud or health data	All above	
+q-722d1fedd91846	5	NLP helps computer to:	Safe Search through web	Understand human language	Secure Private Data	Reduce Load	
+q-4c53aeaed1c2b0	5	Which of the following data is not useful for data Science?	Fitness tracking Data	Google Search	Shopping online	None of them	
+q-b1e80dadee2567	5	When the data becomes big it is called as:	Quality	Quantity	Both A & B	None of them	
+q-8cc50b96cc514b	5	Which can lead to mistakes?	Analyzing data	Make a guess	Visualizing	Collection through survey	
+q-c09491e8735d90	5	Importance to setting clear objective:	calculate cost	Guiding data Science process	show schedule	Defining Targets	
+q-27c912d6fbe4a0	5	To avoid bias, we should:	Ask only one group of people	Ask from a diverse group of people	Use leading questions	Ignore strange patterns	
+q-8bab8586657503	5	When we required data in amount, it is called?	Qualitative Data	Abstract Data	Decomposed Data	Quantitative Data	
+q-21915c773d239c	5	Raw data is often:	Messy	Incomplete	Irrelevant	All above	
+q-d210736a921876	5	Data visualization tools helps in:	DATA Analysis	Data Representation	Decision making	All above	
+q-4b24bd6b843833	5	IoT is useful in:	Transportation	Health and safety	Education	online shopping	
+q-3cba50aaee254d	5	How many types of common Data Errors?	1	2	3	4	
+q-351a9565d247c7	5	MS Access is a:	Database	Data Structure	DBMS	SQL	
+q-c6094c7e3abdca	5	Share the results is called:	Interpreting	Communicating	Presenting	Explanation	
+q-8d06e44a0406c4	5	Which method is best for collecting opinions from many students?	IoT Devices	Survey	Web Scraping	Database	
+q-ea9fe7a35ca71b	5	What happens to RAM data when power is off?	Saved Permanently	Erased	Sent to CPU	Stored in ROM	
+q-157c497eb5e1af	5	Data which has not been checked or cleaned:	Raw Data	Reliable Data	Relevant Data	Complete Data	
+q-d54169f1f56e24	5	"What is ""bias"" in data?"	Very large data size	Unfair or one-sided data	Well-cleaned data	High-speed data	
+q-c9bc2fecdf5883	5	Frequency = 1000 times/week in a student survey is an example of:	Correct data	Outliers (strange values)	Standardized format	Validation rule	
+q-3da116add57578	5	To find out which sports students enjoy, we can create a survey with questions such as:	What is your school's name?	Which sport do you like the most?	How much do snacks cost?	Where is the nearest hospital?	
+q-210cf4b15623a8	5	Data only shows part of truth and miss the full picture:	Incomplete	Bias	Reliable	relevant	
+q-40867dd425a41e	5	After cleaning data, where should it be stored?	In raw form	In a proper format (spreadsheet or database) so that it is organized	On a whiteboard	In a social media post	
+q-8c199acdb762fc	5	Which of the following is not the feature of AI?	Think and act	Solve Problem step by step	Learn from data	None of them	
+q-d897ac09da53a6	5	Which allow software to collect data from websites or applications?	Surveys	IoT & Sensor Data	APIs	Web scraping	
+q-305bcfafc65f07	5	What is the main goal of analyzing data?	Delete old data	Decorate data	Find patterns and make decisions	Upload to the internet	
+q-de6a9d2c88d847	5	What skill is essential for a data analyst?	Painting	Basic drawing	Interpreting and visualizing data	Flying drones	
+q-2a7b808829207a	5	To handle larger data & summarize it we use?	Database	MS Word	Google Assistant	MS Excel	
+q-8ff89b9857f3ef	5	Which of the following is not an application of data Science?	Education	Transport	collection of currency notes	Health Care	
+q-1f9cdfbfc8c2e5	5	Making a clear target to solve a problem is referred to:	Understanding Data	collecting Data	Analyzing Data	Interpreting Data	
+q-b9045295a0e2df	5	Problem understanding means:	collecting Data	Data Analyzing	Importance of Problem	None of them	
+q-e509c8ddc960c3	5	Which of the following always need data?	AI	ML	Chatbots	Google	
+q-8d0500119b3ddd	5	What is the first step to create a chart in Google Sheets?	Click on Insert menu	Pick the chart type	Enter your data into rows and columns	Customize the chart with a title	
+q-6d9aeeacac3efa	5	Quality of data means:	How much data is available?	How useful and correct the data is	How quickly the data loads?	How colorful the data looks?	
+q-9de5ce95b9a527	5	Which of the following is NOT an example of a DBMS?	MySQL	SQLite	Microsoft Access	Google Slides	
+q-b7577370d7a05a	5	AI and ML helps in:	Manage Big Data	Improve Transportation	Provide health service	All above	
+q-b275945ea35ef2	5	Writing your objectives like a checklist helps to:	Increase the cost of the project	Keep your project focused	Make the survey longer	Avoid using data	
+q-bcb077cb9fb2ef	5	Which is TRUE about Spreadsheets vs Databases?	Databases are for small projects only	Spreadsheets manage large multi-user data	Spreadsheets are good for small projects; Databases are better for big or multi-user data systems	Both are exactly the same	
+q-cb662592d5098d	5	A table in a database is like:	A pie chart	A mini spreadsheet with rows and columns	A line graph	A text document	
+q-42587c82cb0b1a	5	If an AI system makes a wrong decision, the mistake often comes from:	The users	The data center	The way it was designed	The internet provider	
+q-dd937ffdff7037	5	Which step involves adding a title, label, and color to a chart?	Enter data	Select data range	Pick chart type	Customize the chart	
+q-f7229b71b43b13	5	Which applications use data to show us posts and videos we might like?	Google Maps	Facebook, YouTube and Instagram	E-commerce websites	Health trackers	
+q-e6c381a29fc643	5	Which of the following is a method of data collection?	Surveys	Social Media	Mobile Apps	All above	
+q-0d065cc729d9f4	5	What should be done before storing data?	Add animations	Clean and validate it	Encrypt it	Translate it	
+q-cdbfbba6d78768	5	Raw data is the original information we collect from people, sensors, websites, or apps that:	Has been checked for mistakes	Has not been checked or cleaned yet	Is always free from spelling errors	Is ready for final communication	
+q-fc384b1ca61845	5	Find trends & patterns involved in:	Data Analysis	Data interpretation	Data visualization	Data cleaning	
+q-1856e8e915d9e0	5	What is a challenge of using AI?	It works slowly	It cannot be turned off	It may replace human jobs	It cannot store data	
+q-616949f791c7e0	5	Why organization use data Science?	Decision Making	Product Development	Control Machines	None of them	
+q-fa2485630a6c06	5	Which of the following is a best tool to store data?	MS Excel	Google sheet	Database	Google Form	
+q-4e321a1bb06796	5	Suggestion of products is done by ________ platform:	Social Media	Health Care	Transport	Online Shopping	
+q-0b580ed2bd0503	5	What does data protection mean keeping information safe from?	Good users	Hackers, viruses, or other attacks	Students	Teachers	
+q-ea02dfadc75d24	5	Total number of steps in DSLC:	2	4	6	8	
+q-3446cc8ce24149	5	Main goal of AI:	Make predictions	Help customers	Perform smart task	Store data	
+q-1aaa67f999e7af	5	Data Science life cycle is helpful in:	Data collection	Problem solving	Surveys	Analyzing	
+q-7edb08c2847f41	5	If a school administration desires to start a new sports club, they can first collect data on:	Which sports students enjoy most	The cost of sports equipment	The size of the playground	The availability of coaches	
+q-9fa9d1051e9f2c	5	Which of the following is a risk of poor data privacy?	Increased customer trust	Cyberbullying	Identity theft	Lower ad costs	
+q-467cd2aa468286	5	Smart assistants like Google Assistant use AI to:	Only store data	Understand voice commands, translate languages, set reminders, and answer questions	Create spreadsheets	Design websites	
+q-614cbaf0606fbb	5	What is the first step in the Data Science Life Cycle (DSLC)?	Collecting Data	Visualizing Data	Understanding the Problem	Analyzing the Data	
+q-e4f928ea9fe7c4	5	Which application uses traffic data to suggest the fastest routes?	WhatsApp	Facebook	Google Maps	YouTube	
+q-4f3e1ef3261c9b	5	Which of the following is a DBMS?	MS Excel	MS-Word	MS-Powerpoint	MySQL	
+q-d34a667bb4c63b	5	E-commerce websites suggest products using data of our:	Future plans	Friends' interests	Previous purchases	Home address	
+q-e4f369ca7d57f0	5	AI helps businesses work faster, save money, and:	Create more paperwork	Keep customers happy using the power of data	Reduce internet speed	Increase hardware cost	
+q-d4d695e637ab85	5	What does DBMS stand for?	Data Backup Management Software	Database Management System	Digital Base Measurement System	Data Building and Merging Service	
+q-21d8a5e8e1b183	5	What does a dashboard do?	Stores data in a database	Shows multiple visuals in one place to tell a clear data story	Cleans raw data	Sends data to the internet	
+q-08a88641a0a03a	5	What types of charts can be created in Google Sheets?	Bar, pie, line	Radar, heat, bubble only	Only bar charts	Only pie charts	
+q-cc9d31f705626e	5	Which Structure system store large Data?	Spreadsheet	Google sheet	MySQL	All above	
+q-bb887d1404a00b	5	Histogram is a:	Graph	Chart	Both a, b	None of them	
+q-023171a66399e5	5	Purpose of data Science:	Represent data in Formal way	Convert data into information	Both a, b	None of them	
+q-f388b4d51ef325	5	Which of the following is not Advantage of data Science?	Predicting weather	Calculate cash	Health services	Customer care	
+q-c09e1bb0cc5ce0	5	Which of the following reduce Bias?	Good network speed	Better quality feature of AI app	Diverse & balanced data	None of them	
+q-93da6326deb9b4	5	What is the main purpose of visualization tools?	To learn how to collect data	To learn how to actually make charts using software	To learn SQL queries	To store data in a database	
+q-107cef4687c29e	5	What is the process of using data to understand problems, discover patterns, and make smart decisions?	Data Cleaning	Data Science	Data Validation	Web Scraping	
+q-3614924d72f9a9	5	Automatic data collection means:	A person types data manually	Gathering information without a person entering it by hand	Using cameras only	Printing data on paper	
+q-00cbb38f5d6d96	5	Which is used to collect data automatically?	MS Excel	Database	Google Assistant	IoT Devices	
+q-0b00852624b185	5	When selecting a data source, you should ask:	Is this the most expensive data?	Does it match the problem I want to solve?	Can I change the results later?	How many colors are in the chart?	
+q-e11693a38a9eb7	5	Data is like raw material, and we must gather the right kind of data before we can:	Identify a problem	Set clear goals	Clean, store, or analyze it	Formulate a checklist	
+q-0991f022c049ec	5	A Database is best described as:	A collection of pictures	An organized collection of data stored in the form of tables	A type of chart	A survey form	
+q-ce43c3c95f28a9	5	When we refine a problem, we ________:	use clear words	Focus on target	Avoid unclear	All above	
+q-c145ccf8ba8af1	5	In schools, data from student attendance and test results is used to:	Increase school fees	Improve learning strategies and track progress	Reduce the number of teachers	Change the school uniform	
+q-47352b67cca968	5	Data visualization tool is:	CorelDraw	Photoshop	MS Excel	MS Word	
+q-9452714ffe4cc4	5	SQL is a:	Survey software	Data Collection software	Database Language	None of them	
+q-17cae81e90166c	5	Which of the following best describes Google Sheets?	A word processing tool	A simple yet powerful tool to create charts and graphs from tables	A database management tool	A programming language	
+q-a2c17450ef7be3	5	Which of the following is an example of a Database tool?	Microsoft Excel	Google Sheets	Notepad	MySQL	
+q-ee60adcef09ed1	5	A good problem is one that can be answered by:	Using personal opinions	Collecting and analyzing data	Making guesses	Asking the school administration	
+q-785e900680f516	5	In the current digital era, data is everywhere i.e., from surveys to:	Books and newspapers	Mobile apps, social media, online shopping, and health services	Classroom lectures only	Manual ledgers and files	
+q-272b4dff4a291e	5	Data Validation is important for:	Cleaning	Arrangement	Analysis	Relevant	
+q-96384042793267	5	Which of the following is a tool used to create charts from tables?	Microsoft Word	Google Sheets	Notepad	Calculator	
+q-9f0af34352adaf	5	A relational store information in the form of----------------------.	Slides	Tables	Blocks	Layers	
+q-3ca40989c3e092	5	Types of Data:	1	2	3	4	
+q-c678efd7cc9514	5	Which data type stores decimal number?	int	bool	str	float	
+q-7ee9b7309c2dbe	5	How many types of data science algorithm?	1	2	3	4	
+q-ea131967095d87	5	Using dropdowns or checkboxes in surveys helps to:	Increase missing entries	Reduce spelling mistakes	Make the survey biased	Create raw data	
+q-c97349e6459cd8	5	Which of the following is the main goal of ML?	To perform smart tasks like humans	To make predictions or decisions from data	To store large files	To manage computer networks	
+q-1b12757f0d3963	5	Blank cells, such as no sport name or study time of day, are examples of:	Duplicate entries	Missing data	Outliers	Inconsistent formats	
+q-669eebe8cfcf77	5	Next step after Problem identification:	Data collection	Data cleaning	Data Analyzing	Data visualizing	
+q-d36940488c5ca9	5	Public data collection method is:	Surveys	IoT & Sensors	Web scraping	APIs	
+q-6fe45dfe285948	5	Which Data Science application is used to track progress of learning improvement?	Education	Transport	Health Care	online shopping	
+q-409abee656ea63	5	Which of the following does AI always need to learn?	AI always needs data	AI sometimes uses data to act smartly	AI does not need data	AI only needs electricity	
+q-d862c7c7ce5756	5	Which menu option is used in Google Sheets to add a chart?	Format	View	Insert	Tools	
+q-f8d11bba85baad	5	Data usefulness refers to:	Quality	Accuracy	Quantity	All above	
+q-f4e1539d000ab5	5	Which of the following is not the part of NLP?	Chatbots	Text Analysis tools	Translation apps	Web Browsers	
+q-ca6214a4e29b41	5	Which of the following is an example of personal data?	Office address	Employee ID card number	Store opening hours	Website theme color	
+q-77b30e5f324089	5	Which method is used to find meaning from data?	Data Analysis	Data Interpreting	Data visualization	None of them	
+q-eee6b61cbbbc9a	5	After data cleaning next step is:	Data Analysis	Data interpretation	Data visualization	None of them	
+q-716f06fb19beb8	5	Clean data leads to smart decisions, whereas dirty data leads to:	Better learning strategies	Incorrect result	Accurate patterns	Fair choices	
+q-e14a146f386da1	5	________ tool help to validate data:	MS Word	MS-Excel	Google sheet	Both b, c	
+q-7eef522846b11c	5	DSLC stands for:	Data Science long cycle	Data Science large cycle	Data Science life cycle	Data Science life circle	
+q-285614f9f2bead	5	AI is only as good as:	The internet speed	The hardware used	The people who build it	The amount of data	
+q-9f0ca5b1d3c12c	5	Without data, decisions may be based on guesses or personal opinions which can lead to:	Better services	Smart and fair choices	Mistakes	Increased costs	
+q-bb1e965547c168	5	Analyzing data helps us make decisions based on:	Personal opinions	What we discover in the data	Guesses and mistakes	Outdated surveys from 2020	
+q-98200094844159	6	FP (False Positive) means:	Model predicted pass, and the student passed	Model predicted fail, student actually failed	Model predicted pass, but the student failed in actual	Model predicted fail, student actually passed	
+q-3aab62dd661f4a	6	Siri & Alexa is a:	AI	Google Assistant	Robot	Voice Assistant	
+q-455a6713f20430	6	Which AI feature is used to help customer service?	ML	Chatbots	IoT	None of them	
+q-8051e35ae11a84	6	Supervised learning is when the machine is trained using:	Unlabeled data	Random samples	Labeled data, where both instance and correct output are provided	Only text data	
+q-e308b67691397a	6	Which of the following use chatbots?	Gaming apps	Track record apps	JazzCash	None of them	
+q-894506c28beaf7	6	Give data without any label?	Supervised learning	Machine learning	Chatbots	Un-supervised learning	
+q-ebf5b02fc19d78	6	How do you prevent print() from adding a newline?	"Use end="""""	Use newline=False	Use break	Use continue	
+q-2d69b452d1782e	6	Decision Trees use a tree-like model to make decisions based on:	Color patterns	Voice commands	Yes/no questions	Random choices	
+q-3e22f1e02466a7	6	Which of the following is an example of Machine Learning?	Urdu speech-to-text app in schools	A weather app using past temperatures to predict weather for next day	Traffic control camera	A TV remote control	
+q-38259389d1e7c6	6	In DBMS, Rows are also called:	Fields	columns	cells	Records	
+q-f70334b65c7367	6	Weather app predictions are examples of?	Artificial Intelligence	Machine Learning	Satellite computing	Smart system	
+q-fee3e23a2b2ea2	6	Google Assistant is an example of:	A game app	A word processor	A smart assistant using AI	A calculator	
+q-4a5357b329404e	6	Which SQL query is used to add a new entry?	SELECT	DELETE	UPDATE	INSERT INTO	
+q-e9d5274c748812	6	The formula for Accuracy is:	TP / (TP + FP)	(TP + FP) / Total	(TP + TN) / (TP + TN + FP + FN)	TN / (TN + FN)	
+q-dbf64515f696fa	6	Chatbots used by banks like HBL and JazzCash are an example of:	Machine Learning only	Hardware systems	AI in real life in Pakistan	Unsupervised Learning	
+q-f44cfcb3ccc385	6	In education, AI can guide students with:	Old textbooks	Smart learning apps that adjust to their level	Written notes only	Blackboards	
+q-c82a9e8f8e56af	6	Think of Supervised Learning as learning with a teacher, and Unsupervised Learning as:	Learning with a group	Exploring on your own	Reading a textbook	Watching a lecture video	
+q-fcf4daab21fae0	6	Which of the following is the purpose of a confusion matrix?	To store the training data	To understand whether a model is making classification mistakes and help calculate accuracy	To increase the speed of the model	To convert data into images	
+q-720096982b5073	6	A type of variables used in regression:	2	3	4	6	
+q-af6ad6340e07ef	6	K-Means Clustering algorithm:	Predicts future prices	Groups similar items together	Classifies emails as spam or not	Finds a best-fit straight line	
+q-8718f63198758d	6	Predicting student test scores from study hours is an example of:	K-Means Clustering	Decision Trees	Linear Regression	Unsupervised learning only	
+q-5e426d9b5185e9	6	Artificial Intelligence (AI) is a field of:	Biology	Computer Science	History	Geography	
+q-13aaccf34b4ede	6	If TP=7, TN=5, FP=2, FN=1, the accuracy of the model is:	75%	80%	85%	90%	
+q-60d3fc5851e40c	6	In unsupervised learning, the machine is given:	Labeled data with answers	Data with teacher supervision	Only data without any labels	Data with correct output only	
+q-7851832ef07799	6	In supervised learning, the data is:	Unorganized	Without any answers	Labeled with correct answers	Only text-based	
+q-3a4d4ee93e0c9d	6	Who Compare its own results with correct results?	Supervised learning	Machine learning	Un-supervised learning	AI	
+q-51e676b205bfdb	6	Which algorithm would you use to group customers based on shopping behavior?	Linear Regression	Decision Trees	K-Means Clustering	None of the above	
+q-81f9e7ea909268	6	AI means teaching machines to do tasks that usually require:	Software installation	Human intelligence	Internet browsing	File storage	
+q-31822223544ad8	6	What does SQL stand for?	Simple Query List	Structured Query Language	System Query Logic	Sorted Queue Language	
+q-50c7cda255a8fb	6	Robots are now used in some restaurants to:	Cook only human food	Serve food and clean tables	Play music	Program computers	
+q-b2fd65942a1353	6	Think of an algorithm like:	A textbook	A recipe in the kitchen	A school bag	An internet browser	
+q-17c4dbc972bc96	6	Simple linear regression uses how many independent variable(s) to predict one outcome?	Three	Two	Just one	As many as possible	
+q-a65b2927a050bf	6	AI is improving lives by reducing human errors and increasing:	Cost	Efficiency	Speed only	Confusion	
+q-8066d737cfdfc7	6	Choosing algorithm depends upon:	Data type	Pattern Recognition	Abstract	Decomposition	
+q-0ad500d2b31cda	6	Supervised Learning uses labeled data to:	Find hidden patterns	Group similar data	Predict or classify	Cluster unlabeled items	
+q-bab21b1b3e5514	6	A Machine Learning Engineer is a profession that:	Is disappearing	Is unrelated to AI	Is growing rapidly because of AI	Is only for doctors	
+q-ed1659659d0008	6	In supervised learning, the machine is given data with:	No information	Correct answers (labels)	Only images	Random data	
+q-6ec439bab8ef5f	6	AI means:	Translate text to human voice	Teach machine to do task	Both a, b	None of them	
+q-2908d9ab68de2d	6	In linear regression graph, x-axis shows:	input	output	origin	Results	
+q-6730e6fdabec94	6	Which applications use ML?	YouTube	Instagram	Daraz	All above	
+q-5f9e1faf2ac4b3	6	How many types of machine learning?	1	2	3	4	
+q-64ae17fbac789d	6	Multiple linear regression helps the computer:	Reduce data size	Understand more complex patterns and improve prediction accuracy	Sort data alphabetically	Create images from data	
+q-8182019591fb38	6	Accuracy of Robots:	100%	Better than Human	50%	10%	
+q-a5374688e9c8d4	6	Chatbots use AI to:	Print documents	Understand typed questions and respond automatically	Send physical mail	Design logos	
+q-48b727fa28b19f	6	TP (True Positive) means:	Model predicted fail, student actually passed	Model predicted pass, student actually passed	Model predicted pass, student actually failed	Model predicted fail, student actually failed	
+q-8c59b8bea22e36	6	Which of the following is an example of unsupervised learning?	Predicting student marks	Identifying spam emails	Marking quizzes	Grouping students by interest without labels	
+q-8cf73b25c1f353	6	Which algorithms help organizations to solve real world problems?	Linear Regression	Decision Trees	K-Means	All of these	
+q-b98ea9c832ad86	6	What is the result of 5 > 3 and 2 < 1?	True	False	Error	None	
+q-e12358c93df9d3	6	Which shows how many predictions are correct?	Accuracy	Confusion Matrix	Both a, b	None of them	
+q-d84b5942211091	6	A confusion matrix shows:	How much data is stored	How many predictions/classifications were correct or incorrect	How fast the model runs	How many features the data has	
+q-96d13c56ec3db0	6	Transparency in AI means that people should:	Pay for AI services	Understand how an AI system works and why it made a certain decision	Not use AI	Only use AI for games	
+q-baf3c22e3cb6c4	6	ChatGPT is a:	AI chatbot	Google Assistant	Voice Assistant	Robot	
+q-71e63fa840391f	6	Choosing the right algorithm depends on ________.	Pattern	Abstract	Decomposition	Type of data	
+q-c4d6d0cb1ff0e9	6	Which of the following is an example of supervised learning?	Grouping customers by shopping habits	Dividing students by interests automatically	Training a machine to predict whether a fruit is an apple or a mango using labels	Finding hidden patterns in data	
+q-43c0e02ccc610e	6	Linear Regression predicts future values based on:	A circular pattern	A straight-line relationship	A tree-like structure	Random grouping	
+q-10fa348a895c57	6	ML stands for:	Machine Living	Machine learning	Machine Lesson	Machine Lose	
+q-1016613de7be29	6	TN (True Negative) means:	Model predicted pass, student actually passed	Model predicted pass, student actually failed	Model predicted fail, student actually passed	Model predicted fail and the student failed in actual as well	
+q-8ac474aa1a4434	6	AI can now write stories, solve math problems, and even create art, just like:	A robot only	A calculator	A human	A database	
+q-853f706af7efe5	6	Which of the following provide high accuracy?	SL	USL	AI	ML	
+q-2c0c235c363ef6	6	Accuracy (A) tells us:	How many features the model has	How fast the model processes data	How many predictions were correct out of all predictions made	How large the dataset is	
+q-c1d262d8422119	6	Machine Learning is:	Completely separate from AI	A part of AI	A type of computer hardware	Only used in schools	
+q-bcc7c3f15d55ac	6	Which of the following is an example of unsupervised learning in school?	Predicting who might fail based on marks	Identifying students who need help	Making automatic student groups for projects	Training a model with labeled test scores	
+q-f39861ae44c4f9	6	Model predicted Pass, and the student was pass in actual as well:	TP	TN	FP	FN	
+q-63f5b53e92e7a7	6	Which SQL query shows ALL data from a table named Sports?	SHOW ALL Sports	DISPLAY * Sports	SELECT * FROM Sports	GET ALL FROM Sports	
+q-d4099d93ff4d7b	6	Which of the following is used to make decision?	Linear regression	Decision Trees	Clustering	None of them	
+q-62834a1db66e65	6	How do machines trained with data perform tasks compared to a human brain?	More slowly but more accurately	Just like a human brain, but more quickly and accurately	Exactly the same as a human brain	Less accurately but more creatively	
+q-ab784ffbce0c7a	6	Block written in inner else is execute only when:	Cond-1 is true But Cond-2 is False	Cond-1 is False But Cond-2 is true	Both are true	Both are False	
+q-62d6440197522f	6	If the system is grouping without given answers, it is:	Supervised	Unsupervised	Regression	Classification	
+q-7c5ef6b15f6851	6	Which of the following is not an example of Smart system?	Siri	Google assistant	IoT	None of them	
+q-e4517fed5a1d14	6	When grouped or unlabeled data is arrived, we used?	Supervised learning	Un-Supervised learning	Machine learning	All above	
+q-045206523fdf1c	6	Which type of regression is used to understand complex patterns?	Simple	Linear	Parallel	Multiple	
+q-ba0406b56e8789	6	What does AI stand for?	Automatic Intelligence	Artificial Intelligence	Active Interface	Applied Information	
+q-9954ea7e90c73b	6	Machine learning unfair pattern is called:	Wrong Analysis	Incomplete data	Bias in AI	Chatbot error	
+q-dc610ad28b631e	6	Confusion Matrix used ________ parameters:	1	2	3	4	
+q-8433c9a4b5e7e1	6	Unsupervised learning is when the machine:	Is given data with correct answers	Finds patterns or groups in unlabeled data without being told what the correct answer is	Uses only labeled data	Only classifies known items	
+q-c0e84e3c21fab4	6	Unsupervised Learning uses unlabeled data to:	Predict exam scores	Classify images	Find hidden patterns	Answer labeled questions	
+q-2afb52c34906d3	6	Schools, Business app used:	Supervised learning	Un-supervised learning	Both a, b	None of them	
+q-a716be53f2e2af	6	In a database, a 'Record' refers to:	A specific column	The whole database	A single entry (row) in the table	A type of SQL query	
+q-a12d33db9ad1b0	6	Linear Regression use ________ to show relationship between two things:	Variables	Graphs	Patterns	Formulas	
+q-a7e390ff0414bc	7	AI must be used fairly and safely because:	It is expensive	It can harm people or create social injustices if not designed carefully	It is too powerful	It needs internet	
+q-dd487c0cb14639	7	AI systems follow instructions created by:	Robots	Human designers	Computers automatically	The internet	
+q-80ab63b3e7c423	7	Which of the following is AI Job?	Graphic designing	Design Database	Develop software	None of them	
+q-da843d7af6e946	7	Recommendation systems give users suggestions based on their:	Age and gender	Location	Likes and past actions	Height and weight	
+q-21f5a3fcd3dcf3	7	Why Robots are useful in industries?	Robots are faster as compare to humans	Robots are cost less	Robots are accurate & consistent	All above	
+q-c8445bbfd1e058	7	Which of the following is a property of autonomous vehicles?	Full automated cars	Advance cars	Fuel Efficient cars	Self driven cars	
+q-e64892f032bf56	7	AI learns better with both types of data:	Old and new	Small and large	Big (quantity) and accurate (quality)	Text and numbers only	
+q-8340ce12068328	7	AI in today's world can reduce:	Human effort	Human error	Human policy	All above	
+q-272c237d7b4b39	7	An AI trained with poor-quality data can:	Learn faster	Make unfair decisions	Make better decisions	Save more energy	
+q-8ed24b72cb66d1	7	Recommendation systems suggest what you might like based on:	Your age and gender	Your past activities	Your school grades	Your location only	
+q-8d57fed327470a	7	Which of the following jobs is growing fast due to AI?	Farmer	Data Scientist	Bus driver	Cook	
+q-c29ed75428f527	7	Which of the following is an example of a recommendation system?	Traffic control camera in Lahore	YouTube recommends videos after you watch a few clips	An Urdu speech-to-text app	A chatbot used by HBL	
+q-914890a3fb62ec	7	What is the index of first item? b) 1 b) 1 c) -1 c) -1 d) 2 d) 2 Ethics in AI means doing what is:	Fastest and cheapest	Right and fair when creating or using AI systems	Most popular	Most technical	
+q-ce6996211c2acc	7	NLP is an example of:	AI	ML	DL	SL	
+q-f250b11b055975	7	In which platform Recommendation system are used?	Online websites	YouTube	Netflix	All above	
+q-bba8f9e5ba6855	7	Which of the following application of AI?	Hiring	Speech & understand	Conversion	None of them	
+q-06c1cd2cb12ca2	7	Which of the following is an example of Natural Language Processing (NLP)?	Online calculator	Voice typing	File copying	Image editing	
+q-9b356ed6bb7646	7	AI can be unfair if not designed properly, that's why developers must think about:	How to make it faster	What's right and wrong	How to save more data	How to look good	
+q-ab1de09a83c013	7	AI is used in which of the following areas?	Farming only	Mobile apps, online shopping, health care, and transportation	Manual drawing	Paper printing only	
+q-285fa44c71d21f	7	What is the role of robots in factories?	Watching videos	Making websites	Doing repeated or dangerous tasks	Writing stories	
+q-708f7d0371b165	7	Which tool uses AI to understand human voice?	Video player	Translator	Speech recognition	Mouse	
+q-dd5f8ea6852eac	7	Which help autonomous cars to move safely on roads?	GPS	Software	Sensors	Traffic lights	
+q-781ebf6421bf5c	7	Which of the following is an example of AI in daily life?	A paper book	Google Assistant or a chatbot	A pencil	A wall clock	
+q-02a6fcb6643711	7	Making AI that is helpful and trustworthy is:	A creative job only	Just programming	A technical job only	Not just a technical job - it is a moral duty	
+q-575106e2f311bb	7	Recommendation are helpful:	To find more customers	Making system more secure	Both A & B	None of these	
+q-3f0d7bb975c75c	7	AI learn your interest which you?	Watch a video	Like a video	Both a, b	None of these	
+q-e8e0b6414099ed	7	Chatbots on websites can answer your questions 24/7, all thanks to:	Robotics	GPS	NLP	Autonomous vehicles	
+q-7238aff4f4dce3	7	If an AI powered system makes a wrong decision, the responsibility lies with:	The AI system itself	The internet provider	The electricity company	The humans who created or used it	
+q-c0a1a4b52ec883	7	Bias in AI happens when machines:	Learn too quickly	Learn unfair patterns from the data they are trained on	Use too much memory	Answer all questions correctly	
+q-597eb531acb9c1	7	When system treat all users equally it is called?	Fairness	Ethics	Safety	None of them	
+q-a590ae869dbdab	7	Which technology powers voice assistants like Alexa and Google Assistant?	Recommendation systems	Robotics	Speech technology	Autonomous vehicles	
+q-955499dd14cfde	7	Fairness, ethics and safety of AI ensure?	Safety of Rights	Safety of human	Follows Law & regulation	All above	
+q-1493d3c37cb09b	7	In factories, robots and machines now do jobs that were once done by:	Children	Human experts	Teachers	Doctors	
+q-77a5beef87e6ed	7	Advantage of autonomous cars:	Cost Effective	Reduce accidents	Fewer efficient	All above	
+q-9d6653dd961001	7	Speech technology helps machines to:	Draw art	Turn voice into text and respond with answers	Edit images	Store large files	
+q-053e903240cf70	7	Which of the following use robotics?	Industries	Hospitals	Space Missions	All above	
+q-814b9a68eee639	7	Which of the following is an example of AI?	Urdu speech to text app	Gestures to text app	Chatbots	All above	
+q-eb29576d37ab51	8	Balancing profit with customer welfare means:	Increasing prices during a shortage to make more money	Ensuring products are safe and good quality while earning a fair profit	Selling low-quality goods to save on costs	Ignoring customer complaints to focus on sales	
+q-8d609533325288	8	Why is structured problem-solving better than guesswork?	It is much faster	It helps prevent the same issue from happening again	It requires no effort	It always results in higher prices	
+q-16f0b2ea5b0632	8	The document containing basic details like a company's name, purpose, and location is:	Articles of Association	Memorandum of Association	Partnership Deed	Intellectual Property Right	
+q-001bba0f716715	8	Marketing automation helps businesses by:	Increasing the price of products	Handling routine marketing tasks automatically to save time	Avoiding the need to pay for advertising	Preventing competitors from entering the market	
+q-46cac38f6d8ae7	8	If a contract is for something illegal, it fails which basic element?	Offer	Legal Purpose	Consent	Consideration	
+q-59fdfb39392046	8	Ethical design builds trust between:	Companies and investors	People and technology	Countries	Schools and students	
+q-34a62842d1de90	8	Which is a core principle of the Personal Data Protection Bill in Pakistan?	Collect as much data as possible just in case	Use information for any purpose the business chooses	Collect only the information that is actually needed	Share customer data with partners without asking	
+q-2b1d0faddb55f2	8	Which of the following is a CRM tool?	Photoshop	Zoho	Google Maps	Canva	
+q-b753aa9a867577	8	What is the core purpose of entrepreneurship?	Only to earn profit	Designing, launching, and managing a business to create value	Avoiding all business risks	Working without any digital tools	
+q-433071b3458592	8	Why business organizations are used AI?	Keep track record of employee	Sales Analysis	Customer service centers	Above all	
+q-a6a678f8c6c3c1	8	Analytically, what is the KEY advantage of registering a trademark for a business?	It allows the business to avoid paying corporate taxes	It gives the business the right to copy competitors' logos	It allows the business to operate without a license	It prevents others from using a similar name or logo in the market	
+q-793aec0712f3e2	8	Which document is required to register a trademark?	A bank statement	Proof of product purchase	A copy of the logo and business name	Social media profile link	
+q-a6bed90d6aeb56	8	Staying updated on law changes that affect your business is part of:	Digital ethics	Regulatory awareness	Root cause analysis	Strategic marketing	
+q-33862655d5ff94	8	Setting a goal to increase T-shirt sales by 20% in three months is an example of:	A Trade Secret	Setting a measurable goal and tracking progress	A legal framework	An ethical conflict	
+q-1da6f5b766fbee	8	Which of these is an example of a Key Performance Indicator (KPI)?	The business owner's name	The number of website clicks	The office location	The type of computer used	
+q-54ecdb64400b28	8	How do businesses turn problems into opportunities for growth?	By ignoring the challenges	By staying curious, asking 'why' often, and acting quickly	By closing the business	By increasing product prices	
+q-6ec8d750aafedb	8	What is the primary purpose of Intellectual Property Rights (IPRs)?	To collect taxes from businesses	To regulate international trade	To legally protect creations of individuals or businesses	To monitor the use of technology	
+q-9ce4e43b6ca5b1	8	Why must Pakistani businesses care about international laws like GDPR?	They don't need to care unless they live in Europe	Because they must follow the rules of the countries where their customers are	Because Pakistan does not have its own laws	Because international laws are easier to follow	
+q-5e2bb575bcd932	8	Responsible marketing requires businesses to:	Use exaggerations to make products look better	Provide truthful and clear information without hidden conditions	Show ads to children without parent permission	Use customer data without asking for consent	
+q-46700676370dbc	8	Which software is an example of marketing automation used for sending welcome emails?	Zoho CRM	Mailchimp	Iris	SECP	
+q-d68b6377c044f7	8	Articles of Association typically describe:	The names of all competitors	The rules for running the company	The price of every product	The personal hobbies of the owners	
+q-77efc98f2147e8	8	A bakery changes its recipe after receiving complaints about taste and invites customers back. This is an example of:	Strategic marketing	Setback recovery and resilience	Data privacy	Conflict of interest	
+q-da27ea47ee19d6	8	What does ROI (Return on Investment) measure?	How many employees a business has	Success by comparing the cost of a campaign with the profit earned	The speed of the office internet	The total number of followers on social media	
+q-f0cce977820e5d	8	CRM stands for:	Customer Registration Management	Creative Relationship Marketing	Customer Relationship Management	Company Resource Management	
+q-21b106a739b817	8	Digital ethics includes which of the following?	Using the internet and digital tools responsibly and respectfully	Hacking into competitor websites	Sharing customer data with other companies for money	Posting fake reviews to help your business	
+q-62545af8484591	8	What does 'Ethics' in business mean?	Maximizing profit at any cost	Following moral principles and doing what is right and fair	Only following laws when the government is watching	Copying a competitor's successful ideas	
+q-240ca4bbb87588	8	Which of the following help to market product in better way?	SL	ML	AI	USL	
+q-c98d969c7730fc	8	Which organization is the main authority for registering a startup in Pakistan?	FBR	SECP	IPO Pakistan	Ministry of Education	
+q-923ebb43a4538e	8	What is right, fair, and honest in business is called:	Strategic Marketing	Business Registration	Business Ethics	Market Analysis	
+q-d2815dd06a37dd	8	Why is ethical decision-making important for long-term growth?	It helps the business avoid paying any taxes	It earns respect and trust from customers and the community	It ensures the business never faces competition	It makes the business's products the cheapest	
+q-59a2394061ad73	8	What is an NDA (Non-Disclosure Agreement) used for?	To register a business with the SECP	To ensure partners/employees cannot share private information	To apply for a National Tax Number	To calculate the Return on Investment (ROI)	
+q-4815df103d35b2	8	Why is entrepreneurship is important?	It reduces communication	It creates economic growth and job opportunities	It stops innovation	It decreases business activities	
+q-6ccd621ca66fdc	8	Netflix changing from a DVD-by-mail service to a streaming giant is a classic example of:	Data privacy laws	Adopting a unique business name	Adapting to changes in technology/ideas	Intellectual Property Rights	
+q-d2b9a870289296	8	In SWOT analysis, which two factors focus on the internal environment of a business?	Opportunities and Threats	Strengths and Weaknesses	Strengths and Opportunities	Weaknesses and Threats	
+q-ca84a903cd6521	8	What is the primary purpose of a CRM system?	To automatically send emails	To build long-term relationships and loyalty	To register a trademark	To calculate income tax	
+q-5339cfe1498cfc	8	When a school portal uses student data, they follow privacy rules by:	Posting it on a public notice board	Protecting the information with passwords	Sharing it with local bookstores for marketing	Deleting it every single day	
+q-9812ec86cba0de	8	Which tool would a bakery use to see which ads are bringing the most website visitors?	SECP Portal	Analytics Tools (e.g., Google Analytics)	Partnership Deed	SWOT analysis	
+q-9f7be7086b9043	8	A shop owner hiring a cousin for a job without giving other skilled people a chance is an example of:	Professionalism	Conflict of interest	Strategic hiring	Customer welfare	
+q-dcf67ad6b0cff8	8	Software used to track customer behavior online is an example of:	A physical tool	An Analytics Tool	A legal document	A tax return	
+q-f7a9e4e85492e3	8	Which of the following BEST describes what a patent protects?	A brand name or logo used to identify a business	An original song or book created by an artist	A new invention, design, or method created by someone	A business's financial records and trade secrets	
+q-e749f96329e219	8	In marketing, ROI means:	Return on Investment	Rate of Information	Revenue on Ideas	Reach of Internet	
+q-d80d9632921f99	8	Google and YouTube were fined $170 million in 2019 for breaking which law?	GDPR	SECP Registration rules	COPPA	Income tax laws	
+q-1750b4aab1c623	8	AI supports businesses in planning, predicting sales, and giving:	Free products	Better service	More employees	Less profit	
+q-77989a5f3459dd	8	A Partnership Deed is an agreement that explains:	The rules for the entire industry	The roles and shares of people starting a business together	How to use social media for marketing	The history of the company founders	
+q-4829918ab0178c	8	Regulatory Awareness means:	Knowing and following the laws that apply to your business	Avoiding all government contact	Creating your own laws for your shop	Only following laws that are profitable	
+q-2c240b40caeb75	8	In business, AI helps in:	Manage Security	Manage Files	Manage Employees	All above	
+q-6b913a49472f23	8	What was the amount of the fine imposed on Google and YouTube in 2019 for breaking COPPA rules?	$50 million	$100 million	$170 million	$200 million	
+q-9da8e13eba0ace	8	Which of these is NOT an AI tool?	Chatbot	Face detection	Spell checker	Paper notebook	
+q-bf34067bc0f7bf	8	Which law specifically protects the personal data of children under 13?	GDPR	COPPA	SECP	FBR	
+q-36927e3215015c	8	Which of the following digital tools for entrepreneurship?	Legal compliance software	Ethical frameworks	E-commerce websites	Strategic marketing plans	
+q-9d4f0de5c999ca	8	An online store starts offering home delivery because customers no longer want to visit physical shops. This is an example of:	Root cause analysis	Resilience	Adaptability	Competitive analysis	
+q-0f7f17f5e6b1a6	8	Private business information like a recipe or list of customers is a:	Patent	Copyright	Trade Secret	Trademark	
+q-771671ecab869b	8	Which organization handles trademark and patent applications in Pakistan?	FBR	SECP	IPO Pakistan	The High Court	
+q-a2eeec4a66fb07	8	In SWOT, slow customer service would be categorized as a:	Strength	Weakness	Opportunity	Threat	
+q-60c702d087133f	8	Which is an example of intellectual property?	Shop furniture	Brand logo	Raw materials	Office rent	
+q-d47fb6c90200ae	8	Digital contracts can be signed:	Only on paper	Only with a witness present	Both on paper and electronically	Only by the government	
+q-a6ada34e40cba4	8	According to Section 8.3.2, obtaining user consent is necessary for:	Hiring new staff	Targeted marketing	Renting an office	Registering with SECP	
+q-7a04c4a7b05618	8	If a business sells food at a high price using low-quality ingredients, what is the likely result?	The business will grow faster	Customers will lose trust and the business will suffer in the future	The business will become the market leader	It will improve the business's image in society	
+q-7aea59f2772f19	8	A novelist writes and publishes a book. When does copyright protection begin?	After paying the registration fee	After approval from IPO Pakistan	Automatically at the time the work is created	Only after formal court approval	
+q-bb84e030201746	8	Data-driven marketing means making decisions based on:	Guesswork and intuition	Facts, numbers, and analysis	What the owner likes personally	What competitors say in their ads	
+q-426c3b2b69dd29	8	Which of these is a required element for a valid contract?	A secret handshake	Consideration (something of value exchanged)	A minimum of 10 pages	A video recording of the agreement	
+q-9de6ea3280fa63	8	Which skill helps a business recover quickly after a major setback, such as a loss or failure?	Adaptability	Resilience	Marketing	Registration	
+q-07a07d7e1acf52	8	A Loyalty Program is a strategy used in:	Root cause analysis	Customer Relationship Management (CRM)	Intellectual Property registration	Regulatory awareness	
+q-6dd4a891ed10ac	8	A process where a business is checked to see if it is following all required laws is called a:	SWOT analysis	Compliance audit	Marketing strategy	Loyalty program	
+q-49d6af18ff8466	8	Registering a trademark helps a business by:	Reducing the cost of electricity	Stopping others from using a similar name or logo	Automatically filing their taxes	Hiring new employees	
+q-23d92411022fc1	8	Using customer information to make marketing decisions is called:	Manual Marketing	Data-Driven Marketing	Random Marketing	Compliance Marketing	
+q-0ef99bf0f751ff	8	Which famous company mentioned in originally started as a DVD mail rental service?	YouTube	Google	Netflix	SECP	
+q-6d1447e5439914	8	In the digital age, businesses maintain safe online spaces by:	Ignoring rude comments	Setting clear rules and taking action against harassment	Deleting their social media accounts	Charging users to post comments	
+q-d038d5c1fd6f5a	8	What is the Certificate of Incorporation?	A permit to sell food	A document proving a business is officially registered	A list of all customers	A receipt for paying taxes	
+q-0c73a3b22dd10b	8	Obtaining user consent is necessary for:	Hiring new staff	Targeted marketing	Renting an office	Registering with SECP	
+q-d5670a2f69edab	8	Personal data includes which of the following?	The business's bank balance	Names, addresses, and payment details	The color of the business logo	The total number of employees	
+q-5984591ec2bba5	8	What does a Trademark protect?	Inventions and new methods	Brand names, logos, or symbols	Books and songs	Customer lists	
+q-a8d1e5f6bc73ea	8	KPI stands for:	Key Performance Indicators	Knowledgeable Price Increase	Kids Privacy Internet	Known Product Interests	
+q-e1ba7d1384932b	8	A Root Cause is best described as:	The most expensive part of a problem	The first person to report a problem	The main reason a problem occurs	The final result of a problem	
+q-33f6c09a0f2179	8	Advance concepts of Entrepreneurship are:	Legal compliance	Ethical from work	Strategic Marketing	All of these	
+q-8b82b0f68e02bf	8	Which analysis tool helps find the main reason behind a problem to ensure a long-lasting solution?	SWOT Analysis	Market Research	Root Cause Analysis	Regulatory Awareness	
+q-fb42d61939bc16	8	Which portal is used to apply for an NTN in Pakistan?	SECP Website	Iris (FBR portal)	Google Analytics	Mailchimp	
+q-e2a1429ab26df4	8	Which skill is describes as addressing challenges effectively?	Strategic marketing	Legal compliance	Regulatory awareness	Structured problem-solving	
+q-1c595f9036a19c	8	What does NTN stand for in the context of Pakistani business?	New Technology Network	National Tax Number	National Trade Name	Natural Trust Node	
+q-71937646b7d2de	8	A Patent gives an inventor the exclusive right to make or sell an invention for:	Forever	A set period of time	One week	Only in their home city	
+q-9c73e938c7ad64	8	Why do businesses use personalized emails with a customer's name?	Because it is a legal requirement	To make customers feel valued and more likely to return	To save on the cost of paper	To test if the customer's email address is real	
+q-8287b0c00c5458	8	Which tool is used to handle repetitive tasks like sending thousands of emails automatically?	SWOT Analysis	Marketing Automation	Root Cause Analysis	Business Registration	
+q-849a81a0e48f80	8	What is the primary purpose of data privacy laws?	To help businesses sell more products	To protect personal information collected by businesses	To increase the speed of the internet	To help the government track every transaction	
+q-a4637a5c2e0df1	8	Standardizing formats means changing entries like 'Footbal' or 'CRICKET' to:	Footbal	Cricket	ten hundred	A blank cell	
+q-40303a7a8ef172	8	What is the primary goal of 'Root Cause Analysis'?	To fix the surface problem quickly	To find the main reason behind a problem to prevent it from returning	To identify the competitors of a business	To calculate the total profit of a business	
+q-10bd23a2d12c35	8	A Conflict of Interest can lead to:	Better customer service	Unfair treatment or bias	Higher tax payments	Increased market share	
+q-0993237915ecf0	8	In digital business, a legally binding agreement between parties is called a:	SWOT	KPI	Contract	CRM	
+q-b5180ac4eb5d16	8	The GDPR is a data privacy law designed to protect people in:	Pakistan	The United States	European countries	Asia	
+q-09e8142bfcff1e	8	Threats in a SWOT analysis are defined as:	Things the business does well	Areas that need improvement	Outside factors that can harm the business	Chances to grow the business	
+q-9de57f5b1e7a2f	8	Copyright protects original creative works such as:	Brand names	New inventions	Books, songs, and computer programs	Business tax numbers	
+q-439cacba700112	8	COPPA is a law specifically designed to protect the privacy of:	Business owners	Children under the age of 13	Government officials	International exporters	

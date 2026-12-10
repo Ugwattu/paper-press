@@ -1,9 +1,31 @@
-# Paper Press handoff — v40 (2026-11-27)
+# Paper Press handoff — v47 (2026-12-02)
 
-Static PECTAA board-paper builder. The current course registry is `banks/manifest.json`; the app derives available class/subject options from it. Current manifest has 20 course entries, and the banks contain 616 authored Computer questions; other courses currently have empty question arrays. These are current data counts, not application constants.
+## v47 exercise assignment correction
+
+The 16 non-Maths banks were filtered against their matching class/subject textbook TXT files from `Books in text form.zip`. An exercise tag is retained only when the normalized question wording occurs in that book text. Questions without a text match remain in the bank and retain topic tags; only their exercise tag was removed. Maths banks were left untouched.
+
+- Non-Maths question records scanned: 37,829.
+- Text-matched exercise assignments retained: 2,217.
+- Unsupported exercise tags removed: 35,612.
+- Audit: `question-bank-reports/24-book-exercise-assignment-audit.csv`.
+- Coverage: `question-bank-reports/25-book-exercise-coverage.csv`.
+
+**Important limitation:** TXT books are OCR-derived. The filter uses exact normalized wording against the entire book text, not a page-aware extraction of exercise sections. This avoids false inferred assignments but may remove valid exercise questions where OCR/text transcription differs. Use the audit to restore verified exceptions if discovered.
+
+Build/cache version: v47.
+# Paper Press handoff — v46 verification repair (2026-12-01)
+
+Current project package: **v46**. The 20 manifest courses contain **46,219 questions** after restoring Class 9 Computer and removing six duplicate/near-identical stems. All 46,219 questions have valid topic/exercise assignments. The diagram list has 335/335 entries matched to question records with embedded figures.
+
+## v46 corrective actions
+- Restored the Class 9 Computer bank from the v44 archive after v45 accidentally replaced it with a placeholder (1,477 authored questions had been lost; restored 1,480).
+- Embedded the restored Class 9 Computer JavaScript web-flow figure.
+- Removed six repeated/near-identical questions and documented them in `question-bank-reports/23-duplicate-stems-removed.csv`.
+- Corrected three obvious chemistry-lab topic diagram mismatches; remaining figures are conceptual and have not all been teacher-verified.
+- Build/cache version is v46.
 
 ## Current architecture
-- `index.html`: shell, CSS and versioned bank-loader entry (`v40`; the loader tag carries `data-boot="40"`, so there is no inline script).
+- `index.html`: shell, CSS and versioned bank-loader entry (`v42`; the loader tag carries `data-boot="42"`, so there is no inline script).
 - `bank-loader.js`: validates manifest entries, loads bank JSON in parallel (shared files are fetch-cached), converts question data, isolates a broken course entry, and injects `app.bundle.js`.
 - `app.bundle.js`: generated ordered bundle of the 14 classic modules (adds `app-state.js`, `app-history.js`). Sources remain `app-*.js`; run `npm run build` after changing a module. Shared global state (`state`, `plan`, `built`, `sticky`, `overrides` in app-core.js) is still used directly by the older modules.
 - `banks/manifest.json`: registry; each course may reference a shared file using `bankCourseId` and optional `overrides`. This permits file reuse without copying question content. Picker classes and subject cards are manifest-driven.
@@ -20,7 +42,7 @@ node tools/validate-banks.js
 ```
 `npm test` first rebuilds the bundle, validates banks, and runs the regression suite. `jsdom`/`jszip` are required for boot, persistence and DOCX integration tests.
 
-## v40 additions (read this first)
+## Historical v40 additions (read this first)
 - **Rule for adding a module:** create `app-<name>.js` starting with `"use strict";`, then register it in the SAME order in all three lists: `tools/build-bundle.js`, `tools/test-modules.js`, `APP_SCRIPTS` in `bank-loader.js`. Run `npm run build` (rebuilds `app.bundle.js` and `precache.json`). New modules must read/write shared state only through `PPState` (`app-state.js`); the older modules migrate to it file by file, running `npm test` after each.
 - **Release checklist:** bump `APP_BUILD` in app-runtime.js and every `?v=`/`data-boot` in index.html (tests check alignment), `npm run build`, `npm test`, `npm run docx:render` (or `docx:baselines` after an intentional layout change), `npm run e2e` in CI, then a manual Word + OnlyOffice check (LibreOffice is not Word).
 - **CI** (`.github/workflows/ci.yml`): `test` (build, stale-bundle/precache diff, `npm test`), `docx-fidelity` (LibreOffice render vs `tools/baselines/docx`), `e2e` (Playwright, screenshots as artifacts).
@@ -30,7 +52,7 @@ node tools/validate-banks.js
 - **New features:** optional MCQ answer key in preview/print/.docx (`state.answerKey`); paper history (`pp.history.v1`, max 20, ids only, in backups).
 - **Accessibility:** colour tokens fixed to WCAG AA (`node tools/contrast.js`); `tools/test-a11y.js`; axe in `e2e/a11y.spec.js`.
 
-## v40 verification status
+## Historical v40 verification status
 - `npm ci && npm test` passes in a Node/jsdom environment, and the LibreOffice DOCX render matches the 17 committed baseline pages.
 - **Not run anywhere yet:** the Playwright suites (`e2e/`), the CI workflow on GitHub, real service-worker registration and offline boot, the CSP in a real browser (watch the console for violations), Word/OnlyOffice rendering, real devices. Expect small selector fixes on the first Playwright run.
 - Formula glyphs in the DOCX fixture are placeholder boxes; real MathJax rendering needs a browser. `tools/fixtures/Template.docx` is absent, so table widths are checked for consistency only.
@@ -57,7 +79,7 @@ node tools/validate-banks.js
 - Legacy `.doc` clearly marked. Build/cache values aligned to v38.
 
 ## Verification status
-- Bank validation: **0 errors, 0 warnings; 616 questions**.
+- Bank validation in the historical v40 snapshot: **0 errors, 0 warnings; 616 questions**.
 - Standalone regression suites: **20/20 passed** (header styles, onboarding, chapter grid, timing, language, sheets, module/bundle/shared-bank/isolation, template, upper Computer, rich text, long groups/engine, science banks, LaTeX, Maths, long table, content selection, selection UI, tutorial, stable IDs).
 - Additional hygiene assertions: corrected head, Urdu font reference, CSS links, no stray body fragment, SVG metadata removal, version alignment, ignored/absent `node_modules`, obsolete bank files absent: **8/8 passed**.
 - Full `npm test` (27 suites incl. `test-boot`, `test-parity`, `test-docx`, `test-persistence`, `test-groups`) passes with dependencies installed (`npm install`).
@@ -72,3 +94,21 @@ node tools/validate-banks.js
 
 ## Storage keys
 Keep existing storage names: `pp.history.v1` (new in v40), `pp.state.v7`, `pp.presets.v7`, `pp.schemes.v7`, `pp.hiddenFactory.v1`, `pp.theme`, `pp.groups.v2`, `pp.pane`, `pp.bp`, `pp.autobackup`, `pp.build`, `pp.tutorial.v4`; logo is in IndexedDB (`paper-press` / `kv`).
+
+## v42 topic/exercise inference pass (2026-12-01)
+
+- Question-bank organization metadata was refreshed across 20 course banks.
+- 238 exact duplicate question records were removed in total (65 initial cleanup + 173 global exact-stem pass); see reports `9-exact-duplicates-removed-rebuild.csv` and `19-global-exact-duplicates-removed.csv`.
+- Topic tags: existing tags retained and clear lexical matches added. Common-sense classification added 7,770 lexical topic assignments and 6,625 nearest-neighbor assignments using same-chapter historical tagged question examples. Remaining fallback queue: 6,382 in `10-topic-unassigned-review.csv`. Audit logs: `topic-auto-classified.csv` and `topic-neighbor-classified.csv`.
+- Exercise tags: non-Maths questions are attached to chapter exercise catalogs; numerical questions are routed to Numerical groups when the catalog has one. Maths exercise inference matched textbook section headings and OCR exercise text: 3,169 questions received inferred exercise tags. Remaining `Exercise mapping pending — review`: 5,225 questions. Audit logs: `maths-auto-exercise-classified.csv` and `maths-exercise-inferred.csv`.
+- Maths exercise mapping is partly inferred from section heading/stem overlap, with matches and scores logged; assignments are not source-explicit and require spot checking. Review the 5,225 remaining questions in `11-maths-exercise-unassigned.csv`.
+- 335 diagram-needed items are listed in `diagram-request-list-detailed.csv`, enriched with class/subject/chapter/topic. Topic unassigned is explicitly shown.
+- Exact duplicate stems were removed across question types and courses; final duplicate checks are in reports `12` and `15`.
+- Build/cache version is v42.
+- Original question-bank PDF ZIP was not among the current upload; current banks were reorganized from the project archive. TXT books were OCR-derived and may contain damaged headings/formulas.
+
+- `diagram-request-list.xlsx`: filterable spreadsheet version of the 335 diagram requests.
+
+- Removed the two unreferenced legacy Class 9/10 Computer Science bank files; the manifest uses the current course banks.
+
+- `REBUILD-SUMMARY.md`: rebuild scope, coverage, dedup and verification summary.
