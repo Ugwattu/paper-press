@@ -2,7 +2,7 @@
 /* Course-level regression checks for official PECTAA Mathematics pairing schemes, ALP chapters and part-mark rules. */
 const fs=require('fs'),path=require('path');
 const {convert}=require('../bank-loader.js');
-const {planLongGroups}=require('../app-long.js');
+const {planLongGroups}=require('../src/app/app-long.js');
 const root=path.join(__dirname,'..');let passed=0,failed=0;
 const check=(label,ok)=>{if(ok){passed++;console.log('OK '+label);}else{failed++;console.error('FAIL '+label);}};
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);

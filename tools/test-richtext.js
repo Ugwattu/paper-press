@@ -5,7 +5,7 @@ const { convert } = require('../bank-loader.js');
 const root = path.join(__dirname, '..');
 let passed = 0, failed = 0;
 const check = (label, ok) => { if (ok) { passed++; console.log('OK ' + label); } else { failed++; console.error('FAIL ' + label); } };
-const core = fs.readFileSync(path.join(root, 'app-core.js'), 'utf8');
+const core = fs.readFileSync(path.join(root, 'src/app/app-core.js'), 'utf8');
 const coreStart = core.indexOf('const esc=s=>'), coreEnd = core.indexOf('function syncSubject', coreStart);
 const context = {};
 vm.runInNewContext(core.slice(coreStart, coreEnd) + '\nglobalThis.api={inlineTokens,richHtml,plainRichText,cleanFigureRef,figureHtml};', context);
@@ -22,7 +22,7 @@ check('figure reference accepts a local PNG/SVG filename', api.cleanFigureRef('l
 check('figure reference rejects traversal and external URLs', !api.cleanFigureRef('../secret.svg') && !api.cleanFigureRef('https://example.com/a.png'));
 check('figure helper escapes alt text and emits local image URL', api.figureHtml('diagram.png', 'A "safe" diagram').includes('src="figures/diagram.png"') && api.figureHtml('diagram.png', 'A "safe" diagram').includes('&quot;safe&quot;'));
 
-const runAt = fs.readFileSync(path.join(root, 'app-docx.js'), 'utf8');
+const runAt = fs.readFileSync(path.join(root, 'src/app/app-docx.js'), 'utf8');
 const runStart = runAt.indexOf('function run('), runEnd = runAt.indexOf('\nfunction para(', runStart);
 const richStart = runAt.indexOf('function richTokenRuns('), richEnd = runAt.indexOf('\nfunction richTxtP(', richStart);
 const docxContext = { state: { enFont: 'Times New Roman', urFont: 'Noto Nastaliq Urdu', enSize: 11, urSize: 11 }, mathImageRun: () => '<w:r>math</w:r>', X: s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;') };
@@ -49,7 +49,7 @@ let rejected = false;
 try { const bad = JSON.parse(JSON.stringify(bank)); bad.chapters[0].short[0].figure = '../outside.png'; convert(bad, 'bad-figure.json'); } catch (e) { rejected = /figure must be a PNG\/SVG filename/.test(e.message); }
 check('bank loader rejects unsafe figure paths', rejected);
 
-const docxSource = fs.readFileSync(path.join(root, 'app-docx.js'), 'utf8');
+const docxSource = fs.readFileSync(path.join(root, 'src/app/app-docx.js'), 'utf8');
 const svgStart = docxSource.indexOf('function validateSvgFigure('), svgEnd = docxSource.indexOf('\nasync function preloadFigureAssets(', svgStart);
 const svgContext = {};
 vm.runInNewContext(docxSource.slice(svgStart, svgEnd) + '\nglobalThis.validate=validateSvgFigure;', svgContext);
@@ -77,7 +77,7 @@ check('DOCX image figures carry alternative text metadata', imgContext.img({ rid
     check('DOCX preloader fetches and caches PNG figure assets', cacheContext.FIGURE_CACHE.has('figures/test.png') && cacheContext.FIGURE_CACHE.get('figures/test.png').width === 1 && cacheContext.FIGURE_CACHE.has('figures/option.png'));
   } catch (e) { check('DOCX preloader fetches and caches PNG figure assets', false); }
 
-check('DOCX export preloads selected figures before building', fs.readFileSync(path.join(root, 'app-interface.js'), 'utf8').includes('await preloadFigureAssets()'));
+check('DOCX export preloads selected figures before building', fs.readFileSync(path.join(root, 'src/app/app-interface.js'), 'utf8').includes('await preloadFigureAssets()'));
 check('split DOCX keeps combined media relationships from both sheets', docxSource.includes("buildDocxSheet(true,'subjective',true)") && docxSource.includes("const files=subjective.map("));
 
 console.log(`${passed}/${passed + failed} rich-text and figure checks passed`);

@@ -9,7 +9,7 @@
 .pinb{display:inline-block;font-size:7pt;color:#c2306f;margin-left:2pt;vertical-align:super}
 .xch{display:inline-block;font-size:6.5pt;color:#8a5a00;margin-left:2pt;font-family:Arial,sans-serif;font-weight:700;vertical-align:super}
 .omrwrap{position:relative}
-.omrhandle{position:absolute;top:-12px;left:-6px;z-index:12;display:flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:999px;background:var(--accent);color:#fff;
+.omrhandle{position:absolute;top:4px;right:4px;left:auto;z-index:12;display:flex;align-items:center;gap:5px;height:22px;padding:0 9px;border-radius:999px;background:var(--accent);color:#fff;
  font:700 10px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;cursor:grab;box-shadow:0 4px 12px rgba(15,23,42,.25);text-transform:uppercase;user-select:none;touch-action:none}
 .omrhandle:hover{background:var(--accent2)}.omrhandle:active{cursor:grabbing}.omrhandle svg{width:11px;height:11px}
 .dropzone{height:0;overflow:hidden;transition:height .18s ease;border-radius:6px}

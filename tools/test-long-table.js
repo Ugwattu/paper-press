@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 const fs=require('fs');
-const src=fs.readFileSync(require('path').join(__dirname,'..','app-paper.js'),'utf8');
+const src=fs.readFileSync(require('path').join(__dirname,'..','src/app/app-paper.js'),'utf8');
 const checks=[
  ['grouped long rows span English grid columns', /<td\$\{cs\(GT,QE\.nw,bi\?QE\.rb\[qi\]:100\)\} style=\"\$\{cell\}font-weight:\$\{wL\};\">\$\{q\.parts\.map\(partHTML\)\.join\(''\)\}<\/td>/.test(src)],
  ['grouped long Urdu rows span Urdu grid columns', /<td\$\{cs\(GT,QE\.rb\[qi\],QE\.R\)\} style=\"\$\{uc\}font-weight:\$\{wL\};\">\$\{q\.parts\.map\(partUr\)\.join\(''\)\}<\/td>/.test(src)],

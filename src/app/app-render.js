@@ -11,7 +11,7 @@ function repaint(){plan=makePlan();built=build();const pg=PAGES[state.page];
  bindSheet();applyZoom();paintLedger();updatePrint();saveState();}
 function applyZoom(){const z=state.zoom/100;sheet.style.setProperty('--z',`scale(${z})`);
  sheet.style.transform=`scale(${z})`;wrap.style.width=(sheet.offsetWidth*z)+'px';wrap.style.height=(sheet.offsetHeight*z)+'px';positionTools();}
-function fitZoom(){if(stage.clientWidth<50)return;const z=clamp(Math.floor((stage.clientWidth-40)/sheet.offsetWidth*100),40,150);
+function fitZoom(){if(stage.clientWidth<50)return;const floor=window.innerWidth<=760?65:40;const z=clamp(Math.floor((stage.clientWidth-40)/sheet.offsetWidth*100),floor,150);
  state.zoom=z;state.autoFit=true;$('rZm').value=z;$('vZm').textContent=z+'%';applyZoom();}
 const pStyle=document.createElement('style');document.head.appendChild(pStyle);
 function updatePrint(){const pg=PAGES[state.page];pStyle.textContent=`@media print{@page{size:${pg.w}pt ${pg.h}pt;margin:${state.margin}pt;}}`;}
@@ -32,17 +32,23 @@ function highlight(){
 function positionTools(){
  if(!activeSlot||!qtools.classList.contains('show'))return;
  const t=sheet.querySelector(`[data-slot="${activeSlot}"]`);if(!t)return;
- const r=t.getBoundingClientRect(),w=wrap.getBoundingClientRect(),tw2=qtools.offsetWidth||150;
- let x=r.right-w.left-tw2-6,y=r.top-w.top+3;
- x=clamp(x,4,Math.max(4,w.width-tw2-4));y=clamp(y,4,Math.max(4,w.height-38));
+ const r=t.getBoundingClientRect(),w=wrap.getBoundingClientRect(),tw2=qtools.offsetWidth||150,th=qtools.offsetHeight||38;
+ let x=r.right-w.left-tw2-6,y=r.top-w.top-th-8;
+ if(y<4)y=r.bottom-w.top+8;
+ x=clamp(x,4,Math.max(4,w.width-tw2-4));y=clamp(y,4,Math.max(4,w.height-th-4));
  qtools.style.left=x+'px';qtools.style.top=y+'px';}
+/* A replacement is not a pin: unpinned slots keep the new question (sticky) until the next shuffle or until it falls
+   outside the selected chapters/topics. A slot that was already pinned keeps its pin on the new question. */
+function placeInSlot(key,id){if(overrides[key])overrides[key]=id;else{sticky[key]=id;}}
+const slotPartOk=s=>q=>{if(s.type!=='long'||!q.part)return true;const L=String(s.partLabel||'').replace(/[^a-z]/gi,'').toLowerCase();return !L||q.part===L;};
 function randomReplace(key){
  const s=slotMap[key];if(!s)return;const cur=qById(s),other=usedElsewhere(key);
- const cands=pool(s.type,s.planCh).filter(q=>(!cur||q.id!==cur.id)&&(!state.noDup||!other.has(q.id)));
- if(!cands.length){toast('No other '+s.type+' question in Chapter '+s.planCh+'. Use ☰ to browse all chapters.','warn');return;}
- overrides[key]=cands[Math.floor(Math.random()*cands.length)].id;
- delete sticky[key];markDirty();repaint();flash(key);
- toast(s.label+' replaced from Chapter '+s.planCh,'mag');}
+ const ch=activeCh().includes(s.planCh)?s.planCh:s.ch;
+ const cands=pool(s.type,ch).filter(slotPartOk(s)).filter(q=>(!cur||q.id!==cur.id)&&(!state.noDup||!other.has(q.id)));
+ if(!cands.length){toast('No other '+s.type+' question in Chapter '+ch+' within your selected topics. Use ☰ to browse.','warn');return;}
+ placeInSlot(key,cands[Math.floor(Math.random()*cands.length)].id);
+ markDirty();repaint();flash(key);
+ toast(s.label+' replaced from Chapter '+ch+(overrides[key]?' (still pinned)':''),'mag');}
 function flash(key){requestAnimationFrame(()=>{sheet.querySelectorAll(`[data-slot="${key}"]`).forEach(r=>{r.classList.add('qflash');setTimeout(()=>r.classList.remove('qflash'),1000);});});}
 function togglePin(key){
  const s=slotMap[key];if(!s)return;
@@ -98,25 +104,27 @@ function openPicker(key){
  $('dChap').innerHTML='<option value="all">All chapters — whole '+esc(b.name)+' book</option><option value="slot">Slot chapter '+s.planCh+' — '+esc(b.names[s.planCh])+'</option>'+b.chapters.map(c=>`<option value="${c}">Ch ${c} — ${esc(b.names[c])}</option>`).join('');
  $('dChap').value='all';
  document.querySelectorAll('#dFilter button').forEach(x=>x.classList.toggle('on',x.dataset.v==='all'));
- $('dFoot').innerHTML='<button id="dpRand">Random from shown</button><button class="pri" id="dpPin">'+(overrides[key]?'Release pin':'Pin current')+'</button>';
+ $('dFoot').innerHTML='<button id="dpRand" title="Random pick among the shown questions that are inside your selected chapters and topics">Random from shown</button><button class="pri" id="dpPin">'+(overrides[key]?'Release pin':'Pin current')+'</button>';
  $('dpRand').addEventListener('click',()=>{const list=pickerItems().filter(x=>!x._dis);
   if(!list.length){toast('Nothing available in this view.','warn');return;}
-  const q=list[Math.floor(Math.random()*list.length)];
-  overrides[key]=q.id;delete sticky[key];markDirty();const k=key;closeDrawer();repaint();flash(k);
+  const inSet=scopeSet(slotMap[key].type),ok=list.filter(q=>inSet.has(q.id)&&slotPartOk(slotMap[key])(q));
+  if(!ok.length){toast('None of the shown questions is in your selected chapters and topics.','warn');return;}
+  const q=ok[Math.floor(Math.random()*ok.length)];
+  placeInSlot(key,q.id);markDirty();const k=key;closeDrawer();repaint();flash(k);
   toast(slotMap[k].label+' ← Ch '+q.ch+' (random)','mag');});
  $('dpPin').addEventListener('click',()=>{togglePin(key);closeDrawer();});
  renderPicker();openDrawer();setTimeout(()=>$('dSearch').focus(),320);}
 function pickerItems(){
  const s=slotMap[drawerSlot],b=B(),cur=qById(s),other=usedElsewhere(drawerSlot),pinned=new Set(Object.values(overrides));
  let chs=drawerCh==='all'?b.chapters.slice():drawerCh==='slot'?[s.planCh]:[+drawerCh];
- let items=[];chs.forEach(c=>{(b[s.type][c]||[]).forEach(q=>{if(q.ex&&!drawerEx)return;items.push(q);});});
+ let items=[];chs.forEach(c=>{const cat=contentConfig(c);(b[s.type][c]||[]).forEach(q=>{if(!drawerEx&&(q.ex||alpBlocked(q,c,cat)))return;items.push(q);});});
  if(drawerQuery.trim()){const q=drawerQuery.toLowerCase();items=items.filter(x=>(x.en+(isBilingualCourse()?' '+x.ur:'' )).toLowerCase().includes(q));}
  if(drawerFilter==='free')items=items.filter(x=>(cur&&x.id===cur.id)||!other.has(x.id));
  if(drawerFilter==='pinned')items=items.filter(x=>pinned.has(x.id));
  return items.map(q=>Object.assign({},q,{_cur:cur&&q.id===cur.id,_dis:!(cur&&q.id===cur.id)&&state.noDup&&other.has(q.id)}));}
 function renderPicker(){
  if(drawerMode!=='pick')return;
- const s=slotMap[drawerSlot],b=B(),items=pickerItems(),other=usedElsewhere(drawerSlot);
+ const s=slotMap[drawerSlot],b=B(),items=pickerItems(),other=usedElsewhere(drawerSlot),inSet=scopeSet(s.type),cfg={},xcl=q=>q.ex||qAlpExcluded(q,q.ch,cfg[q.ch]||(cfg[q.ch]=contentConfig(q.ch)));
  const scope=drawerCh==='all'?'whole book':drawerCh==='slot'?('Ch '+s.planCh):('Ch '+drawerCh);
  $('dMeta').innerHTML=`<b>${items.length}</b> in ${scope} · <b>${other.size}</b> used elsewhere${drawerEx?' · <b>excluded shown</b>':''}`;
  $('dList').innerHTML=items.length?items.map(q=>{
@@ -125,7 +133,7 @@ function renderPicker(){
   return `<div class="qcard ${q._cur?'cur':''} ${q._dis?'dis':''}" data-qid="${q.id}">
    <div class="qtop"><span class="chb ${cross?'other':''}">Ch ${q.ch} · ${esc(b.names[q.ch])}</span></div>
    <div class="en">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}</div>${isBilingualCourse()?`<div class="ur">${richHtml(q.ur)}</div>`:''}${opts}
-   <div class="pbadges">${q._cur?'<span class="pbg cur">In this slot</span>':''}${q._dis?'<span class="pbg used">Already on paper</span>':''}${q.ex?'<span class="pbg ex">ALP excluded</span>':''}${(questionTags(q).topics||[]).map(id=>'<span class="pbg">Topic: '+esc((contentConfig(q.ch).topics.find(x=>x.id===id)||{name:id}).name)+'</span>').join('')}${(questionTags(q).exercises||[]).map(id=>'<span class="pbg">Exercise: '+esc((contentConfig(q.ch).exercises.find(x=>x.id===id)||{name:id}).name)+'</span>').join('')}${overrides[drawerSlot]===q.id?'<span class="pbg cur">Pinned</span>':''}${cross&&!q._cur?'<span class="pbg used">Cross-chapter</span>':''}</div>
+   <div class="pbadges">${q._cur?'<span class="pbg cur">In this slot</span>':''}${q._dis?'<span class="pbg used">Already on paper</span>':''}${xcl(q)?'<span class="pbg ex">ALP excluded</span>':''}${!q._cur&&!inSet.has(q.id)?'<span class="pbg used">Outside selection</span>':''}${(questionTags(q).topics||[]).map(id=>'<span class="pbg">Topic: '+esc((contentConfig(q.ch).topics.find(x=>x.id===id)||{name:id}).name)+'</span>').join('')}${(questionTags(q).exercises||[]).map(id=>'<span class="pbg">Exercise: '+esc((contentConfig(q.ch).exercises.find(x=>x.id===id)||{name:id}).name)+'</span>').join('')}${overrides[drawerSlot]===q.id?'<span class="pbg cur">Pinned</span>':''}${cross&&!q._cur?'<span class="pbg used">Cross-chapter</span>':''}</div>
   </div><div class="qtag-tools"><button data-tag-topic="${q.id}" data-tag-ch="${q.ch}">Tag topic</button><button data-tag-exercise="${q.id}" data-tag-ch="${q.ch}">Tag exercise</button></div>`;}).join(''):'<div class="empty">Nothing matches this view.<br>Widen the chapter filter, clear the search, or allow excluded items.</div>';typesetMathIn($('dList'));}
 $('dSearch').addEventListener('input',e=>{drawerQuery=e.target.value;renderPicker();});
 $('dChap').addEventListener('change',e=>{drawerCh=e.target.value;renderPicker();});
@@ -134,7 +142,9 @@ $('dEx').addEventListener('click',()=>{drawerEx=!drawerEx;$('dEx').classList.tog
 document.querySelectorAll('#dFilter button').forEach(b=>b.addEventListener('click',()=>{
  drawerFilter=b.dataset.v;document.querySelectorAll('#dFilter button').forEach(x=>x.classList.toggle('on',x===b));renderPicker();}));
 $('dList').addEventListener('click',e=>{const topic=e.target.closest('[data-tag-topic]'),exercise=e.target.closest('[data-tag-exercise]');if(topic){assignQuestionTag(topic.dataset.tagTopic,+topic.dataset.tagCh,'topics');renderPicker();return;}if(exercise){assignQuestionTag(exercise.dataset.tagExercise,+exercise.dataset.tagCh,'exercises');renderPicker();return;}const c=e.target.closest('.qcard');if(!c||c.classList.contains('dis'))return;
- overrides[drawerSlot]=c.dataset.qid;delete sticky[drawerSlot];markDirty();
- const k=drawerSlot;closeDrawer();repaint();flash(k);
- const s=slotMap[k];toast(s.label+' ← Chapter '+s.ch+(s.ch!==s.planCh?' (cross-chapter)':''),'ok');});
+ const k=drawerSlot,sl=slotMap[k],picked=findAny(sl.type,c.dataset.qid),outside=!inScope(sl.type,picked);
+ /* an in-scope pick simply replaces the question; one outside the selection can only be kept by pinning it */
+ if(outside){overrides[k]=c.dataset.qid;delete sticky[k];}else placeInSlot(k,c.dataset.qid);markDirty();
+ closeDrawer();repaint();flash(k);
+ const s=slotMap[k];toast(s.label+' ← Chapter '+s.ch+(outside?' — pinned, because it is outside your selected chapters/topics':''),outside?'warn':'ok');});
 

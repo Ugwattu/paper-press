@@ -1,5 +1,6 @@
 "use strict";
 /* ══════════ ANALYSIS ══════════ */
+let lastMeasuredSheetHeight=0;
 function analyse(){
  const b=B(),sch=plan.sch,all=[];
  built.mcq.forEach(m=>all.push({ch:m.ch,txt:m.en+' '+m.o.map(o=>o[0]).join(' '),ex:m.ex}));
@@ -77,8 +78,11 @@ function paintLedger(){paintSections();
  $('exEm').style.color=state.alp?(th===0?'var(--green)':'var(--red)'):'var(--amber)';
  $('exList').innerHTML=a.hits.map(x=>`<div class="ex ${x.n>0?'hit':''}">${x.n>0?WRN:CHK}<div><b>Unit ${esc(x.e.u)} — ${esc(x.e.name)}</b><span>${esc(x.e.pp)} · ${x.n} ${state.alp?'match':'in play'}</span></div></div>`).join('');
  const pg=PAGES[state.page],usable=pg.h*96/72-state.margin*2*96/72;
- let est=Math.max(1,Math.ceil(($('sheet').offsetHeight||900)/usable));if(state.omr&&built.mcq.length&&state.omrNewPage)est++;
- $('tagPages').textContent=`${pg.label} · ${est} sheet${est>1?'s':''}`;
+ const sheetEl=$('sheet'),measured=sheetEl?Math.max(sheetEl.offsetHeight||0,sheetEl.scrollHeight||0):0;
+ if(measured>0&&Number.isFinite(measured))lastMeasuredSheetHeight=measured;
+ let est=lastMeasuredSheetHeight>0?Math.max(1,Math.ceil(lastMeasuredSheetHeight/usable)):null;
+ if(est&&state.omr&&built.mcq.length&&state.omrNewPage)est++;
+ $('tagPages').textContent=`${pg.label} · ${est?`${est} sheet${est>1?'s':''}`:'Measuring…'}`;
  $('tagSeed').textContent='Set V-'+String(state.seed).padStart(2,'0');
  $('tagStruct').textContent=`${built.mcq.length} MCQ · ${ts} Short · ${built.long.length} Long`;
  $('tagScheme').textContent=sch.name;

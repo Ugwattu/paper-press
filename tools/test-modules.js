@@ -6,13 +6,13 @@ const vm = require('vm');
 const { scripts, bundle } = require('../bank-loader.js');
 const root = path.join(__dirname, '..');
 const expected = [
-  'app-core.js', 'app-state.js', 'app-schemes.js', 'app-long.js', 'app-planning.js', 'app-paper.js', 'app-docx.js','app-esheet.js',
-  'app-analysis.js', 'app-presets.js', 'app-history.js', 'app-render.js', 'app-editors.js', 'app-interface.js', 'app-runtime.js'
+  'src/app/app-core.js', 'src/app/app-state.js', 'src/app/app-schemes.js', 'src/app/app-long.js', 'src/app/app-planning.js', 'src/app/app-paper.js', 'src/app/app-docx.js','src/app/app-esheet.js',
+  'src/app/app-analysis.js', 'src/app/app-presets.js', 'src/app/app-history.js', 'src/app/app-render.js', 'src/app/app-editors.js', 'src/app/app-interface.js', 'src/app/app-runtime.js'
 ];
 let failures = 0;
 const check = (label, ok) => { if (!ok) { failures++; console.error(`FAIL ${label}`); } else console.log(`OK ${label}`); };
 const source = scripts.map((file) => fs.readFileSync(path.join(root, file), 'utf8'));
-check('loader exports the twelve app modules in dependency order', JSON.stringify(scripts) === JSON.stringify(expected));
+check('loader exports all app modules in dependency order', JSON.stringify(scripts) === JSON.stringify(expected));
 check('each app module exists and starts in strict mode', source.every((s, i) => s.length > 0 && (i === 0 ? /^"use strict";/.test(s) : /^"use strict";/.test(s))));
 let syntaxOK = true;
 for (let i = 0; i < scripts.length; i++) {

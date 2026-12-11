@@ -11,7 +11,7 @@ ok(!Object.values(pol).some((v) => v.includes("'unsafe-eval'") || v.includes('*'
 ok(pol['object-src'] + '' === "'none'" && pol['base-uri'] + '' === "'self'" && pol['form-action'] + '' === "'none'" && pol['frame-src'] + '' === "'none'", 'object-src none, base-uri self, form-action none, frame-src none');
 ok(pol['img-src'].includes('data:') && pol['img-src'].includes('blob:') && pol['font-src'] + '' === "'self'" && pol['connect-src'] + '' === "'self'", 'img-src allows data:/blob: (logo, formula images); fonts and fetches are same-origin');
 ok(!/<script(?![^>]*\bsrc=)[^>]*>/i.test(html) && !/\son[a-z]+\s*=\s*["']/i.test(html), 'no inline script blocks or inline event-handler attributes in index.html');
-const code = ['app-core.js', 'app-docx.js', 'app-interface.js', 'app-runtime.js', 'app-paper.js', 'bank-loader.js', 'sw.js'].map(read).join('\n');
+const code = ['src/app/app-core.js', 'src/app/app-docx.js', 'src/app/app-interface.js', 'src/app/app-runtime.js', 'src/app/app-paper.js', 'bank-loader.js', 'sw.js'].map(read).join('\n');
 ok(!/\beval\s*\(|new Function\s*\(|new Worker\s*\(|importScripts\s*\(/.test(code), 'code uses no eval, new Function or Worker');
 const origins = new Set([...(html + code).matchAll(/https:\/\/([a-z0-9.-]+)\//gi)].map((x) => x[1]).filter((h) => !/github\.com|anthropic|w3\.org|schemas\.|purl\.org|openxmlformats|ugwattu|google\.com\/search|mathjax\.org/i.test(h)));
 const allowed = new Set(['cdnjs.cloudflare.com', 'cdn.jsdelivr.net']); const stray = [...origins].filter((o) => !allowed.has(o));

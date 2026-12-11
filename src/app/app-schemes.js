@@ -22,7 +22,7 @@ function applySchemeCounts(silent){
 function useScheme(id){
  const s=allSchemes().find(x=>x.id===id);if(!s)return;
  state.schemeId=s.id;state.longPick={};
- if(s.courseId!==cid()){state.grade=s.grade;state.sid=s.sid;state.timeObj=0;state.timeSubj=0;state.klass=B().name;syncSubject(state.grade,state.sid);state.chapters=B().alpCh.slice();overrides={};sticky={};activeSlot=null;buildChips();paintCourseUI();renderPresets();}
+ if(s.courseId!==cid()){state.grade=s.grade;state.sid=s.sid;state.timeObj=0;state.timeSubj=0;state.klass=B().name;syncSubject(state.grade,state.sid);state.chapters=[];overrides={};sticky={};activeSlot=null;buildChips();paintCourseUI();renderPresets();}
  applySchemeCounts(true);markDirty();render();
  toast('Scheme “'+s.name+'” active','ok');
 }

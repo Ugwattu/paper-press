@@ -132,7 +132,7 @@ function paperInnerSheet(s,mode){
   else stem+=`<td${cs(GM,QE.nw,100)} style="${cell}font-weight:${wS};">${richHtml(m.en)}${figureHtml(m.figure,m.figureAlt)}${tg('Ch '+m.ch)}</td>`;
   h+=stem+'</tr>';
   const op=k=>{const o=m.o[k];if(!o)return{t:'',st:''};const key=showKey&&k===m.a;
-   return{t:`${'ABCD'[k]}. ${richHtml(o[0])}${figureHtml(m.of&&m.of[k],m.oa&&m.oa[k],'option')}${bi?ui(o[1]):''}${key?` <span style="font-family:Arial,sans-serif;font-size:${FS-2}pt;color:#046a38;font-weight:bold;">&#10003;</span>`:''}`,st:(key?'background:#e6f6ec;':'')+`font-weight:${wO};`};};
+   return{t:`${'ABCD'[k]}. ${richHtml(o[0])}${figureHtml(m.of&&m.of[k],m.oa&&m.oa[k],'option')}${bi&&!sameNumericOption(o[0],o[1])?ui(o[1]):''}${key?` <span style="font-family:Arial,sans-serif;font-size:${FS-2}pt;color:#046a38;font-weight:bold;">&#10003;</span>`:''}`,st:(key?'background:#e6f6ec;':'')+`font-weight:${wO};`};};
   if(lay===4){const o=[0,1,2,3].map(op);
    h+=`<tr${sk} style="${z}"><td style="${cc}"></td>${o.map((x,k)=>`<td${cs(GM,QE.nw+k*QE.q4,QE.nw+(k+1)*QE.q4)} style="${cell}${x.st}">${x.t}</td>`).join('')}<td style="${cc}"></td></tr>`;}
   else if(lay===2){for(let r=0;r<2;r++){const a=op(r*2),b=op(r*2+1);
@@ -221,9 +221,9 @@ function omrHTML(s,showKey,screen){
  if(s.omrNewPage)h+='<br clear="all" style="mso-special-character:line-break;page-break-before:always">';
  h+=`<div class="omrwrap" ${screen?'data-omr="1"':''} style="margin:${s.omrGapT}pt 0 ${s.omrGapB}pt 0;text-align:${esc(s.omrAlign)};">`;
  if(screen)h+='<div class="omrhandle" id="omrHandle" title="Drag to another position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 9h14M5 15h14"/></svg>Drag OMR</div>';
-   const AR="font-family:Arial,Helvetica,sans-serif;color:#000;",tSz=FS+3,sSz=Math.max(5,FS-5),nSz=Math.max(5,FS-4.5),NUMP=18;
+   const AR="font-family:Arial,Helvetica,sans-serif;color:#000;",tSz=FS+3,sSz=Math.max(11,FS),nSz=Math.max(5,FS-4.5),NUMP=18;
   h+=`<div style="display:inline-block;width:${s.omrWidth}%;text-align:left;">`;
-  h+=`<div style="text-align:center;margin:0 0 6pt 0;${AR}line-height:1.25;"><span style="font-size:${tSz}pt;font-weight:bold;">MCQs RESPONSE PART</span><span style="font-size:${sSz}pt;"> (TO BE FILLED BY THE STUDENT)</span>`;
+  h+=`<div style="text-align:center;margin:0 0 9pt 0;${AR}line-height:1.25;"><span style="font-size:${tSz}pt;font-weight:bold;">MCQs RESPONSE PART</span><span style="font-size:${sSz}pt;"> (TO BE FILLED BY THE STUDENT)</span>`;
   if(s.omrUrdu&&urduOn(s))h+=`<span dir="rtl" lang="ur" style="font-family:'${esc(s.urFont)}','Noto Nastaliq Urdu',serif;font-size:${s.urSize+1}pt;"> &nbsp;(اُمیدوار خود پُر کرے)</span>`;
   h+='</div>';
   if(s.omrRule)h+=`<table cellspacing="0" cellpadding="0" style="border-collapse:collapse;width:100%;border:${BD};margin-bottom:6pt;${AR}"><tr><td style="border:${BD};padding:${s.pad+2}pt;text-align:center;font-weight:bold;font-size:${FS-2.5}pt;">PLEASE CAREFULLY READ THE&nbsp; QUESTIONS AND FILL THE ANSWER CORRECTLY</td></tr></table>`;

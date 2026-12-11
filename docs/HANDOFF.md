@@ -1,3 +1,10 @@
+# Current handoff — v50.4.0 (2026-12-11)
+
+- Reverted the extra inline SVG icon tiles introduced in v50.2.1; setup tabs use the earlier shared-symbol treatment again.
+- Added distinct icons to the five paper-structure cards and matching icons to the MCQ / Short / Long section toggles.
+- Build/cache version: `v50.4.0`.
+- Verification: navigation/repository 15 checks; v50.1 patch 19/19; offline 27/27; mobile guards; onboarding 11/11; header styles; CSP 9/9; contrast 76/76. DOM-backed integration tests were not run because `jsdom` is not installed in this environment.
+
 # Paper Press handoff — v47 (2026-12-02)
 
 ## v47 exercise assignment correction
@@ -25,12 +32,12 @@ Current project package: **v46**. The 20 manifest courses contain **46,219 quest
 - Build/cache version is v46.
 
 ## Current architecture
-- `index.html`: shell, CSS and versioned bank-loader entry (`v42`; the loader tag carries `data-boot="42"`, so there is no inline script).
+- `index.html`: shell, CSS and versioned bank-loader entry (currently `v50.4.0`; the loader tag carries `data-boot`, so there is no inline script).
 - `bank-loader.js`: validates manifest entries, loads bank JSON in parallel (shared files are fetch-cached), converts question data, isolates a broken course entry, and injects `app.bundle.js`.
-- `app.bundle.js`: generated ordered bundle of the 14 classic modules (adds `app-state.js`, `app-history.js`). Sources remain `app-*.js`; run `npm run build` after changing a module. Shared global state (`state`, `plan`, `built`, `sticky`, `overrides` in app-core.js) is still used directly by the older modules.
+- `app.bundle.js`: generated ordered bundle of the 15 classic modules (adds `src/app/app-state.js`, `src/app/app-history.js`). Editable sources live in `src/app/`; run `npm run build` after changing a module. Shared global state (`state`, `plan`, `built`, `sticky`, `overrides` in `src/app/app-core.js`) is still used directly by the older modules.
 - `banks/manifest.json`: registry; each course may reference a shared file using `bankCourseId` and optional `overrides`. This permits file reuse without copying question content. Picker classes and subject cards are manifest-driven.
 - Bank question objects now have stable IDs (`q-…`). Runtime pins and local tags use IDs. `questionContent` exports/imports stable-ID keys; numeric keys are accepted as legacy and translated. Existing positional question tags in saved state are migrated at boot.
-- `app-runtime.js`: state restore sanitizes with `cleanCfg`, schemes with `cleanScheme`, preserves supported auxiliary state, snapshots storage before writes and rolls back localStorage on a write failure. Build-change autobackups are slimmed (logo excluded and payload capped/pruned).
+- `src/app/app-runtime.js`: state restore sanitizes with `cleanCfg`, schemes with `cleanScheme`, preserves supported auxiliary state, snapshots storage before writes and rolls back localStorage on a write failure. Build-change autobackups are slimmed (logo excluded and payload capped/pruned).
 - `doDoc()` labels and confirms the legacy HTML-as-`.doc` export; `.docx` is recommended.
 
 ## Build and tests
@@ -43,8 +50,8 @@ node tools/validate-banks.js
 `npm test` first rebuilds the bundle, validates banks, and runs the regression suite. `jsdom`/`jszip` are required for boot, persistence and DOCX integration tests.
 
 ## Historical v40 additions (read this first)
-- **Rule for adding a module:** create `app-<name>.js` starting with `"use strict";`, then register it in the SAME order in all three lists: `tools/build-bundle.js`, `tools/test-modules.js`, `APP_SCRIPTS` in `bank-loader.js`. Run `npm run build` (rebuilds `app.bundle.js` and `precache.json`). New modules must read/write shared state only through `PPState` (`app-state.js`); the older modules migrate to it file by file, running `npm test` after each.
-- **Release checklist:** bump `APP_BUILD` in app-runtime.js and every `?v=`/`data-boot` in index.html (tests check alignment), `npm run build`, `npm test`, `npm run docx:render` (or `docx:baselines` after an intentional layout change), `npm run e2e` in CI, then a manual Word + OnlyOffice check (LibreOffice is not Word).
+- **Rule for adding a module:** create `src/app/app-<name>.js` starting with `"use strict";`, then register it in the same dependency order in all three lists: `tools/build-bundle.js`, `tools/test-modules.js`, and `APP_SCRIPTS` in `bank-loader.js`. Run `npm run build` (rebuilds `app.bundle.js` and `precache.json`). New modules must read/write shared state only through `PPState` (`src/app/app-state.js`); the older modules migrate to it file by file, running `npm test` after each.
+- **Release checklist:** bump `APP_BUILD` in `src/app/app-runtime.js` and every `?v=`/`data-boot` in index.html (tests check alignment), `npm run build`, `npm test`, `npm run docx:render` (or `docx:baselines` after an intentional layout change), `npm run e2e` in CI, then a manual Word + OnlyOffice check (LibreOffice is not Word).
 - **CI** (`.github/workflows/ci.yml`): `test` (build, stale-bundle/precache diff, `npm test`), `docx-fidelity` (LibreOffice render vs `tools/baselines/docx`), `e2e` (Playwright, screenshots as artifacts).
 - **Offline:** fonts in `fonts/` and MathJax in `vendor/` are committed (regenerate with `npm run vendor`). `sw.js?v=<build>` precaches everything in `precache.json` into `pp-shell-<build>` / `pp-banks-<build>`; banks are stale-while-revalidate; old `pp-*` caches are deleted on activate.
 - **Security:** CSP meta tag in index.html (`style-src 'unsafe-inline'` must stay: the paper is built from inline styles and MathJax injects styles; no inline script is allowed). Untrusted text goes through `esc()`; images through `safeImgSrc()`; fonts/enums through `cleanToken()`. Stored state, presets, schemes, history and backups are sanitised on load and restore (`tools/test-security.js`).
@@ -59,7 +66,7 @@ node tools/validate-banks.js
 - Contrast fixes changed some visible colours; eyeball light and dark themes.
 
 ## Still deferred (Phase 8)
-- ES-module migration of the pure logic (planning, long-question engine, schemes) with a generated single-file bundle, and moving the shared globals behind a private store. Only the accessor layer (`PPState`) and its first user (`app-history.js`) exist.
+- ES-module migration of the pure logic (planning, long-question engine, schemes) with a generated single-file bundle, and moving the shared globals behind a private store. Only the accessor layer (`PPState`) and its first user (`src/app/app-history.js`) exist.
 
 ## Completed in v39
 - Picker regression fixed (`classNo`/`subjectId`); `test-boot` caught it, so always run the full `npm test` with dependencies installed.

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
 const loader=require('../bank-loader.js');
-const src=fs.readFileSync(path.join(__dirname,'..','app-planning.js'),'utf8'),ui=fs.readFileSync(path.join(__dirname,'..','app-interface.js'),'utf8'),render=fs.readFileSync(path.join(__dirname,'..','app-render.js'),'utf8');
+const src=fs.readFileSync(path.join(__dirname,'..','src/app/app-planning.js'),'utf8'),ui=fs.readFileSync(path.join(__dirname,'..','src/app/app-interface.js'),'utf8'),render=fs.readFileSync(path.join(__dirname,'..','src/app/app-render.js'),'utf8');
 const start=src.indexOf('function contentConfig('),end=src.indexOf('function alloc(',start);
 assert(start>=0&&end>start,'content selection helpers exist');
 const book={contentCatalog:{1:{topics:[{id:'topic-cpu',name:'CPU'}],exercises:[{id:'ex1',name:'Exercise 1'}]}},mcq:{1:[]},short:{1:[]},long:{1:[]}};

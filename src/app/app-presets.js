@@ -16,7 +16,6 @@ function applyPreset(p){if(!p)return;
  if(!BOOKS[cid()]||!B().hasQuestions){state.grade=9;state.sid=DEFAULT_SUBJECT;}
  if(cid()!==cBefore){if(!p.cfg||p.cfg.timeObj===undefined)state.timeObj=0;if(!p.cfg||p.cfg.timeSubj===undefined)state.timeSubj=0;state.klass=B().name;syncSubject(state.grade,state.sid);coursePickerGrade=state.grade;overrides={};sticky={};activeSlot=null;paintCourseUI();}
  state.chapters=(state.chapters||[]).filter(c=>B().chapters.includes(c));
- if(!state.chapters.length)state.chapters=B().alpCh.slice();
  if(!allSchemes().some(s=>s.id===state.schemeId&&s.courseId===cid()))state.schemeId=(offFor(cid())||{}).id||'';
  state.presetId=p.id;state.dirty=false;
  if(state.logo&&!logoPNG)rasterizeLogo(state.logo).then(x=>{logoPNG=x;syncUI();});

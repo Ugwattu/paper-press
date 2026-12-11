@@ -1,3 +1,72 @@
+## v50.4.0 — Selection-scoped random draws, enforced ALP topics, replace without pinning (2026-12-11)
+
+- Random selection never leaves the selected chapters. The part-based and legacy long-question planners no longer fall back to unselected chapters (or the whole book); when no chapter of a scheme slot is ticked, any ticked chapter with long questions is used.
+- ALP topic exclusions are enforced. Topics matched by a chapter's ALP `exclusionRules` are flagged excluded; with ALP on they are locked in the topic dialog and every question whose topic tags are all excluded is withheld. The Allow/Exclude override is only offered while ALP is off.
+- Replacing a question no longer pins it. 🎲, choosing a card in the browser and "Random from shown" keep the new question until the next shuffle (or until it falls outside the selection); only 📌 pins. A pick from outside the selected chapters/topics is pinned with a warning, because that is the only way it can stay. A slot that was already pinned stays pinned.
+- Unpinned replacements are re-checked on every draw and redrawn if their chapter or topic is deselected. "Random from shown" picks only in-scope questions; 🎲 respects part (a)/(b) on part-based long questions.
+- Turning ALP on now also offers to release pins on questions from ALP-excluded topics.
+- Tests: new `tools/test-v50-4-scope.js` (149 checks, all 20 courses). Fixed two brittle harnesses: test-parity now stubs figures like docx-fixtures.js; the DOCX top-alignment check uses the stems actually drawn.
+
+## v50.3.1 — Clearer chapter and topic selection (2026-12-11)
+
+- Quick buttons (Select all, ALP set, Scheme set, Clear) now sit above the chapter list; a Clear button was added.
+- The summary reads "N of M chapters selected" with the available MCQ / short / long totals; the export-tags button moved into a collapsed "Tag tools" fold.
+- Each chapter's button now says **All topics** (or **All exercises**) when nothing is narrowed and **N of M topics** when it is. Opening it for an unticked chapter ticks the chapter first.
+- The topic dialog has explicit **Use all** / **Choose** modes with a one-line explanation. "None" no longer silently means "everything": in Use-all mode the items are shown locked on, and Choose mode offers Tick all / Untick all. The separate Reset button and the no-topic option are shown only when choosing.
+- Stored selection format is unchanged, so saved papers and presets keep working.
+
+## v50.3.0 — Zero-chapter default, shared header row, icons and separators (2026-12-11)
+
+- Back / Next now sit in the same row as the pane title; the separate sticky navigation band and its spacer are gone. The row stays sticky and keyboard-accessible.
+- Tightened the space under the Chapters heading and between the chapter summary and the selection list; chapter cards and controls are unchanged.
+- New default: **0 chapters selected**. First-time users choose chapters explicitly, changing course or scheme course starts empty, and the last selected chapter can be deselected. Saved papers and presets keep the chapters they were saved with.
+- With nothing selected no questions are drawn (the planner no longer falls back to other chapters, and the user's question counts are left untouched). The Chapters pane, the paper preview and the Review checklist explain what to do, and Save .docx points back to Chapters instead of exporting a blank paper.
+- Added SVG icons for the five subjects, the Chapters / Header / Layout / Review / Export panels, Pairing Scheme and advanced settings, Question Editor and topic / exercise controls, Paper Blueprint and each card, Backup, History, Presets and Help, the Marks / Items / Pinned indicators, and the Shuffle and Answer key actions. Icons stay paired with text.
+- Added subtle horizontal separators between related settings fields, repeated text fields and the e-sheet page and name/logo options. Existing MCQ / Short / Long separators are untouched.
+- Advanced the app and offline-cache build tag to v50.3.0.
+
+## v50.2.2 — Section-card icons and navigation rollback (2026-12-10)
+
+- Reverted the v50.2.1 inline SVG/tile treatment inside the six setup tabs to the v50.2.0 shared-symbol rendering.
+- Added distinct icons to Paper sections, Pairing Scheme, Objective · MCQs, Subjective · Short and Subjective · Long cards.
+- Added matching MCQ / Short / Long icons to the Paper sections switches.
+- Advanced the app and offline-cache build tag to v50.2.2.
+
+## v50.2.1 — Visible inline step icons (2026-12-10)
+
+- Replaced shared `<use>` references in the six setup tabs with self-contained inline SVGs, so Course, Chapters, Marks, Header, Review and Export always display their icons directly inside the controls.
+- Added a distinct icon tile, selected-state treatment and responsive sizing for the setup rail.
+- Advanced the app and offline-cache version to v50.2.1.
+
+## v50.2.0 — Icon-led navigation and source tree organization (2026-12-10)
+
+- Added consistent subject/step icons to Course, Chapters, Marks, Header, Review and Export while retaining text labels and accessible names.
+- Added directional icons to Back/Next/Review/Export navigation and pictograms to Print, Reset paper and Release all pins.
+- Added descriptive titles and explicit accessible labels to the step tabs, Undo and Redo controls; toolbar labels collapse to icons only on narrow headers.
+- Moved the editable application modules into `src/app/`; updated the loader, bundle generator, tests and build metadata to use the new source paths.
+- Consolidated the old standalone history stylesheet into `app.css`, added source-module workflow documentation, and added `.gitignore` / `.editorconfig`.
+- Bumped the app/cache version to v50.2.0.
+
+## v50.1.1 — Logo preview containment and persistent step navigation (2026-12-10)
+
+- Fixed oversized uploaded logos escaping the Institute Logo thumbnail and covering nearby controls. Preview images now scale with `object-fit: contain` inside a clipped 56×56 frame.
+- Added a sticky Back/Next row at the top of the active setup pane. It follows the current step, remains visible while the pane scrolls, and retains the existing tablist and bottom-navigation markup as a fallback source.
+- Bumped the app build and cache-busting tags to v50.1.1 so users receive the CSS and navigation hotfix instead of a cached v50.1 shell.
+- Added focused regression checks for thumbnail containment and the sticky step navigation.
+
+## v50.1 — Paper safety, export flow and accessibility (2026-12-10)
+- Added confirmation and Undo for Reset paper and Release all pins; moved Reset away from the primary Save as Word action.
+- Course, chapter and ALP changes now warn before releasing affected pinned questions and offer Undo.
+- Suppressed numeric Urdu MCQ options when they repeat the English value in both the paper renderer and DOCX export.
+- Export readiness now flags the untouched school-name/title/date header and missing MCQ answer keys, with actions that open Header or jump to the first affected question.
+- Removed the 900 px page-count fallback; retain the most recent measured sheet height and show “Measuring…” until the first measurement.
+- Increased dark-mode primary-action contrast; refreshed the six-step Course → Chapters → Marks → Header → Review → Export tab flow, keyboard/ARIA state and mobile scroll cues.
+- Reordered Export around Save as Word and Print; folded E-sheet, presets, preview tools, backup, history and help into secondary sections.
+- Clarified Pairing Scheme state/actions, ALP exclusions, chapter counts and topic tags; improved toast timing, pause/close/Undo behavior, and made the six-step tour manual-start.
+- Raised compact labels/counts, added accessible names and a skip link, grouped top-bar overflow actions, and improved phone preview zoom controls and OMR student-instruction sizing.
+- Rebuilt `app.bundle.js` and `precache.json` for v50.1. Added `tools/test-v50-1-patch.js`; updated onboarding and tour regression checks.
+- Verified: 27/27 offline checks, 17/17 v50.1 patch checks, 76/76 contrast pairs, and the dependency-free regression set. Full DOM/DOCX integration suites require the npm dev dependencies.
+
 ## v50 — E-sheet and UI fixes
 - New **E-sheet (answer booklet)** download in Export and library, modelled on the board's HSSC answer sheet: cover with date, roll-number and paper-code bubbles, MCQ response part, award sheet, ruled short-answer pages, ruled long-answer pages (parts a/b), rough work page, optional "Do not write on this page" backs.
 - Three modes: **Match paper** (exact sections, counts and parts of the built paper), **Choose** (e.g. 10 short, 2 long with parts a and b, or only 2 long) and **Full sheet**. Custom institute name, Urdu name, subject, line and logo (own upload or the paper logo).
@@ -69,7 +138,7 @@
 - Security: Content-Security-Policy; escaped bank names, course labels, chapter and allocation tables; `safeImgSrc` for logos; font and enum fields sanitised on boot, restore and in presets; paper history sanitised. New hostile-data test suite (state, presets, schemes, bank, backup, oversize).
 - Accessibility: WCAG AA colour tokens (light `text3`, `obj`, `short`/`ok`, `danger`; dark `long`, `danger`), labels on file inputs and the drawer chapter filter, `aria-pressed` on course cards, solid focus ring for form fields, axe check in the Playwright suite.
 - New: optional MCQ answer key (preview, print and the same .docx). Paper history of the last 20 exported/printed papers (seed, course, scheme, chapters, pins), regenerates exactly, included in backup/restore, shows storage use, can be cleared.
-- Code: `app-state.js` accessor layer (first step of Phase 8); `app-history.js` uses it.
+- Code: `src/app/app-state.js` accessor layer (first step of Phase 8); `src/app/app-history.js` uses it.
 - Tests updated, not weakened: version assertions (v40, `data-boot`), the chapter-grid test now requires the escaped label, the sheet-merge harness stubs `answerKeyRows`.
 - Not verified: Playwright suites, GitHub CI run, real browser offline/CSP, Word/OnlyOffice.
 

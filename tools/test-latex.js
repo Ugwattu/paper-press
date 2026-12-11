@@ -3,7 +3,7 @@
 const fs=require('fs'),path=require('path'),vm=require('vm');
 const root=path.join(__dirname,'..');let passed=0,failed=0;
 const check=(label,ok)=>{if(ok){passed++;console.log('OK '+label);}else{failed++;console.error('FAIL '+label);}};
-const core=fs.readFileSync(path.join(root,'app-core.js'),'utf8'),a=core.indexOf('const esc=s=>'),b=core.indexOf('function cleanFigureRef',a),ctx={};
+const core=fs.readFileSync(path.join(root,'src/app/app-core.js'),'utf8'),a=core.indexOf('const esc=s=>'),b=core.indexOf('function cleanFigureRef',a),ctx={};
 vm.runInNewContext(core.slice(a,b)+'\nglobalThis.api={safeLatex,inlineTokens,richHtml,plainRichText};',ctx);
 const api=ctx.api;
 const inline=api.inlineTokens('Energy $E=mc^2$ and \\(\\frac{a}{b}\\).');
@@ -24,7 +24,7 @@ check('TeX text cannot inject markup into preview HTML',api.richHtml('$\\text{<i
 check('unsafe TeX stays inert escaped source',api.richHtml('$\\href{javascript:alert(1)}{x}$').includes('\\href{javascript:alert(1)}'));
 check('plain-text question search keeps readable math content',api.plainRichText('Find $x^2+\\sqrt{y}$').includes('x^2')&&api.plainRichText('\\(\\frac{a}{b}\\)').includes('a b'));
 
-const docx=fs.readFileSync(path.join(root,'app-docx.js'),'utf8'),iface=fs.readFileSync(path.join(root,'app-interface.js'),'utf8'),render=fs.readFileSync(path.join(root,'app-render.js'),'utf8');
+const docx=fs.readFileSync(path.join(root,'src/app/app-docx.js'),'utf8'),iface=fs.readFileSync(path.join(root,'src/app/app-interface.js'),'utf8'),render=fs.readFileSync(path.join(root,'src/app/app-render.js'),'utf8');
 check('DOCX has a MathJax SVG-to-PNG preloader',docx.includes('async function preloadMathAssets()')&&docx.includes('async function mathSvgToPng(')&&docx.includes("new Blob([new XMLSerializer().serializeToString(copy)]"));
 check('DOCX embeds formulas inline and on centered display paragraphs',docx.includes('function mathImageRun(')&&docx.includes("align:'center',after:2,lh:1.1")&&docx.includes("imgXml(mm,emu(w),emu(h)"));
 check('DOCX scans MCQ options, short, long and split-part formulas',docx.includes('(q.o||[]).forEach')&&docx.includes('(built.short||[]).forEach')&&docx.includes('(built.long||[]).forEach'));

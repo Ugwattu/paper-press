@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* Pure tests for grouped science long-question chapter allocation. */
-const {planLongGroups}=require('../app-long.js');
+const {planLongGroups}=require('../src/app/app-long.js');
 let failures=0,checks=0;
 function check(label,ok){checks++;if(ok)console.log('OK '+label);else{failures++;console.error('FAIL '+label);}}
 const groups=[{id:'detailed',name:'Detailed questions',attempt:2,questions:[

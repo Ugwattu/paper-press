@@ -1,3 +1,11 @@
+## Current UI release — v50.4.0 (2026-12-11)
+
+Random questions now come only from the chapters and topics you select; with ALP on, ALP-excluded topics are locked and their questions withheld; replacing a question no longer pins it (only 📌 does). Details are in `CHANGELOG.md` and `docs/TEST-REPORT-v50.4.0.md`.
+
+## Previous UI release — v50.2.2 (2026-12-10)
+
+The setup-tab icon rendering has been restored to the previous v50.2.0 treatment. The Marks pane now uses recognizable icons on the Paper sections, Pairing Scheme, Objective · MCQs, Subjective · Short and Subjective · Long cards, with matching MCQ / Short / Long icons on the section switches. The six setup steps keep their original labels and navigation behavior.
+
 ## v47 textbook-grounded exercise filtering
 
 Non-Maths exercise assignments were checked against the corresponding class/subject TXT textbook supplied in `Books in text form.zip`. Only questions whose normalized wording occurs in the corresponding book text retain an exercise tag. Questions without a source-text match remain in the bank and retain their topic classification; only the inferred exercise tag is removed. The four Maths banks are byte-for-byte unchanged from v46.
@@ -30,23 +38,28 @@ python -m http.server 8000
 
 Then open <http://localhost:8000/>. Avoid opening `index.html` directly from the file system because the app loads its course manifest and banks using `fetch()`.
 
-## Project files
+## Project structure
 
-| File / folder | Purpose |
+The repository separates maintained source code from browser-served files and supporting material:
+
+| Location | Purpose |
 |---|---|
-| `index.html` | App shell, settings panes, paper stage, dialogs and preview tabs |
-| `bank-loader.js` | Validates manifest/banks in parallel, supports shared-bank aliases, isolates individual bank errors, then injects the app bundle |
-| `app-*.js` | Twelve ordered classic source modules. They share one global scope; `app.bundle.js` is generated from these sources |
-| `app.css`, `paper.css` | Interface and paper-preview / print styling |
-| `banks/manifest.json` | Data-driven course registry (20 entries at present) |
-| `banks/<class>-<subject>.json` | One schema-v2 bank per course |
-| Legacy Computer Science snapshot files are no longer retained |
-| `banks/_template.json` | Schema-v2 authoring template with rich-text, LaTeX and figure examples |
-| `figures/` | Local PNG/SVG question figures referenced from question or option JSON; v46 includes reusable topic schematics |
-| `tools/` | Bank validator and regression tests |
-| `icons/`, `manifest.webmanifest` | Browser and home-screen icons |
+| `index.html` | Static app shell and accessible setup navigation |
+| `src/app/` | Editable JavaScript modules, kept in dependency order |
+| `app.bundle.js` | Generated browser bundle; do not edit directly |
+| `app.css`, `paper.css` | Interface styles and paper / print styles |
+| `bank-loader.js`, `sw.js`, `precache.json` | Bank loading, offline caching and service worker |
+| `banks/`, `schemas/` | Question banks, course manifest and JSON schemas |
+| `figures/`, `diagram-library/` | Question figures and reusable subject diagrams |
+| `fonts/`, `icons/`, `vendor/` | Self-hosted fonts, app icons and vendored browser libraries |
+| `tools/` | Build, validation, import, report and regression-test scripts |
+| `e2e/` | Playwright browser tests |
+| `docs/` | Architecture handoff, DOCX fidelity notes and diagram preview |
+| `question-bank-reports/` | Question-bank audit output, coverage reports and answer queues |
 
-`APP_BUILD` in `app-runtime.js`, the cache-busting query values in `index.html`, and the version passed to `PPBanks.boot()` must be bumped together when publishing an update.
+The ordered modules in `src/app/` share one classic-script scope. `tools/build-bundle.js` generates `app.bundle.js` from the ordered list in `bank-loader.js`; edit the source modules, never the generated bundle. See `src/app/README.md` before adding or reordering a module. Current maintenance notes are in `docs/HANDOFF.md`.
+
+`APP_BUILD` in `src/app/app-runtime.js`, the cache-busting query values in `index.html`, and the `data-boot` value passed to `PPBanks.boot()` must be bumped together when publishing an update. Run `npm run build` after source or bank changes.
 
 ## Editing a course bank
 

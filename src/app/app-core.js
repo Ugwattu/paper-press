@@ -36,7 +36,7 @@ const SCOPES={
  page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu']}
 };
 const ALLSC=Object.keys(SCOPES);
-const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:FIRST_BOOK.alpCh.slice(),contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
+const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
  institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',date:'',sectionVal:'',
@@ -73,7 +73,7 @@ function cleanScheme(s){if(!s||typeof s!=='object'||!s.mcq||(!Array.isArray(s.lo
 const COURSE_FACTORY=OFFICIAL.map(s=>{
  const b=BOOKS[s.courseId],cfg=JSON.parse(JSON.stringify(DEF));
  const printed=s.short.map(p=>Object.values(p.ch).reduce((n,v)=>n+Number(v||0),0));
- Object.assign(cfg,{grade:b.grade,sid:b.sid,chapters:b.alpCh.slice(),schemeId:s.id,klass:b.classLabel,subject:b.subject,subjectUr:b.subjectUr,
+ Object.assign(cfg,{grade:b.grade,sid:b.sid,chapters:[],schemeId:s.id,klass:b.classLabel,subject:b.subject,subjectUr:b.subjectUr,
   timeObj:0,timeSubj:0,mcqCount:Object.values(s.mcq).reduce((n,v)=>n+Number(v||0),0),mcqMark:s.mcqMark,
   shortParts:s.short.length,shortPrinted:Math.max(2,...printed),shortMark:s.shortMark,shortAttempts:s.short.map(p=>p.attempt),
   longPrinted:s.longGroups&&s.longGroups.length?s.longGroups.reduce((n,g)=>n+g.questions.length,0):s.long.length,longAttempt:s.longGroups&&s.longGroups.length?s.longGroups.reduce((n,g)=>n+g.attempt,0):s.longAttempt,longMark:s.longMark,alp:true,longPick:{}});
@@ -133,6 +133,15 @@ function richHtml(value){return inlineTokens(value).map(t=>{
  }).join('');}
 function latexPlain(tex){return String(tex||'').replace(/\\(?:begin|end)\s*\{[^}]+\}/g,' ').replace(/\\[a-zA-Z]+\*?/g,' ').replace(/[{}]/g,' ').replace(/\\[,;!]/g,' ').replace(/\s+/g,' ').trim();}
 function plainRichText(value){return inlineTokens(value).map(t=>t.type==='text'?t.text:t.type==='br'?' ':t.type==='math'?latexPlain(t.tex):t.mass+t.atomic+t.element).join('');}
+function numericOptionValue(value){
+ let s=plainRichText(value).normalize('NFKC').trim();
+ if(!s)return null;
+ s=s.replace(/[٠-٩]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/[۰-۹]/g,d=>String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)));
+ s=s.replace(/٫/g,'.').replace(/٬/g,',').replace(/[\s,]/g,'');
+ if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$/.test(s))return null;
+ const n=Number(s);return Number.isFinite(n)?n:null;
+}
+function sameNumericOption(english,urdu){const a=numericOptionValue(english),b=numericOptionValue(urdu);return a!==null&&b!==null&&a===b;}
 let mathJaxPromise=null;const mathTypesetVersion=new WeakMap();
 function ensureMathJax(){
  if(window.MathJax&&typeof window.MathJax.typesetPromise==='function'&&typeof window.MathJax.tex2svgPromise==='function')return Promise.resolve(window.MathJax);

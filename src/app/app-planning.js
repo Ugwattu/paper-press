@@ -1,11 +1,26 @@
 "use strict";
 /* ══════════ PLANNING ══════════ */
 function activeCh(){const b=B();return state.chapters.filter(c=>b.chapters.includes(c)).filter(c=>!state.alp||!b.alpEx.includes(c)).sort((a,b2)=>a-b2);}
-function contentConfig(c){const course=cid(),b=B(),base=b.contentCatalog[c]||{},custom=(state.contentCatalogCustom&&state.contentCatalogCustom[course]&&state.contentCatalogCustom[course][c])||{},ov=(state.contentExcludedOverrides&&state.contentExcludedOverrides[course]&&state.contentExcludedOverrides[course][c])||{};return{topics:[...(base.topics||[]),...(custom.topics||[])].map(x=>Object.assign({},x,{alpExcluded:ov.topics&&Object.prototype.hasOwnProperty.call(ov.topics,x.id)?!!ov.topics[x.id]:!!x.alpExcluded})),exercises:[...(base.exercises||[]),...(custom.exercises||[])].map(x=>Object.assign({},x,{alpExcluded:ov.exercises&&Object.prototype.hasOwnProperty.call(ov.exercises,x.id)?!!ov.exercises[x.id]:!!x.alpExcluded}))};}
+function contentConfig(c){const course=cid(),b=B(),base=b.contentCatalog[c]||{},custom=(state.contentCatalogCustom&&state.contentCatalogCustom[course]&&state.contentCatalogCustom[course][c])||{},ov=(state.contentExcludedOverrides&&state.contentExcludedOverrides[course]&&state.contentExcludedOverrides[course][c])||{};
+ const mark=(list,o)=>list.map(x=>Object.assign({},x,{alpExcluded:o&&Object.prototype.hasOwnProperty.call(o,x.id)?!!o[x.id]:(!!x.alpExcluded||alpRuleExcludes(c,x.name))}));
+ const out={topics:mark([...(base.topics||[]),...(custom.topics||[])],ov.topics),exercises:mark([...(base.exercises||[]),...(custom.exercises||[])],ov.exercises)};
+ return out;}
+/* ALP topic exclusions: a catalog item is excluded if the bank flags it, or if one of the chapter's ALP exclusionRules
+   matches its name (the banks encode topic-level ALP deletions as rules); a local Allow/Exclude override wins. */
+function alpRuleExcludes(c,name){const rules=(B().exRules||[]);for(const r of rules){if(+r.u!==+c||!r.re)continue;r.re.lastIndex=0;if(r.re.test(String(name||'')))return true;}return false;}
+/* A question is outside the ALP syllabus when the bank flags it, or when every topic it is tagged with is ALP-excluded
+   (questions with no topic tag are judged by their exercise tags the same way). Independent of state.alp. */
+function qAlpExcluded(q,c,cat){if(!q)return false;if(q.ex)return true;cat=cat||contentConfig(c==null?q.ch:c);const t=questionTags(q),ex=(list,ids)=>ids.length>0&&ids.every(id=>list.some(x=>x.id===id&&x.alpExcluded));
+ return (t.topics||[]).length?ex(cat.topics,t.topics):ex(cat.exercises,t.exercises||[]);}
+const alpBlocked=(q,c,cat)=>!!state.alp&&qAlpExcluded(q,c,cat);
 function contentSelection(c){return((state.contentSelection||{})[cid()]||{})[c]||{topics:[],exercises:[],includeUntagged:true};}
 function questionTags(q){const base=q.content||{},custom=(((state.questionTags||{})[cid()]||{})[q.id]||{});return{topics:[...new Set([...(base.topics||[]),...(custom.topics||[])])],exercises:[...new Set([...(base.exercises||[]),...(custom.exercises||[])])]};}
-function contentMatches(q,c){const sel=contentSelection(c),catalog=contentConfig(c),topics=(sel.topics||[]).filter(id=>!state.alp||!catalog.topics.some(x=>x.id===id&&x.alpExcluded)),exercises=(sel.exercises||[]).filter(id=>!state.alp||!catalog.exercises.some(x=>x.id===id&&x.alpExcluded));if(!topics.length&&!exercises.length)return !(state.alp&&((sel.topics||[]).length||(sel.exercises||[]).length));const tags=questionTags(q),qt=tags.topics||[],qe=tags.exercises||[];if(sel.includeUntagged===true&&!qt.length&&!qe.length)return true;return topics.some(id=>qt.includes(id))||exercises.some(id=>qe.includes(id));}
-function pool(t,c){const a=(B()[t][c]||[]);return(state.alp?a.filter(q=>!q.ex):a.slice()).filter(q=>contentMatches(q,c));}
+function contentMatches(q,c,cat){const sel=contentSelection(c),catalog=cat||contentConfig(c),topics=(sel.topics||[]).filter(id=>!state.alp||!catalog.topics.some(x=>x.id===id&&x.alpExcluded)),exercises=(sel.exercises||[]).filter(id=>!state.alp||!catalog.exercises.some(x=>x.id===id&&x.alpExcluded));if(!topics.length&&!exercises.length)return !(state.alp&&((sel.topics||[]).length||(sel.exercises||[]).length));const tags=questionTags(q),qt=tags.topics||[],qe=tags.exercises||[];if(sel.includeUntagged===true&&!qt.length&&!qe.length)return true;return topics.some(id=>qt.includes(id))||exercises.some(id=>qe.includes(id));}
+function pool(t,c){const a=(B()[t][c]||[]),cat=contentConfig(c);return a.filter(q=>!alpBlocked(q,c,cat)&&contentMatches(q,c,cat));}
+/* In scope = from a selected (and, under ALP, allowed) chapter, inside the ticked topics/exercises and not ALP-excluded.
+   Random draws and unpinned replacements must always be in scope; only an explicit pin may sit outside it. */
+function scopeSet(t){return new Set(activeCh().flatMap(c=>pool(t,c).map(q=>q.id)));}
+function inScope(t,q){if(!q||q.ch==null||!activeCh().includes(+q.ch))return false;return pool(t,+q.ch).some(x=>x.id===q.id);}
 function caps(c){return{m:pool('mcq',c).length,s:pool('short',c).length,l:pool('long',c).length};}
 function findAny(t,id){const b=B();for(const c of b.chapters){const q=(b[t][c]||[]).find(x=>x.id===id);if(q)return q;}return null;}
 function alloc(total,chs,w,cap){const out={};chs.forEach(c=>out[c]=0);if(!chs.length)return{out,placed:0};
@@ -17,9 +32,10 @@ function alloc(total,chs,w,cap){const out={};chs.forEach(c=>out[c]=0);if(!chs.le
 function groupedLong(s=activeScheme()){return Array.isArray(s.longGroups)&&s.longGroups.length>0;}
 function longSlots(){
  const s=activeScheme(),chs=activeCh();
+ if(!chs.length)return s.long.map(allow=>({allow,av:[]}));
  return s.long.map((allow,i)=>{
+  /* only selected chapters: scheme slot chapters first, then any selected chapter with long questions */
   let av=allow.filter(c=>chs.includes(c)&&caps(c).l>0);
-  if(!av.length)av=allow.filter(c=>B().chapters.includes(c)&&caps(c).l>0);
   if(!av.length)av=chs.filter(c=>caps(c).l>0);
   if(!av.length)av=chs.slice();
   return{allow,av};});
@@ -32,10 +48,11 @@ function makePlan(){
  const b=B(),sch=activeScheme(),chs=activeCh(),cm={},cs={},cl={};
  chs.forEach(c=>{const k=caps(c);cm[c]=k.m;cs[c]=k.s;cl[c]=k.l;});
  const maxM=sum(cm),maxS=sum(cs),maxL=sum(cl),groupMode=groupedLong(sch);
- state.mcqCount=clamp(state.mcqCount,1,Math.max(1,maxM));
+ const none=chs.length===0; /* nothing ticked: keep the user's counts untouched and draw from no chapter */
+ if(!none){state.mcqCount=clamp(state.mcqCount,1,Math.max(1,maxM));
  state.shortParts=clamp(state.shortParts,1,4);
  state.shortPrinted=clamp(state.shortPrinted,2,Math.max(2,Math.min(8,Math.floor(maxS/state.shortParts)||2)));
- if(!groupMode){state.longPrinted=clamp(state.longPrinted,1,Math.max(1,maxL));state.longAttempt=clamp(state.longAttempt,1,state.longPrinted);}
+ if(!groupMode){state.longPrinted=clamp(state.longPrinted,1,Math.max(1,maxL));state.longAttempt=clamp(state.longAttempt,1,state.longPrinted);}}
  while(state.shortAttempts.length<4)state.shortAttempts.push(state.shortPrinted);
  for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,state.shortPrinted);
  const wM={};chs.forEach(c=>wM[c]=sch.mcq[c]||0);
@@ -57,13 +74,13 @@ function makePlan(){
  const r=rng(state.seed*7919+state.grade*104729),slots=[],lch=[],lslot=[];
  let longGroups=[];
  if(groupMode){
-  longGroups=secL()?PPLongGroups.plan(sch.longGroups,{activeChapters:chs,allChapters:b.chapters,longCounts:cl,picks:state.longPick,random:r,startNo:longQ0()}):[];
+  longGroups=(secL()&&!none)?PPLongGroups.plan(sch.longGroups,{activeChapters:chs,allChapters:b.chapters,strict:true,longCounts:cl,picks:state.longPick,random:r,startNo:longQ0()}):[];
   longGroups.forEach((g,gi)=>g.questions.forEach((q,qi)=>q.parts.forEach((pt,pi)=>{
    slots.push({key:pt.key,type:'long',ch:pt.chapter,planCh:pt.chapter,label:`Q.${q.no} (${pt.label})`,groupIndex:gi,questionIndex:qi,partIndex:pi});lch.push(pt.chapter);
   })));
  }else{
   const old=longSlots();
-  for(let i=0;i<(secL()?state.longPrinted:0);i++){
+  for(let i=0;i<((secL()&&!none)?state.longPrinted:0);i++){
    const sl=old[i%old.length]||{allow:chs,av:chs},forced=state.longPick[i];
    const c=(forced&&sl.av.includes(forced))?forced:sl.av[Math.floor(r()*sl.av.length)];
    lch.push(c);lslot.push(i%old.length);slots.push({key:'l'+i,type:'long',ch:c,planCh:c,label:'Q.'+(longQ0()+i),legacyIndex:i});
@@ -87,7 +104,7 @@ function build(){
  slots.forEach(s=>{const ov=overrides[s.key];if(!ov)return;const q=findAny(s.type,ov);
   if(!q||(state.noDup&&used.has(q.id))){delete overrides[s.key];return;}byKey[s.key]=q;used.add(q.id);});
  slots.forEach(s=>{if(byKey[s.key])return;const st=sticky[s.key];
-  if(st){const q=findAny(s.type,st);if(q&&(!state.noDup||!used.has(q.id))){byKey[s.key]=q;used.add(q.id);}}});
+  if(st){const q=findAny(s.type,st);if(q&&inScope(s.type,q)&&(!state.noDup||!used.has(q.id))){byKey[s.key]=q;used.add(q.id);}else delete sticky[s.key];}});
  const r=rng(state.seed*2654435761+state.grade*7919);
  slots.forEach(s=>{if(byKey[s.key])return;
   const partOk=q=>{if(s.type!=='long'||!q.part)return true;const L=String(s.partLabel||'').replace(/[^a-z]/gi,'').toLowerCase();return !L||q.part===L;};

@@ -2,7 +2,7 @@
 (function (root) {
  'use strict';
  const LETTERS='ABCD', fail=m=>{throw new Error(m);}, str=v=>v==null?'':String(v), obj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
- const APP_SCRIPTS=['app-core.js','app-state.js','app-schemes.js','app-long.js','app-planning.js','app-paper.js','app-docx.js','app-esheet.js','app-analysis.js','app-presets.js','app-history.js','app-render.js','app-editors.js','app-interface.js','app-runtime.js'];const APP_BUNDLE='app.bundle.js';
+ const APP_SCRIPTS=['src/app/app-core.js','src/app/app-state.js','src/app/app-schemes.js','src/app/app-long.js','src/app/app-planning.js','src/app/app-paper.js','src/app/app-docx.js','src/app/app-esheet.js','src/app/app-analysis.js','src/app/app-presets.js','src/app/app-history.js','src/app/app-render.js','src/app/app-editors.js','src/app/app-interface.js','src/app/app-runtime.js'];const APP_BUNDLE='app.bundle.js';
  const whole=v=>Number.isInteger(Number(v))&&Number(v)>=0;
  function figureRef(v,at){const x=str(v).trim();if(!x)return'';const n=x.replace(/^figures\//i,'');if(!/^[a-z0-9][a-z0-9._-]*\.(?:png|svg)$/i.test(n))fail(`${at}: figure must be a PNG/SVG filename inside figures/`);return'figures/'+n;}
  function convertLongGroups(groups,course,valid,at){

@@ -1,6 +1,6 @@
 'use strict';
 const fs=require('fs'),path=require('path');
-const src=fs.readFileSync(path.join(__dirname,'..','app-interface.js'),'utf8');
+const src=fs.readFileSync(path.join(__dirname,'..','src/app/app-interface.js'),'utf8');
 const bank10=JSON.parse(fs.readFileSync(path.join(__dirname,'..','banks','10-computer.json'),'utf8'));
 const bank12Chem=JSON.parse(fs.readFileSync(path.join(__dirname,'..','banks','12-chemistry.json'),'utf8'));
 const start=src.indexOf('function buildChips(){');

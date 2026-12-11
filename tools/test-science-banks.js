@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 const { convert } = require('../bank-loader.js');
-const { planLongGroups } = require('../app-long.js');
+const { planLongGroups } = require('../src/app/app-long.js');
 
 const expected = {
   '9-physics':   { marks:60, mcq:12, shorts:[5,5,5], longAttempt:2, longCount:3, partMarks:'4+5', chapters:9, excluded:[] },

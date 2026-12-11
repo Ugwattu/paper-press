@@ -4,8 +4,8 @@ const fs = require('fs'), path = require('path');
 const root = path.join(__dirname, '..');
 const ls = (dir, filter) => fs.existsSync(path.join(root, dir)) ? fs.readdirSync(path.join(root, dir)).filter(filter).sort().map((f) => dir + '/' + f) : [];
 function build() {
-  const rt = fs.readFileSync(path.join(root, 'app-runtime.js'), 'utf8'), m = rt.match(/APP_BUILD='(v\d+)/);
-  if (!m) throw new Error('APP_BUILD not found in app-runtime.js');
+  const rt = fs.readFileSync(path.join(root, 'src/app/app-runtime.js'), 'utf8'), m = rt.match(/APP_BUILD='(v\d+(?:\.\d+){1,2})/);
+  if (!m) throw new Error('APP_BUILD not found in src/app/app-runtime.js');
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'banks', 'manifest.json'), 'utf8'));
   const shell = ['./', 'index.html', 'app.css', 'paper.css', 'app.bundle.js', 'bank-loader.js', 'manifest.webmanifest', 'precache.json'];
   const assets = [...ls('icons', (f) => /\.(png|svg|ico)$/.test(f)), ...ls('fonts', (f) => /\.(woff2|css)$/.test(f)), ...ls('vendor', (f) => /\.js$/.test(f)), ...ls('figures', (f) => /\.(png|jpe?g|svg|webp|gif)$/i.test(f))];

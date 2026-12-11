@@ -11,12 +11,33 @@
 <link rel="manifest" href="manifest.webmanifest">
 
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="fonts/fonts.css?v=47">
-<link rel="stylesheet" href="app.css?v=47">
-<link rel="stylesheet" href="paper.css?v=47">
+<link rel="stylesheet" href="fonts/fonts.css?v=50.4.0">
+<link rel="stylesheet" href="app.css?v=50.4.0">
+<link rel="stylesheet" href="paper.css?v=50.4.0">
 
 </head>
 <body>
+<a class="skip-link" href="#nav">Skip to setup steps</a>
+<svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-course" viewBox="0 0 24 24"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H20v16H5.5A2.5 2.5 0 0 0 3 21.5z"/><path d="M3 5.5v16M7 7h9M7 11h7M3 18.5A2.5 2.5 0 0 1 5.5 16H20"/></symbol>
+  <symbol id="i-chapters" viewBox="0 0 24 24"><path d="M4 5h7v6H4zM13 5h7v6h-7zM8 13h8v6H8z"/><path d="M7.5 11v1.5M16.5 11v1.5M12 13v-1"/></symbol>
+  <symbol id="i-marks" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h8"/></symbol>
+  <symbol id="i-header" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M13 2v7h7M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-review" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-export" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M13 2v7h7M12 12v7M8.5 15.5 12 19l3.5-3.5"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7zM17 11h.01"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.6 6.4L3 15"/><path d="M3 5v6h6"/></symbol>
+  <symbol id="i-pin-off" viewBox="0 0 24 24"><path d="m2 2 20 20M9 4l6 6M6 7l5 5-4 4-2-2M14 13l4 4M12 20l-1-1"/></symbol>
+  <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+  <symbol id="i-paper-sections" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m7.5 8 1.2 1.2L11 7M13.5 8H17M7.5 13l1.2 1.2L11 12M13.5 13H17M8 17h9"/></symbol>
+  <symbol id="i-pairing" viewBox="0 0 24 24"><path d="M4 6h5a3 3 0 0 1 3 3v6a3 3 0 0 0 3 3h5"/><path d="m16 15 4 3-4 3M8 3 4 6l4 3"/><path d="M4 18h5"/></symbol>
+  <symbol id="i-objective" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.1 2.5 2.5 5.2-5.2"/></symbol>
+  <symbol id="i-short" viewBox="0 0 24 24"><path d="M4 5.5h16v11H11l-4.5 3v-3H4z"/><path d="M8 9.5h8M8 13h5"/></symbol>
+  <symbol id="i-long" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h4M9 12h6M9 16h6"/><path d="M9 8h1"/></symbol><symbol id="i-sub-biology" viewBox="0 0 24 24"><path d="M12 21c-4-3.2-6-6.2-6-9.5C6 8 8.7 5.5 12 3c3.3 2.5 6 5 6 8.5 0 3.3-2 6.3-6 9.5Z"/><path d="M12 8v13M12 12.5l-3-2M12 15.5l3-2"/></symbol><symbol id="i-sub-chemistry" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5.5 9.5A2 2 0 0 0 6.2 21.5h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 15h9"/></symbol><symbol id="i-sub-physics" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"/></symbol><symbol id="i-sub-maths" viewBox="0 0 24 24"><path d="M5 6.5h5M7.5 4v5M14 6.5h5M5 17.5h5M14 15l5 5M19 15l-5 5"/><path d="M12 3v18" opacity=".35"/></symbol><symbol id="i-sub-computer" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="m8.5 8.5-2 2 2 2M15.5 8.5l2 2-2 2M13 7.5l-2 6M8 20h8M12 16v4"/></symbol><symbol id="i-class" viewBox="0 0 24 24"><path d="M3 9.5 12 5l9 4.5-9 4.5-9-4.5Z"/><path d="M7 12v4.5c0 1.2 2.2 2.5 5 2.5s5-1.3 5-2.5V12M21 9.5V15"/></symbol><symbol id="i-logo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.8"/><path d="m21 16-5-5L5 21"/></symbol><symbol id="i-looks" viewBox="0 0 24 24"><path d="M12 3l1.7 4.8L18.5 9.5l-4.8 1.7L12 16l-1.7-4.8L5.5 9.5l4.8-1.7L12 3ZM19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></symbol><symbol id="i-type" viewBox="0 0 24 24"><path d="M4 6V4h16v2M12 4v16M9 20h6"/></symbol><symbol id="i-bold" viewBox="0 0 24 24"><path d="M7 4h6a4 4 0 0 1 0 8H7zM7 12h7a4 4 0 0 1 0 8H7z"/></symbol><symbol id="i-table" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16M15 4v16"/></symbol><symbol id="i-omr" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><circle cx="9" cy="8" r="1.5"/><circle cx="15" cy="8" r="1.5"/><circle cx="9" cy="12.5" r="1.5"/><circle cx="15" cy="12.5" r="1.5"/><circle cx="9" cy="17" r="1.5"/><circle cx="15" cy="17" r="1.5"/></symbol><symbol id="i-language" viewBox="0 0 24 24"><path d="M3 5h10M8 3v2M5 5c.8 3.5 3 6.2 6 8M11 5c-.8 3.5-3.2 6.5-7 8.5"/><path d="m13 20 4-9 4 9M14.5 17h5"/></symbol><symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19.5 8.5a2.1 2.1 0 0 0-3-3L5 17v3ZM14.5 7.5l3 3"/></symbol><symbol id="i-ready" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.8 2.8L16.5 9.2"/></symbol><symbol id="i-esheet" viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M8.5 10h7M8.5 13.5h7M8.5 17h4"/></symbol><symbol id="i-presets" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M8 14v6"/></symbol><symbol id="i-preview" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="i-backup" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol><symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7.5V12l3 2"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.1 1.9c-1.1.9-1.7 1.2-1.7 2.6M12 17h.01"/></symbol><symbol id="i-advanced" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M13 4v6M7 14v6"/></symbol><symbol id="i-scheme" viewBox="0 0 24 24"><path d="M6 3v12M6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6ZM18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM18 9c0 5-6 4-12 6"/></symbol><symbol id="i-topics" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="3.5" cy="6" r="1"/><circle cx="3.5" cy="12" r="1"/><circle cx="3.5" cy="18" r="1"/></symbol><symbol id="i-exercise" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></symbol><symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l3 3M14 9l2 2"/></symbol><symbol id="i-marks-ind" viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.2 6.4 20.2l1.1-6.2L3 9.6l6.2-.9L12 3Z"/></symbol><symbol id="i-items" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 17v5M9 3h6l-1 6 3 3v2H7v-2l3-3-1-6Z"/></symbol><symbol id="i-blueprint" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></symbol><symbol id="i-alloc" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol><symbol id="i-spread" viewBox="0 0 24 24"><path d="M4 20V12M9 20V6M14 20v-5M19 20V9"/></symbol><symbol id="i-conform" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-reset-card" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+</svg>
 <header class="topbar">
   <div class="brand">
     <div class="sigil"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#2a58e0"/><path d="M19 12h19l9 9v29a3 3 0 01-3 3H19a3 3 0 01-3-3V15a3 3 0 013-3z" fill="#fff"/><path d="M38 12v9h9" fill="#cdd9fb"/><g fill="none" stroke="#2a58e0" stroke-width="2.4"><circle cx="24.5" cy="30" r="2.7"/><circle cx="32" cy="30" r="2.7"/><circle cx="39.5" cy="30" r="2.7"/><circle cx="24.5" cy="38" r="2.7"/><circle cx="32" cy="38" r="2.7" fill="#2a58e0"/><circle cx="39.5" cy="38" r="2.7"/></g><path d="M21.5 46h21" stroke="#9db4f4" stroke-width="2.4" stroke-linecap="round"/></svg></div>
@@ -26,37 +47,40 @@
   <div class="gbadge" id="gBadge">Class 9th</div>
   <div class="modebadge" id="modeBadge"><i></i><span id="modeTxt">ALP On</span></div>
   <div class="tsp"></div>
-  <div class="stat mk"><b id="tMarks">50</b><span>marks</span></div>
-  <div class="stat it"><b id="tItems">31</b><span>items</span></div>
-  <div class="stat pn"><b id="tPins">0</b><span>pinned</span></div>
+  <div class="stat mk"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-marks-ind"></use></svg><b id="tMarks">50</b><span>marks</span></div>
+  <div class="stat it"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-items"></use></svg><b id="tItems">31</b><span>items</span></div>
+  <div class="stat pn"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg><b id="tPins">0</b><span>pinned</span></div>
   <span class="topdiv"></span>
-  <button class="ibtn ico" id="btnUndo" title="Undo (Ctrl+Z)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
-  <button class="ibtn ico" id="btnRedo" title="Redo (Ctrl+Shift+Z)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg></button>
-  <button class="ibtn ico" id="btnKeys" title="Keyboard shortcuts (?)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg></button>
-  <a class="ibtn ico" id="btnBug" href="https://github.com/Ugwattu/paper-press/issues/new" target="_blank" rel="noopener noreferrer" title="Report a bug (pre-filled with a unique report ID)" aria-label="Report a bug or request a feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.9 1.9M16 2l-1.9 1.9M9 7.1V6a3 3 0 016 0v1.1"/><path d="M12 20a6 6 0 01-6-6v-3a4 4 0 014-4h4a4 4 0 014 4v3a6 6 0 01-6 6zM12 20v-9M6 13H2M22 13h-4M6 17l-3 2M18 17l3 2M6 9L3 7M18 9l3-2"/></svg></a>
-  <button class="ibtn ico" id="themeBtn" title="Toggle light / dark"><svg id="themeIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg></button>
-  <button class="ibtn" id="btnTutorial" title="Start guided tour">? <span class="tx">Guide</span></button><button class="ibtn" id="btnBP" title="Paper blueprint (L)" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span class="tx">Blueprint</span></button>
+  <button class="ibtn topbar-action" id="btnUndo" aria-label="Undo" title="Undo (Ctrl+Z)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg><span class="tx">Undo</span></button>
+  <button class="ibtn topbar-action" id="btnRedo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5"/><path d="M20 9H10a6 6 0 000 12h3"/></svg><span class="tx">Redo</span></button>
+  <details class="topbar-overflow">
+    <summary class="ibtn" aria-label="More tools" title="More tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><use href="#i-more"></use></svg><span class="tx">More</span></summary>
+    <div class="topbar-menu">
+      <button class="ibtn" id="btnKeys" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg><span class="tx">Keyboard shortcuts</span></button>
+      <a class="ibtn" id="btnBug" href="https://github.com/Ugwattu/paper-press/issues/new" target="_blank" rel="noopener noreferrer" title="Report a bug (pre-filled with a unique report ID)" aria-label="Report a bug or request a feature"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.9 1.9M16 2l-1.9 1.9M9 7.1V6a3 3 0 016 0v1.1"/><path d="M12 20a6 6 0 01-6-6v-3a4 4 0 014-4h4a4 4 0 014 4v3a6 6 0 01-6 6zM12 20v-9M6 13H2M22 13h-4M6 17l-3 2M18 17l3 2M6 9L3 7M18 9l3-2"/></svg><span class="tx">Report an issue</span></a>
+      <button class="ibtn" id="themeBtn" title="Toggle light / dark" aria-label="Toggle light or dark mode"><svg id="themeIco" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg><span class="tx">Appearance</span></button>
+      <button class="ibtn" id="btnBP" title="Paper blueprint (L)" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span class="tx">Blueprint</span></button>
+    </div>
+  </details>
+  <button class="ibtn" id="btnTutorial" title="Start guided tour" aria-label="Start guided tour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.1 1.9c-1.1.9-1.7 1.2-1.7 2.6M12 17h.01"/></svg><span class="tx">Guide</span></button>
   <button class="ibtn pri" id="topExp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg><span class="tx">Save .docx</span></button>
 </header>
 
 <div class="work">
-<nav class="nav" id="nav" aria-label="Paper setup">
-  <button data-pane="course" class="on"><b>1</b><span>Course<small id="navCourse"></small></span></button>
-  <button data-pane="content"><b>2</b><span>Chapters<small id="navChapters"></small></span></button>
-  <button data-pane="structure"><b>3</b><span>Marks and counts<small id="navMarks"></small></span></button>
-  <details class="nav-more" id="navMore"><summary>More settings<small>Header · Look · Review</small></summary>
-    <button data-pane="header"><span>Header</span></button>
-    <button data-pane="layout"><span>Look and layout</span></button>
-    <button data-pane="edit"><span>Review and pin</span></button>
-  </details>
-  <button data-pane="library" class="nav-export"><span>Export and library<small id="navReady"></small></span></button>
+<nav class="nav" id="nav" role="tablist" aria-label="Paper setup" tabindex="-1">
+  <button id="tab-course" type="button" role="tab" aria-label="Step 1: Course" title="1 · Choose class and subject" aria-selected="true" aria-controls="panel-course" tabindex="0" data-pane="course" class="on"><svg class="nav-step-icon" aria-hidden="true"><use href="#i-course"></use></svg><span>Course</span></button>
+  <button id="tab-content" type="button" role="tab" aria-label="Step 2: Chapters" title="2 · Select chapters and questions" aria-selected="false" aria-controls="panel-content" tabindex="-1" data-pane="content"><svg class="nav-step-icon" aria-hidden="true"><use href="#i-chapters"></use></svg><span>Chapters</span></button>
+  <button id="tab-structure" type="button" role="tab" aria-label="Step 3: Marks" title="3 · Set marks and paper structure" aria-selected="false" aria-controls="panel-structure" tabindex="-1" data-pane="structure"><svg class="nav-step-icon" aria-hidden="true"><use href="#i-marks"></use></svg><span>Marks</span></button>
+  <button id="tab-header" type="button" role="tab" aria-label="Step 4: Header" title="4 · Set school and paper header" aria-selected="false" aria-controls="panel-header" tabindex="-1" data-pane="header"><svg class="nav-step-icon" aria-hidden="true"><use href="#i-header"></use></svg><span>Header</span></button>
+  <button id="tab-edit" type="button" role="tab" aria-label="Step 5: Review" title="5 · Review and edit questions" aria-selected="false" aria-controls="panel-edit" tabindex="-1" data-pane="edit"><svg class="nav-step-icon" aria-hidden="true"><use href="#i-review"></use></svg><span>Review</span></button>
+  <button id="tab-library" type="button" role="tab" aria-label="Step 6: Export" title="6 · Save or print the paper" aria-selected="false" aria-controls="panel-library" tabindex="-1" data-pane="library" class="nav-export"><svg class="nav-step-icon" aria-hidden="true"><use href="#i-export"></use></svg><span>Export<small id="navReady"></small></span></button>
 </nav>
 <aside class="rail" id="rail">
-  <div class="panehead"><h2 id="paneTitle">Paper</h2><div class="railtools"><button class="qb" id="grpNone">Collapse all</button><button class="qb" id="grpAll">Expand all</button></div></div>
+  <div class="panehead"><h2 id="paneTitle">Paper</h2><div class="stepnav stepnav-sticky" id="stepNavTop" role="group" aria-label="Step navigation" hidden></div><div class="railtools"><button class="qb" id="grpNone">Collapse all</button><button class="qb" id="grpAll">Expand all</button></div></div>
   <div class="panes">
-<section class="pane" data-pane="course">
+<section class="pane" id="panel-course" role="tabpanel" aria-labelledby="tab-course" tabindex="0" data-pane="course">
   <div class="grp g-v">
-    <h3><i></i>Class &amp; Subject<em id="bookEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-class"></use></svg>Class &amp; Subject<em id="bookEm"></em></h3>
     <div class="bd">
       <div class="course-picker">
         <div class="selected-course course-current" id="selectedCourse"></div>
@@ -72,53 +96,50 @@
       </div>
     </div>
   </div>
-  <div class="stepnav"><span></span><button class="qb pri" data-go="content">Next →</button></div>
+  <div class="stepnav"><span></span><button class="qb pri" data-go="content"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Next</span></button></div>
 </section>
-<section class="pane" data-pane="content"><div class="grp g-v">
-    <h3><i></i>Chapters<em id="chEm"></em></h3>
+<section class="pane" id="panel-content" role="tabpanel" aria-labelledby="tab-content" tabindex="0" data-pane="content"><div class="grp g-v">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-chapters"></use></svg>Chapters<em id="chEm"></em></h3>
     <div class="bd">
       <div class="chgrid" id="chGrid" hidden></div>
+      <div class="quick" role="group" aria-label="Quick chapter selection"><button class="qb" data-q="all">Select all</button><button class="qb" data-q="alp">ALP set</button><button class="qb" data-q="scheme">Scheme set</button><button class="qb" data-q="none">Clear</button></div>
       <div class="content-pick" id="contentPick"></div>
-      <div class="quick"><button class="qb" data-q="all">All</button><button class="qb" data-q="alp">ALP set</button><button class="qb" data-q="scheme">Scheme set</button></div>
-      <div class="hint">Tick a chapter to include it, then open it to narrow to topics or exercises. Numbers are <b>MCQ · Short · Long</b> questions available now.</div>
+      <div class="hint"><b>1.</b> Tick the chapters to include. <b>2.</b> Optional: open a chapter’s topics to use only some of them — otherwise all its questions are used. Numbers are <b>MCQ · Short · Long</b> questions available.</div>
     </div>
   </div>
-  <div class="stepnav"><button class="qb" data-go="course">← Back</button><button class="qb pri" data-go="structure">Next →</button></div>
+  <div class="stepnav"><button class="qb" data-go="course"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back</span></button><button class="qb pri" data-go="structure"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Next</span></button></div>
 </section>
-<section class="pane" data-pane="structure"><div class="grp g-a" id="grpSections">
-    <h3><i></i>Paper sections<em id="secEm"></em></h3>
+<section class="pane" id="panel-structure" role="tabpanel" aria-labelledby="tab-structure" tabindex="0" data-pane="structure"><div class="grp g-a" id="grpSections">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-paper-sections"></use></svg>Paper sections<em id="secEm"></em></h3>
     <div class="bd">
       <div class="tgs">
-        <div class="tg" data-tg="incMcq"><div><span>MCQs</span><small id="secM"></small></div><div class="sw"></div></div>
-        <div class="tg" data-tg="incShort"><div><span>Short questions</span><small id="secS"></small></div><div class="sw"></div></div>
-        <div class="tg" data-tg="incLong"><div><span>Long questions</span><small id="secL"></small></div><div class="sw"></div></div>
+        <div class="tg" data-tg="incMcq"><div class="tg-label"><span class="tg-title"><svg class="section-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-objective"></use></svg>MCQs</span><small id="secM"></small></div><div class="sw"></div></div>
+        <div class="tg" data-tg="incShort"><div class="tg-label"><span class="tg-title"><svg class="section-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-short"></use></svg>Short questions</span><small id="secS"></small></div><div class="sw"></div></div>
+        <div class="tg" data-tg="incLong"><div class="tg-label"><span class="tg-title"><svg class="section-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-long"></use></svg>Long questions</span><small id="secL"></small></div><div class="sw"></div></div>
       </div>
       <div class="hint">Switch a section off to print a paper without it. Part numbers, question numbers, marks, the OMR sheet and the Blueprint adjust automatically. At least one section stays on.</div>
     </div>
   </div>
     <div class="grp g-g">
-    <h3><i></i>Pairing Scheme<em id="schEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-pairing"></use></svg>Pairing Scheme</h3>
     <div class="bd">
-      <div class="ctl"><div class="lab"><span>Active scheme</span></div><select id="schSel"></select></div>
-      <div class="quick">
-        <button class="qb grn" id="schApply">Apply counts</button>
-        <button class="qb" id="schEdit">Edit</button>
-        <button class="qb mag" id="schNew">+ New</button>
-      </div>
-      <div class="quick">
-        <button class="qb" id="schDup">Duplicate</button>
-        <button class="qb" id="schDel">Delete</button>
-        <button class="qb" id="schOfficial">Official</button>
-      </div>
+      <div class="ctl"><div class="lab"><span>Choose pairing scheme</span></div><select id="schSel" aria-label="Active pairing scheme"></select></div>
+      <div class="scheme-active"><span>Currently active</span><b id="schActiveName"></b><em id="schEm">official</em></div>
+      <button class="qb grn scheme-apply" id="schApply" disabled>Counts already match</button>
+      <details class="scheme-tools"><summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-scheme"></use></svg>Scheme tools</summary>
+        <div class="quick"><button class="qb" id="schEdit">Edit</button><button class="qb mag" id="schNew">+ New</button><button class="qb" id="schDup">Duplicate</button></div>
+        <div class="quick"><button class="qb" id="schDel" disabled>Delete</button><button class="qb" id="schOfficial" title="Switch to the built-in official pairing scheme and apply its counts">Use official scheme &amp; counts</button></div>
+        <div class="hint" id="schDelReason">Official schemes are built in and cannot be deleted. Duplicate one to make an editable copy.</div>
+        <div class="row2"><button class="filebtn" id="schExport">Export schemes</button><button class="filebtn" id="schImport">Import schemes</button></div>
+      </details>
       <div class="hint" id="schHint"></div>
       <div class="ctl"><div class="lab"><span>Long question sources</span><b id="vLongSrc"></b></div><div class="attgrid" id="longSrc"></div>
         <div class="hint">Compulsory chapters are locked; <s>“either / or”</s> slots let you choose which chapter prints.</div></div>
-      <div class="row2"><button class="filebtn" id="schExport">Export schemes</button><button class="filebtn" id="schImport">Import schemes</button></div>
       <input type="file" id="schFile" aria-label="Import scheme file" accept="application/json,.json" class="hidden">
     </div>
   </div>
   <div class="grp g-a" id="grpMcq">
-    <h3><i></i>Objective · MCQs<em id="mcqEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-objective"></use></svg>Objective · MCQs<em id="mcqEm"></em></h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>Number of MCQs</span></div>
         <div class="stepper" data-step="mcqCount"><button data-d="-1">−</button><b id="sMcq">10</b><button data-d="1">+</button></div></div>
@@ -128,7 +149,7 @@
     </div>
   </div>
   <div class="grp g-a" id="grpShort">
-    <h3><i></i>Subjective · Short<em id="shortEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-short"></use></svg>Subjective · Short<em id="shortEm"></em></h3>
     <div class="bd">
       <div class="row2">
         <div class="ctl"><div class="lab"><span>Parts</span></div><div class="stepper" data-step="shortParts"><button data-d="-1">−</button><b id="sParts">3</b><button data-d="1">+</button></div></div>
@@ -140,7 +161,7 @@
     </div>
   </div>
   <div class="grp g-a" id="grpLong">
-    <h3><i></i>Subjective · Long<em id="longEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-long"></use></svg>Subjective · Long<em id="longEm"></em></h3>
     <div class="bd">
       <div class="row2">
         <div class="ctl"><div class="lab"><span>Printed</span></div><div class="stepper" data-step="longPrinted"><button data-d="-1">−</button><b id="sLongP">3</b><button data-d="1">+</button></div></div>
@@ -151,11 +172,11 @@
       <div class="hint" id="longHint"></div>
     </div>
   </div>
-  <div class="stepnav"><button class="qb" data-go="content">← Back</button><button class="qb pri" data-go="library">Export →</button></div>
+  <div class="stepnav"><button class="qb" data-go="content"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back</span></button><button class="qb pri" data-go="library"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Export</span></button></div>
 </section>
-<section class="pane" data-pane="header">
+<section class="pane" id="panel-header" role="tabpanel" aria-labelledby="tab-header" tabindex="0" data-pane="header">
   <div class="grp">
-    <h3><i></i>Header &amp; Student Fields</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-header"></use></svg>Header &amp; Student Fields</h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>Header style</span></div>
         <div class="seg hdr-style-grid" id="segHdr"><button data-v="classic" title="Centered title with four-column metadata">Classic</button><button data-v="banner" title="Shaded title band with metadata row">Banner</button><button data-v="ruled" title="Title followed by horizontal metadata rules">Ruled</button><button data-v="split" title="Left details, centered title, right timing">Split</button><button data-v="centered" title="Centered title and balanced boxed metadata">Centered</button><button data-v="minimal" title="Clean title with one compact metadata line">Minimal</button><button data-v="boxed" title="Framed title block and separate metadata row">Boxed</button><button data-v="academy" title="Formal academy-style title framed by rules">Academy</button><button data-v="compact" title="Title on left and compact details on right">Compact</button></div>
@@ -197,7 +218,7 @@
     </div>
   </div>
   <div class="grp">
-    <h3><i></i>Institute Logo</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-logo"></use></svg>Institute Logo</h3>
     <div class="bd">
       <div class="logobox" id="logoBox">
         <div class="logothumb empty" id="logoThumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>
@@ -210,20 +231,20 @@
         <div class="seg" id="segLogo"><button data-v="left">Left</button><button data-v="center">Center</button><button data-v="right">Right</button></div></div>
     </div>
   </div>
-  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
+  <div class="stepnav"><button class="qb" data-go="structure"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back to Marks</span></button><button class="qb pri" data-go="layout"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Layout settings</span></button></div>
 </section>
-<section class="pane" data-pane="layout">
+<section class="pane" id="panel-layout" role="tabpanel" aria-labelledby="tab-header" tabindex="0" data-pane="layout">
   <div class="grp g-m looks-card">
-    <h3><i></i>Quick looks</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-looks"></use></svg>Quick looks</h3>
     <div class="bd">
       <div class="hint">Pick a starting look. Everything can still be fine-tuned under <b>Advanced layout settings</b> below.</div>
       <div class="look-grid" id="lookGrid"></div>
     </div>
   </div>
-  <details class="adv" id="layoutAdv"><summary>Advanced layout settings <small>fonts, sizes, bold, table, OMR</small></summary>
+  <details class="adv" id="layoutAdv"><summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-advanced"></use></svg>Advanced layout settings <small>fonts, sizes, bold, table, OMR</small></summary>
 
   <div class="grp g-m">
-    <h3><i></i>Type Sizes &amp; Faces</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-type"></use></svg>Type Sizes &amp; Faces</h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>English face</span></div>
         <select id="selEn"><option value="Times New Roman">Times New Roman</option><option value="Cambria">Cambria</option><option value="Georgia">Georgia</option><option value="Arial">Arial</option><option value="Book Antiqua">Book Antiqua</option></select></div>
@@ -241,7 +262,7 @@
     </div>
   </div>
   <div class="grp g-m">
-    <h3><i></i>Bold Emphasis<em id="boldEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-bold"></use></svg>Bold Emphasis<em id="boldEm"></em></h3>
     <div class="bd">
       <div class="tgs">
         <div class="tg" data-tg="bHeader"><div><span>Institute &amp; header row</span></div><div class="sw"></div></div>
@@ -256,7 +277,7 @@
     </div>
   </div>
   <div class="grp">
-    <h3><i></i>Table &amp; Page<em id="lineEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-table"></use></svg>Table &amp; Page<em id="lineEm"></em></h3>
     <div class="bd">
       <div class="tgs">
         <div class="tg" data-tg="hideLines"><div><span>Hide all table lines</span><small>borderless question tables</small></div><div class="sw"></div></div>
@@ -278,7 +299,7 @@
     </div>
   </div>
   <div class="grp g-m">
-    <h3><i></i>OMR Bubble Sheet<em id="omrEm"></em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-omr"></use></svg>OMR Bubble Sheet<em id="omrEm"></em></h3>
     <div class="bd">
       <div class="tg" data-tg="omr"><div><span>Include response sheet</span><small>board layout · exports</small></div><div class="sw"></div></div>
       <div class="subwrap hidden" id="omrSub">
@@ -313,11 +334,11 @@
   </div>
 
   </details>
-  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
+  <div class="stepnav"><button class="qb" data-go="header"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back to Header</span></button><button class="qb pri" data-go="edit"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Review</span></button></div>
 </section>
-<section class="pane" data-pane="edit">
+<section class="pane" id="panel-edit" role="tabpanel" aria-labelledby="tab-edit" tabindex="0" data-pane="edit">
   <div class="grp g-g">
-    <h3><i></i>Language &amp; Preview</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-language"></use></svg>Language &amp; Preview</h3>
     <div class="bd">
       <div class="tgs">
         <div class="tg" id="bilingualToggle" data-tg="showUrdu"><div><span>Bilingual Urdu column</span><small>off = English full width</small></div><div class="sw"></div></div>
@@ -327,28 +348,37 @@
     </div>
   </div>
   <div class="grp g-m">
-    <h3><i></i>Question Editor<em>click</em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-edit"></use></svg>Question Editor<em>click</em></h3>
     <div class="bd">
-      <div class="pinbar"><div class="n" id="pinN">0</div><div class="t"><b>Pinned questions</b><span id="pinT">Nothing pinned — every slot re-draws on shuffle.</span></div></div>
+      <div class="pinbar"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg><div class="n" id="pinN">0</div><div class="t"><b>Pinned questions</b><span id="pinT">Nothing pinned — every slot re-draws on shuffle.</span></div></div>
       <div class="tgs">
         <div class="tg" data-tg="qTools"><div><span>Click a question to edit it</span><small>replace · choose · pin</small></div><div class="sw"></div></div>
         <div class="tg" data-tg="noDup"><div><span>Never repeat a question</span></div><div class="sw"></div></div>
         <div class="tg" data-tg="showPins"><div><span>Pin badges</span><small>preview only</small></div><div class="sw"></div></div>
       </div>
-      <div class="quick"><button class="qb mag" id="btnUnpinAll">Release all pins</button></div>
-      <div class="hint"><u>Click any question</u> → 🎲 replace · ☰ <s>browse every chapter</s> · 📌 pin.</div>
+      <div class="quick"><button class="qb mag" id="btnUnpinAll"><svg class="action-icon" aria-hidden="true"><use href="#i-pin-off"></use></svg><span>Release all pins</span></button></div>
+      <div class="hint"><u>Click any question</u> → 🎲 replace from your selected chapters/topics · ☰ <s>browse every chapter</s> · 📌 pin to keep it through shuffles.</div>
     </div>
   </div>
-  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
+  <div class="stepnav"><button class="qb" data-go="header"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back to Header</span></button><button class="qb pri" data-go="library"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Export</span></button></div>
 </section>
-<section class="pane" data-pane="library">
+<section class="pane" id="panel-library" role="tabpanel" aria-labelledby="tab-library" tabindex="0" data-pane="library">
+  <div class="grp g-g export-actions" id="grpExportActions">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-export"></use></svg>Export paper</h3>
+    <div class="bd">
+      <div class="actg"><button class="act wide exp" id="btnExp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>Save as Word .docx</button><button class="act wide" id="btnPrint"><svg class="action-icon" aria-hidden="true"><use href="#i-print"></use></svg><span>Print / PDF</span></button></div>
+      <div class="hint">Save an editable Word paper or print it / save it as PDF. Check the readiness warnings below before sharing.</div>
+    </div>
+  </div>
   <div class="grp g-g ready-card" id="grpReady">
-    <h3><i></i>Ready to export?</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-ready"></use></svg>Ready to export?</h3>
     <div class="bd"><div id="readyList" class="ready-list" aria-live="polite"></div></div>
   </div>
 
+  <details class="export-fold">
+    <summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-esheet"></use></svg>E-sheet · answer booklet</summary>
   <div class="grp g-p es-grp" id="grpEsheet">
-    <h3><i></i>E-sheet · answer booklet</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-esheet"></use></svg>E-sheet · answer booklet</h3>
     <div class="bd">
       <div class="es-sum" id="esSummary" role="status" aria-live="polite"></div>
       <div class="seg" id="esMode" role="group" aria-label="E-sheet contents"><button type="button" data-v="paper" title="Exactly the sections, counts and parts of the paper you built">Match paper</button><button type="button" data-v="custom" title="Choose sections and counts yourself">Choose</button><button type="button" data-v="full" title="Cover, MCQ and award sheet, every question, rough work">Full sheet</button></div>
@@ -373,12 +403,15 @@
       <div class="hint">Uses the paper page size and margins. Opens in Word and OnlyOffice; print double-sided as an answer booklet.</div>
     </div>
   </div>
+  </details>
 
+  <details class="export-fold">
+    <summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-presets"></use></svg>Presets · saved setups</summary>
   <div class="grp g-m">
-    <h3><i></i>Presets<em id="preEm">0 saved</em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-presets"></use></svg>Presets<em id="preEm">0 saved</em></h3>
     <div class="bd">
       <button class="act sav wide" id="btnSavePreset" style="height:38px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>Save current setup as preset</button>
-      <div class="psearch"><input type="text" id="preSearch" placeholder="Search presets…"><select id="preSort" style="width:100px;flex:none"><option value="new">Newest</option><option value="name">A–Z</option><option value="marks">Marks</option><option value="grade">Grade</option></select></div>
+      <div class="psearch"><input type="text" id="preSearch" placeholder="Search presets…" aria-label="Search saved presets"><select id="preSort" style="width:100px;flex:none"><option value="new">Newest</option><option value="name">A–Z</option><option value="marks">Marks</option><option value="grade">Grade</option></select></div>
       <button class="qb hidden" id="preRestoreF"></button>
       <div class="seg mag" id="segPreFilter"><button data-v="all">All</button><button data-v="course">This course</button><button data-v="mine">Mine</button><button data-v="factory">Factory</button><button data-v="g9">9th</button><button data-v="g10">10th</button></div>
       <div class="bulkbar hidden" id="bulkBar"><span id="bulkTxt">0 selected</span><button class="qb mag" id="bulkDel" style="flex:none;width:76px">Delete</button><button class="qb" id="bulkClr" style="flex:none;width:56px">Clear</button></div>
@@ -387,31 +420,34 @@
       <input type="file" id="preFile" aria-label="Import presets file" accept="application/json,.json" class="hidden">
     </div>
   </div>
+  </details>
+
+  <details class="export-fold">
+    <summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-preview"></use></svg>Preview controls &amp; legacy format</summary>
   <div class="grp g-v">
-    <h3><i></i>Preview &amp; Output</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-preview"></use></svg>Preview controls</h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>Preview zoom</span><b id="vZm">100%</b></div><input type="range" id="rZm" min="40" max="200" step="1"></div>
-      <div class="actg">
-        <button class="act" id="btnFit">Fit width</button><button class="act" id="btn100">100%</button>
-        <button class="act wide shf" id="btnShuffle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>Shuffle unpinned questions</button>
-        <button class="act wide exp" id="btnExp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg>Save as Word .docx</button>
-        <button class="act" id="btnPrint">Print / PDF</button><button class="act" id="btnDoc" title="Legacy Word-compatible HTML .doc; DOCX is recommended">Legacy HTML .doc</button>
-        <button class="act wide rst" id="btnReset">Reset paper (keeps schemes &amp; presets)</button>
-      </div>
+      <div class="actg"><button class="act" id="btnFit">Fit width</button><button class="act" id="btn100">100%</button></div>
+      <button class="act wide shf" id="btnShuffle" title="Pinned questions stay in place; unpinned slots change"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>Shuffle paper</button>
+      <button class="act wide" id="btnDoc" title="Legacy Word-compatible HTML .doc; DOCX is recommended">Legacy HTML .doc</button>
     </div>
   </div>
+  </details>
+  <details class="export-tools">
+    <summary>Backup, history &amp; help</summary>
 <div class="grp g-v">
-    <h3><i></i>Backup &amp; restore<em>all your data</em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-backup"></use></svg>Backup &amp; restore<em>all your data</em></h3>
     <div class="bd">
       <div class="hint">One file with your presets, schemes, current paper, settings and logo. Browsers can clear site data, so keep a copy somewhere safe.</div>
-      <div class="actg"><button class="act sav" id="btnBackup">Back up</button><button class="act" id="btnRestore">Restore…</button></div>
+      <div class="actg"><button class="act sav" id="btnBackup" aria-label="Back up all Paper Press data">Back up</button><button class="act" id="btnRestore">Restore…</button></div>
       <button class="act wide hidden" id="btnAutoBackup"></button>
       <input type="file" id="backupFile" aria-label="Choose backup file to restore" accept="application/json,.json" hidden>
       <div class="hint" id="backupInfo"></div>
     </div>
   </div>
   <div class="grp g-v">
-    <h3><i></i>Paper history<em>regenerate exactly</em></h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-history"></use></svg>Paper history<em>regenerate exactly</em></h3>
     <div class="bd">
       <div class="hint">The last 20 papers you exported or printed, with seed, scheme, chapters and pins. Question text is not copied; regenerating rebuilds the paper from your bank.</div>
       <div id="historyList" class="hist-list" aria-live="polite"></div>
@@ -420,7 +456,7 @@
     </div>
   </div>
   <div class="grp g-a">
-    <h3><i></i>Help &amp; feedback</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-help"></use></svg>Help &amp; feedback</h3>
     <div class="bd">
       <a class="act wide" id="bugLink" href="https://github.com/Ugwattu/paper-press/issues/new" target="_blank" rel="noopener noreferrer">Report a bug or request a feature</a>
       <button class="act wide" id="btnCopyDiag">Copy diagnostics</button>
@@ -428,7 +464,12 @@
       <div class="hint" id="buildInfo"></div>
     </div>
   </div>
-  <div class="stepnav"><button class="qb" data-go="structure">← Back to quick start</button><span></span></div>
+  </details>
+  <div class="grp g-a reset-paper" id="grpResetPaper">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-reset"></use></svg>Reset current paper</h3>
+    <div class="bd"><div class="hint">Returns the paper settings to their defaults. Your schemes, presets and saved question tags are kept. A confirmation and Undo are provided.</div><button class="act wide rst" id="btnReset"><svg class="action-icon" aria-hidden="true"><use href="#i-reset"></use></svg><span>Reset paper…</span></button></div>
+  </div>
+  <div class="stepnav"><button class="qb" data-go="edit"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back to Review</span></button><span></span></div>
 </section>
   </div>
 </aside>
@@ -441,14 +482,15 @@
     <div class="tl mg"><i></i><span id="tagScheme"></span></div>
     <div class="sp"></div>
     <button class="mini zbtn" id="miniZoomIn" type="button" aria-label="Zoom paper in">+</button><button class="mini zbtn" id="miniZoomOut" type="button" aria-label="Zoom paper out">−</button><button class="mini zbtn" id="miniZoomFit" type="button" aria-label="Fit paper to screen">Fit</button>
-    <button class="mini" id="miniShuffle">↻ new set</button>
-    <button class="mini" id="miniKey">key</button>
+    <button class="mini" id="miniShuffle" type="button" title="Shuffle paper (pinned questions stay in place)" aria-label="Shuffle paper"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-shuffle"></use></svg>Shuffle paper</button>
+    <button class="mini" id="miniKey" type="button" aria-label="Toggle answer key preview"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-key"></use></svg>Answer key</button>
   </div>
   <div class="sheet-tabs hidden" id="sheetTabs" role="tablist" aria-label="Paper sheet preview">
     <button type="button" data-sheet="both" class="on" role="tab">Both</button>
     <button type="button" data-sheet="objective" role="tab">Objective</button>
     <button type="button" data-sheet="subjective" role="tab">Subjective</button>
   </div>
+  <div class="empty-paper" id="emptyPaper" role="status" hidden><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-chapters"></use></svg><div><b>No chapters selected</b><span>Choose the chapters you want questions from in the Chapters step. No questions are drawn until you do.</span></div><button type="button" class="qb pri" data-go="content">Choose chapters</button></div>
   <div class="sheetwrap" id="sheetwrap">
     <div class="sheet" id="sheet"></div>
     <div class="stamp" id="stamp"><b id="stampTitle">DOCX SAVED</b><span id="stampSub"></span></div>
@@ -462,20 +504,20 @@
 </main>
 
 <aside class="ledger" id="ledger">
-  <div class="lt"><div class="dot" id="ledDot"></div><h2>Paper Blueprint</h2><button class="ibtn ico" id="btnBPClose" style="margin-left:auto" aria-label="Close blueprint">✕</button></div>
+  <div class="lt"><div class="dot" id="ledDot"></div><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-blueprint"></use></svg><h2>Paper Blueprint</h2><button class="ibtn ico" id="btnBPClose" style="margin-left:auto" aria-label="Close blueprint">✕</button></div>
   <div class="card">
     <div class="bt"><b id="ledTotal">50</b><div><span>Total marks</span><small id="ledStruct"></small></div></div>
     <div class="mbar"><div class="ms a" id="barA">10</div><div class="ms b" id="barB">24</div><div class="ms c" id="barC">16</div></div>
     <div class="mk"><div><i style="background:var(--amber)"></i>Objective</div><div><i style="background:var(--green)"></i>Short</div><div><i style="background:var(--violet)"></i>Long</div></div>
   </div>
-  <div class="card"><h4>Scheme <em id="schName"></em></h4><div class="rows" id="schRows"></div></div>
-  <div class="card"><h4>Chapter allocation <em id="allocEm"></em></h4>
+  <div class="card"><h4><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-scheme"></use></svg>Scheme <em id="schName"></em></h4><div class="rows" id="schRows"></div></div>
+  <div class="card"><h4><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-alloc"></use></svg>Chapter allocation <em id="allocEm"></em></h4>
     <table class="ctab"><thead><tr><th>Chapter</th><th>MCQ</th><th>Short</th><th>Long</th></tr></thead><tbody id="allocBody"></tbody></table></div>
-  <div class="card"><h4>MCQ spread <em id="spreadEm"></em></h4><div class="dist" id="dist"></div></div>
-  <div class="card"><h4>Short parts</h4><div class="rows" id="shortRows"></div></div>
-  <div class="card"><h4>Long questions</h4><div class="rows" id="longRows"></div></div>
-  <div class="card"><h4>Pinned questions <em id="pinEm">0</em></h4><div class="rows" id="pinRows"></div></div>
-  <div class="card"><h4>Scheme conformity <em id="confEm"></em></h4><div class="rows" id="confRows"></div></div>
+  <div class="card"><h4><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-spread"></use></svg>MCQ spread <em id="spreadEm"></em></h4><div class="dist" id="dist"></div></div>
+  <div class="card"><h4><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-short"></use></svg>Short parts</h4><div class="rows" id="shortRows"></div></div>
+  <div class="card"><h4><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-long"></use></svg>Long questions</h4><div class="rows" id="longRows"></div></div>
+  <div class="card"><h4><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg>Pinned questions <em id="pinEm">0</em></h4><div class="rows" id="pinRows"></div></div>
+  <div class="card"><h4><svg class="bp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-conform"></use></svg>Scheme conformity <em id="confEm"></em></h4><div class="rows" id="confRows"></div></div>
   <div class="card"><h4>Exclusion scan <em id="exEm">clean</em></h4><div class="exl" id="exList"></div></div>
   <div class="card"><h4>Export readiness</h4><div class="sn" id="srcNote"></div></div>
 </aside>
@@ -487,7 +529,7 @@
 <aside class="drawer" id="drawer">
   <div class="dhead"><div class="r1"><h3 id="dTitle">Choose question<small id="dSub"></small></h3><button class="dclose" id="dClose" aria-label="Close panel">✕</button></div></div>
   <div class="dsearch" id="dSearchWrap">
-    <input type="text" id="dSearch" placeholder="Search English or Urdu across the whole book…">
+    <input type="text" id="dSearch" placeholder="Search English or Urdu across the whole book…" aria-label="Search questions in the selected course">
     <div class="drow"><select id="dChap" aria-label="Filter by chapter"></select><button class="extog" id="dEx" title="Show ALP-excluded questions too">+ Excluded</button></div>
     <div class="seg mag" id="dFilter"><button data-v="all">All</button><button data-v="free">Available</button><button data-v="pinned">Pinned</button></div>
     <div class="dmeta" id="dMeta"></div>
@@ -499,7 +541,7 @@
 <div class="busy" id="busy" role="status" aria-live="polite"><div class="bx"><div class="sp2"></div><b>Building your .docx</b><small>packaging WordprocessingML + images…</small></div></div>
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
 
-<script src="bank-loader.js?v=47" data-boot="47"></script>
+<script src="bank-loader.js?v=50.4.0" data-boot="50.4.0"></script>
 <noscript><p style="position:fixed;inset:0;background:#05091a;color:#fff;padding:2em;font:16px sans-serif">Paper Press needs JavaScript to build question papers.</p></noscript>
 
 </body>

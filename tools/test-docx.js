@@ -104,7 +104,9 @@ const bad = (tag, m) => { fails++; console.error(`FAIL ${tag}: ${m}`); };
       }
       const plain = (doc.match(/<w:p>[\s\S]*?<\/w:p>/g) || []).filter((p) => isUrduOnly(p) && !optionUrdu.has(p) && p.includes('<w:rtl/>') && !p.includes('<w:b/>'));
       if (plain.length) bad(tag, `${plain.length} non-option Urdu-only paragraphs are not bold although every bold option is on`);
-      const topCells = tcs.filter((t) => /Which software enhances|Data unit in packet/.test(t));
+      /* data-driven: the first MCQ and short stems actually drawn (fixed stems broke whenever the draw changed) */
+      const stems = JSON.parse(ev('JSON.stringify([built.mcq[0],built.short[0]&&built.short[0].items[0]].filter(Boolean).map(q=>String(q.en).replace(/[$\\\\{}<>&]/g,"").trim().split(/\\s+/).slice(0,3).join(" ")))'));
+      const topCells = tcs.filter((t) => stems.some((st) => st && t.replace(/<[^>]+>/g, '').includes(st)));if (process.env.DEBUG_TOP) console.log('topCells', topCells.length, stems);
       if (!topCells.length || topCells.some((t) => !/<w:vAlign w:val="top"\/>/.test(t))) bad(tag, 'question text cells must be top-aligned');
     } catch (e) { bad(tag, e.stack.split('\n').slice(0, 3).join(' | ')); }
   }

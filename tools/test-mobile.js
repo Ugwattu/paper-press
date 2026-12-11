@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Static guards for the phone layout (the real-device checks live in e2e/smoke.spec.js, project "mobile"). */
 const fs=require('fs'),path=require('path'),root=path.join(__dirname,'..');
-const css=fs.readFileSync(path.join(root,'app.css'),'utf8'),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),js=fs.readFileSync(path.join(root,'app-interface.js'),'utf8');
+const css=fs.readFileSync(path.join(root,'app.css'),'utf8'),html=fs.readFileSync(path.join(root,'index.html'),'utf8'),js=fs.readFileSync(path.join(root,'src/app/app-interface.js'),'utf8');
 let fail=0;const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m);if(!c)fail++;};
 ok((css.match(/\{/g)||[]).length===(css.match(/\}/g)||[]).length,'app.css braces balance');
 ok(!/\*\/[^\n{}]*\*\/\s*$/m.test(css.split('v49 mobile fit')[1]||''),'mobile block comment is closed once');

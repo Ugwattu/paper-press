@@ -4,7 +4,7 @@
 function planLongGroups(groups, options) {
  options=options||{};
  const active=(options.activeChapters||[]).map(Number), all=(options.allChapters||active).map(Number);
- const longCounts=options.longCounts||{}, picks=options.picks||{}, random=typeof options.random==='function'?options.random:Math.random;
+ const strict=!!options.strict&&active.length>0, longCounts=options.longCounts||{}, picks=options.picks||{}, random=typeof options.random==='function'?options.random:Math.random;
  const count=c=>Number(longCounts[c]||0);
  const choose=arr=>arr[Math.min(arr.length-1,Math.floor(random()*arr.length))];
  let nextNo=Number(options.startNo)||5;
@@ -20,10 +20,12 @@ function planLongGroups(groups, options) {
     if(!raw.length)throw new Error(`No chapter from the rule exists in this course for ${group.id}/${question.id} part ${part.label}`);
     if(rule.type==='different-from-a'&&chapterA!=null)raw=raw.filter(c=>c!==chapterA);
     let candidates=raw.filter(c=>active.includes(c));
-    /* Fixed/either rules remain usable if a user temporarily unticks every chapter in that rule. */
+    /* strict (the app): never leave the user's selected chapters — if none of the rule's chapters is ticked, use any
+       ticked chapter. Non-strict (legacy callers/tests): fixed/either rules stay usable with their own chapters. */
+    if(!candidates.length&&strict){candidates=active.filter(c=>rule.type!=='different-from-a'||c!==chapterA);if(!candidates.length)candidates=active.slice();}
     if(!candidates.length)candidates=raw.slice();
     if(!candidates.length&&rule.type==='different-from-a')candidates=active.filter(c=>c!==chapterA);
-    if(!candidates.length)candidates=all.filter(c=>rule.type!=='different-from-a'||c!==chapterA);
+    if(!candidates.length&&!strict)candidates=all.filter(c=>rule.type!=='different-from-a'||c!==chapterA);
     if(!candidates.length)throw new Error(`No eligible chapter remains for ${group.id}/${question.id} part ${part.label}`);
     const withQuestions=candidates.filter(c=>count(c)>0);
     if(withQuestions.length)candidates=withQuestions;

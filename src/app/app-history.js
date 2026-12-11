@@ -4,7 +4,7 @@
    same course, scheme, chapters, seed (Set V-xx), pinned questions and layout settings. Stored in pp.history.v1, included in backups.
    Question TEXT is never copied; only ids, so edits to the bank show up on regeneration and removed questions are reported. */
 const HIST_KEY='pp.history.v1',HIST_MAX=20,HIST_BYTES=400000;
-/* Uses PPState accessors only (see app-state.js); never touches the shared globals directly. */
+/* Uses PPState accessors only (see src/app/app-state.js); never touches the shared globals directly. */
 const HIST_SKIP=new Set(['logo','presetId','dirty']);
 function cleanHistory(arr){
  if(!Array.isArray(arr))return[];const out=[];const str=(v,n)=>typeof v==='string'?v.slice(0,n):'';

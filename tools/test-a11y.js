@@ -18,6 +18,6 @@ ev('coursePickerGrade=11;paintCourseUI();'); const chips = [...d.querySelectorAl
 const tg = [...d.querySelectorAll('.tg')]; ok(tg.length > 0 && tg.every((t) => t.getAttribute('role') && t.hasAttribute('tabindex')), 'all toggles are keyboard-focusable with a role');
 ok(!d.querySelector('img:not([alt])'), 'every image has an alt attribute');
 const css = require('fs').readFileSync(require('path').join(__dirname, '..', 'app.css'), 'utf8'); ok(/:focus-visible\{outline:2px solid/.test(css) && /input:focus-visible,select:focus-visible/.test(css), 'focus-visible rings exist for buttons and form fields');
-const src = ['app-render.js', 'app-interface.js'].map((f) => require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8')).join('\n');
+const src = ['src/app/app-render.js', 'src/app/app-interface.js'].map((f) => require('fs').readFileSync(require('path').join(__dirname, '..', f), 'utf8')).join('\n');
 ok(/e\.key==='Escape'/.test(src) && /closeDrawer\(\)/.test(src) && /_retFocus/.test(src) && /e\.key!=='Tab'/.test(src), 'drawer closes on Escape, traps Tab and returns focus');
 console.log(`${n - fails}/${n} accessibility checks passed`); process.exit(fails ? 1 : 0);

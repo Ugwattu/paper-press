@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path'), vm = require('vm'), crypto = require('crypto');
 const root = path.join(__dirname, '..'), read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
 let n = 0, fails = 0; const ok = (c, m) => { n++; if (c) console.log('PASS ' + m); else { fails++; console.error('FAIL ' + m); } };
-const html = read('index.html'), core = read('app-core.js'), pre = JSON.parse(read('precache.json'));
+const html = read('index.html'), core = read('src/app/app-core.js'), pre = JSON.parse(read('precache.json'));
 
 ok(!/fonts\.googleapis|fonts\.gstatic/.test(html + read('app.css') + read('paper.css') + core), 'no Google Fonts references remain');
 ok(/<link[^>]+fonts\/fonts\.css/.test(html), 'index.html loads fonts/fonts.css');
@@ -23,10 +23,10 @@ ok(JSON.stringify(build()) === JSON.stringify(pre), 'precache.json is up to date
 const all = [...pre.shell, ...pre.assets, ...pre.banks].filter((p) => p !== './');
 ok(all.every((p) => fs.existsSync(path.join(root, p))), `all ${all.length} precached files exist`);
 ok(['index.html', 'app.bundle.js', 'app.css', 'bank-loader.js', 'manifest.webmanifest'].every((f) => pre.shell.includes(f)) && pre.banks.includes('banks/manifest.json') && pre.banks.length === 21 && pre.assets.some((a) => a.includes('noto-nastaliq-urdu-arabic-400')) && pre.assets.some((a) => a.startsWith('vendor/mathjax')), 'precache covers shell, bundle, CSS, fonts, MathJax, manifest and every bank');
-ok(pre.build === read('app-runtime.js').match(/APP_BUILD='(v\d+)/)[1], 'precache build tag equals APP_BUILD');
+ok(pre.build === read('src/app/app-runtime.js').match(/APP_BUILD='(v\d+(?:\.\d+){1,2})/)[1], 'precache build tag equals APP_BUILD');
 const mf = JSON.parse(read('manifest.webmanifest'));
 ok(mf.scope === './' && mf.start_url === './' && mf.display === 'standalone' && mf.icons.length >= 2, 'web manifest has scope, start_url, display and icons');
-ok(/serviceWorker\.register\('sw\.js\?v='/.test(read('app-runtime.js')), 'runtime registers sw.js with the build tag');
+ok(/serviceWorker\.register\('sw\.js\?v='/.test(read('src/app/app-runtime.js')), 'runtime registers sw.js with the build tag');
 
 /* ── service worker behaviour with a mocked global ── */
 (async () => {
@@ -35,7 +35,7 @@ ok(/serviceWorker\.register\('sw\.js\?v='/.test(read('app-runtime.js')), 'runtim
   const mkCache = (name) => { if (!store.has(name)) store.set(name, new Map()); const m = store.get(name); const key = (r) => (typeof r === 'string' ? r : r.url);
     return { async addAll(reqs) { for (const r of reqs) { const res = await self.fetch(r); if (!res.ok) throw new Error('addAll failed ' + key(r)); m.set(key(r), res.clone()); } },
       async put(r, res) { m.set(key(r), res); }, async match(r, o) { const k = key(r); if (m.has(k)) return m.get(k).clone(); if (o && o.ignoreSearch) { const b = k.split('?')[0]; for (const [kk, v] of m) if (kk.split('?')[0] === b) return v.clone(); } return undefined; } }; };
-  const self = { location: new URL(SCOPE + 'sw.js?v=v47'), registration: { scope: SCOPE }, skipWaiting: async () => { self.skipped = true; }, clients: { claim: async () => { self.claimed = true; } },
+  const self = { location: new URL(SCOPE + 'sw.js?v=v50.4.0'), registration: { scope: SCOPE }, skipWaiting: async () => { self.skipped = true; }, clients: { claim: async () => { self.claimed = true; } },
     addEventListener: (t, f) => { listeners[t] = f; },
     fetch: async (r) => { const u = new URL(typeof r === 'string' ? r : r.url); net.fetches.push(u.pathname); if (net.offline) throw new TypeError('offline'); if (u.origin !== ORIGIN) return new Response('x'); const rel = u.pathname.replace('/paper-press/', ''); const f = path.join(root, rel === '' ? 'index.html' : rel); return fs.existsSync(f) ? new Response(fs.readFileSync(f)) : new Response('nope', { status: 404 }); } };
   const caches = { async open(n) { return mkCache(n); }, async keys() { return [...store.keys()]; }, async delete(n) { return store.delete(n); },
@@ -44,11 +44,11 @@ ok(/serviceWorker\.register\('sw\.js\?v='/.test(read('app-runtime.js')), 'runtim
   const run = async (type, extra) => { let p; listeners[type](Object.assign({ waitUntil: (x) => { p = x; }, respondWith: (x) => { p = x; } }, extra)); return p; };
   store.set('pp-shell-v41', new Map()); store.set('pp-banks-v41', new Map()); store.set('other-site-cache', new Map());
   await run('install');
-  ok(store.has('pp-shell-v47') && store.has('pp-banks-v47'), 'install creates caches named after the build (pp-shell-v47, pp-banks-v47)');
-  ok(store.get('pp-shell-v47').size === pre.shell.length + pre.assets.length && store.get('pp-banks-v47').size === pre.banks.length, 'install precaches the whole shell, assets and every bank');
+  ok(store.has('pp-shell-v50.4.0') && store.has('pp-banks-v50.4.0'), 'install creates caches named after the build (pp-shell-v50.4.0, pp-banks-v50.4.0)');
+  ok(store.get('pp-shell-v50.4.0').size === pre.shell.length + pre.assets.length && store.get('pp-banks-v50.4.0').size === pre.banks.length, 'install precaches the whole shell, assets and every bank');
   ok(self.skipped === true, 'install calls skipWaiting');
   await run('activate');
-  ok(!store.has('pp-shell-v41') && !store.has('pp-banks-v41') && store.has('other-site-cache') && store.has('pp-shell-v47'), 'activate deletes old Paper Press caches only');
+  ok(!store.has('pp-shell-v41') && !store.has('pp-banks-v41') && store.has('other-site-cache') && store.has('pp-shell-v50.4.0'), 'activate deletes old Paper Press caches only');
   ok(self.claimed === true, 'activate claims clients');
   net.offline = true;
   const get = async (p, extra) => run('fetch', { request: Object.assign(new Request(SCOPE + p), extra || {}) });

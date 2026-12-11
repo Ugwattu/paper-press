@@ -1,18 +1,52 @@
 "use strict";
 /* ══════════ TOAST / EXPORT ══════════ */
 const ICO={ok:CHK,info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></svg>',warn:WRN,err:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>',mag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3l2.6 5.6 6.4.8-4.7 4.3 1.2 6.3L12 17l-5.5 3 1.2-6.3L3 9.4l6.4-.8z"/></svg>'};
-function toast(m,k,action){k=k||'info';const e=document.createElement('div');e.className='toast '+k;
- e.innerHTML=ICO[k]+'<span>'+esc(m)+'</span>';
- if(action){const b=document.createElement('button');b.textContent=action.label;
-  b.addEventListener('click',()=>{action.fn();e.classList.add('out');setTimeout(()=>e.remove(),320);});e.appendChild(b);}
- $('toasts').appendChild(e);
- setTimeout(()=>{e.classList.add('out');setTimeout(()=>e.remove(),320);},action?6000:2900);}
+function toast(m,k,action){
+ k=k||'info';const e=document.createElement('div');e.className='toast '+k;e.setAttribute('role',k==='warn'||k==='err'?'alert':'status');e.setAttribute('aria-live',k==='warn'||k==='err'?'assertive':'polite');
+ e.insertAdjacentHTML('afterbegin',ICO[k]||ICO.info);
+ const msg=document.createElement('span');msg.className='toast-msg';msg.textContent=String(m==null?'':m);e.appendChild(msg);
+ let timer=null,remaining=Math.min(10000,Math.max(3000,2200+msg.textContent.length*38+(action?1400:0))),started=0,closed=false;
+ const dismiss=()=>{if(closed)return;closed=true;if(timer)clearTimeout(timer);e.classList.add('out');setTimeout(()=>e.remove(),240);};
+ const pause=()=>{if(!timer)return;clearTimeout(timer);timer=null;remaining=Math.max(0,remaining-(Date.now()-started));};
+ const resume=()=>{if(closed||timer||document.hidden)return;started=Date.now();timer=setTimeout(dismiss,remaining);};
+ if(action){const b=document.createElement('button');b.type='button';b.className='toast-action';b.textContent=action.label;b.addEventListener('click',()=>{if(closed)return;action.fn();dismiss();});e.appendChild(b);}
+ const close=document.createElement('button');close.type='button';close.className='toast-close';close.setAttribute('aria-label','Dismiss notification');close.title='Dismiss';close.textContent='×';close.addEventListener('click',dismiss);e.appendChild(close);
+ e.addEventListener('pointerenter',pause);e.addEventListener('pointerleave',resume);e.addEventListener('focusin',pause);e.addEventListener('focusout',resume);
+ $('toasts').appendChild(e);resume();return e;
+}
+function cloneData(value){return JSON.parse(JSON.stringify(value));}
+function captureAppSnapshot(){return{state:cloneData(state),overrides:cloneData(overrides),sticky:cloneData(sticky),activeSlot,coursePickerGrade:typeof coursePickerGrade==='number'?coursePickerGrade:state.grade};}
+function restoreAppSnapshot(snapshot){
+ if(!snapshot)return;state=cloneData(snapshot.state);overrides=cloneData(snapshot.overrides||{});sticky=cloneData(snapshot.sticky||{});activeSlot=snapshot.activeSlot||null;
+ if(typeof coursePickerGrade!=='undefined')coursePickerGrade=snapshot.coursePickerGrade||state.grade;
+ buildChips();paintCourseUI();render();renderPresets();if(state.autoFit)fitZoom();
+}
+function preparePinDrop(kind,nextCourse,nextChapters,nextAlp){
+ const keys=Object.keys(overrides);if(!keys.length)return null;
+ const dropped=keys.filter(key=>{
+  if(kind==='course')return true;
+  const sl=slotMap[key];if(!sl)return true;
+  if(Array.isArray(nextChapters)&&!nextChapters.includes(sl.ch))return true;
+  if(nextAlp===true&&!state.alp&&B().alpEx.includes(sl.ch))return true;
+  if(nextAlp===true&&!state.alp&&qAlpExcluded(findAny(sl.type,overrides[key])))return true;
+  return false;
+ });
+ if(!dropped.length)return null;
+ const noun=kind==='course'?'changing the course':kind==='alp'?'turning ALP on':'changing the selected chapters';
+ const ok=confirm(`${dropped.length} pinned question${dropped.length===1?' will':'s will'} be released by ${noun}. Continue? You can undo this change afterwards.`);
+ if(!ok)return false;
+ return{snapshot:captureAppSnapshot(),keys:dropped,kind};
+}
+function clearDroppedPins(info){if(!info)return;info.keys.forEach(key=>{delete overrides[key];delete sticky[key];});}
+function notifyDroppedPins(info){if(!info)return;const n=info.keys.length;toast(`${n} pinned question${n===1?'':'s'} released.`, 'warn',{label:'Undo',fn:()=>restoreAppSnapshot(info.snapshot)});}
 function download(bytes,name,mime){const blob=new Blob([bytes],{type:mime}),url=URL.createObjectURL(blob),a=document.createElement('a');
  a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000);}
 function stamp(title,sub){$('stampTitle').textContent=title;$('stampSub').textContent=sub;
  const st=$('stamp');st.classList.remove('go');void st.offsetWidth;st.classList.add('go');}
 async function doDocx(){
- if(exporting)return;exporting=true;
+ if(exporting)return;
+ if(!activeCh().length){toast('Select at least one chapter before exporting.','warn');if(window.setPane)window.setPane('content');return;}
+ exporting=true;
  if(urduOn()&&!fontInstalled(state.urFont))toast('“'+state.urFont+'” isn’t installed on this device. Word will substitute another font unless it is installed where you open the file.','warn');
  $('busy').classList.add('on');$('topExp').disabled=true;$('btnExp').disabled=true;
  await new Promise(r=>setTimeout(r,60));
@@ -40,23 +74,26 @@ function buildContentSelection(){
 
  const tagStore=(state.questionTags||{})[course]||{};
  const tcount=(c,kind,key,id)=>{const m=((b.questionContent||{})[c]||{})[kind]||{};let n=0;Object.keys(m).forEach(q=>{if(((m[q]||{})[key]||[]).includes(id))n++;});Object.keys(tagStore).forEach(q=>{const t=tagStore[q];if(t&&(t[key]||[]).includes(id)&&!(m[q]&&(m[q][key]||[]).includes(id)))n++;});return n;};
- const cnt=(c,key,id)=>{const m=tcount(c,'mcq',key,id),s2=tcount(c,'short',key,id),l=tcount(c,'long',key,id);return `<span class="tcnt" title="MCQ · Short · Long questions tagged">${m}·${s2}·${l}</span>`;};
+ const cnt=(c,key,id)=>{const m=tcount(c,'mcq',key,id),s2=tcount(c,'short',key,id),l=tcount(c,'long',key,id);return `<span class="tcnt" aria-label="MCQ ${m}, Short ${s2}, Long ${l}" title="MCQ ${m} · Short ${s2} · Long ${l}">${m}·${s2}·${l}</span>`;};
  let totM=0,totS=0,totL=0,nCh=0,nSel=0;
 
  const chNums=b.chapters.slice().sort((x,y)=>x-y);
- const item=(c,sel,kind,key,x)=>`<label class="content-item ${state.alp&&x.alpExcluded?'is-excluded':''}" data-name="${esc(x.name.toLowerCase())}"><input type="checkbox" data-content-kind="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" ${sel[kind].includes(x.id)?'checked':''} ${state.alp&&x.alpExcluded?'disabled title="Excluded by ALP"':''}><span class="item-name">${esc(x.name)}</span>${cnt(c,key,x.id)}${x.alpExcluded?'<span class="alp-pill" title="Excluded in ALP">ALP</span>':''}<button type="button" class="alp-override" data-content-alp="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" title="Toggle ALP inclusion">${x.alpExcluded?'Allow':'Exclude'}</button></label>`;
- const block=(c,sel,kind,key,label,items)=>`<div class="tree-sub"><div class="tree-subhead"><b>${label}</b><span>${(sel[kind]||[]).length}/${items.length}</span><button class="qb" data-content-all="${kind}" data-content-ch="${c}">All</button><button class="qb" data-content-none="${kind}" data-content-ch="${c}">None</button><button class="qb" data-content-add="${kind}" data-content-ch="${c}">＋ Add</button></div>${items.length?items.map(x=>item(c,sel,kind,key,x)).join(''):'<div class="content-empty">Nothing listed for this chapter yet.</div>'}</div>`;
+ const modeOf=(c,sel)=>(((sel.topics||[]).length+(sel.exercises||[]).length)>0||(window.__topicSome||{})[c])?'some':'all';
+ const item=(c,sel,kind,key,x)=>`<label class="content-item ${state.alp&&x.alpExcluded?'is-excluded':''} ${modeOf(c,sel)==='all'?'is-all':''}" data-name="${esc(x.name.toLowerCase())}"><input type="checkbox" data-content-kind="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" ${(modeOf(c,sel)==='all'&&!(state.alp&&x.alpExcluded))||sel[kind].includes(x.id)?'checked':''} ${state.alp&&x.alpExcluded?'disabled aria-disabled="true" title="Excluded by ALP — turn ALP off to use it"':modeOf(c,sel)==='all'?'disabled':''}><span class="item-name">${esc(x.name)}</span>${cnt(c,key,x.id)}${x.alpExcluded?'<span class="alp-pill" title="Excluded in ALP">ALP</span>':''}${state.alp?'':`<button type="button" class="alp-override" data-content-alp="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" title="Mark whether this item is part of the ALP syllabus (takes effect when ALP is on)">${x.alpExcluded?'Allow in ALP':'Exclude in ALP'}</button>`}</label>`;
+ const block=(c,sel,kind,key,label,items)=>`<div class="tree-sub"><div class="tree-subhead"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#${kind==='exercises'?'i-exercise':'i-topics'}"></use></svg><b>${label}</b>${modeOf(c,sel)==='all'?`<span>all ${items.length} used</span>`:`<span>${(sel[kind]||[]).length}/${items.length}</span><button class="qb" data-content-all="${kind}" data-content-ch="${c}">Tick all</button><button class="qb" data-content-none="${kind}" data-content-ch="${c}">Untick all</button>`}<button class="qb" data-content-add="${kind}" data-content-ch="${c}">＋ Add</button></div>${items.length?items.map(x=>item(c,sel,kind,key,x)).join(''):'<div class="content-empty">Nothing listed for this chapter yet.</div>'}</div>`;
  const rowsHtml=chNums.map(c=>{
   const cat=contentConfig(c),sel=state.contentSelection[course][c]||{topics:[],exercises:[],includeUntagged:false};state.contentSelection[course][c]=sel;
-  const excluded=state.alp&&b.alpEx.includes(c),on=state.chapters.includes(c)&&!excluded,k=caps(c),picked=(sel.topics||[]).length+(sel.exercises||[]).length,hasList=cat.topics.length+cat.exercises.length>0;
+  const excluded=state.alp&&b.alpEx.includes(c),on=state.chapters.includes(c)&&!excluded,k=caps(c),picked=(sel.topics||[]).length+(sel.exercises||[]).length,hasList=cat.topics.length+cat.exercises.length>0,usable=a=>a.filter(x=>!(state.alp&&x.alpExcluded)).length,tot=usable(cat.topics)+usable(cat.exercises),word=cat.topics.length?'topics':'exercises';
   if(on){nCh++;totM+=k.m;totS+=k.s;totL+=k.l;nSel+=picked;}
-  return `<div class="pick-row ${on?'on':''} ${excluded?'excl':''}" data-ch="${c}"><button type="button" class="pick-main" data-chapter-toggle="${c}" aria-pressed="${on}" ${excluded?'disabled':''}><span class="pick-box">${on?'✓':''}</span><span class="pick-no">${c}</span><span class="pick-name">${esc(b.names[c])}</span></button><span class="tcnt" title="MCQ · Short · Long available">${k.m}·${k.s}·${k.l}</span>${hasList?`<button type="button" class="pick-topics ${picked?'has':''}" data-open-topics="${c}" ${excluded?'disabled':''}>${picked?picked+' picked':'Topics'} ›</button>`:'<span class="pick-topics none">—</span>'}</div>`;
+  return `<div class="pick-row ${on?'on':''} ${excluded?'excl':''}" data-ch="${c}"><button type="button" class="pick-main" data-chapter-toggle="${c}" aria-pressed="${on}" ${excluded?'disabled':''}><span class="pick-box">${on?'✓':''}</span><span class="pick-no">${c}</span><span class="pick-copy"><span class="pick-name">${esc(b.names[c])}</span>${excluded?'<small class="alp-reason">Excluded by ALP · outside the reduced syllabus</small>':''}</span></button><span class="tcnt" aria-label="MCQ ${k.m}, Short ${k.s}, Long ${k.l}" title="MCQ ${k.m} · Short ${k.s} · Long ${k.l}">${k.m}·${k.s}·${k.l}</span>${hasList?`<button type="button" class="pick-topics ${picked?'has':''}" data-open-topics="${c}" ${excluded?'disabled':''} title="${picked?'Only the ticked items are used. Open to change.':'Every question in this chapter can be used. Open to narrow it down.'}"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-topics"></use></svg>${picked?picked+' of '+tot+' '+word:'All '+word} ›</button>`:'<span class="pick-topics none">—</span>'}</div>`;
  }).join('');
  const dch=window.__topicCh,dcat=dch?contentConfig(+dch):null,dsel=dch?(state.contentSelection[course][dch]||{topics:[],exercises:[],includeUntagged:false}):null;
- const dlg=dch?`<dialog id="topicDlg" class="topic-dlg"><div class="dlg-head"><div><small>Chapter ${dch}</small><h3>${esc(b.names[dch])}</h3></div><button type="button" class="qb" data-dlg-close>Done</button></div><input type="search" id="contentSearch" placeholder="Find a topic…" aria-label="Find a topic"><div class="dlg-body">${dcat.topics.length||!dcat.exercises.length?block(+dch,dsel,'topics','topics','Topics',dcat.topics):''}${dcat.exercises.length?block(+dch,dsel,'exercises','exercises','Exercises',dcat.exercises):''}</div><div class="content-footer"><label class="untagged-opt"><input type="checkbox" data-content-untagged="${dch}" ${dsel.includeUntagged===true?'checked':''}><span>Also include questions without a topic</span></label><button class="qb clear-chapter" data-content-clear="${dch}">Reset</button></div></dialog>`:'';
- $('contentPick').innerHTML=`<div class="pick-sum"><b>${nCh}</b> chapters · available <b>${totM}</b> MCQ · <b>${totS}</b> short · <b>${totL}</b> long${nSel?` · <b>${nSel}</b> topics picked`:''} <button class="qb export-tags" data-content-export title="Download topic/exercise tags as JSON">Export tags</button></div><div class="pick-list">${rowsHtml}</div>${dlg}`;
+ const dword=dch&&dcat.topics.length?'topics':'exercises',dm=dch?modeOf(+dch,dsel):'all',dn=dch?(dsel.topics||[]).length+(dsel.exercises||[]).length:0,dmode=dch?`<div class="dlg-mode" role="group" aria-label="Which ${dword} to use"><button type="button" data-dlg-mode="all" class="${dm==='all'?'on':''}" aria-pressed="${dm==='all'}">Use all ${dword}</button><button type="button" data-dlg-mode="some" class="${dm==='some'?'on':''}" aria-pressed="${dm==='some'}">Choose ${dword}</button></div><p class="dlg-note" role="status">${dm==='all'?'Every question in this chapter can be used.':dn?`Only questions linked to the ${dn} ticked item${dn===1?'':'s'} are used.`:'Tick what you want. Until you tick one, every question in this chapter is used.'}</p>`:'';
+ const dlg=dch?`<dialog id="topicDlg" class="topic-dlg"><div class="dlg-head"><div><small>Chapter ${dch}</small><h3>${esc(b.names[dch])}</h3></div><button type="button" class="qb" data-dlg-close>Done</button></div>${dmode}<input type="search" id="contentSearch" placeholder="Find a topic…" aria-label="Find a topic"><div class="dlg-body">${dcat.topics.length||!dcat.exercises.length?block(+dch,dsel,'topics','topics','Topics',dcat.topics):''}${dcat.exercises.length?block(+dch,dsel,'exercises','exercises','Exercises',dcat.exercises):''}</div>${modeOf(+dch,dsel)==='some'?`<div class="content-footer"><label class="untagged-opt"><input type="checkbox" data-content-untagged="${dch}" ${dsel.includeUntagged===true?'checked':''}><span>Also include questions that have no topic</span></label></div>`:''}</dialog>`:'';
+ $('contentPick').innerHTML=`<div class="pick-sum"><b>${nCh}</b> of ${chNums.length} chapters selected · <b>${totM}</b> MCQ · <b>${totS}</b> short · <b>${totL}</b> long available${nSel?` · <b>${nSel}</b> topic/exercise filters`:''}</div>${nCh?'':'<div class="pick-empty" role="status"><b>No chapters selected yet.</b> Tick the chapters you want questions from, or use <em>Select all</em>, <em>ALP set</em> or <em>Scheme set</em> above. No questions are drawn from unselected chapters.</div>'}<div class="pick-list-head"><span>Chapter</span><span>MCQ · Short · Long</span><span></span></div><div class="pick-list">${rowsHtml}</div><details class="pick-tools"><summary>Tag tools</summary><button class="qb export-tags" data-content-export title="Download chapter topic and exercise tags as a JSON file">Export topic / exercise tags</button></details>${dlg}`;
  $('contentPick').querySelectorAll('[data-chapter-toggle]').forEach(x=>x.addEventListener('click',()=>{const chip=$('chGrid').querySelector('.chip[data-ch="'+x.dataset.chapterToggle+'"]');if(chip)chip.click();}));
- $('contentPick').querySelectorAll('[data-open-topics]').forEach(x=>x.addEventListener('click',()=>{window.__topicCh=x.dataset.openTopics;buildContentSelection();}));
+ $('contentPick').querySelectorAll('[data-open-topics]').forEach(x=>x.addEventListener('click',()=>{const c=x.dataset.openTopics;if(!state.chapters.includes(+c)){const chip=$('chGrid').querySelector('.chip[data-ch="'+c+'"]');if(chip)chip.click();}window.__topicCh=c;buildContentSelection();}));
+ $('contentPick').querySelectorAll('[data-dlg-mode]').forEach(x=>x.addEventListener('click',()=>{const c=+window.__topicCh;window.__topicSome=window.__topicSome||{};if(x.dataset.dlgMode==='all'){delete window.__topicSome[c];state.contentSelection[course][c]={topics:[],exercises:[],includeUntagged:false};markDirty();render();}else{window.__topicSome[c]=true;buildContentSelection();}}));
  const dl=$('topicDlg');if(dl){const close=()=>{window.__topicCh=null;if(dl.close)try{dl.close();}catch(e){}buildContentSelection();};dl.querySelector('[data-dlg-close]').addEventListener('click',close);dl.addEventListener('cancel',e=>{e.preventDefault();close();});dl.addEventListener('click',e=>{if(e.target===dl)close();});if(dl.showModal){try{dl.showModal();}catch(e){dl.setAttribute('open','');}}else dl.setAttribute('open','');}
  const cs=$('contentSearch');if(cs)cs.addEventListener('input',()=>{const q=cs.value.trim().toLowerCase();$('contentPick').querySelectorAll('#topicDlg .content-item').forEach(it=>{it.style.display=!q||it.dataset.name.includes(q)?'':'none';});});
  $('contentPick').querySelectorAll('[data-content-tab]').forEach(x=>x.addEventListener('click',()=>{const c=x.dataset.contentCh,kind=x.dataset.contentTab,details=x.closest('details');details.querySelectorAll('[data-content-tab]').forEach(t=>t.classList.toggle('active',t===x));details.querySelectorAll('[data-content-panel]').forEach(panel=>panel.classList.toggle('active',panel.dataset.contentPanel===kind));}));
@@ -64,7 +101,7 @@ function buildContentSelection(){
  $('contentPick').querySelectorAll('[data-content-untagged]').forEach(x=>x.addEventListener('change',()=>{state.contentSelection[course][+x.dataset.contentUntagged].includeUntagged=x.checked;markDirty();render();}));
  $('contentPick').querySelectorAll('[data-content-add]').forEach(x=>x.addEventListener('click',()=>{const label=prompt('Name this '+(x.dataset.contentAdd==='topics'?'topic':'exercise')+' in Chapter '+x.dataset.contentCh);if(!label||!label.trim())return;addContentCatalogItem(+x.dataset.contentCh,x.dataset.contentAdd,label);markDirty();render();}));
  $('contentPick').querySelector('[data-content-export]').addEventListener('click',()=>{const out={courseId:course,contentCatalog:{},questionContent:JSON.parse(JSON.stringify(b.questionContent||{}))};b.chapters.forEach(c=>{const cat=contentConfig(c);if(cat.topics.length||cat.exercises.length)out.contentCatalog[c]={topics:cat.topics,exercises:cat.exercises};});const tags=(state.questionTags||{})[course]||{};Object.keys(tags).forEach(qid=>{const q=[...b.chapters.flatMap(c=>[...(b.mcq[c]||[]),...(b.short[c]||[]),...(b.long[c]||[])])].find(x=>x.id===qid);if(!q)return;const c=String(q.ch),type=(b.mcq[c]||[]).some(x=>x.id===qid)?'mcq':(b.short[c]||[]).some(x=>x.id===qid)?'short':'long';out.questionContent[c]=out.questionContent[c]||{};out.questionContent[c][type]=out.questionContent[c][type]||{};out.questionContent[c][type][qid]=tags[qid];});download(JSON.stringify(out,null,2),course+'-content-tags.json','application/json');toast('Topic/exercise metadata exported for '+course,'ok');});
- $('contentPick').querySelectorAll('[data-content-alp]').forEach(x=>x.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const course=cid(),ch=x.dataset.contentCh,kind=x.dataset.contentAlp,id=x.dataset.contentId;state.contentExcludedOverrides=state.contentExcludedOverrides||{};state.contentExcludedOverrides[course]=state.contentExcludedOverrides[course]||{};state.contentExcludedOverrides[course][ch]=state.contentExcludedOverrides[course][ch]||{topics:{},exercises:{}};const o=state.contentExcludedOverrides[course][ch][kind],cur=contentConfig(+ch)[kind].find(it=>it.id===id);o[id]=!(cur&&cur.alpExcluded);const sel=state.contentSelection[course][ch];if(o[id])sel[kind]=sel[kind].filter(v=>v!==id);markDirty();render();}));
+ $('contentPick').querySelectorAll('[data-content-alp]').forEach(x=>x.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();if(state.alp){toast('Turn ALP off to change which topics ALP excludes.','warn');return;}const course=cid(),ch=x.dataset.contentCh,kind=x.dataset.contentAlp,id=x.dataset.contentId;state.contentExcludedOverrides=state.contentExcludedOverrides||{};state.contentExcludedOverrides[course]=state.contentExcludedOverrides[course]||{};state.contentExcludedOverrides[course][ch]=state.contentExcludedOverrides[course][ch]||{topics:{},exercises:{}};const o=state.contentExcludedOverrides[course][ch][kind],cur=contentConfig(+ch)[kind].find(it=>it.id===id);o[id]=!(cur&&cur.alpExcluded);const sel=state.contentSelection[course][ch];if(o[id])sel[kind]=sel[kind].filter(v=>v!==id);markDirty();render();}));
  $('contentPick').querySelectorAll('[data-content-all]').forEach(x=>x.addEventListener('click',()=>{const c=+x.dataset.contentCh,kind=x.dataset.contentAll,cat=contentConfig(c),sel=state.contentSelection[course][c];sel[kind]=cat[kind].filter(it=>!(state.alp&&it.alpExcluded)).map(it=>it.id);markDirty();render();}));
  $('contentPick').querySelectorAll('[data-content-none]').forEach(x=>x.addEventListener('click',()=>{state.contentSelection[course][+x.dataset.contentCh][x.dataset.contentNone]=[];markDirty();render();}));
  $('contentPick').querySelectorAll('[data-content-clear]').forEach(x=>x.addEventListener('click',()=>{state.contentSelection[course][+x.dataset.contentClear]={topics:[],exercises:[],includeUntagged:false};markDirty();render();}));
@@ -74,15 +111,16 @@ function assignQuestionTag(qid,ch,kind){const cat=contentConfig(+ch)[kind];const
 function buildChips(){
  const b=B();
  $('chGrid').innerHTML=b.chapters.slice().sort((a,b)=>a-b).map(c=>{const k=caps(c);
-  return `<div class="chip" data-ch="${c}" data-lock="${state.alp&&B().alpEx.includes(c)?'ALP':'—'}"><b>${c}</b><small>${esc(b.names[c])}</small><span class="cap">${k.m}·${k.s}·${k.l}</span></div>`;}).join('');
+  return `<button type="button" class="chip" data-ch="${c}" data-lock="${state.alp&&B().alpEx.includes(c)?'ALP':'—'}" aria-pressed="${state.chapters.includes(c)&&!(state.alp&&B().alpEx.includes(c))}"><b>${c}</b><small>${esc(b.names[c])}</small><span class="cap">${k.m}·${k.s}·${k.l}</span></button>`;}).join('');
  $('chGrid').querySelectorAll('.chip').forEach(el=>el.addEventListener('click',()=>{
   const c=+el.dataset.ch,b2=B();
   if(!b2.chapters.includes(c)){toast('Chapter '+c+' was not supplied for Class '+state.grade+'.','warn');return;}
   if(state.alp&&B().alpEx.includes(c)){toast('Chapter '+c+' — '+(b2.names[c]||'')+' is fully excluded by ALP. Turn ALP off to use it.','warn');return;}
-  const i=state.chapters.indexOf(c);
-  if(i>-1){if(activeCh().length<=1){toast('Keep at least one chapter in the paper.','warn');return;}state.chapters.splice(i,1);}
-  else state.chapters.push(c);
-  markDirty();render();}));}
+  const current=state.chapters.slice(),next=current.slice(),i=next.indexOf(c);
+  if(i>-1)next.splice(i,1);
+  else next.push(c);
+  const pinChange=preparePinDrop('chapters',null,next,state.alp);if(pinChange===false)return;
+  state.chapters=next;clearDroppedPins(pinChange);markDirty();render();notifyDroppedPins(pinChange);}));}
 function buildAttempts(){
  $('attGrid').innerHTML=Array.from({length:state.shortParts},(_,i)=>
   `<div class="attrow"><div class="al">Part ${i+1} → <em>${state.shortAttempts[i]*state.shortMark} marks</em></div>
@@ -109,7 +147,7 @@ function buildLongSrc(){
  $('longSrc').querySelectorAll('[data-long]').forEach(sel=>sel.addEventListener('change',()=>{
   state.longPick[+sel.dataset.long]=+sel.value;markDirty();render();
   toast('Q.'+(first+ +sel.dataset.long)+' will print from Chapter '+sel.value,'ok');}));}
-let coursePickerGrade=DEF.grade;const COURSE_GRADES=[...new Set(PP_COURSES.map(c=>c.classNo))].sort((a,b)=>a-b);let coursePickerGroup='all';const GROUPS=(typeof PP_GROUPS!=='undefined'&&Array.isArray(PP_GROUPS))?PP_GROUPS:[];const gradeGroups=grade=>GROUPS.filter(g=>PP_COURSES.some(c=>c.classNo===grade&&(c.groups||[]).includes(g.id)));const COURSE_SUBJECTS=grade=>PP_COURSES.filter(c=>c.classNo===grade&&(coursePickerGroup==='all'||!gradeGroups(grade).some(g=>g.id===coursePickerGroup)||(c.groups||[]).includes(coursePickerGroup))).map(c=>c.subjectId);const COURSE_CLASS_LABEL=g=>PP_COURSES.find(c=>c.classNo===g)?.classLabel||String(g);const SUBJECT_ICON={computer:'CS',maths:'∑',physics:'Φ',chemistry:'⚗',biology:'BIO'};
+let coursePickerGrade=DEF.grade;const COURSE_GRADES=[...new Set(PP_COURSES.map(c=>c.classNo))].sort((a,b)=>a-b);let coursePickerGroup='all';const GROUPS=(typeof PP_GROUPS!=='undefined'&&Array.isArray(PP_GROUPS))?PP_GROUPS:[];const gradeGroups=grade=>GROUPS.filter(g=>PP_COURSES.some(c=>c.classNo===grade&&(c.groups||[]).includes(g.id)));const COURSE_SUBJECTS=grade=>PP_COURSES.filter(c=>c.classNo===grade&&(coursePickerGroup==='all'||!gradeGroups(grade).some(g=>g.id===coursePickerGroup)||(c.groups||[]).includes(coursePickerGroup))).map(c=>c.subjectId);const COURSE_CLASS_LABEL=g=>PP_COURSES.find(c=>c.classNo===g)?.classLabel||String(g);const subjectSvg=n=>`<svg class="subject-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-sub-${n}"></use></svg>`;const SUBJECT_ICON={computer:subjectSvg('computer'),maths:subjectSvg('maths'),physics:subjectSvg('physics'),chemistry:subjectSvg('chemistry'),biology:subjectSvg('biology')};
 function buildCourseUI(){
  $('gradeCard').innerHTML=COURSE_GRADES.map(g=>`<button type="button" data-grade="${g}"><span class="grade-number">${g}</span><span class="grade-name">${GRADE_LABELS[g]}</span><span class="grade-check">✓</span></button>`).join('');
  $('gradeCard').addEventListener('click',e=>{const b=e.target.closest('[data-grade]');if(!b)return;coursePickerGrade=+b.dataset.grade;paintCourseUI();});
@@ -129,11 +167,12 @@ function paintCourseUI(){
 function setCourse(id){
  const b=BOOKS[id];if(!b||!b.hasQuestions){toast('Questions have not been added for this course yet.','info');return;}
  if(id===cid())return;
+ const pinChange=preparePinDrop('course',id,[],false);if(pinChange===false)return;
  state.grade=b.grade;state.sid=b.sid;state.klass=b.classLabel;state.subject=b.subject;state.subjectUr=b.subjectUr;
- state.chapters=b.alpCh.slice();state.schemeId=(offFor(id)||{}).id||'';state.timeObj=0;state.timeSubj=0;state.longPick={};overrides={};sticky={};activeSlot=null;
+ state.chapters=[];state.schemeId=(offFor(id)||{}).id||'';state.timeObj=0;state.timeSubj=0;state.longPick={};overrides={};sticky={};activeSlot=null;
  coursePickerGrade=b.grade;applySchemeCounts(true);state.presetId='';state.dirty=true;
  paintCourseUI();buildChips();render();renderPresets();if(state.autoFit)fitZoom();
- toast(`${b.name} · ${b.subject} course loaded`,'ok');
+ notifyDroppedPins(pinChange);toast(`${b.name} · ${b.subject} course loaded`,'ok');
 }
 
 const LOOKS=[
@@ -145,8 +184,15 @@ const LOOKS=[
 const lookActive=()=>{const l=LOOKS.find(l=>Object.keys(l.patch).every(k=>String(state[k])===String(l.patch[k])));return l?l.id:'';};
 function paintLooks(){const g=$('lookGrid');if(!g)return;const on=lookActive();g.innerHTML=LOOKS.map(l=>`<button type="button" class="look ${l.id===on?'on':''}" data-look="${l.id}" aria-pressed="${l.id===on}"><strong>${l.name}</strong><small>${l.desc}</small></button>`).join('');g.querySelectorAll('[data-look]').forEach(b=>b.addEventListener('click',()=>{const l=LOOKS.find(x=>x.id===b.dataset.look);Object.assign(state,l.patch);markDirty();syncUI();repaint();if(state.autoFit)fitZoom();toast&&toast('Look applied: '+l.name);}));}
 
+function schemeApplyNeeded(s){
+ const t=schemeTotals(s),longPrinted=s.longGroups&&s.longGroups.length?s.longGroups.reduce((n,g)=>n+g.questions.length,0):s.long.length;
+ const longAttempt=s.longGroups&&s.longGroups.length?s.longGroups.reduce((n,g)=>n+g.attempt,0):s.longAttempt;
+ const attempts=s.short.map(p=>p.attempt);
+ return state.mcqCount!==t.mcq||state.mcqMark!==s.mcqMark||state.shortParts!==t.parts||state.shortPrinted!==Math.max(2,...t.printed)||state.shortAttempts.slice(0,t.parts).join(',')!==attempts.join(',')||state.shortMark!==s.shortMark||state.longPrinted!==longPrinted||state.longAttempt!==longAttempt||state.longMark!==s.longMark||Object.keys(state.longPick||{}).length>0;
+}
 function paperChecks(){
  const out=[];if(!built)return out;
+ if(!activeCh().length)out.push({lvl:'bad',t:'No chapters selected',d:'Choose at least one chapter before building or exporting a paper.',actionLabel:'Choose chapters',pane:'content'});
  const isNa=q=>q&&String(q.id||'').startsWith('na');
  const all=[];built.mcq.forEach(q=>all.push({q,type:'MCQ'}));built.short.forEach(p=>p.items.forEach(q=>all.push({q,type:'Short'})));
  if(built.longMode==='groups')built.longGroups.forEach(g=>g.questions.forEach(qq=>qq.parts.forEach(p=>all.push({q:p,type:'Long',label:`Q.${qq.no} (${p.label})`}))));else built.long.forEach((q,i)=>all.push({q,type:'Long',label:'Q.'+(longQ0()+i)}));
@@ -156,14 +202,23 @@ function paperChecks(){
   out.push({lvl:'bad',t:`${empty.length} slot${empty.length>1?'s have':' has'} no question`,d:Object.keys(by).map(k=>`${k}: ${by[k].slice(0,6).join(', ')}${by[k].length>6?' …':''}`).join(' · ')+' — add chapters or questions for those chapters.'});}
  else out.push({lvl:'ok',t:`All ${all.length} questions are filled`,d:''});
  const mc=real.filter(x=>x.type==='MCQ'),noKey=mc.filter(x=>!(x.q.a>=0&&x.q.a<=3));
- if(state.answerKey&&noKey.length)out.push({lvl:'warn',t:`${noKey.length} of ${mc.length} MCQs have no answer key yet`,d:'The printed key shows a dash for these. Re-roll them or fill the answers in the bank.'});
- else if(!state.answerKey&&mc.length)out.push({lvl:'info',t:state.answerKey?'':'Answer key is off',d:noKey.length?`${noKey.length} of ${mc.length} MCQs in this paper have no key in the bank.`:'Turn it on in Layout if you want a key page.'});
+ if(noKey.length)out.push({lvl:'warn',t:`${noKey.length} of ${mc.length} MCQs have no answer key`,d:'These questions have no correct option recorded in the bank. The key will show a dash until the bank entry is fixed.',slot:noKey[0].q._key,actionLabel:'Go to first affected question'});
+ else if(!state.answerKey&&mc.length)out.push({lvl:'info',t:'Answer key is off',d:'Turn it on in Layout if you want a key page.'});
+ const institute=String(state.institute||'').trim(),paperTitle=String(state.title||'').trim(),paperDate=String(state.date||'').trim();
+ const headerIssues=[];
+ if(institute.toLowerCase()==='government high school, lahore')headerIssues.push('institute name is still the default “Government High School, Lahore”');
+ if(!paperTitle||/^(model question paper|model paper)$/i.test(paperTitle))headerIssues.push('test title is still the placeholder');
+ if(!paperDate||/^(date|dd[./-]mm[./-]yyyy|mm[./-]dd[./-]yyyy)$/i.test(paperDate))headerIssues.push('date is blank or still a placeholder');
+ if(headerIssues.length)out.push({lvl:'warn',t:'Check the paper header before export',d:headerIssues.join('; ')+'.',pane:'header',actionLabel:'Open Header'});
  if(state.showUrdu!==false&&typeof bilingual!=='undefined'&&bilingual){const miss=real.filter(x=>!String(x.q.ur||'').trim());if(miss.length)out.push({lvl:'warn',t:`${miss.length} question${miss.length>1?'s have':' has'} no Urdu text`,d:'They will print with an empty Urdu cell.'});}
  if(state.noDup===false)out.push({lvl:'info',t:'Duplicate questions are allowed',d:'The same question can appear twice.'});
  return out;}
 function paintReady(){const el=$('readyList');if(!el)return;const r=paperChecks(),worst=r.some(x=>x.lvl==='bad')?'bad':r.some(x=>x.lvl==='warn')?'warn':'ok';
  const icon={ok:'✓',info:'i',warn:'!',bad:'✕'};
- el.innerHTML=r.filter(x=>x.t).map(x=>`<div class="ready-item ${x.lvl}"><span class="ri">${icon[x.lvl]}</span><div><b>${esc(x.t)}</b>${x.d?`<small>${esc(x.d)}</small>`:''}</div></div>`).join('');
+ el.innerHTML=r.filter(x=>x.t).map(x=>`<div class="ready-item ${x.lvl}"><span class="ri">${icon[x.lvl]}</span><div><b>${esc(x.t)}</b>${x.d?`<small>${esc(x.d)}</small>`:''}${x.actionLabel?`<button type="button" class="ready-link" ${x.slot?`data-ready-slot="${esc(x.slot)}"`:''} ${x.pane?`data-ready-pane="${esc(x.pane)}"`:''}>${esc(x.actionLabel)} →</button>`:''}</div></div>`).join('');
+ el.onclick=e=>{const a=e.target.closest('[data-ready-slot],[data-ready-pane]');if(!a)return;if(a.dataset.readyPane){window.setPane&&window.setPane(a.dataset.readyPane);const field=a.dataset.readyPane==='header'?$('iInst'):null;if(field)field.focus({preventScroll:true});return;}
+  const slot=a.dataset.readySlot;if(!slot)return;if(window.innerWidth<=860){const stageTab=document.querySelector('#tabbar [data-tab="stage"]');if(stageTab)stageTab.click();}
+  window.setPane&&window.setPane('edit');activeSlot=slot;highlight();requestAnimationFrame(()=>{const target=sheet.querySelector(`[data-slot="${CSS.escape(slot)}"]`);if(target)target.scrollIntoView({behavior:'smooth',block:'center'});});};
  const nr=$('navReady');if(nr)nr.textContent=worst==='bad'?'Fix '+r.filter(x=>x.lvl==='bad').length+' issue(s)':worst==='warn'?'Check warnings':'Ready';const nb=document.querySelector('#nav [data-pane=library]');if(nb){nb.classList.toggle('flag-warn',worst==='warn');nb.classList.toggle('flag-bad',worst==='bad');}}
 
 function paintNav(){const set2=(id,t)=>{const e=$(id);if(e)e.textContent=t;};
@@ -171,6 +226,7 @@ function paintNav(){const set2=(id,t)=>{const e=$(id);if(e)e.textContent=t;};
  const n=state.chapters.filter(c=>!(state.alp&&b.alpEx.includes(c))).length;set2('navChapters',n+' chapter'+(n===1?'':'s'));
  set2('navMarks',plan&&plan.marks?plan.marks.total+' marks':'');}catch(e){}}
 function syncUI(){paintLooks();paintReady();paintNav();
+ {const none=!activeCh().length,ep=$('emptyPaper'),sw=$('sheetwrap');if(ep)ep.hidden=!none;if(sw)sw.classList.toggle('is-empty',none);}
  const b=B(),sch=activeScheme(),t=schemeTotals(sch);buildContentSelection();
  paintCourseUI();
  $('bookEm').textContent=b.questionCount+' questions · '+b.chapters.length+' chapters';
@@ -179,9 +235,11 @@ function syncUI(){paintLooks();paintReady();paintNav();
  $('alpSub').textContent=state.alp?'Class '+state.grade+' · '+SUBJECT_LABELS[state.sid]+' · ALP rules active':'No exclusions · free chapter choice';
  $('alpDesc').textContent=state.alp?(b.alpSummary||'ALP summary has not been added yet.'):'Every supplied chapter is selectable and the complete question bank is in play.';
  $('schSel').innerHTML=courseSchemes(cid()).map(s=>`<option value="${s.id}" ${s.id===sch.id?'selected':''}>${esc(s.name)}${s.factory?'':' ★'}</option>`).join('');
- $('schEm').textContent=sch.factory?'official':'custom';
- $('schHint').innerHTML=`<b>${t.mcq}</b> MCQ · <b>${t.parts}</b> short parts × <b>${Math.max(...t.printed)}</b> printed · <b>${sch.longGroups&&sch.longGroups.length?sch.longGroups.reduce((n,g)=>n+g.questions.length,0):sch.long.length}</b> long → <b>${t.total}</b> marks.<br>Long: ${sch.longGroups&&sch.longGroups.length?sch.longGroups.map(g=>`${esc(g.name)}: ${g.questions.length} printed, attempt ${g.attempt}; parts ${g.questions[0].parts.map(p=>`(${p.label}) ${p.marks} marks`).join(' + ')}`).join(' · '):sch.long.map((a,i)=>'Q'+(2+t.parts+i)+' <u>Ch '+a.join(' or ')+'</u>').join(' · ')}`;
+ $('schEm').textContent=sch.factory?'Official':'Custom';$('schActiveName').textContent=sch.name;
+ const applyNeeded=schemeApplyNeeded(sch);$('schApply').disabled=!applyNeeded;$('schApply').textContent=applyNeeded?'Apply scheme counts':'Counts already match';$('schApply').classList.toggle('grn',applyNeeded);
  $('schDel').disabled=sch.factory;$('schEdit').textContent=sch.factory?'View / copy':'Edit';
+ $('schDelReason').textContent=sch.factory?'Official schemes are built in and cannot be deleted. Duplicate one to make an editable copy.':'Delete permanently removes this custom scheme; your current paper counts stay as they are until changed.';
+ $('schHint').innerHTML=`<b>${t.mcq}</b> MCQ · <b>${t.parts}</b> short parts × <b>${Math.max(...t.printed)}</b> printed · <b>${sch.longGroups&&sch.longGroups.length?sch.longGroups.reduce((n,g)=>n+g.questions.length,0):sch.long.length}</b> long → <b>${t.total}</b> marks.<br>Long: ${sch.longGroups&&sch.longGroups.length?sch.longGroups.map(g=>`${esc(g.name)}: ${g.questions.length} printed, attempt ${g.attempt}; parts ${g.questions[0].parts.map(p=>`(${p.label}) ${p.marks} marks`).join(' + ')}`).join(' · '):sch.long.map((a,i)=>'Q'+(2+t.parts+i)+' <u>Ch '+a.join(' or ')+'</u>').join(' · ')}`;
  buildContentSelection();
  $('chGrid').querySelectorAll('.chip').forEach(el=>{const c=+el.dataset.ch,has=b.chapters.includes(c),k=has?caps(c):{m:0,s:0,l:0};
   el.classList.toggle('on',has&&state.chapters.includes(c)&&!(state.alp&&B().alpEx.includes(c)));
@@ -271,14 +329,15 @@ function setTheme(t){
  $('themeBtn').title=dark?'Switch to light mode':'Switch to dark mode';
  const meta=document.querySelector('meta[name=theme-color]');if(meta)meta.setAttribute('content',dark?'#05091a':'#f8f4ea');}
 $('themeBtn').addEventListener('click',()=>{const cur=document.documentElement.getAttribute('data-theme');
- setTheme(cur==='dark'?'light':'dark');toast(cur==='dark'?'Light mode — the paper stays print-white':'Dark mode restored','ok');});
+ setTheme(cur==='dark'?'light':'dark');toast(cur==='dark'?'Light mode — the paper stays print-white':'Dark mode on','ok');});
 
 /* ══════════ WIRING ══════════ */
 $('alpCard').addEventListener('click',()=>{
- state.alp=!state.alp;
- if(state.alp){state.chapters=state.chapters.filter(c=>!B().alpEx.includes(c));const cc=(state.contentSelection||{})[cid()]||{};Object.keys(cc).forEach(ch=>{const cat=contentConfig(+ch),sel=cc[ch];sel.topics=(sel.topics||[]).filter(id=>!cat.topics.some(x=>x.id===id&&x.alpExcluded));sel.exercises=(sel.exercises||[]).filter(id=>!cat.exercises.some(x=>x.id===id&&x.alpExcluded));});}
- if(!state.chapters.length)state.chapters=[1];
- markDirty();buildChips();render();
+ let nextChapters;const nextAlp=!state.alp;nextChapters=nextAlp?state.chapters.filter(c=>!B().alpEx.includes(c)):state.chapters.slice();
+ const pinChange=preparePinDrop('alp',null,nextChapters,nextAlp);if(pinChange===false)return;
+ state.alp=nextAlp;state.chapters=nextChapters;
+ if(state.alp){const cc=(state.contentSelection||{})[cid()]||{};Object.keys(cc).forEach(ch=>{const cat=contentConfig(+ch),sel=cc[ch];sel.topics=(sel.topics||[]).filter(id=>!cat.topics.some(x=>x.id===id&&x.alpExcluded));sel.exercises=(sel.exercises||[]).filter(id=>!cat.exercises.some(x=>x.id===id&&x.alpExcluded));});}
+ clearDroppedPins(pinChange);markDirty();buildChips();render();notifyDroppedPins(pinChange);
  toast(state.alp?'ALP on — excluded chapters and topics withheld.':'ALP off — full textbook bank unlocked.',state.alp?'ok':'warn');});
 $('schSel').addEventListener('change',e=>useScheme(e.target.value));
 $('schApply').addEventListener('click',()=>applySchemeCounts(false));
@@ -308,12 +367,13 @@ $('schFile').addEventListener('change',e=>{const f=e.target.files&&e.target.file
  }catch(err){toast('That file is not a Paper Press scheme export.','err');}};
  r.onerror=()=>toast('Could not read that file.','err');r.readAsText(f);e.target.value='';});
 document.querySelectorAll('.qb[data-q]').forEach(b=>b.addEventListener('click',()=>{
- const q=b.dataset.q,bk=B();
- if(q==='all')state.chapters=(state.alp?bk.alpCh:bk.chapters).slice();
- else if(q==='alp')state.chapters=bk.alpCh.slice();
- else state.chapters=schemeChapters(activeScheme()).filter(c=>bk.chapters.includes(c)&&!(state.alp&&B().alpEx.includes(c)));
- if(!state.chapters.length)state.chapters=[bk.alpCh[0]];
- markDirty();buildChips();render();}));
+ const q=b.dataset.q,bk=B();let next;
+ if(q==='none')next=[];
+ else if(q==='all')next=(state.alp?bk.alpCh:bk.chapters).slice();
+ else if(q==='alp')next=bk.alpCh.slice();
+ else next=schemeChapters(activeScheme()).filter(c=>bk.chapters.includes(c)&&!(state.alp&&B().alpEx.includes(c)));
+ const pinChange=preparePinDrop('chapters',null,next,state.alp);if(pinChange===false)return;
+ state.chapters=next;clearDroppedPins(pinChange);markDirty();buildChips();render();notifyDroppedPins(pinChange);}));
 $('selMcqMark').addEventListener('change',e=>{state.mcqMark=+e.target.value;markDirty();render();});
 $('selShortMark').addEventListener('change',e=>{state.shortMark=+e.target.value;markDirty();render();});
 $('selLongMark').addEventListener('change',e=>{state.longMark=+e.target.value;markDirty();render();});
@@ -369,8 +429,9 @@ $('logoFile').addEventListener('change',e=>{const f=e.target.files&&e.target.fil
 $('logoClear').addEventListener('click',()=>{if(!state.logo)return;state.logo='';state.logoName='';logoPNG=null;markDirty();render();toast('Logo removed','info');});
 $('btnUnpinAll').addEventListener('click',()=>{const n=Object.keys(overrides).length;
  if(!n){toast('Nothing is pinned.','warn');return;}
- Object.keys(overrides).forEach(k=>{sticky[k]=overrides[k];delete overrides[k];});
- markDirty();render();toast(n+' pin'+(n>1?'s':'')+' released','info');});
+ if(!confirm(`Release all ${n} pinned question${n===1?'':'s'}? You can undo this afterwards.`))return;
+ const snapshot=captureAppSnapshot();overrides={};sticky={};markDirty();render();
+ toast(n+' pin'+(n>1?'s':'')+' released','warn',{label:'Undo',fn:()=>restoreAppSnapshot(snapshot)});});
 $('ledger').addEventListener('click',e=>{const b=e.target.closest('[data-unpin]');if(!b)return;
  const k=b.dataset.unpin;sticky[k]=overrides[k];delete overrides[k];markDirty();render();toast('Pin released','info');});
 function doShuffle(){state.seed=state.seed%99+1;sticky={};
@@ -388,8 +449,13 @@ $('btnDoc').addEventListener('click',doDoc);
 $('btnPrint').addEventListener('click',()=>{recordHistory();setTimeout(()=>window.print(),120);});
 $('btnFit').addEventListener('click',fitZoom);
 $('btn100').addEventListener('click',()=>{state.zoom=100;state.autoFit=false;syncUI();applyZoom();});
-$('btnReset').addEventListener('click',()=>{const keep={contentCatalogCustom:state.contentCatalogCustom,contentExcludedOverrides:state.contentExcludedOverrides,questionTags:state.questionTags};state=JSON.parse(JSON.stringify(DEF));Object.assign(state,keep);overrides={};sticky={};activeSlot=null;
- buildChips();render();fitZoom();toast('Paper reset — your schemes and presets are untouched.','info');});
+$('btnReset').addEventListener('click',()=>{
+ if(!confirm('Reset the current paper to its defaults? This clears its settings and pinned questions. You can undo the reset from the notification afterwards.'))return;
+ const snapshot=captureAppSnapshot(),keep={contentCatalogCustom:state.contentCatalogCustom,contentExcludedOverrides:state.contentExcludedOverrides,questionTags:state.questionTags};
+ state=cloneData(DEF);Object.assign(state,keep);overrides={};sticky={};activeSlot=null;coursePickerGrade=state.grade;
+ buildChips();paintCourseUI();render();fitZoom();
+ toast('Paper reset — your schemes and presets are untouched.','warn',{label:'Undo',fn:()=>restoreAppSnapshot(snapshot)});
+ });
 $('btnSavePreset').addEventListener('click',()=>openPresetForm(null));
 $('preSearch').addEventListener('input',e=>{preQuery=e.target.value;renderPresets();});
 $('preSort').addEventListener('change',e=>{preSort=e.target.value;renderPresets();});
@@ -460,19 +526,31 @@ $('btnUndo').addEventListener('click',()=>histGo(-1));$('btnRedo').addEventListe
 document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)return;const k=e.key.toLowerCase();if(k!=='z'&&k!=='y')return;const t=e.target;
  if(t&&(t.tagName==='TEXTAREA'||t.isContentEditable||(t.tagName==='INPUT'&&!['range','checkbox','button'].includes(t.type))))return;e.preventDefault();histGo(k==='y'||e.shiftKey?1:-1);});
 /* ══════════ COLLAPSIBLE RAIL GROUPS ══════════ */
-(function(){const GK='pp.groups.v2',gs=[...document.querySelectorAll('.rail .grp')];let open=LS.get(GK,null)||LS.get('pp.groups.v1',null);
+(function(){const GK='pp.groups.v3',gs=[...document.querySelectorAll('.rail .grp')];let open=LS.get(GK,null)||LS.get('pp.groups.v1',null);
  const nm=g=>[...g.querySelector('h3').childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join('').trim();
- if(!open){open={};gs.forEach(g=>open[nm(g)]=!['Bold Emphasis','Type Sizes & Faces','Table & Page','Question Editor'].includes(nm(g)));}
+ if(!open){open={};gs.forEach(g=>open[nm(g)]=!['Bold Emphasis','Type Sizes & Faces','Table & Page'].includes(nm(g)));}
  const apply=(g,on)=>{g.classList.toggle('closed',!on);g.querySelector('h3').setAttribute('aria-expanded',on);open[nm(g)]=on;};
  gs.forEach(g=>{const h=g.querySelector('h3');h.setAttribute('role','button');h.tabIndex=0;
   const tog=()=>{apply(g,g.classList.contains('closed'));LS.set(GK,open);};
   h.addEventListener('click',tog);h.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();tog();}});apply(g,open[nm(g)]!==false);});
- const all=on=>{gs.forEach(g=>apply(g,on));LS.set(GK,open);};
+ const all=on=>{const p=document.querySelector('.pane[data-pane="'+document.body.dataset.pane+'"]'),targets=p?[...p.querySelectorAll('.grp')]:[];targets.forEach(g=>apply(g,on));LS.set(GK,open);};
  $('grpAll').addEventListener('click',()=>all(true));$('grpNone').addEventListener('click',()=>all(false));})();
-/* ══════════ SETTINGS SECTIONS (icon navigation) & BLUEPRINT PANEL ══════════ */
-(function(){const nav=$('nav'),T={course:'1 · Course',content:'2 · Chapters',structure:'3 · Marks and counts',header:'Header',layout:'Look and layout',edit:'Review and pin',library:'Export and library'},ORDER=Object.keys(T);
- const set=p=>{if(p==='paper')p='course';if(!T[p])p='course';const mr=document.getElementById('navMore');if(mr&&['header','layout','edit'].includes(p))mr.open=true;document.body.dataset.pane=p;$('paneTitle').textContent=T[p];nav.querySelectorAll('button').forEach(b=>{const on=b.dataset.pane===p;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false');});LS.set('pp.pane',p);const ps=document.querySelector('#rail .panes');if(ps)ps.scrollTop=0;};
- nav.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>set(b.dataset.pane)));window.setPane=set;document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('[data-go]');if(g)set(g.dataset.go);});set(LS.get('pp.pane','course'));
+/* ══════════ SETTINGS SECTIONS (accessible step tabs) & BLUEPRINT PANEL ══════════ */
+(function(){const nav=$('nav'),T={course:'Course',content:'Chapters',structure:'Marks',header:'Header',layout:'Header · Layout',edit:'Review',library:'Export'};
+ const tabs=[...nav.querySelectorAll('[role="tab"][data-pane]')];
+ const set=p=>{
+  if(p==='paper')p='course';if(!T[p])p='course';
+  const tabKey=p==='layout'?'header':p;document.body.dataset.pane=p;$('paneTitle').textContent=T[p];
+  tabs.forEach(b=>{const on=b.dataset.pane===tabKey;b.classList.toggle('on',on);b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;});
+  const railTools=document.querySelector('.railtools'),pane=document.querySelector('.pane[data-pane="'+p+'"]'),groupCount=pane?pane.querySelectorAll('.grp').length:0;
+  if(railTools)railTools.style.display=groupCount>1?'flex':'none';
+  const stepTop=$('stepNavTop'),stepSource=pane&&pane.querySelector('.stepnav');
+  if(stepTop){stepTop.innerHTML=stepSource?stepSource.innerHTML:'';stepTop.hidden=!stepSource;stepTop.setAttribute('aria-label',T[p]+' step navigation');}
+  LS.set('pp.pane',p);const ps=document.querySelector('#rail .panes');if(ps)ps.scrollTop=0;
+ };
+ tabs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.pane)));
+ nav.addEventListener('keydown',e=>{if(!['ArrowRight','ArrowLeft','Home','End'].includes(e.key))return;e.preventDefault();const cur=Math.max(0,tabs.indexOf(document.activeElement));const next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(cur+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;tabs[next].focus();set(tabs[next].dataset.pane);});
+ window.setPane=set;document.addEventListener('click',e=>{const g=e.target.closest&&e.target.closest('[data-go]');if(g)set(g.dataset.go);});set(LS.get('pp.pane','course'));
  const bp=$('btnBP'),apply=on=>{document.body.classList.toggle('bp-open',on);bp.classList.toggle('on',on);bp.setAttribute('aria-pressed',on);LS.set('pp.bp',on);setTimeout(()=>{if(state.autoFit)fitZoom();},80);};
  bp.addEventListener('click',()=>apply(!document.body.classList.contains('bp-open')));$('btnBPClose').addEventListener('click',()=>apply(false));
  apply(LS.get('pp.bp',window.innerWidth>=1760));})();

@@ -24,7 +24,7 @@ function schemeChecks(grade,expected){
 schemeChecks(11,{basis:'stated',alp:[1,2,3,4,5,6,7,8,9],excluded:[],rules:7});
 schemeChecks(12,{basis:'inferred',alp:[1,2,3,4,6,7,8,9],excluded:[5],rules:9});
 const g11=load(11).raw,g12=load(12).raw;
-const interfaceSource=fs.readFileSync(path.join(__dirname,'..','app-interface.js'),'utf8');
+const interfaceSource=fs.readFileSync(path.join(__dirname,'..','src/app/app-interface.js'),'utf8');
 check('11th MCQ chapter spread matches PECTAA',JSON.stringify(g11.patterns[0].mcq)==JSON.stringify({'1':3,'2':1,'3':1,'4':1,'5':2,'6':1,'7':2,'8':2,'9':2}));
 check('11th short and long chapter allocations match PECTAA',JSON.stringify(g11.patterns[0].short)==JSON.stringify([{ch:{'1':4,'2':3,'8':2},attempt:6},{ch:{'3':3,'6':4,'7':2},attempt:6},{ch:{'4':3,'5':3,'9':3},attempt:6}])&&JSON.stringify(g11.patterns[0].long)==='[[2],[3],[4],[5],[7]]');
 check('12th MCQ chapter spread matches PECTAA',JSON.stringify(g12.patterns[0].mcq)==JSON.stringify({'1':2,'2':3,'3':2,'4':2,'6':2,'7':2,'8':1,'9':1}));

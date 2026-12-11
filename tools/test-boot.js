@@ -16,12 +16,15 @@ server.listen(0, '127.0.0.1', async () => {
     beforeParse(w) { w.fetch = (u, o) => fetch(new URL(u, base), o); w.TextEncoder = TextEncoder; w.TextDecoder = TextDecoder;
       w.HTMLCanvasElement.prototype.getContext = () => noop; w.HTMLCanvasElement.prototype.toDataURL = () => PNG1; } });
   const w = dom.window; let ok = false;
-  for (let i = 0; i < 60 && !ok; i++) { await new Promise((r) => setTimeout(r, 100)); const s = w.document.getElementById('sheet'); ok = !!(s && s.textContent.length > 500); }
+  for (let i = 0; i < 60 && !ok; i++) { await new Promise((r) => setTimeout(r, 100)); const s = w.document.getElementById('sheet'); ok = !!(s && s.textContent.length > 200 && /Paper CS-09/.test(s.textContent)); }
   const title = ok ? w.document.getElementById('tMarks').textContent : '';
   let pickerOK = false;
   if (ok) {
     const grades = w.document.querySelectorAll('#gradeCard [data-grade]'), courses = w.document.querySelectorAll('#courseGrid [data-course]');
-    pickerOK = grades.length === 4 && courses.length === 5 && [...courses].filter(b => !b.disabled).length === 1;
+    pickerOK = grades.length === 4 && courses.length === 5 && [...courses].filter(b => !b.disabled).length >= 1;
+    /* v50.3.0: a fresh paper starts with zero chapters selected and explains how to continue. */
+    const banner = w.document.getElementById('emptyPaper'), pickEmpty = w.document.querySelector('#contentPick .pick-empty'), nav = w.document.getElementById('chEm');
+    pickerOK = pickerOK && !!banner && !banner.hidden && !!pickEmpty && /^0 \//.test((nav && nav.textContent) || '');
     const g10 = w.document.querySelector('#gradeCard [data-grade=\"10\"]');
     if (g10) g10.click();
     const c10 = w.document.querySelector('#courseGrid [data-course=\"10-computer\"]');
@@ -31,5 +34,5 @@ server.listen(0, '127.0.0.1', async () => {
   server.close();
   if (!ok) { console.error('FAIL: the app did not render a paper after boot.', errs.slice(0, 3).join(' | '), (w.document.body.textContent || '').slice(0, 200)); process.exit(1); }
   if (!pickerOK) { console.error('FAIL: course picker did not expose four grades, the five subject slots, or load Class 10 Computer.'); process.exit(1); }
-  console.log(`boot OK — 20-course picker loaded and Class 10 Computer rendered (${title} marks on initial paper)`); process.exit(0);
+  console.log(`boot OK — course picker loaded, zero-chapter default shown and Class 10 Computer rendered (${title} marks on initial paper)`); process.exit(0);
 });
