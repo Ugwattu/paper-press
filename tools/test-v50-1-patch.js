@@ -21,7 +21,7 @@ const tests=[
  ['generated bundle has no incorrect 900px page-count fallback',!/offsetHeight\s*\|\|\s*900/.test(bundle)],
  ['logo preview clips oversized source images inside its thumbnail',css.includes('.logothumb{')&&css.includes('overflow:hidden')&&css.includes('.logothumb img{display:block;width:100%;height:100%')&&css.includes('object-fit:contain')],
  ['active Back/Next controls are pinned at the top of the setup pane',html.includes('id="stepNavTop"')&&iface.includes('stepTop.innerHTML=stepSource?stepSource.innerHTML')&&css.includes('.stepnav-sticky{position:sticky;top:0')&&css.includes('.pane .stepnav{display:none!important}')],
- ['offline precache matches the v50.4.0 app build',precache.build==='v50.4.0'&&runtime.includes("APP_BUILD='v50.4.0 · 2026-12-11'")] 
+ ['offline precache matches the v50.5.0 app build',precache.build==='v50.5.0'&&runtime.includes("APP_BUILD='v50.5.0 · 2026-12-11'")] 
 ];
 for(const [name,ok] of tests){console.log((ok?'PASS ':'FAIL ')+name);if(!ok)process.exitCode=1;}
-console.log(`${tests.filter(x=>x[1]).length}/${tests.length} v50.4.0 patch checks passed`);
+console.log(`${tests.filter(x=>x[1]).length}/${tests.length} v50.5.0 patch checks passed`);

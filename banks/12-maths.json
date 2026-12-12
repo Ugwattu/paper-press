@@ -20987,7 +20987,8 @@
     },
     {
      "id": "ex8-4",
-     "name": "Exercise 8.4 with Example"
+     "name": "Exercise 8.4 with Example",
+     "alpExcluded": true
     }
    ]
   },

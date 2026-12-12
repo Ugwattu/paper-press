@@ -542,30 +542,6 @@
      "id": "q-fb7ac8ff9192ab"
     },
     {
-     "question": "Which of the following is an example of a digital signal?",
-     "questionUr": "مندرجہ ذیل میں سے ڈیجیٹل سگنل کی مثال ہے؟",
-     "options": [
-      {
-       "en": "A radio wave",
-       "ur": "ریڈیو کی لہر"
-      },
-      {
-       "en": "A sound wave",
-       "ur": "آواز کی لہر"
-      },
-      {
-       "en": "A temperature sensor",
-       "ur": "درجہ حرارت کا سینسر"
-      },
-      {
-       "en": "A binary code",
-       "ur": "ایک بائنری کوڈ"
-      }
-     ],
-     "answer": "D",
-     "id": "q-a39515102c9528"
-    },
-    {
      "question": "What is the two's complement of the binary number 0110?",
      "questionUr": "بائنری نمبر 0110 کا Two's کمپلیمنٹ کیا ہے؟",
      "options": [
@@ -1358,30 +1334,6 @@
      "id": "q-04881d97ade835"
     },
     {
-     "question": "The purpose of a binary search algorithm is:",
-     "questionUr": "بائنری سرچ الگورتھم کا مقصد کیا ہے؟",
-     "options": [
-      {
-       "en": "To sort data.",
-       "ur": "ڈیٹا کو ترتیب دینا"
-      },
-      {
-       "en": "To find an item in a sorted list.",
-       "ur": "سورٹ لسٹ میں چیز کو تلاش کرنا"
-      },
-      {
-       "en": "To merge two lists.",
-       "ur": "دو فہرستوں کو مرج کرنا"
-      },
-      {
-       "en": "To delete an item from a list.",
-       "ur": "فہرست سے کسی آئٹم کو ڈیلیٹ کرنا"
-      }
-     ],
-     "answer": "B",
-     "id": "q-17697f2a4adfdd"
-    },
-    {
      "question": "What is the result of the binary operation 1101 - 101?",
      "questionUr": "بائنری آپریشن 1101 – 101 کا نتیجہ کیا ہے؟",
      "options": [
@@ -1836,30 +1788,6 @@
      ],
      "answer": "D",
      "id": "q-1f6ee91be21782"
-    },
-    {
-     "question": "Which of the following is a common symptom of a hardware failure?",
-     "questionUr": "ہارڈ وئیر کی خرابی کی عام علامت کون سی ہے؟",
-     "options": [
-      {
-       "en": "Slow software performance",
-       "ur": "سافٹ وئیر کی کارکردگی کا سست ہونا"
-      },
-      {
-       "en": "Frequent system crashes",
-       "ur": "بار بار سسٹم کریش ہونا"
-      },
-      {
-       "en": "Unresponsive applications",
-       "ur": "ایپلی کیشنز کا غیر جوابی ہونا"
-      },
-      {
-       "en": "All of the above",
-       "ur": "مذکورہ تمام"
-      }
-     ],
-     "answer": "D",
-     "id": "q-3daff99de34b69"
     },
     {
      "question": "What is the binary equivalent of the decimal number 85?",
@@ -2436,30 +2364,6 @@
      ],
      "answer": "B",
      "id": "q-5e80bd3ae21b33"
-    },
-    {
-     "question": "Which of the following is not a valid application of the Distributive Law?",
-     "questionUr": "مندرجہ ذیل میں سے کونسا تقسیمی قانون کا درست اطلاق نہیں ہے؟",
-     "options": [
-      {
-       "en": "A. (B + C) = (A. B) + (A. C)",
-       "ur": "A. (B + C) = (A. B) + (A. C)"
-      },
-      {
-       "en": "A. (B + C) = (A + B). (A + C)",
-       "ur": "A. (B + C) = (A + B). (A + C)"
-      },
-      {
-       "en": "A + (B. C) = (A + B). (A + C)",
-       "ur": "A + (B. C) = (A + B). (A + C)"
-      },
-      {
-       "en": "(A. B) * (A + C) = A. B + A. C",
-       "ur": "(A. B) * (A + C) = A. B + A. C"
-      }
-     ],
-     "answer": "B",
-     "id": "q-41426263bf69ce"
     },
     {
      "question": "What is the base of the octal system?",
@@ -3184,6 +3088,342 @@
      "answer": "D",
      "alpExcluded": true,
      "id": "q-71813d70b96953"
+    },
+    {
+     "question": "An example of a simple system is:",
+     "questionUr": "سادہ سسٹم کی ایک مثال ہے:",
+     "options": [
+      {
+       "en": "A human body",
+       "ur": "انسانی جسم"
+      },
+      {
+       "en": "A computer network",
+       "ur": "کمپیوٹر نیٹ ورک"
+      },
+      {
+       "en": "A thermostat regulating temperature",
+       "ur": "ایک تھرموسٹیٹ جو درجہ حرارت کو منظم کرتا ہے"
+      },
+      {
+       "en": "The Internet",
+       "ur": "انٹرنیٹ"
+      }
+     ],
+     "answer": "C",
+     "id": "q-2618b7e7d23f91"
+    },
+    {
+     "question": "One of the fundamental concepts of any system is:",
+     "questionUr": "کسی بھی سسٹم کے بنیادی تصورات میں سے ایک ہے:",
+     "options": [
+      {
+       "en": "Its size",
+       "ur": "اس کا سائز"
+      },
+      {
+       "en": "Its objective",
+       "ur": "اس کا مقصد"
+      },
+      {
+       "en": "Its age",
+       "ur": "اس کی عمر"
+      },
+      {
+       "en": "Its price",
+       "ur": "اس کی قیمت"
+      }
+     ],
+     "answer": "B",
+     "id": "q-221a938bd0563c"
+    },
+    {
+     "question": "Which is NOT a component of a system bus?",
+     "questionUr": "مندرجہ ذیل میں سے کون سا سسٹم بس کا جزو نہیں ہے؟",
+     "options": [
+      {
+       "en": "Data Bus",
+       "ur": "ڈیٹا بس"
+      },
+      {
+       "en": "Address Bus",
+       "ur": "ایڈریس بس"
+      },
+      {
+       "en": "Arithmetic Logic Unit (ALU)",
+       "ur": "ریاضیاتی منطق یونٹ (ALU)"
+      },
+      {
+       "en": "Control Bus",
+       "ur": "کنٹرول بس"
+      }
+     ],
+     "answer": "C",
+     "id": "q-24e8649f5c0803"
+    },
+    {
+     "question": "The Program Counter (PC) is responsible for:",
+     "questionUr": "وان نیومین آرکیٹیکچر میں پروگرام کاؤنٹر (PC) اس کے لیے ذمہ دار ہے:",
+     "options": [
+      {
+       "en": "Executing arithmetic and logical operations.",
+       "ur": "ریاضی اور منطقی کارروائیاں انجام دینا"
+      },
+      {
+       "en": "Decoding instructions.",
+       "ur": "ڈیکوڈ نگ ہدایات"
+      },
+      {
+       "en": "Storing the address of the next instruction to be fetched.",
+       "ur": "آنے والی اگلی ہدایت کا پتہ محفوظ کرنا"
+      },
+      {
+       "en": "Managing data transmission.",
+       "ur": "ڈیٹا ٹرانسمیشن کا انتظام کرنا"
+      }
+     ],
+     "answer": "C",
+     "id": "q-3d0d4293ae078f"
+    },
+    {
+     "question": "Which of the following is NOT an example of a system?",
+     "questionUr": "مندرجہ ذیل میں سے کون سا سسٹم کی مثال نہیں ہے؟",
+     "options": [
+      {
+       "en": "A car",
+       "ur": "گاڑی"
+      },
+      {
+       "en": "A human body",
+       "ur": "انسانی جسم"
+      },
+      {
+       "en": "A single cell",
+       "ur": "سنگل سیل"
+      },
+      {
+       "en": "A computer network",
+       "ur": "کمپیوٹر نیٹ ورک"
+      }
+     ],
+     "answer": "",
+     "id": "q-e6ff7ebffc5843"
+    },
+    {
+     "question": "1 Gigabyte (GB) = ________",
+     "questionUr": "1 گیگا بائٹ (GB) = ________",
+     "options": [
+      {
+       "en": "1024 Bytes",
+       "ur": "1024 بائٹس"
+      },
+      {
+       "en": "1024 Mega bytes",
+       "ur": "1024 میگا بائٹس"
+      },
+      {
+       "en": "1024 Kilobytes",
+       "ur": "1024 کلو بائٹس"
+      },
+      {
+       "en": "1024 Petabytes",
+       "ur": "1024 پیٹا بائٹس"
+      }
+     ],
+     "answer": "B",
+     "id": "q-0c13077953bc8a"
+    },
+    {
+     "question": "What is a system?",
+     "questionUr": "سسٹم کیا ہے؟",
+     "options": [
+      {
+       "en": "A collection of unrelated components.",
+       "ur": "غیر متعلقہ اجزا کا مجموعہ۔"
+      },
+      {
+       "en": "A complex machine that performs a specific task.",
+       "ur": "ایک پیچیدہ مشین جو ایک مخصوص کام انجام دیتی ہے۔"
+      },
+      {
+       "en": "An organized set of independent parts that work together to achieve a common goal.",
+       "ur": "اجزا کا ایک منظم مجموعہ جو مشترکہ مقصد کے حصول کے لیے مل کر کام کرتا ہے۔"
+      },
+      {
+       "en": "A naturally occurring phenomenon that exhibits specific characteristics.",
+       "ur": "ایک قدرتی طور پر واقع ہونے والا رجحان جو مخصوص خصوصیات کو ظاہر کرتا ہے۔"
+      }
+     ],
+     "answer": "C",
+     "id": "q-494231bdfa9ccd"
+    },
+    {
+     "question": "What was the significance of the creeper program in 1971?",
+     "questionUr": "1971 میں کریپر پروگرام کی اہمیت کیا تھی؟",
+     "options": [
+      {
+       "en": "First word processor",
+       "ur": "پہلا ورڈ پروسیسر"
+      },
+      {
+       "en": "First operating system",
+       "ur": "پہلا آپریٹنگ سسٹم"
+      },
+      {
+       "en": "First experimental self-replicating program",
+       "ur": "پہلا تجرباتی خود کو نقل کرنے والا پروگرام"
+      },
+      {
+       "en": "First web browser",
+       "ur": "پہلا ویب براؤزر"
+      }
+     ],
+     "answer": "C",
+     "id": "q-495fea1e835db9"
+    },
+    {
+     "question": "What is the significance of the idea of a system?",
+     "questionUr": "سسٹم آئیڈیاز کی کیا اہمیت ہے؟",
+     "options": [
+      {
+       "en": "It helps us to understand the functioning of individual components.",
+       "ur": "اس سے ہمیں انفرادی اجزا کے کام کاج کو سمجھنے میں مدد ملتی ہے۔"
+      },
+      {
+       "en": "It simplifies the analysis of complex phenomena.",
+       "ur": "یہ پیچیدہ کام کے تجزیے کو آسان بناتا ہے۔"
+      },
+      {
+       "en": "It provides a framework for studying the interactions between different elements.",
+       "ur": "یہ مختلف عناصر کے درمیان تعاملات کا مطالعہ کرنے کے لیے ایک فریم ورک فراہم کرتا ہے۔"
+      },
+      {
+       "en": "All of the above.",
+       "ur": "مذکورہ تمام"
+      }
+     ],
+     "answer": "D",
+     "id": "q-3d38b71706d3aa"
+    },
+    {
+     "question": "Which best describes the fetch-decode-execute cycle?",
+     "questionUr": "مندرجہ ذیل میں سے کون fetch-decode-execute-cycle کو بہترین طریقے سے بیان کرتا ہے؟",
+     "options": [
+      {
+       "en": "The process of storing data in memory.",
+       "ur": "میموری میں ڈیٹا کو محفوظ کرنے کا عمل۔"
+      },
+      {
+       "en": "The sequence of operations that the CPU performs to execute instructions.",
+       "ur": "پروسیس کا وہ سلسلہ جو سی پی یو ہدایات پر عمل درآمد کے لیے انجام دیتا ہے۔"
+      },
+      {
+       "en": "The method of transferring data between devices.",
+       "ur": "آلات کے درمیان ڈیٹا کی منتقلی کا طریقہ۔"
+      },
+      {
+       "en": "The way a computer communicates with peripheral devices.",
+       "ur": "کمپیوٹر کس طرح سے پیریفرل آلات کے ساتھ بات چیت کرتا ہے۔"
+      }
+     ],
+     "answer": "B",
+     "id": "q-3dbc0f0f0a57ce"
+    },
+    {
+     "question": "The CPU is responsible for:",
+     "questionUr": "سی پی یو (سینٹرل پروسیسنگ یونٹ) کی ذمہ داری ہے:",
+     "options": [
+      {
+       "en": "Storing data and instructions.",
+       "ur": "ڈیٹا اور ہدایات کو محفوظ کرنا۔"
+      },
+      {
+       "en": "Executing instructions and performing calculations.",
+       "ur": "ہدایات پر عمل کرنا اور حسابات انجام دینا۔"
+      },
+      {
+       "en": "Receiving input and displaying output.",
+       "ur": "ان پٹ وصول کرنا اور آؤٹ پٹ دکھانا۔"
+      },
+      {
+       "en": "Managing the flow of data between different components.",
+       "ur": "مختلف اجزا کے درمیان ڈیٹا کے بہاؤ کا انتظام کرنا۔"
+      }
+     ],
+     "answer": "B",
+     "id": "q-3fbb8e1f608de5"
+    },
+    {
+     "question": "What is the role of the Control Bus?",
+     "questionUr": "کنٹرول بس کا کیا کردار ہے؟",
+     "options": [
+      {
+       "en": "Transports data.",
+       "ur": "ڈیٹا منتقل کرتا ہے۔"
+      },
+      {
+       "en": "Transports control electrical signals.",
+       "ur": "نقل وحمل الیکٹرک سگنلز کو کنٹرول کرتی ہے۔"
+      },
+      {
+       "en": "Determines the address of data.",
+       "ur": "ڈیٹا کا پتہ متعین کرتا ہے۔"
+      },
+      {
+       "en": "Executes instructions.",
+       "ur": "ہدایات پر عمل درآمد کرتا ہے۔"
+      }
+     ],
+     "answer": "B",
+     "id": "q-0c4700ec1f6f84"
+    },
+    {
+     "question": "What is the purpose of the Address Bus?",
+     "questionUr": "ایڈریس بس کا مقصد کیا ہے؟",
+     "options": [
+      {
+       "en": "To transport data.",
+       "ur": "ڈیٹا کو منتقل کرنا"
+      },
+      {
+       "en": "To control electrical signals.",
+       "ur": "الیکٹرک سگنلز کو کنٹرول کرنا"
+      },
+      {
+       "en": "To maintain data destination information.",
+       "ur": "ڈیٹا کی منزل کی معلومات کو برقرار رکھنے کے لیے"
+      },
+      {
+       "en": "To execute instructions.",
+       "ur": "ہدایات پر عمل درآمد کرنا"
+      }
+     ],
+     "answer": "C",
+     "id": "q-e890699927c4d3"
+    },
+    {
+     "question": "In Systems Theory, what role does feedback play?",
+     "questionUr": "سسٹم تھیوری میں، فیڈ بیک کیا کردار ادا کرتا ہے؟",
+     "options": [
+      {
+       "en": "It serves as a method for data collection.",
+       "ur": "یہ ڈیٹا اکٹھا کرنے کے طریقہ کار کے طور پر کام کرتا ہے۔"
+      },
+      {
+       "en": "It helps in maintaining system stability.",
+       "ur": "یہ سسٹم کے استحکام کو برقرار رکھنے میں مدد کرتا ہے۔"
+      },
+      {
+       "en": "It is irrelevant to system performance.",
+       "ur": "یہ سسٹم کی کارکردگی سے غیر متعلق ہے۔"
+      },
+      {
+       "en": "It only applies to mechanical systems.",
+       "ur": "یہ صرف مکینیکل سسٹم پر لاگو ہوتا ہے۔"
+      }
+     ],
+     "answer": "B",
+     "id": "q-9b4b8a7cebd87d"
     }
    ],
    "short": [
@@ -3518,7 +3758,7 @@
      "id": "q-3a0775025eadf1"
     },
     {
-     "question": "Define ASCII and ASCII codes for some latters.",
+     "question": "Define ASCII and ASCII codes for some letters.",
      "questionUr": "کچھ حروف کے لیے ASCII اور ASCII کوڈ کی وضاحت کریں۔",
      "id": "q-56fa39fa3840ef"
     },
@@ -3611,11 +3851,6 @@
      "question": "Explain why expressing real numbers in a binary format is crucial for computer systems.",
      "questionUr": "وضاحت کریں کہ کمپیوٹرز صفتر کے لیے بائنری فارمیٹ میں نچرل اعداد کا اظہار کیوں ضروری ہے؟",
      "id": "q-ef44c3d6bf7224"
-    },
-    {
-     "question": "How does the binary representation of a real number differ in \"Single Precision (32-bit)\" compared to standard binary representation?",
-     "questionUr": "بائنری نمائندگی کے مقابلے میں سنگل پر یزن (32بٹ) میں حقیقی نمبروں کی بائنری نمائندگی کیسی مختلف ہے؟",
-     "id": "q-716f480c6fe54a"
     },
     {
      "question": "What is ASCII's main purpose in computers?",
@@ -3858,12 +4093,6 @@
      "question": "Discuss the significance of the encoding schemes in enabling seamless data communication and storage across diverse platforms and applications.",
      "questionUr": "متنوع پلیٹ فارمز اور ایپلی کیشنز میں اسسٹوریج اور ہموار ڈیٹا کو فعال کرنے میں انکوڈنگ اسکیموں کی اہمیت پر تبادلہ خیال کریں۔",
      "id": "q-c0cad11430db19",
-     "source": "bank"
-    },
-    {
-     "question": "Explain the usage of Boolean operations in computers.",
-     "questionUr": "کمپیوٹرز میں بولین آپریشنز کے استعمال کی وضاحت کریں۔",
-     "id": "q-e8a151a03a2040",
      "source": "bank"
     },
     {
@@ -4230,30 +4459,6 @@
      "id": "q-c52dc8043582b6"
     },
     {
-     "question": "In troubleshooting, what does \"Root Cause Analysis\" refer to?",
-     "questionUr": "ٹربل شوٹنگ میں \"روٹ کاز اینالیسس سے کیا مراد ہے؟",
-     "options": [
-      {
-       "en": "Finding the quickest fix for a problem",
-       "ur": "کسی مسلے کا فوری حل تلاش کرنا"
-      },
-      {
-       "en": "Identifying the underlying reason for a problem",
-       "ur": "مسلے کی بنیادی وجہ معلوم کرنا"
-      },
-      {
-       "en": "Documenting the symptoms of a problem",
-       "ur": "مسلے کی علامات درج کرنا"
-      },
-      {
-       "en": "Testing various solution",
-       "ur": "مختلف حل آزمانا"
-      }
-     ],
-     "answer": "B",
-     "id": "q-d2b1906f747bab"
-    },
-    {
      "question": "What is the primary function of RAM diagnostic tools?",
      "questionUr": "RAM کی جانچ کے اوزار (Diagnostic Tools) کا بنیادی کام کیا ہے؟",
      "options": [
@@ -4468,30 +4673,6 @@
      ],
      "answer": "B",
      "id": "q-008bb80e062dd5"
-    },
-    {
-     "question": "Which of the following tools is commonly used in troubleshooting?",
-     "questionUr": "ٹربل شوٹنگ کے لیے عام طور پر کون سا آلہ استعمال ہوتا ہے؟",
-     "options": [
-      {
-       "en": "Multimeter",
-       "ur": "ملٹی میٹر"
-      },
-      {
-       "en": "Word processor",
-       "ur": "ورڈ پروسیسر"
-      },
-      {
-       "en": "Spreadsheet software",
-       "ur": "سپریڈ شیٹ سافٹ ویئر"
-      },
-      {
-       "en": "Presentation software",
-       "ur": "پریزنٹیشن سافٹ ویئر"
-      }
-     ],
-     "answer": "A",
-     "id": "q-289590512a2240"
     },
     {
      "question": "Who invented Boolean algebra?",
@@ -5415,6 +5596,246 @@
      "answer": "C",
      "alpExcluded": true,
      "id": "q-8f11c223e8bdff"
+    },
+    {
+     "question": "Which of the following is an example of a digital signal?",
+     "questionUr": "مندرجہ ذیل میں سے ڈیجیٹل سگنل کی مثال ہے؟",
+     "options": [
+      {
+       "en": "A radio wave",
+       "ur": "ریڈیو کی لہر"
+      },
+      {
+       "en": "A sound wave",
+       "ur": "آواز کی لہر"
+      },
+      {
+       "en": "A temperature sensor",
+       "ur": "درجہ حرارت کا سینسر"
+      },
+      {
+       "en": "A binary code",
+       "ur": "ایک بائنری کوڈ"
+      }
+     ],
+     "answer": "D",
+     "id": "q-a39515102c9528"
+    },
+    {
+     "question": "Which of the following is a common symptom of a hardware failure?",
+     "questionUr": "ہارڈ وئیر کی خرابی کی عام علامت کون سی ہے؟",
+     "options": [
+      {
+       "en": "Slow software performance",
+       "ur": "سافٹ وئیر کی کارکردگی کا سست ہونا"
+      },
+      {
+       "en": "Frequent system crashes",
+       "ur": "بار بار سسٹم کریش ہونا"
+      },
+      {
+       "en": "Unresponsive applications",
+       "ur": "ایپلی کیشنز کا غیر جوابی ہونا"
+      },
+      {
+       "en": "All of the above",
+       "ur": "مذکورہ تمام"
+      }
+     ],
+     "answer": "D",
+     "id": "q-3daff99de34b69"
+    },
+    {
+     "question": "Which of the following is not a valid application of the Distributive Law?",
+     "questionUr": "مندرجہ ذیل میں سے کونسا تقسیمی قانون کا درست اطلاق نہیں ہے؟",
+     "options": [
+      {
+       "en": "A. (B + C) = (A. B) + (A. C)",
+       "ur": "A. (B + C) = (A. B) + (A. C)"
+      },
+      {
+       "en": "A. (B + C) = (A + B). (A + C)",
+       "ur": "A. (B + C) = (A + B). (A + C)"
+      },
+      {
+       "en": "A + (B. C) = (A + B). (A + C)",
+       "ur": "A + (B. C) = (A + B). (A + C)"
+      },
+      {
+       "en": "(A. B) * (A + C) = A. B + A. C",
+       "ur": "(A. B) * (A + C) = A. B + A. C"
+      }
+     ],
+     "answer": "B",
+     "id": "q-41426263bf69ce"
+    },
+    {
+     "question": "The laws of complementation are:",
+     "questionUr": "کمپلیمنٹ کے قانون ہیں:",
+     "options": [
+      {
+       "en": "A + A = A",
+       "ur": "A + A = A"
+      },
+      {
+       "en": "A. A = A",
+       "ur": "A. A = A"
+      },
+      {
+       "en": "A + Ā = 1",
+       "ur": "A + Ā = 1"
+      },
+      {
+       "en": "Ā = A",
+       "ur": "Ā = A"
+      }
+     ],
+     "answer": "C",
+     "id": "q-9c06c9d18c6bb5"
+    },
+    {
+     "question": "Which of the following is an example of an analog signal?",
+     "questionUr": "مندرجہ ذیل میں سے اینالاگ کی مثال ہے؟",
+     "options": [
+      {
+       "en": "A light switch",
+       "ur": "ایک لائٹ سوئچ"
+      },
+      {
+       "en": "A computer screen",
+       "ur": "ایک کمپیوٹر سکرین"
+      },
+      {
+       "en": "A human voice",
+       "ur": "انسانی آواز"
+      },
+      {
+       "en": "A digital thermometer",
+       "ur": "ایک ڈیجیٹل تھرمامیٹر"
+      }
+     ],
+     "answer": "C",
+     "id": "q-326cadb16bd97f"
+    },
+    {
+     "question": "According to the Identity Law, what is the result of A + 0?",
+     "questionUr": "شناختی قانون کے مطابق A + 0 کا کیا نتیجہ ہے؟",
+     "options": [
+      {
+       "en": "0",
+       "ur": "0"
+      },
+      {
+       "en": "1",
+       "ur": "1"
+      },
+      {
+       "en": "A",
+       "ur": "A"
+      },
+      {
+       "en": "A' + 1",
+       "ur": "A' + 1"
+      }
+     ],
+     "answer": "C",
+     "id": "q-b1d56943ec78ab"
+    },
+    {
+     "question": "What is the result of the expression A + A?",
+     "questionUr": "A + -A اظہار کا نتیجہ کیا ہے؟",
+     "options": [
+      {
+       "en": "0",
+       "ur": "0"
+      },
+      {
+       "en": "1",
+       "ur": "1"
+      },
+      {
+       "en": "A",
+       "ur": "A"
+      },
+      {
+       "en": "-A",
+       "ur": "A-"
+      }
+     ],
+     "answer": "C",
+     "id": "q-df380b6b1470bc"
+    },
+    {
+     "question": "What does BSOD stand for?",
+     "questionUr": "BSOD کا مطلب کیا ہے؟",
+     "options": [
+      {
+       "en": "Blue Screen of Data",
+       "ur": ".Blue Screen of Data"
+      },
+      {
+       "en": "Blue Screen of Death.",
+       "ur": ".Blue Screen of Death"
+      },
+      {
+       "en": "Black Screen of Disaster.",
+       "ur": ".Black Screen of Disaster"
+      },
+      {
+       "en": "Black Screen of Death.",
+       "ur": ".Black Screen of Death"
+      }
+     ],
+     "answer": "B",
+     "id": "q-ba1f58280219d3"
+    },
+    {
+     "question": "Which of the following is a potential consequence of faulty RAM?",
+     "questionUr": "اگر RAM خراب ہو جائے تو اس کا کیا نتیجہ نکل سکتا ہے؟",
+     "options": [
+      {
+       "en": "Data corruption.",
+       "ur": "ڈیٹا خراب ہو سکتا ہے۔"
+      },
+      {
+       "en": "Improved system performance.",
+       "ur": "کمپیوٹر کی کارکردگی بہتر ہو سکتی ہے۔"
+      },
+      {
+       "en": "Reduced power consumption.",
+       "ur": "بجلی کی کم کھپت ہو سکتی ہے۔"
+      },
+      {
+       "en": "Increased storage capacity.",
+       "ur": "اسٹوریج کی گنجائش بڑھ سکتی ہے۔"
+      }
+     ],
+     "answer": "A",
+     "id": "q-7b7549f16f2401"
+    },
+    {
+     "question": "The main memory is responsible for:",
+     "questionUr": "مین میموری کی ذمہ داری ہے:",
+     "options": [
+      {
+       "en": "Storing the operating system only.",
+       "ur": "صرف آپریٹنگ سسٹم کو محفوظ کرنا۔"
+      },
+      {
+       "en": "Storing data temporarily while the computer is running.",
+       "ur": "کمپیوٹر کے چلنے کے دوران ڈیٹا کو عارضی طور پر محفوظ کرنا۔"
+      },
+      {
+       "en": "Storing permanent data and files.",
+       "ur": "مستقل ڈیٹا اور فائلوں کو محفوظ کرنا۔"
+      },
+      {
+       "en": "Managing the power supply to the CPU.",
+       "ur": "سی پی یو کو بجلی کی فراہمی کا انتظام کرنا۔"
+      }
+     ],
+     "answer": "B",
+     "id": "q-54ce4859248c0f"
     }
    ],
    "short": [
@@ -5763,6 +6184,26 @@
      "questionUr": "سیکیورٹی کے لیے اپ ڈیٹس کیوں ضروری ہیں؟",
      "alpExcluded": true,
      "id": "q-e6daf92dc0a8f6"
+    },
+    {
+     "question": "Define Associative Laws.",
+     "questionUr": "تجمیعی قوانین (Associative Laws) کی تعریف کریں۔",
+     "id": "q-34305a17b513db"
+    },
+    {
+     "question": "What is crucial for preventing overheating and ensuring efficient computer operation?",
+     "questionUr": "کمپیوٹر کو زیادہ گرم ہونے سے بچانے اور مؤثر طریقے سے چلانے کے لیے کیا ضروری ہے؟",
+     "id": "q-289e9e42365ee1"
+    },
+    {
+     "question": "How does troubleshooting Enhancing Performance in computer system?",
+     "questionUr": "ٹربل شوٹنگ کمپیوٹر سسٹم کی کارکردگی کیسے بہتر بناتی ہے؟",
+     "id": "q-543fb0e8746286"
+    },
+    {
+     "question": "How does trouble shooting help to saving costs?",
+     "questionUr": "ٹربل شوٹنگ اخراجات کم کرنے میں کس طرح مدد دیتی ہے؟",
+     "id": "q-c4faa9bb849eec"
     }
    ],
    "long": [
@@ -5894,6 +6335,18 @@
      "source": "composed",
      "alpExcluded": true,
      "id": "q-ab498582222611"
+    },
+    {
+     "question": "Explain the usage of Boolean operations in computers.",
+     "questionUr": "کمپیوٹرز میں بولین آپریشنز کے استعمال کی وضاحت کریں۔",
+     "id": "q-e8a151a03a2040",
+     "source": "bank"
+    },
+    {
+     "question": "Explain how a poorly organized workspace can lead to hardware problems.",
+     "questionUr": "غیر منظم کام کرنے کی جگہ کس طرح ہارڈویئر کے مسائل کا سبب بن سکتی ہے؟ وضاحت کریں۔",
+     "id": "q-92b78d4bc3a64c",
+     "source": "bank"
     }
    ]
   },
@@ -5924,30 +6377,6 @@
      ],
      "answer": "C",
      "id": "q-03ff47fa0be145"
-    },
-    {
-     "question": "An example of a simple system is:",
-     "questionUr": "سادہ سسٹم کی ایک مثال ہے:",
-     "options": [
-      {
-       "en": "A human body",
-       "ur": "انسانی جسم"
-      },
-      {
-       "en": "A computer network",
-       "ur": "کمپیوٹر نیٹ ورک"
-      },
-      {
-       "en": "A thermostat regulating temperature",
-       "ur": "ایک تھرموسٹیٹ جو درجہ حرارت کو منظم کرتا ہے"
-      },
-      {
-       "en": "The Internet",
-       "ur": "انٹرنیٹ"
-      }
-     ],
-     "answer": "C",
-     "id": "q-2618b7e7d23f91"
     },
     {
      "question": "Which method of data transmission uses a dedicated communication path?",
@@ -6070,30 +6499,6 @@
      "id": "q-2ca50a89ef6efd"
     },
     {
-     "question": "In a network, if two devices have the same IP address, what is the likely outcome?",
-     "questionUr": "اگر نیٹ ورک میں دو آلات کا ایک ہی آئی پی ایڈریس ہو تو کیا ہوگا؟",
-     "options": [
-      {
-       "en": "Both devices will function normally.",
-       "ur": "دونوں آلات عام طور پر کام کریں گے۔"
-      },
-      {
-       "en": "One device will be unable to connect to the network.",
-       "ur": "ایک ڈیوائس نیٹ ورک سے نہیں جڑ سکے گی۔"
-      },
-      {
-       "en": "The network will automatically assign a new IP address to one device.",
-       "ur": "نیٹ ورک خود بخود ایک ڈیوائس کو نیا آئی پی ایڈریس دے دے گا۔"
-      },
-      {
-       "en": "Both devices will be assigned a new IP address.",
-       "ur": "دونوں آلات کو نیا آئی پی ایڈریس دیا جائے گا۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-bbc5f3efce45ab"
-    },
-    {
      "question": "How many bits are used in an IPv4 address?",
      "questionUr": "IPv4 ایڈریس میں کتنے بٹس استعمال ہوتے ہیں؟",
      "options": [
@@ -6166,30 +6571,6 @@
      "id": "q-a83feda0836b57"
     },
     {
-     "question": "The laws of complementation are:",
-     "questionUr": "کمپلیمنٹ کے قانون ہیں:",
-     "options": [
-      {
-       "en": "A + A = A",
-       "ur": "A + A = A"
-      },
-      {
-       "en": "A. A = A",
-       "ur": "A. A = A"
-      },
-      {
-       "en": "A + Ā = 1",
-       "ur": "A + Ā = 1"
-      },
-      {
-       "en": "Ā = A",
-       "ur": "Ā = A"
-      }
-     ],
-     "answer": "C",
-     "id": "q-9c06c9d18c6bb5"
-    },
-    {
      "question": "Which of the following was a characteristic of the early telephones?",
      "questionUr": "ابتدائی ٹیلی فون کی کیا خاصیت تھی؟",
      "options": [
@@ -6260,30 +6641,6 @@
      ],
      "answer": "A",
      "id": "q-45657a381b95d9"
-    },
-    {
-     "question": "Which of the following protocols is used to send email messages from a client to a server?",
-     "questionUr": "کون سا پروٹوکول کلائنٹ سے سرور کو ای میل بھیجنے کے لیے استعمال ہوتا ہے؟",
-     "options": [
-      {
-       "en": "FTP",
-       "ur": "FTP"
-      },
-      {
-       "en": "SMTP",
-       "ur": "SMTP"
-      },
-      {
-       "en": "HTTP",
-       "ur": "HTTP"
-      },
-      {
-       "en": "SNMP",
-       "ur": "SNMP"
-      }
-     ],
-     "answer": "B",
-     "id": "q-3dd9bc806ad1d8"
     },
     {
      "question": "What is the purpose of placing a switch in a cool, ventilated area?",
@@ -6694,30 +7051,6 @@
      "id": "q-99edb1f444b8a8"
     },
     {
-     "question": "One of the fundamental concepts of any system is:",
-     "questionUr": "کسی بھی سسٹم کے بنیادی تصورات میں سے ایک ہے:",
-     "options": [
-      {
-       "en": "Its size",
-       "ur": "اس کا سائز"
-      },
-      {
-       "en": "Its objective",
-       "ur": "اس کا مقصد"
-      },
-      {
-       "en": "Its age",
-       "ur": "اس کی عمر"
-      },
-      {
-       "en": "Its price",
-       "ur": "اس کی قیمت"
-      }
-     ],
-     "answer": "B",
-     "id": "q-221a938bd0563c"
-    },
-    {
      "question": "The primary advantage of a Mesh topology is:",
      "questionUr": "میش ٹپالوجی کا سب سے بڑا فائدہ کیا ہے؟",
      "options": [
@@ -6838,30 +7171,6 @@
      "id": "q-ce694a05d390a7"
     },
     {
-     "question": "Which protocol does the Transport Layer use to ensure reliable data transfer?",
-     "questionUr": "ٹرانسپورٹ لیئر قابلِ اعتماد (Reliable) ڈیٹا کی منتقلی کو یقینی بنانے کے لیے کون سا پروٹوکول استعمال کرتی ہے؟",
-     "options": [
-      {
-       "en": "HTTP",
-       "ur": "HTTP"
-      },
-      {
-       "en": "FTP",
-       "ur": "FTP"
-      },
-      {
-       "en": "TCP",
-       "ur": "TCP"
-      },
-      {
-       "en": "UDP",
-       "ur": "UDP"
-      }
-     ],
-     "answer": "C",
-     "id": "q-e04bbf953dcb06"
-    },
-    {
      "question": "What type of address does a switch use to determine the correct destination device for a data packet?",
      "questionUr": "ایک سوئچ کس قسم کا ایڈریس استعمال کرتا ہے تاکہ ڈیٹا پیکٹ کو صحیح منزل تک پہنچایا جا سکے؟",
      "options": [
@@ -6908,30 +7217,6 @@
      ],
      "answer": "C",
      "id": "q-0f8fe4495043fd"
-    },
-    {
-     "question": "Which is NOT a component of a system bus?",
-     "questionUr": "مندرجہ ذیل میں سے کون سا سسٹم بس کا جزو نہیں ہے؟",
-     "options": [
-      {
-       "en": "Data Bus",
-       "ur": "ڈیٹا بس"
-      },
-      {
-       "en": "Address Bus",
-       "ur": "ایڈریس بس"
-      },
-      {
-       "en": "Arithmetic Logic Unit (ALU)",
-       "ur": "ریاضیاتی منطق یونٹ (ALU)"
-      },
-      {
-       "en": "Control Bus",
-       "ur": "کنٹرول بس"
-      }
-     ],
-     "answer": "C",
-     "id": "q-24e8649f5c0803"
     },
     {
      "question": "Which device sends data in a data communication process?",
@@ -7318,30 +7603,6 @@
      "id": "q-b2935ed047a13d"
     },
     {
-     "question": "What type of network attack involves intercepting communication between two parties to steal information?",
-     "questionUr": "نیٹ ورک حملے کی وہ کون سی قسم ہے جس میں دو افراد کے درمیان رابطہ کو روک کر معلومات چرائی جاتی ہیں؟",
-     "options": [
-      {
-       "en": "Denial of Service (DoS) Attack",
-       "ur": "ڈینائل آف سروس (DoS) حملہ"
-      },
-      {
-       "en": "Man-in-the-Middle Attack",
-       "ur": "مین ان دی مڈل حملہ"
-      },
-      {
-       "en": "Personal Area Network (PAN)",
-       "ur": "پرسنل ایریا نیٹ ورک (PAN)"
-      },
-      {
-       "en": "Local Area Network (LAN)",
-       "ur": "لوکل ایریا نیٹ ورک (LAN)"
-      }
-     ],
-     "answer": "B",
-     "id": "q-9a5617deda52e6"
-    },
-    {
      "question": "What type of connection can be used to link devices in a network?",
      "questionUr": "نیٹ ورک میں آلات کو جوڑنے کے لیے کون سا کنکشن استعمال کیا جا سکتا ہے؟",
      "options": [
@@ -7388,30 +7649,6 @@
      ],
      "answer": "B",
      "id": "q-47fbe4df4090b4"
-    },
-    {
-     "question": "The Program Counter (PC) is responsible for:",
-     "questionUr": "وان نیومین آرکیٹیکچر میں پروگرام کاؤنٹر (PC) اس کے لیے ذمہ دار ہے:",
-     "options": [
-      {
-       "en": "Executing arithmetic and logical operations.",
-       "ur": "ریاضی اور منطقی کارروائیاں انجام دینا"
-      },
-      {
-       "en": "Decoding instructions.",
-       "ur": "ڈیکوڈ نگ ہدایات"
-      },
-      {
-       "en": "Storing the address of the next instruction to be fetched.",
-       "ur": "آنے والی اگلی ہدایت کا پتہ محفوظ کرنا"
-      },
-      {
-       "en": "Managing data transmission.",
-       "ur": "ڈیٹا ٹرانسمیشن کا انتظام کرنا"
-      }
-     ],
-     "answer": "C",
-     "id": "q-3d0d4293ae078f"
     },
     {
      "question": "The fundamental suite of protocols for internet communication is:",
@@ -7510,30 +7747,6 @@
      "id": "q-28e9f599d8cf32"
     },
     {
-     "question": "Which of the following is an example of an analog signal?",
-     "questionUr": "مندرجہ ذیل میں سے اینالاگ کی مثال ہے؟",
-     "options": [
-      {
-       "en": "A light switch",
-       "ur": "ایک لائٹ سوئچ"
-      },
-      {
-       "en": "A computer screen",
-       "ur": "ایک کمپیوٹر سکرین"
-      },
-      {
-       "en": "A human voice",
-       "ur": "انسانی آواز"
-      },
-      {
-       "en": "A digital thermometer",
-       "ur": "ایک ڈیجیٹل تھرمامیٹر"
-      }
-     ],
-     "answer": "C",
-     "id": "q-326cadb16bd97f"
-    },
-    {
      "question": "Which of the following is NOT a component of an IoT system?",
      "questionUr": "درج ذیل میں سے کون سا IoT سسٹم کا جز نہیں ہے؟",
      "options": [
@@ -7582,30 +7795,6 @@
      "id": "q-6db28ea07006a2"
     },
     {
-     "question": "Which of the following is NOT an example of a system?",
-     "questionUr": "مندرجہ ذیل میں سے کون سا سسٹم کی مثال نہیں ہے؟",
-     "options": [
-      {
-       "en": "A car",
-       "ur": "گاڑی"
-      },
-      {
-       "en": "A human body",
-       "ur": "انسانی جسم"
-      },
-      {
-       "en": "A single cell",
-       "ur": "سنگل سیل"
-      },
-      {
-       "en": "A computer network",
-       "ur": "کمپیوٹر نیٹ ورک"
-      }
-     ],
-     "answer": "",
-     "id": "q-e6ff7ebffc5843"
-    },
-    {
      "question": "Which device connects different networks and directs data packets between them?",
      "questionUr": "کون سا آلہ مختلف نیٹ ورکس کو جوڑتا اور ڈیٹا پیکٹس کی رہنمائی کرتا ہے؟",
      "options": [
@@ -7628,30 +7817,6 @@
      ],
      "answer": "C",
      "id": "q-f71ecd3bc18a8c"
-    },
-    {
-     "question": "According to the Identity Law, what is the result of A + 0?",
-     "questionUr": "شناختی قانون کے مطابق A + 0 کا کیا نتیجہ ہے؟",
-     "options": [
-      {
-       "en": "0",
-       "ur": "0"
-      },
-      {
-       "en": "1",
-       "ur": "1"
-      },
-      {
-       "en": "A",
-       "ur": "A"
-      },
-      {
-       "en": "A' + 1",
-       "ur": "A' + 1"
-      }
-     ],
-     "answer": "C",
-     "id": "q-b1d56943ec78ab"
     },
     {
      "question": "The key advantage of a Star topology is:",
@@ -7868,54 +8033,6 @@
      ],
      "answer": "A",
      "id": "q-eed3ffa3a78e3e"
-    },
-    {
-     "question": "1 Gigabyte (GB) = ________",
-     "questionUr": "1 گیگا بائٹ (GB) = ________",
-     "options": [
-      {
-       "en": "1024 Bytes",
-       "ur": "1024 بائٹس"
-      },
-      {
-       "en": "1024 Mega bytes",
-       "ur": "1024 میگا بائٹس"
-      },
-      {
-       "en": "1024 Kilobytes",
-       "ur": "1024 کلو بائٹس"
-      },
-      {
-       "en": "1024 Petabytes",
-       "ur": "1024 پیٹا بائٹس"
-      }
-     ],
-     "answer": "B",
-     "id": "q-0c13077953bc8a"
-    },
-    {
-     "question": "What is a system?",
-     "questionUr": "سسٹم کیا ہے؟",
-     "options": [
-      {
-       "en": "A collection of unrelated components.",
-       "ur": "غیر متعلقہ اجزا کا مجموعہ۔"
-      },
-      {
-       "en": "A complex machine that performs a specific task.",
-       "ur": "ایک پیچیدہ مشین جو ایک مخصوص کام انجام دیتی ہے۔"
-      },
-      {
-       "en": "An organized set of independent parts that work together to achieve a common goal.",
-       "ur": "اجزا کا ایک منظم مجموعہ جو مشترکہ مقصد کے حصول کے لیے مل کر کام کرتا ہے۔"
-      },
-      {
-       "en": "A naturally occurring phenomenon that exhibits specific characteristics.",
-       "ur": "ایک قدرتی طور پر واقع ہونے والا رجحان جو مخصوص خصوصیات کو ظاہر کرتا ہے۔"
-      }
-     ],
-     "answer": "C",
-     "id": "q-494231bdfa9ccd"
     },
     {
      "question": "Which topology is often compared to a city with multiple roads connecting houses?",
@@ -8206,30 +8323,6 @@
      "id": "q-6dd434eaebbdb4"
     },
     {
-     "question": "What is the result of the expression A + A?",
-     "questionUr": "A + -A اظہار کا نتیجہ کیا ہے؟",
-     "options": [
-      {
-       "en": "0",
-       "ur": "0"
-      },
-      {
-       "en": "1",
-       "ur": "1"
-      },
-      {
-       "en": "A",
-       "ur": "A"
-      },
-      {
-       "en": "-A",
-       "ur": "A-"
-      }
-     ],
-     "answer": "C",
-     "id": "q-df380b6b1470bc"
-    },
-    {
      "question": "A global network of networks is called:",
      "questionUr": "نیٹ ورکس کا عالمی نیٹ ورک کہلاتا ہے:",
      "options": [
@@ -8494,30 +8587,6 @@
      "id": "q-e20edc4acfcae9"
     },
     {
-     "question": "Unreliable, connectionless protocol:",
-     "questionUr": "ناقابل اعتماد کنکشن لیس پروٹوکول:",
-     "options": [
-      {
-       "en": "TCP",
-       "ur": "ٹی سی پی"
-      },
-      {
-       "en": "HTTP",
-       "ur": "ایچ ٹی ٹی پی"
-      },
-      {
-       "en": "UDP",
-       "ur": "یو ڈی پی"
-      },
-      {
-       "en": "FTP",
-       "ur": "ایف ٹی پی"
-      }
-     ],
-     "answer": "C",
-     "id": "q-cc69a77436b99d"
-    },
-    {
      "question": "Data unit in packet switching:",
      "questionUr": "پیکٹ سوئچنگ میں ڈیٹا کی اکائی:",
      "options": [
@@ -8568,34 +8637,9 @@
    ],
    "short": [
     {
-     "question": "Define Associative Laws.",
-     "questionUr": "تجمیعی قوانین (Associative Laws) کی تعریف کریں۔",
-     "id": "q-34305a17b513db"
-    },
-    {
-     "question": "What is an instant fix for a computer problem?",
-     "questionUr": "کمپیوٹر کے مسئلے کا فوری حل کیا ہے؟",
-     "id": "q-90c813a2c9f305"
-    },
-    {
-     "question": "What is crucial for preventing overheating and ensuring efficient computer operation?",
-     "questionUr": "کمپیوٹر کو زیادہ گرم ہونے سے بچانے اور مؤثر طریقے سے چلانے کے لیے کیا ضروری ہے؟",
-     "id": "q-289e9e42365ee1"
-    },
-    {
      "question": "Define Cool Tools.",
      "questionUr": "کول ٹولز (Cool Tools) کی تعریف کریں۔",
      "id": "q-12da2ec0c0b816"
-    },
-    {
-     "question": "How does troubleshooting Enhancing Performance in computer system?",
-     "questionUr": "ٹربل شوٹنگ کمپیوٹر سسٹم کی کارکردگی کیسے بہتر بناتی ہے؟",
-     "id": "q-543fb0e8746286"
-    },
-    {
-     "question": "How does trouble shooting help to saving costs?",
-     "questionUr": "ٹربل شوٹنگ اخراجات کم کرنے میں کس طرح مدد دیتی ہے؟",
-     "id": "q-c4faa9bb849eec"
     },
     {
      "question": "Define data communication.",
@@ -8923,11 +8967,6 @@
      "id": "q-eca54c03fe231b"
     },
     {
-     "question": "What protocols does the Transport Layer use to ensure reliable data transfer?",
-     "questionUr": "ٹرانسپورٹ لیئر کون سے پروٹوکولز استعمال کرتا ہے؟",
-     "id": "q-ef7a9f4937a893"
-    },
-    {
      "question": "Define a computer network.",
      "questionUr": "کمپیوٹر نیٹ ورک کی تعریف کریں۔",
      "id": "q-3ef52b9bac61f4"
@@ -9010,12 +9049,6 @@
    ],
    "long": [
     {
-     "question": "Explain how a poorly organized workspace can lead to hardware problems.",
-     "questionUr": "غیر منظم کام کرنے کی جگہ کس طرح ہارڈویئر کے مسائل کا سبب بن سکتی ہے؟ وضاحت کریں۔",
-     "id": "q-92b78d4bc3a64c",
-     "source": "bank"
-    },
-    {
      "question": "Discuss the objectives of computer networks?",
      "questionUr": "کمپیوٹر نیٹ ورکس کے مقاصد پر تبادلہ خیال کریں۔",
      "id": "q-c5d7db8850a430",
@@ -9088,7 +9121,7 @@
      "source": "bank"
     },
     {
-     "question": "Differentiate between Zpv4 and Ipv6 with example?",
+     "question": "Differentiate between IPv4 and Ipv6 with example?",
      "questionUr": "مثال کے ساتھ IPv4 اور IPv6 کے درمیان فرق بیان کریں۔",
      "id": "q-ba65c6f36e36ff",
      "source": "bank"
@@ -9231,30 +9264,6 @@
      ],
      "answer": "B",
      "id": "q-f22c5330fdbaad"
-    },
-    {
-     "question": "A programmer needs to find the largest number in a dataset containing millions of values. Based on computational thinking principles, what should they consider first?",
-     "questionUr": "ایک پروگرامر کو ایک ڈیٹا سیٹ میں سب سے بڑی تعداد تلاش کرنی ہے، جس میں لاکھوں قدریں موجود ہیں۔ کمپیوٹیشنل تھنکنگ کے اصولوں کے مطابق، انہیں سب سے پہلے کس چیز پر غور کرنا چاہیے؟",
-     "options": [
-      {
-       "en": "The programming language used to implement the algorithm.",
-       "ur": "اس الگورتھم کو نافذ کرنے کے لیے استعمال ہونے والی پروگرامنگ لینگویج۔"
-      },
-      {
-       "en": "The time complexity of different algorithms and choosing the most efficient one",
-       "ur": "مختلف الگورتھمز کی وقت پیچیدگی (ٹائم کمپلیکسٹی) اور سب سے مؤثر الگورتھم کا انتخاب۔"
-      },
-      {
-       "en": "Writing the code without planning to save time.",
-       "ur": "وقت بچانے کے لیے بغیر کسی منصوبہ بندی کے کوڈ لکھنا۔"
-      },
-      {
-       "en": "Using trial and error to find the largest number.",
-       "ur": "آزمائش اور غلطی کے طریقے سے سب سے بڑی تعداد تلاش کرنا۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-504fb72c373a83"
     },
     {
      "question": "An organization is facing inefficiencies in its workflow. Which principle from the given content can help improve the situation?",
@@ -9567,30 +9576,6 @@
      ],
      "answer": "C",
      "id": "q-847722e1b83874"
-    },
-    {
-     "question": "What type of modulation is used in FM radio broadcasting?",
-     "questionUr": "FMریڈیو براڈکاسٹنگ میں کس قسم کی ماڈیولیشن استعمال کی جاتی ہے؟",
-     "options": [
-      {
-       "en": "Amplitude Modulation (AM)",
-       "ur": "طول و عرض ماڈیولیشن (AM)"
-      },
-      {
-       "en": "Frequency Modulation (FM)",
-       "ur": "فریکوئنسی ماڈیولیشن (FM)"
-      },
-      {
-       "en": "Phase Modulation (PM)",
-       "ur": "فیز ماڈیولیشن (PM)"
-      },
-      {
-       "en": "Pulse Modulation (PM)",
-       "ur": "پلس ماڈیولیشن (PM)"
-      }
-     ],
-     "answer": "B",
-     "id": "q-378c9e367fae4f"
     },
     {
      "question": "Pseudocode is:",
@@ -11309,7 +11294,7 @@
      "figureAlt": "Standard flowchart symbols: oval terminator, parallelogram input/output, rectangle process, diamond decision, circle connector and an arrowed flow line."
     },
     {
-     "question": "What is pseudocode? Explain how pseudocode work and why we use it illusturate you answer with examples.",
+     "question": "What is pseudocode? Explain how pseudocode work and why we use it illustrate you answer with examples.",
      "questionUr": "سوڈو کوڈ کیا ہے؟ سوڈو کوڈ کیسے کام کرتا ہے۔ اور ہم کیوں اس کا استعمال کرتے ہیں مثالوں کے ساتھ وضاحت کریں۔",
      "id": "q-958142ccbc4d9d",
      "source": "bank"
@@ -11375,7 +11360,7 @@
      "source": "bank"
     },
     {
-     "question": "What is LARP (Logic of Algorithms for Resolution of Problems)? Discuss its importance and explain how it helps in writing algorithms.lxxxvi) Logic of Algorithms for Resolution of Problems) LARP)",
+     "question": "What is LARP (Logic of Algorithms for Resolution of Problems)? Discuss its importance and explain how it helps in writing algorithms.",
      "questionUr": "کیا ہے؟ اس کی اہمیت اور الگورتھم لکھنے میں اس کے کردار کی وضاحت کریں۔",
      "id": "q-c3e361200446c0",
      "source": "bank"
@@ -12372,30 +12357,6 @@
      "id": "q-613142ac10c230"
     },
     {
-     "question": "What was the significance of the creeper program in 1971?",
-     "questionUr": "1971 میں کریپر پروگرام کی اہمیت کیا تھی؟",
-     "options": [
-      {
-       "en": "First word processor",
-       "ur": "پہلا ورڈ پروسیسر"
-      },
-      {
-       "en": "First operating system",
-       "ur": "پہلا آپریٹنگ سسٹم"
-      },
-      {
-       "en": "First experimental self-replicating program",
-       "ur": "پہلا تجرباتی خود کو نقل کرنے والا پروگرام"
-      },
-      {
-       "en": "First web browser",
-       "ur": "پہلا ویب براؤزر"
-      }
-     ],
-     "answer": "C",
-     "id": "q-495fea1e835db9"
-    },
-    {
      "question": "The advantage of using an external CSS file is:",
      "questionUr": "سی۔ایس۔ایس ایکسٹرنل فائل میں استعمال کرنے کا کیا فائدہ ہوتا ہے؟",
      "options": [
@@ -12564,30 +12525,6 @@
      "id": "q-dc784d1428dabf"
     },
     {
-     "question": "Which of the following is an application of AI in healthcare?",
-     "questionUr": "صحت کی دیکھ بھال میں مندرجہ ذیل میں سے کون سی AI ایپلی کیشن کا اطلاق ہوتا ہے؟",
-     "options": [
-      {
-       "en": "Personalized drug development",
-       "ur": "ادویات کی تیاری"
-      },
-      {
-       "en": "Automated diagnosis",
-       "ur": "خودکار تشخیص"
-      },
-      {
-       "en": "Remote patient monitoring",
-       "ur": "دور دراز سے مریض کی نگرانی"
-      },
-      {
-       "en": "All of the above",
-       "ur": "مذکورہ بالا تمام"
-      }
-     ],
-     "answer": "D",
-     "id": "q-3d65a155cfff64"
-    },
-    {
      "question": "What will happen if you do NOT save an HTML file with the \".html\" extension?",
      "questionUr": "اگر آپ ایچ ٹی ایم ایل فائل کو ایکسٹینشن کے بغیر محفوظ کریں تو کیا ہوگا؟",
      "options": [
@@ -12658,30 +12595,6 @@
      ],
      "answer": "A",
      "id": "q-05122164e23cf2"
-    },
-    {
-     "question": "To find your classmates' favorite ice cream flavors. Which method should be used?",
-     "questionUr": "اپنے ہم جماعتوں سے پسندیدہ آئس کریم کے ذائقوں کو جاننا چاہتے ہیں تو آپ کو نسا طریقہ استعمال کرنا چاہیے؟",
-     "options": [
-      {
-       "en": "You might create a survey with questions",
-       "ur": "آپ سوالات پر مشتمل ایک سروے تیار کر سکتے ہیں"
-      },
-      {
-       "en": "You might create a graph",
-       "ur": "آپ ایک گراف بنا سکتے ہیں"
-      },
-      {
-       "en": "You might create a table",
-       "ur": "آپ ایک ٹیبل بنا سکتے ہیں"
-      },
-      {
-       "en": "You might create charts",
-       "ur": "آپ ایک چارٹ بنا سکتے ہیں"
-      }
-     ],
-     "answer": "A",
-     "id": "q-ddbf6260615c07"
     },
     {
      "question": "What is the purpose of function in JavaScript?",
@@ -13356,12 +13269,12 @@
      "id": "q-abf497bfc37172"
     },
     {
-     "question": "How does the <table> tag help in organizing information?cccxvii) <table>",
+     "question": "How does the <table> tag help in organizing information?",
      "questionUr": "ٹیگ معلومات کو ترتیب دینے میں کیسے مدد دیتا ہے؟",
      "id": "q-ce899da823cff0"
     },
     {
-     "question": "Write the HTML code to create a hyperlink to \"www.google.com\" with the text \"Visit Google\".cccxviii) 'www.google.com'",
+     "question": "Write the HTML code to create a hyperlink to \"www.google.com\" with the text \"Visit Google\".",
      "questionUr": "کے لیے 'Google Visit' ٹیکسٹ کے ساتھ ایک ہائپر لنک بنانے کا HTML کوڈ لکھیں۔",
      "id": "q-ff243528d2c724"
     },
@@ -13401,7 +13314,7 @@
      "id": "q-4e97d92acfbe75"
     },
     {
-     "question": "How does CSS Grid help in creating webpage layouts?cccxxvi) CSS Grid",
+     "question": "How does CSS Grid help in creating webpage layouts?",
      "questionUr": "ویب پیج کی ترتیب بنانے میں کیسے مدد دیتی ہے؟",
      "id": "q-48cc452adb3baa"
     },
@@ -13419,11 +13332,6 @@
      "question": "What is the primary purpose of JavaScript in web development?",
      "questionUr": "ویب ڈویلپمنٹ میں جاوا اسکرپٹ کا بنیادی مقصد کیا ہے؟",
      "id": "q-c9f2c5a3ead010"
-    },
-    {
-     "question": "What happens if JavaScript detects malicious behavior on a webpage, as per the flowchart?",
-     "questionUr": "اگر جاوا اسکرپٹ کسی ویب پیج پر نقصان دہ سرگرمی کا پتہ لگائے تو کیا ہوتا ہے؟",
-     "id": "q-e98a88f4c18c2f"
     },
     {
      "question": "Why is the var keyword used in JavaScript?",
@@ -13701,30 +13609,6 @@
    "name": "Data & Data Science",
    "mcq": [
     {
-     "question": "What is the significance of the idea of a system?",
-     "questionUr": "سسٹم آئیڈیاز کی کیا اہمیت ہے؟",
-     "options": [
-      {
-       "en": "It helps us to understand the functioning of individual components.",
-       "ur": "اس سے ہمیں انفرادی اجزا کے کام کاج کو سمجھنے میں مدد ملتی ہے۔"
-      },
-      {
-       "en": "It simplifies the analysis of complex phenomena.",
-       "ur": "یہ پیچیدہ کام کے تجزیے کو آسان بناتا ہے۔"
-      },
-      {
-       "en": "It provides a framework for studying the interactions between different elements.",
-       "ur": "یہ مختلف عناصر کے درمیان تعاملات کا مطالعہ کرنے کے لیے ایک فریم ورک فراہم کرتا ہے۔"
-      },
-      {
-       "en": "All of the above.",
-       "ur": "مذکورہ تمام"
-      }
-     ],
-     "answer": "D",
-     "id": "q-3d38b71706d3aa"
-    },
-    {
      "question": "Which tool is specifically designed for creating detailed and interactive visualizations?",
      "questionUr": "کون سا ٹول خاص طور پر تفصیلی اور انٹرایکٹو ویژولائزیشن بنانے کے لیے ڈیزائن کیا گیا ہے؟",
      "options": [
@@ -13747,30 +13631,6 @@
      ],
      "answer": "C",
      "id": "q-39a0deac1fe3d7"
-    },
-    {
-     "question": "Which best describes the fetch-decode-execute cycle?",
-     "questionUr": "مندرجہ ذیل میں سے کون fetch-decode-execute-cycle کو بہترین طریقے سے بیان کرتا ہے؟",
-     "options": [
-      {
-       "en": "The process of storing data in memory.",
-       "ur": "میموری میں ڈیٹا کو محفوظ کرنے کا عمل۔"
-      },
-      {
-       "en": "The sequence of operations that the CPU performs to execute instructions.",
-       "ur": "پروسیس کا وہ سلسلہ جو سی پی یو ہدایات پر عمل درآمد کے لیے انجام دیتا ہے۔"
-      },
-      {
-       "en": "The method of transferring data between devices.",
-       "ur": "آلات کے درمیان ڈیٹا کی منتقلی کا طریقہ۔"
-      },
-      {
-       "en": "The way a computer communicates with peripheral devices.",
-       "ur": "کمپیوٹر کس طرح سے پیریفرل آلات کے ساتھ بات چیت کرتا ہے۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-3dbc0f0f0a57ce"
     },
     {
      "question": "Which of the following is an example of discrete data?",
@@ -13843,30 +13703,6 @@
      ],
      "answer": "",
      "id": "q-cb4f492294bb57"
-    },
-    {
-     "question": "What does BSOD stand for?",
-     "questionUr": "BSOD کا مطلب کیا ہے؟",
-     "options": [
-      {
-       "en": "Blue Screen of Data",
-       "ur": ".Blue Screen of Data"
-      },
-      {
-       "en": "Blue Screen of Death.",
-       "ur": ".Blue Screen of Death"
-      },
-      {
-       "en": "Black Screen of Disaster.",
-       "ur": ".Black Screen of Disaster"
-      },
-      {
-       "en": "Black Screen of Death.",
-       "ur": ".Black Screen of Death"
-      }
-     ],
-     "answer": "B",
-     "id": "q-ba1f58280219d3"
     },
     {
      "question": "How does cloud storage contribute to efficient data management in collaborative environments?",
@@ -14035,30 +13871,6 @@
      ],
      "answer": "B",
      "id": "q-2ce3f3d58a6977"
-    },
-    {
-     "question": "The CPU is responsible for:",
-     "questionUr": "سی پی یو (سینٹرل پروسیسنگ یونٹ) کی ذمہ داری ہے:",
-     "options": [
-      {
-       "en": "Storing data and instructions.",
-       "ur": "ڈیٹا اور ہدایات کو محفوظ کرنا۔"
-      },
-      {
-       "en": "Executing instructions and performing calculations.",
-       "ur": "ہدایات پر عمل کرنا اور حسابات انجام دینا۔"
-      },
-      {
-       "en": "Receiving input and displaying output.",
-       "ur": "ان پٹ وصول کرنا اور آؤٹ پٹ دکھانا۔"
-      },
-      {
-       "en": "Managing the flow of data between different components.",
-       "ur": "مختلف اجزا کے درمیان ڈیٹا کے بہاؤ کا انتظام کرنا۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-3fbb8e1f608de5"
     },
     {
      "question": "The function of actuators in an Internet of Things system is:",
@@ -14469,30 +14281,6 @@
      "id": "q-9d8ae4464985e1"
     },
     {
-     "question": "What is the role of the Control Bus?",
-     "questionUr": "کنٹرول بس کا کیا کردار ہے؟",
-     "options": [
-      {
-       "en": "Transports data.",
-       "ur": "ڈیٹا منتقل کرتا ہے۔"
-      },
-      {
-       "en": "Transports control electrical signals.",
-       "ur": "نقل وحمل الیکٹرک سگنلز کو کنٹرول کرتی ہے۔"
-      },
-      {
-       "en": "Determines the address of data.",
-       "ur": "ڈیٹا کا پتہ متعین کرتا ہے۔"
-      },
-      {
-       "en": "Executes instructions.",
-       "ur": "ہدایات پر عمل درآمد کرتا ہے۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-0c4700ec1f6f84"
-    },
-    {
      "question": "How does mathematics contribute to data science according to the interdisciplinary nature?",
      "questionUr": "میدان کی بین الضابطہ نوعیت کے مطابق ڈیٹا سائنس میں ریاضی کس طرح حصہ ڈالتی ہے؟",
      "options": [
@@ -14709,30 +14497,6 @@
      "id": "q-2b6b9441958372"
     },
     {
-     "question": "What is the purpose of the Address Bus?",
-     "questionUr": "ایڈریس بس کا مقصد کیا ہے؟",
-     "options": [
-      {
-       "en": "To transport data.",
-       "ur": "ڈیٹا کو منتقل کرنا"
-      },
-      {
-       "en": "To control electrical signals.",
-       "ur": "الیکٹرک سگنلز کو کنٹرول کرنا"
-      },
-      {
-       "en": "To maintain data destination information.",
-       "ur": "ڈیٹا کی منزل کی معلومات کو برقرار رکھنے کے لیے"
-      },
-      {
-       "en": "To execute instructions.",
-       "ur": "ہدایات پر عمل درآمد کرنا"
-      }
-     ],
-     "answer": "C",
-     "id": "q-e890699927c4d3"
-    },
-    {
      "question": "Types of data are:",
      "questionUr": "ڈیٹا کی اقسام ہیں:",
      "options": [
@@ -14779,30 +14543,6 @@
      ],
      "answer": "C",
      "id": "q-dd622dd14289f3"
-    },
-    {
-     "question": "Which of the following is a potential consequence of faulty RAM?",
-     "questionUr": "اگر RAM خراب ہو جائے تو اس کا کیا نتیجہ نکل سکتا ہے؟",
-     "options": [
-      {
-       "en": "Data corruption.",
-       "ur": "ڈیٹا خراب ہو سکتا ہے۔"
-      },
-      {
-       "en": "Improved system performance.",
-       "ur": "کمپیوٹر کی کارکردگی بہتر ہو سکتی ہے۔"
-      },
-      {
-       "en": "Reduced power consumption.",
-       "ur": "بجلی کی کم کھپت ہو سکتی ہے۔"
-      },
-      {
-       "en": "Increased storage capacity.",
-       "ur": "اسٹوریج کی گنجائش بڑھ سکتی ہے۔"
-      }
-     ],
-     "answer": "A",
-     "id": "q-7b7549f16f2401"
     },
     {
      "question": "A teacher wants to keep track of students' names, ID numbers, and grades. Which format should they use?",
@@ -15021,30 +14761,6 @@
      "id": "q-424ab4a1ad0dfa"
     },
     {
-     "question": "In Systems Theory, what role does feedback play?",
-     "questionUr": "سسٹم تھیوری میں، فیڈ بیک کیا کردار ادا کرتا ہے؟",
-     "options": [
-      {
-       "en": "It serves as a method for data collection.",
-       "ur": "یہ ڈیٹا اکٹھا کرنے کے طریقہ کار کے طور پر کام کرتا ہے۔"
-      },
-      {
-       "en": "It helps in maintaining system stability.",
-       "ur": "یہ سسٹم کے استحکام کو برقرار رکھنے میں مدد کرتا ہے۔"
-      },
-      {
-       "en": "It is irrelevant to system performance.",
-       "ur": "یہ سسٹم کی کارکردگی سے غیر متعلق ہے۔"
-      },
-      {
-       "en": "It only applies to mechanical systems.",
-       "ur": "یہ صرف مکینیکل سسٹم پر لاگو ہوتا ہے۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-9b4b8a7cebd87d"
-    },
-    {
      "question": "If a company needs to store thousands of customer records for easy retrieval, which type of data storage should they use?",
      "questionUr": "اگر کسی کمپنی کو آسانی سے بازیافت کے لیے ہزاروں صارفین کے ریکارڈ کو ذخیرہ کرنے کی ضرورت ہے، تو انہیں کس قسم کا ڈیٹا اسٹوریج استعمال کرنا چاہیے؟",
      "options": [
@@ -15091,30 +14807,6 @@
      ],
      "answer": "A",
      "id": "q-94a952b658e102"
-    },
-    {
-     "question": "The main memory is responsible for:",
-     "questionUr": "مین میموری کی ذمہ داری ہے:",
-     "options": [
-      {
-       "en": "Storing the operating system only.",
-       "ur": "صرف آپریٹنگ سسٹم کو محفوظ کرنا۔"
-      },
-      {
-       "en": "Storing data temporarily while the computer is running.",
-       "ur": "کمپیوٹر کے چلنے کے دوران ڈیٹا کو عارضی طور پر محفوظ کرنا۔"
-      },
-      {
-       "en": "Storing permanent data and files.",
-       "ur": "مستقل ڈیٹا اور فائلوں کو محفوظ کرنا۔"
-      },
-      {
-       "en": "Managing the power supply to the CPU.",
-       "ur": "سی پی یو کو بجلی کی فراہمی کا انتظام کرنا۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-54ce4859248c0f"
     },
     {
      "question": "Distortions that affect the accuracy of the data.",
@@ -15259,30 +14951,6 @@
      ],
      "answer": "C",
      "id": "q-df7e03e47fd07f"
-    },
-    {
-     "question": "How does variance help in understanding a dataset?",
-     "questionUr": "تغیرات ڈیٹا سیٹ کو سمجھنے میں کس طرح مدد کرتا ہے؟",
-     "options": [
-      {
-       "en": "It finds the highest value in the dataset",
-       "ur": "اسے ڈیٹا سیٹ میں سب سے زیادہ قیمت ملتی ہے"
-      },
-      {
-       "en": "It measures how far each data point is from the mean",
-       "ur": "یہ پیمائش کرتا ہے کہ ہر ڈیٹا پوائنٹ اوسط سے کتنی دور ہے"
-      },
-      {
-       "en": "It identifies missing values in the dataset",
-       "ur": "یہ ڈیٹا سیٹ میں گم شدہ اقدار کی شناخت کرتا ہے"
-      },
-      {
-       "en": "It calculates the sum of all values in a dataset",
-       "ur": "یہ ڈیٹا سیٹ میں تمام اقدار کے مجموعے کا حساب لگاتا ہے۔"
-      }
-     ],
-     "answer": "B",
-     "id": "q-0c6076147efea3"
     },
     {
      "question": "The ability to connect to and use a computer or network from a distant location is called:",
@@ -15811,19 +15479,33 @@
      ],
      "answer": "A",
      "id": "q-d9e9274c18880a"
+    },
+    {
+     "question": "To find your classmates' favorite ice cream flavors. Which method should be used?",
+     "questionUr": "اپنے ہم جماعتوں سے پسندیدہ آئس کریم کے ذائقوں کو جاننا چاہتے ہیں تو آپ کو نسا طریقہ استعمال کرنا چاہیے؟",
+     "options": [
+      {
+       "en": "You might create a survey with questions",
+       "ur": "آپ سوالات پر مشتمل ایک سروے تیار کر سکتے ہیں"
+      },
+      {
+       "en": "You might create a graph",
+       "ur": "آپ ایک گراف بنا سکتے ہیں"
+      },
+      {
+       "en": "You might create a table",
+       "ur": "آپ ایک ٹیبل بنا سکتے ہیں"
+      },
+      {
+       "en": "You might create charts",
+       "ur": "آپ ایک چارٹ بنا سکتے ہیں"
+      }
+     ],
+     "answer": "A",
+     "id": "q-ddbf6260615c07"
     }
    ],
    "short": [
-    {
-     "question": "Analyze the use of the font-family property in the given example. How does it ensure compatibility across devices?",
-     "questionUr": "درج ذیل مثال میں 'font-family' پراپرٹی کے استعمال کا تجزیہ کریں۔ یہ مختلف ڈیوائسز پر مطابقت (Compatibility) کیسے یقینی بناتی ہے؟",
-     "id": "q-52a8cf532e6694"
-    },
-    {
-     "question": "Analyze the addNumbers(a, b) function. What is its purpose, and how does it work?cccxlii) 'addNumbers(a, b)'",
-     "questionUr": "فنکشن کا تجزیہ کریں۔ اس کا مقصد کیا ہے اور یہ کیسے کام کرتا ہے؟",
-     "id": "q-2756c162a16b11"
-    },
     {
      "question": "Write two differences between qualitative and quantitative data?",
      "questionUr": "معیاری اور مقداری ڈیٹا میں دو فرق لکھیں۔",
@@ -15855,7 +15537,7 @@
      "id": "q-baea43a9f408c4"
     },
     {
-     "question": "How does Microsoft Power BI help in data visualization?cccxlix) Microsoft Power BI",
+     "question": "How does Microsoft Power BI help in data visualization?",
      "questionUr": "ڈیٹا ویژولائزیشن میں کس طرح مدد کرتا ہے؟",
      "id": "q-87ad8ab536a9cb"
     },
@@ -15958,11 +15640,6 @@
      "question": "Explain how different tools like Excel and Google Sheets contribute to data visualization.",
      "questionUr": "وضاحت کریں کہ کس طرح مختلف ٹولز جیسے ایکسل اور گوگل شیٹس ڈیٹا ویژولائزیشن میں حصہ ڈالتے ہیں۔",
      "id": "q-f066b5eed209ef"
-    },
-    {
-     "question": "Write the difference between Tableau and Microsoft Power BI.",
-     "questionUr": "ٹیبلو اور پاور BI میں فرق بیان کریں۔",
-     "id": "q-1cae268fbd6aee"
     },
     {
      "question": "Define data pre-processing.",
@@ -17129,6 +16806,30 @@
      ],
      "answer": "B",
      "id": "q-e798b146b4f0a7"
+    },
+    {
+     "question": "Which of the following is an application of AI in healthcare?",
+     "questionUr": "صحت کی دیکھ بھال میں مندرجہ ذیل میں سے کون سی AI ایپلی کیشن کا اطلاق ہوتا ہے؟",
+     "options": [
+      {
+       "en": "Personalized drug development",
+       "ur": "ادویات کی تیاری"
+      },
+      {
+       "en": "Automated diagnosis",
+       "ur": "خودکار تشخیص"
+      },
+      {
+       "en": "Remote patient monitoring",
+       "ur": "دور دراز سے مریض کی نگرانی"
+      },
+      {
+       "en": "All of the above",
+       "ur": "مذکورہ بالا تمام"
+      }
+     ],
+     "answer": "D",
+     "id": "q-3d65a155cfff64"
     }
    ],
    "short": [
@@ -17223,11 +16924,6 @@
      "id": "q-4a1aeee209fc10"
     },
     {
-     "question": "Define Google's AlphaGo.",
-     "questionUr": "گوگل کا الفاگو (AlphaGo) کی تعریف کریں۔",
-     "id": "q-de26425606a433"
-    },
-    {
      "question": "How can we understand IoT?",
      "questionUr": "ہم IoT کو کیسے سمجھ سکتے ہیں۔",
      "id": "q-ec20420433e239"
@@ -17271,11 +16967,6 @@
      "question": "How has deep learning contributed to AI advancements?",
      "questionUr": "ڈیپ لرننگ نے AI کی ترقی میں کس طرح تعاون کیا ہے؟",
      "id": "q-7e2ede273aa964"
-    },
-    {
-     "question": "How does linear regression help in predicting grades?",
-     "questionUr": "درجات کی پیش گوئی کرنے میں لینیئر ریگریشن کس طرح مدد کرتی ہے؟",
-     "id": "q-8f24a498559546"
     },
     {
      "question": "For which purpose robots and machines are used in Pakistan?",
@@ -17508,30 +17199,6 @@
      ],
      "answer": "B",
      "id": "q-2b840102ec2ebe"
-    },
-    {
-     "question": "What was one of the first web-based email services, and who created it?",
-     "questionUr": "ابتدائی ویب بیسڈ ای میل سروسز میں سے ایک کون سی تھی اور اسے کس نے بنایا؟",
-     "options": [
-      {
-       "en": "Yahoo Mail - Larry Page and Sergey Brin",
-       "ur": "یاہو میل—لیری پیج اور سرگے برن"
-      },
-      {
-       "en": "Hotmail - Sabeer Bhatia and Jack Smith",
-       "ur": "ہاٹ میل—صابر بھاٹیا اور جیک اسمتھ"
-      },
-      {
-       "en": "Gmail - Mark Zuckerberg and Steve Jobs",
-       "ur": "جی میل—مارک زکر برگ اور اسٹیو جابز"
-      },
-      {
-       "en": "Outlook - Bill Gates and Tim Cook",
-       "ur": "آؤٹ لک—بل گیٹس اور ٹم کک"
-      }
-     ],
-     "answer": "B",
-     "id": "q-3af468bb3a5683"
     },
     {
      "question": "How does outdated software affect the security of a computer?",
@@ -19000,6 +18667,16 @@
      "questionUr": "سافٹ ویئر پائریسی کیا ہے؟",
      "alpExcluded": true,
      "id": "q-d36acb43273564"
+    },
+    {
+     "question": "What is the purpose of privacy laws regarding your personal information?",
+     "questionUr": "آپ کی ذاتی معلومات سے متعلق پرائیویسی قوانین کا مقصد کیا ہے؟",
+     "id": "q-d475d3c6f37262"
+    },
+    {
+     "question": "What is software piracy, and why is it harmful?",
+     "questionUr": "سافٹ ویئر پائریسی کیا ہے اور یہ کیوں نقصان دہ ہے؟",
+     "id": "q-74dbcceb55efe0"
     }
    ],
    "long": [
@@ -20183,16 +19860,6 @@
    ],
    "short": [
     {
-     "question": "What is the purpose of privacy laws regarding your personal information?",
-     "questionUr": "آپ کی ذاتی معلومات سے متعلق پرائیویسی قوانین کا مقصد کیا ہے؟",
-     "id": "q-d475d3c6f37262"
-    },
-    {
-     "question": "What is software piracy, and why is it harmful?",
-     "questionUr": "سافٹ ویئر پائریسی کیا ہے اور یہ کیوں نقصان دہ ہے؟",
-     "id": "q-74dbcceb55efe0"
-    },
-    {
      "question": "What is the meaning of the word entrepreneur?",
      "questionUr": "لفظ انٹرپرینیور کا کیا مطلب ہے؟",
      "id": "q-17f3e65d6fa364"
@@ -20597,15 +20264,18 @@
     },
     {
      "id": "t1-4",
-     "name": "Number Systems"
+     "name": "Number Systems",
+     "alpExcluded": true
     },
     {
      "id": "t1-5",
-     "name": "Data Representation in Computing Systems"
+     "name": "Data Representation in Computing Systems",
+     "alpExcluded": true
     },
     {
      "id": "t1-6",
-     "name": "Binary Arithmetic Operations"
+     "name": "Binary Arithmetic Operations",
+     "alpExcluded": true
     },
     {
      "id": "t1-7",
@@ -20731,11 +20401,13 @@
     },
     {
      "id": "t4-6",
-     "name": "Introduction to LARP (Logic of Algorithms for Real Programming)"
+     "name": "Introduction to LARP (Logic of Algorithms for Real Programming)",
+     "alpExcluded": true
     },
     {
      "id": "t4-7",
-     "name": "Error Identification and Debugging"
+     "name": "Error Identification and Debugging",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -20769,11 +20441,13 @@
     },
     {
      "id": "t5-6",
-     "name": "Styling with CSS"
+     "name": "Styling with CSS",
+     "alpExcluded": true
     },
     {
      "id": "t5-7",
-     "name": "Introduction of JavaScript"
+     "name": "Introduction of JavaScript",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -20863,7 +20537,8 @@
     },
     {
      "id": "t8-4",
-     "name": "Intellectual Property Rights"
+     "name": "Intellectual Property Rights",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -20907,19 +20582,6 @@
  "questionContent": {
   "3": {
    "mcq": {
-    "q-2618b7e7d23f91": {
-     "topics": [
-      "t3-1"
-     ],
-     "exercises": [
-      "ex3-1"
-     ]
-    },
-    "q-bbc5f3efce45ab": {
-     "topics": [
-      "t3-1"
-     ]
-    },
     "q-d02036286c1393": {
      "topics": [
       "t3-3"
@@ -20945,14 +20607,6 @@
       "t3-1"
      ]
     },
-    "q-221a938bd0563c": {
-     "topics": [
-      "t3-2"
-     ],
-     "exercises": [
-      "ex3-1"
-     ]
-    },
     "q-ce694a05d390a7": {
      "topics": [
       "t3-1"
@@ -20974,11 +20628,6 @@
      ]
     },
     "q-7b8b81493937f5": {
-     "topics": [
-      "t3-1"
-     ]
-    },
-    "q-9a5617deda52e6": {
      "topics": [
       "t3-1"
      ]
@@ -21009,11 +20658,6 @@
     "q-6db28ea07006a2": {
      "topics": [
       "t3-9"
-     ]
-    },
-    "q-e6ff7ebffc5843": {
-     "topics": [
-      "t3-1"
      ]
     },
     "q-03c10bcb3c2353": {
@@ -21099,11 +20743,6 @@
       "t3-1"
      ]
     },
-    "q-9c06c9d18c6bb5": {
-     "topics": [
-      "t3-1"
-     ]
-    },
     "q-bc61bdb96a7ac2": {
      "topics": [
       "t3-2"
@@ -21118,12 +20757,6 @@
      "topics": [
       "t3-1"
      ]
-    },
-    "q-3dd9bc806ad1d8": {
-     "topics": [
-      "t3-8"
-     ],
-     "topicSource": "inferred-best-fit"
     },
     "q-da14a60be7c7bb": {
      "topics": [
@@ -21211,23 +20844,12 @@
      ],
      "topicSource": "inferred-best-fit"
     },
-    "q-e04bbf953dcb06": {
-     "topics": [
-      "t3-5"
-     ],
-     "topicSource": "inferred-best-fit"
-    },
     "q-6b6c3b7c5905cf": {
      "topics": [
       "t3-7"
      ]
     },
     "q-0f8fe4495043fd": {
-     "topics": [
-      "t3-1"
-     ]
-    },
-    "q-24e8649f5c0803": {
      "topics": [
       "t3-1"
      ]
@@ -21294,23 +20916,12 @@
       "t3-4"
      ]
     },
-    "q-3d0d4293ae078f": {
-     "topics": [
-      "t3-6"
-     ],
-     "topicSource": "inferred-best-fit"
-    },
     "q-0325c6fb84d438": {
      "topics": [
       "t3-1"
      ]
     },
     "q-b0fa079dfe79a9": {
-     "topics": [
-      "t3-1"
-     ]
-    },
-    "q-326cadb16bd97f": {
      "topics": [
       "t3-1"
      ]
@@ -21323,11 +20934,6 @@
     "q-f71ecd3bc18a8c": {
      "topics": [
       "t3-3"
-     ]
-    },
-    "q-b1d56943ec78ab": {
-     "topics": [
-      "t3-1"
      ]
     },
     "q-e24071b382c483": {
@@ -21353,17 +20959,6 @@
     "q-aeb269ed1b937d": {
      "topics": [
       "t3-6"
-     ]
-    },
-    "q-0c13077953bc8a": {
-     "topics": [
-      "t3-2"
-     ],
-     "topicSource": "inferred-best-fit"
-    },
-    "q-494231bdfa9ccd": {
-     "topics": [
-      "t3-1"
      ]
     },
     "q-71744437eaeaa4": {
@@ -21414,11 +21009,6 @@
     "q-6dd434eaebbdb4": {
      "topics": [
       "t3-2"
-     ]
-    },
-    "q-df380b6b1470bc": {
-     "topics": [
-      "t3-1"
      ]
     },
     "q-fc7649f86f1cc0": {
@@ -21475,11 +21065,6 @@
     "q-e20edc4acfcae9": {
      "topics": [
       "t3-12"
-     ]
-    },
-    "q-cc69a77436b99d": {
-     "topics": [
-      "t3-8"
      ]
     },
     "q-ccf82085059911": {
@@ -21599,38 +21184,11 @@
       "t3-12"
      ]
     },
-    "q-34305a17b513db": {
-     "topics": [
-      "t3-1"
-     ]
-    },
-    "q-90c813a2c9f305": {
-     "topics": [
-      "t3-1"
-     ]
-    },
-    "q-289e9e42365ee1": {
-     "topics": [
-      "t3-4"
-     ],
-     "topicSource": "inferred-best-fit"
-    },
     "q-12da2ec0c0b816": {
      "topics": [
       "t3-1"
      ],
      "topicSource": "inferred-best-fit"
-    },
-    "q-543fb0e8746286": {
-     "topics": [
-      "t3-4"
-     ],
-     "topicSource": "inferred-best-fit"
-    },
-    "q-c4faa9bb849eec": {
-     "topics": [
-      "t3-4"
-     ]
     },
     "q-0739619b623f3f": {
      "topics": [
@@ -21865,12 +21423,6 @@
       "t3-5"
      ]
     },
-    "q-ef7a9f4937a893": {
-     "topics": [
-      "t3-7"
-     ],
-     "topicSource": "inferred-best-fit"
-    },
     "q-3ef52b9bac61f4": {
      "topics": [
       "t3-1"
@@ -22037,12 +21589,6 @@
      "topics": [
       "t3-12"
      ]
-    },
-    "q-92b78d4bc3a64c": {
-     "topics": [
-      "t3-9"
-     ],
-     "topicSource": "inferred-best-fit"
     },
     "q-e323b05847b705": {
      "topics": [
@@ -22376,16 +21922,6 @@
     "q-24e6c5b54a40dd": {
      "topics": [
       "t9-2"
-     ]
-    },
-    "q-d475d3c6f37262": {
-     "topics": [
-      "t9-2"
-     ]
-    },
-    "q-74dbcceb55efe0": {
-     "topics": [
-      "t9-1"
      ]
     },
     "q-17f3e65d6fa364": {
@@ -22892,11 +22428,6 @@
       "t5-5"
      ]
     },
-    "q-495fea1e835db9": {
-     "topics": [
-      "t5-7"
-     ]
-    },
     "q-379b82a51adbdf": {
      "topics": [
       "t5-6"
@@ -22935,11 +22466,6 @@
      ],
      "topicSource": "inferred-best-fit"
     },
-    "q-3d65a155cfff64": {
-     "topics": [
-      "t5-7"
-     ]
-    },
     "q-ab5f598d8383e3": {
      "topics": [
       "t5-5"
@@ -22956,11 +22482,6 @@
       "t5-1"
      ],
      "topicSource": "inferred-best-fit"
-    },
-    "q-ddbf6260615c07": {
-     "topics": [
-      "t5-5"
-     ]
     },
     "q-8d9b60b28d223d": {
      "topics": [
@@ -23378,11 +22899,6 @@
      ],
      "topicSource": "inferred-best-fit"
     },
-    "q-e98a88f4c18c2f": {
-     "topics": [
-      "t5-1"
-     ]
-    },
     "q-6b40c9ce622205": {
      "topics": [
       "t5-7"
@@ -23626,11 +23142,6 @@
   },
   "6": {
    "mcq": {
-    "q-3dbc0f0f0a57ce": {
-     "topics": [
-      "t6-1"
-     ]
-    },
     "q-6bf0a66ea72b36": {
      "topics": [
       "t6-6"
@@ -23660,11 +23171,6 @@
      ]
     },
     "q-2ce3f3d58a6977": {
-     "topics": [
-      "t6-1"
-     ]
-    },
-    "q-3fbb8e1f608de5": {
      "topics": [
       "t6-1"
      ]
@@ -23712,11 +23218,6 @@
       "t6-1"
      ]
     },
-    "q-0c4700ec1f6f84": {
-     "topics": [
-      "t6-1"
-     ]
-    },
     "q-17ebbedfb3a465": {
      "topics": [
       "t6-1"
@@ -23735,11 +23236,6 @@
     "q-cf61bc9f1ee14d": {
      "topics": [
       "t6-5"
-     ]
-    },
-    "q-e890699927c4d3": {
-     "topics": [
-      "t6-1"
      ]
     },
     "q-4753e030871edd": {
@@ -23765,11 +23261,6 @@
     "q-aad0939dc2fc14": {
      "topics": [
       "t6-5"
-     ]
-    },
-    "q-54ce4859248c0f": {
-     "topics": [
-      "t6-1"
      ]
     },
     "q-407845fd331099": {
@@ -23807,11 +23298,6 @@
       "t6-6"
      ]
     },
-    "q-3d38b71706d3aa": {
-     "topics": [
-      "t6-3"
-     ]
-    },
     "q-39a0deac1fe3d7": {
      "exercises": [
       "ex6-1"
@@ -23821,11 +23307,6 @@
      ]
     },
     "q-6d0b5c38092321": {
-     "topics": [
-      "t6-1"
-     ]
-    },
-    "q-ba1f58280219d3": {
      "topics": [
       "t6-1"
      ]
@@ -23921,11 +23402,6 @@
       "t6-1"
      ]
     },
-    "q-7b7549f16f2401": {
-     "topics": [
-      "t6-1"
-     ]
-    },
     "q-4a5c02581698ab": {
      "topics": [
       "t6-1"
@@ -23955,11 +23431,6 @@
     "q-424ab4a1ad0dfa": {
      "topics": [
       "t6-3"
-     ]
-    },
-    "q-9b4b8a7cebd87d": {
-     "topics": [
-      "t6-1"
      ]
     },
     "q-960bd167d9a525": {
@@ -23994,11 +23465,6 @@
      "topicSource": "inferred-best-fit"
     },
     "q-df7e03e47fd07f": {
-     "topics": [
-      "t6-1"
-     ]
-    },
-    "q-0c6076147efea3": {
      "topics": [
       "t6-1"
      ]
@@ -24228,16 +23694,6 @@
       "t6-5"
      ]
     },
-    "q-52a8cf532e6694": {
-     "topics": [
-      "t6-8"
-     ]
-    },
-    "q-2756c162a16b11": {
-     "topics": [
-      "t6-3"
-     ]
-    },
     "q-f759b8453e74a2": {
      "topics": [
       "t6-1"
@@ -24306,11 +23762,6 @@
     "q-53023398cc7d93": {
      "topics": [
       "t6-1"
-     ]
-    },
-    "q-1cae268fbd6aee": {
-     "topics": [
-      "t6-5"
      ]
     },
     "q-291483555c7fb8": {
@@ -24629,11 +24080,6 @@
       "t1-2"
      ]
     },
-    "q-3daff99de34b69": {
-     "topics": [
-      "t1-2"
-     ]
-    },
     "q-7a2518c3e44611": {
      "topics": [
       "t1-4"
@@ -24729,11 +24175,6 @@
      ]
     },
     "q-fb7ac8ff9192ab": {
-     "topics": [
-      "t1-3"
-     ]
-    },
-    "q-a39515102c9528": {
      "topics": [
       "t1-3"
      ]
@@ -24872,11 +24313,6 @@
      ]
     },
     "q-04881d97ade835": {
-     "topics": [
-      "t1-3"
-     ]
-    },
-    "q-17697f2a4adfdd": {
      "topics": [
       "t1-3"
      ]
@@ -25080,11 +24516,6 @@
       "t1-3"
      ],
      "topicSource": "inferred-best-fit"
-    },
-    "q-41426263bf69ce": {
-     "topics": [
-      "t1-3"
-     ]
     },
     "q-ab0a23e1a10157": {
      "topics": [
@@ -25678,11 +25109,6 @@
       "t1-5"
      ]
     },
-    "q-716f480c6fe54a": {
-     "topics": [
-      "t1-3"
-     ]
-    },
     "q-6366c15583220a": {
      "topics": [
       "t1-2"
@@ -25905,14 +25331,6 @@
       "t1-7"
      ]
     },
-    "q-e8a151a03a2040": {
-     "topics": [
-      "t1-3"
-     ],
-     "exercises": [
-      "ex1-1"
-     ]
-    },
     "q-be79c6ded87d8d": {
      "topics": [
       "t1-3"
@@ -25937,11 +25355,6 @@
   },
   "4": {
    "mcq": {
-    "q-504fb72c373a83": {
-     "topics": [
-      "t4-2"
-     ]
-    },
     "q-cda60411f4258f": {
      "topics": [
       "t4-5"
@@ -26095,12 +25508,6 @@
      ]
     },
     "q-1b706a790e1f8e": {
-     "topics": [
-      "t4-1"
-     ],
-     "topicSource": "inferred-best-fit"
-    },
-    "q-378c9e367fae4f": {
      "topics": [
       "t4-1"
      ],
@@ -26874,11 +26281,6 @@
       "t2-5"
      ]
     },
-    "q-289590512a2240": {
-     "topics": [
-      "t2-5"
-     ]
-    },
     "q-2036cb99fd6c21": {
      "topics": [
       "t2-2"
@@ -26978,11 +26380,6 @@
      ]
     },
     "q-c52dc8043582b6": {
-     "topics": [
-      "t2-5"
-     ]
-    },
-    "q-d2b1906f747bab": {
      "topics": [
       "t2-5"
      ]
@@ -27933,11 +27330,6 @@
       "t7-2"
      ]
     },
-    "q-de26425606a433": {
-     "topics": [
-      "t7-3"
-     ]
-    },
     "q-ec20420433e239": {
      "topics": [
       "t7-1"
@@ -27973,11 +27365,6 @@
     "q-7e2ede273aa964": {
      "topics": [
       "t7-2"
-     ]
-    },
-    "q-8f24a498559546": {
-     "topics": [
-      "t7-1"
      ]
     },
     "q-257d7f1d02ebbe": {
@@ -28169,12 +27556,6 @@
      "topics": [
       "t8-2"
      ]
-    },
-    "q-3af468bb3a5683": {
-     "topics": [
-      "t8-3"
-     ],
-     "topicSource": "inferred-best-fit"
     },
     "q-57d4b884247640": {
      "topics": [

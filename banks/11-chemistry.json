@@ -63108,11 +63108,13 @@
    "topics": [
     {
      "id": "t1-1",
-     "name": "Historical Background"
+     "name": "Historical Background",
+     "alpExcluded": true
     },
     {
      "id": "t1-2",
-     "name": "Modern Periodic Table - Main Features"
+     "name": "Modern Periodic Table - Main Features",
+     "alpExcluded": true
     },
     {
      "id": "t1-3",
@@ -63120,11 +63122,13 @@
     },
     {
      "id": "t1-4",
-     "name": "Blocks in Periodic Table"
+     "name": "Blocks in Periodic Table",
+     "alpExcluded": true
     },
     {
      "id": "t1-5",
-     "name": "Families in Periodic Table"
+     "name": "Families in Periodic Table",
+     "alpExcluded": true
     },
     {
      "id": "t1-6",
@@ -63182,15 +63186,18 @@
     },
     {
      "id": "t2-7",
-     "name": "Electronic Configuration and the Periodic Table"
+     "name": "Electronic Configuration and the Periodic Table",
+     "alpExcluded": true
     },
     {
      "id": "t2-8",
-     "name": "Electronic Configuration of Ions and Free Radicals"
+     "name": "Electronic Configuration of Ions and Free Radicals",
+     "alpExcluded": true
     },
     {
      "id": "t2-9",
-     "name": "Electronic Configuration and the Formation of Ions"
+     "name": "Electronic Configuration and the Formation of Ions",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63204,23 +63211,28 @@
    "topics": [
     {
      "id": "t3-1",
-     "name": "Types of Bonding"
+     "name": "Types of Bonding",
+     "alpExcluded": true
     },
     {
      "id": "t3-2",
-     "name": "Electronegativity and the Type of Bond"
+     "name": "Electronegativity and the Type of Bond",
+     "alpExcluded": true
     },
     {
      "id": "t3-3",
-     "name": "Intermolecular Forces"
+     "name": "Intermolecular Forces",
+     "alpExcluded": true
     },
     {
      "id": "t3-4",
-     "name": "Bond Energy and Bond Length"
+     "name": "Bond Energy and Bond Length",
+     "alpExcluded": true
     },
     {
      "id": "t3-5",
-     "name": "A Comparison among Ionic, Covalent, and Coordinate Covalent Bonds"
+     "name": "A Comparison among Ionic, Covalent, and Coordinate Covalent Bonds",
+     "alpExcluded": true
     },
     {
      "id": "t3-6",
@@ -63274,7 +63286,8 @@
     },
     {
      "id": "t4-7",
-     "name": "Limiting and Excess Reactant"
+     "name": "Limiting and Excess Reactant",
+     "alpExcluded": true
     },
     {
      "id": "t4-8",
@@ -63282,7 +63295,8 @@
     },
     {
      "id": "t4-9",
-     "name": "Importance of Stoichiometry in Production"
+     "name": "Importance of Stoichiometry in Production",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63332,11 +63346,13 @@
     },
     {
      "id": "t5-10",
-     "name": "Energetics of Phase Changes"
+     "name": "Energetics of Phase Changes",
+     "alpExcluded": true
     },
     {
      "id": "t5-11",
-     "name": "Solids"
+     "name": "Solids",
+     "alpExcluded": true
     },
     {
      "id": "t5-12",
@@ -63398,11 +63414,13 @@
     },
     {
      "id": "t6-11",
-     "name": "Entropy"
+     "name": "Entropy",
+     "alpExcluded": true
     },
     {
      "id": "t6-12",
-     "name": "The Free Energy Change, ΔG"
+     "name": "The Free Energy Change, ΔG",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63432,11 +63450,13 @@
     },
     {
      "id": "t7-5",
-     "name": "Determination of Rate Constant"
+     "name": "Determination of Rate Constant",
+     "alpExcluded": true
     },
     {
      "id": "t7-6",
-     "name": "Reaction Mechanism"
+     "name": "Reaction Mechanism",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63458,15 +63478,18 @@
     },
     {
      "id": "t8-3",
-     "name": "Relation Between Macroscopic and Microscopic Events"
+     "name": "Relation Between Macroscopic and Microscopic Events",
+     "alpExcluded": true
     },
     {
      "id": "t8-4",
-     "name": "Dynamic Equilibrium Between Two Physical States"
+     "name": "Dynamic Equilibrium Between Two Physical States",
+     "alpExcluded": true
     },
     {
      "id": "t8-5",
-     "name": "Conditions for Equilibrium"
+     "name": "Conditions for Equilibrium",
+     "alpExcluded": true
     },
     {
      "id": "t8-6",
@@ -63482,7 +63505,8 @@
     },
     {
      "id": "t8-9",
-     "name": "Relationships Between Various Equilibrium Constants"
+     "name": "Relationships Between Various Equilibrium Constants",
+     "alpExcluded": true
     },
     {
      "id": "t8-10",
@@ -63510,7 +63534,8 @@
     },
     {
      "id": "t8-16",
-     "name": "Industrial Applications of Chemical Equilibrium"
+     "name": "Industrial Applications of Chemical Equilibrium",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63524,11 +63549,13 @@
    "topics": [
     {
      "id": "t9-1",
-     "name": "Bronsted-Lowry Concept"
+     "name": "Bronsted-Lowry Concept",
+     "alpExcluded": true
     },
     {
      "id": "t9-2",
-     "name": "Lewis Concept of Acids and Bases"
+     "name": "Lewis Concept of Acids and Bases",
+     "alpExcluded": true
     },
     {
      "id": "t9-3",
@@ -63556,11 +63583,13 @@
     },
     {
      "id": "t9-9",
-     "name": "Salt Hydrolysis"
+     "name": "Salt Hydrolysis",
+     "alpExcluded": true
     },
     {
      "id": "t9-10",
-     "name": "Acid-Base Indicators"
+     "name": "Acid-Base Indicators",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63602,15 +63631,18 @@
     },
     {
      "id": "t10-8",
-     "name": "Mass of a Substance Deposited during Electrolysis"
+     "name": "Mass of a Substance Deposited during Electrolysis",
+     "alpExcluded": true
     },
     {
      "id": "t10-9",
-     "name": "Amount of Substance Produced during Electrolysis"
+     "name": "Amount of Substance Produced during Electrolysis",
+     "alpExcluded": true
     },
     {
      "id": "t10-10",
-     "name": "Avogadro's Constant by the Electrolysis"
+     "name": "Avogadro's Constant by the Electrolysis",
+     "alpExcluded": true
     },
     {
      "id": "t10-11",
@@ -63634,23 +63666,28 @@
     },
     {
      "id": "t10-16",
-     "name": "Application of Eo Values"
+     "name": "Application of Eo Values",
+     "alpExcluded": true
     },
     {
      "id": "t10-17",
-     "name": "Variation of Eo With Ion Concentration"
+     "name": "Variation of Eo With Ion Concentration",
+     "alpExcluded": true
     },
     {
      "id": "t10-18",
-     "name": "Nernst Equation"
+     "name": "Nernst Equation",
+     "alpExcluded": true
     },
     {
      "id": "t10-19",
-     "name": "Activity Series of Metals"
+     "name": "Activity Series of Metals",
+     "alpExcluded": true
     },
     {
      "id": "t10-20",
-     "name": "Feasibility of Redox Reactions from Eo Values"
+     "name": "Feasibility of Redox Reactions from Eo Values",
+     "alpExcluded": true
     },
     {
      "id": "t10-21",
@@ -63658,7 +63695,8 @@
     },
     {
      "id": "t10-22",
-     "name": "Winkler Method, Bod and Do"
+     "name": "Winkler Method, Bod and Do",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63704,15 +63742,18 @@
     },
     {
      "id": "t11-9",
-     "name": "Conjugated Dienes"
+     "name": "Conjugated Dienes",
+     "alpExcluded": true
     },
     {
      "id": "t11-10",
-     "name": "Isomerism"
+     "name": "Isomerism",
+     "alpExcluded": true
     },
     {
      "id": "t11-11",
-     "name": "Organic Redox Reactions"
+     "name": "Organic Redox Reactions",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63770,11 +63811,13 @@
     },
     {
      "id": "t12-12",
-     "name": "Role of Sulfur in Organic Synthesis"
+     "name": "Role of Sulfur in Organic Synthesis",
+     "alpExcluded": true
     },
     {
      "id": "t12-13",
-     "name": "Sulfuric Acid (H2SO4)"
+     "name": "Sulfuric Acid (H2SO4)",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -63808,23 +63851,28 @@
     },
     {
      "id": "t13-6",
-     "name": "Relative Thermal Stabilities of Hydrogen Halides"
+     "name": "Relative Thermal Stabilities of Hydrogen Halides",
+     "alpExcluded": true
     },
     {
      "id": "t13-7",
-     "name": "Relative Reactivity of Halide Ions as Reducing Agents"
+     "name": "Relative Reactivity of Halide Ions as Reducing Agents",
+     "alpExcluded": true
     },
     {
      "id": "t13-8",
-     "name": "Reactions of Halides with Aqueous Silver Ions"
+     "name": "Reactions of Halides with Aqueous Silver Ions",
+     "alpExcluded": true
     },
     {
      "id": "t13-9",
-     "name": "Reactions of Halides (X-) with Concentrated Sulfuric Acid"
+     "name": "Reactions of Halides (X-) with Concentrated Sulfuric Acid",
+     "alpExcluded": true
     },
     {
      "id": "t13-10",
-     "name": "Reactions of Chlorine with Cold and Hot Aqueous Sodium Hydroxide"
+     "name": "Reactions of Chlorine with Cold and Hot Aqueous Sodium Hydroxide",
+     "alpExcluded": true
     },
     {
      "id": "t13-11",
@@ -63870,39 +63918,48 @@
     },
     {
      "id": "t14-8",
-     "name": "Air Quality"
+     "name": "Air Quality",
+     "alpExcluded": true
     },
     {
      "id": "t14-9",
-     "name": "Air Quality and Human Health"
+     "name": "Air Quality and Human Health",
+     "alpExcluded": true
     },
     {
      "id": "t14-10",
-     "name": "Air Pollution and Health Risk"
+     "name": "Air Pollution and Health Risk",
+     "alpExcluded": true
     },
     {
      "id": "t14-11",
-     "name": "Methods & Techniques to Measure Air Quality"
+     "name": "Methods & Techniques to Measure Air Quality",
+     "alpExcluded": true
     },
     {
      "id": "t14-12",
-     "name": "Experiments and Data Collection to Measure Air Quality"
+     "name": "Experiments and Data Collection to Measure Air Quality",
+     "alpExcluded": true
     },
     {
      "id": "t14-13",
-     "name": "Analyze Data and Interpret Air Quality"
+     "name": "Analyze Data and Interpret Air Quality",
+     "alpExcluded": true
     },
     {
      "id": "t14-14",
-     "name": "Strategies Used to Reduce Air Pollution"
+     "name": "Strategies Used to Reduce Air Pollution",
+     "alpExcluded": true
     },
     {
      "id": "t14-15",
-     "name": "Laws and Regulations Related to Atmosphere"
+     "name": "Laws and Regulations Related to Atmosphere",
+     "alpExcluded": true
     },
     {
      "id": "t14-16",
-     "name": "Economic, Social & Political Impact of Air Pollution"
+     "name": "Economic, Social & Political Impact of Air Pollution",
+     "alpExcluded": true
     }
    ],
    "exercises": [

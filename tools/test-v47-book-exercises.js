@@ -13,6 +13,6 @@ check(total>0,'non-Maths question banks contain questions');
 check(tagged>0&&tagged<total,'only source-matched non-Maths questions carry exercise assignments');
 check(missing===0,'all question IDs are present');
 check(report.includes('book_text_matched_exercise_questions'),'book exercise coverage audit exists');
-check(runtime.includes("APP_BUILD='v50.4.0")&&html.includes('data-boot="50.4.0"'),'runtime and HTML use v50.4.0');
-check(pre.build==='v50.4.0','precache version is v50.4.0');
+check(runtime.includes("APP_BUILD='v50.5.0")&&html.includes('data-boot="50.5.0"'),'runtime and HTML use v50.5.0');
+check(pre.build==='v50.5.0','precache version is v50.5.0');
 console.log(`${pass} passed, ${fail} failed; ${tagged}/${total} non-Maths questions retain exercise tags`);process.exit(fail?1:0);

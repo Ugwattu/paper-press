@@ -20315,7 +20315,8 @@
     },
     {
      "id": "ex6-8",
-     "name": "Exercise 6.8 with Example"
+     "name": "Exercise 6.8 with Example",
+     "alpExcluded": true
     },
     {
      "id": "ex6-9",
@@ -20327,7 +20328,8 @@
     },
     {
      "id": "ex6-11",
-     "name": "Exercise 6.11 with Example"
+     "name": "Exercise 6.11 with Example",
+     "alpExcluded": true
     }
    ]
   },
@@ -20416,7 +20418,8 @@
     },
     {
      "id": "ex11-2",
-     "name": "Exercise 11.2 with Example"
+     "name": "Exercise 11.2 with Example",
+     "alpExcluded": true
     },
     {
      "id": "ex11-3",
@@ -20441,7 +20444,8 @@
     },
     {
      "id": "ex12-3",
-     "name": "Exercise 12.3 with Example"
+     "name": "Exercise 12.3 with Example",
+     "alpExcluded": true
     }
    ]
   },
@@ -20458,7 +20462,8 @@
     },
     {
      "id": "ex13-3",
-     "name": "Exercise 13.3 with Example"
+     "name": "Exercise 13.3 with Example",
+     "alpExcluded": true
     }
    ]
   },
@@ -20479,7 +20484,8 @@
     },
     {
      "id": "ex14-4",
-     "name": "Exercise 14.4 with Example"
+     "name": "Exercise 14.4 with Example",
+     "alpExcluded": true
     }
    ]
   }

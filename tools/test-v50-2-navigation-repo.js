@@ -45,7 +45,7 @@ const sourceFiles = loader.match(/const APP_SCRIPTS=\[(.*?)\];/s)?.[1] || '';
 check('loader source list points to src/app', sourceFiles.includes('src/app/app-core.js') && sourceFiles.includes('src/app/app-runtime.js'));
 check('all editable app modules are in src/app and absent from repository root', fs.readdirSync(path.join(root, 'src/app')).filter((f) => /^app-.*\.js$/.test(f)).length === 15 && !fs.existsSync(path.join(root, 'app-core.js')) && !fs.existsSync(path.join(root, 'app-runtime.js')));
 check('bundle is generated from the moved source modules', bundle.includes('/* === src/app/app-core.js === */') && bundle.includes('/* === src/app/app-runtime.js === */'));
-check('runtime, stylesheet links and loader use the v50.4.0 build tag', runtime.includes("APP_BUILD='v50.4.0") && html.includes('app.css?v=50.4.0') && html.includes('paper.css?v=50.4.0') && html.includes('bank-loader.js?v=50.4.0') && html.includes('data-boot="50.4.0"'));
+check('runtime, stylesheet links and loader use the v50.5.0 build tag', runtime.includes("APP_BUILD='v50.5.0") && html.includes('app.css?v=50.5.0') && html.includes('paper.css?v=50.5.0') && html.includes('bank-loader.js?v=50.5.0') && html.includes('data-boot="50.5.0"'));
 check('former standalone styles.css is consolidated into active app.css', !fs.existsSync(path.join(root, 'styles.css')) && css.includes('.hist-list{') && css.includes('.hist-row{'));
 check('source folder documents module order and build workflow', read('src/app/README.md').includes('Dependency order') && read('src/app/README.md').includes('npm run build'));
 console.log(failed ? `${failed} navigation/repository check(s) failed` : 'navigation/repository checks passed');

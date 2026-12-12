@@ -1,4 +1,8 @@
-## Current UI release — v50.4.0 (2026-12-11)
+## Current UI release — v50.5.0 (2026-12-11)
+
+ALP topics applied to all courses, a visible Layout step with clear font dropdowns, remembered requested counts, and new duplicate / part (b) / pin warnings (see CHANGELOG).
+
+## Previous UI release — v50.4.0 (2026-12-11)
 
 Random questions now come only from the chapters and topics you select; with ALP on, ALP-excluded topics are locked and their questions withheld; replacing a question no longer pins it (only 📌 does). Details are in `CHANGELOG.md` and `docs/TEST-REPORT-v50.4.0.md`.
 

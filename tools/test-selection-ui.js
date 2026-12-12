@@ -9,7 +9,7 @@ const checks=[
 ['topics and exercises are separate lists inside each chapter row',ui.includes("block(+dch,dsel,'topics','topics','Topics',dcat.topics)")&&ui.includes("block(+dch,dsel,'exercises','exercises','Exercises',dcat.exercises)")],
 ['lists show selection progress counts',ui.includes('${(sel[kind]||[]).length}/${items.length}')],
 ['selection items are large row targets',css.includes('.content-item{display:flex')&&css.includes('min-height:35px')],
-['chapter rows show selected/filter status',ui.includes('pick-topics')&&ui.includes("picked+' of '+tot+' '+word:'All '+word")],
+['chapter rows show selected/filter status',ui.includes('pick-topics')&&ui.includes("picked+' of '+tot+' '+word")&&ui.includes("'All '+word")],
 ['topic dialog offers explicit all / choose modes',ui.includes('data-dlg-mode="all"')&&ui.includes('data-dlg-mode="some"')&&ui.includes('Use all ${dword}')],
 ['quick chapter buttons sit above the list with a Clear option',html.indexOf('data-q="none"')>-1&&html.indexOf('data-q="all"')<html.indexOf('id="contentPick"')],
 ['ALP overrides remain accessible',ui.includes('data-content-alp="${kind}"')&&ui.includes("x.dataset.contentAlp")],

@@ -26958,11 +26958,13 @@
     },
     {
      "id": "t1-6",
-     "name": "Mass Measuring Instruments"
+     "name": "Mass Measuring Instruments",
+     "alpExcluded": true
     },
     {
      "id": "t1-7",
-     "name": "Time Measuring Instruments"
+     "name": "Time Measuring Instruments",
+     "alpExcluded": true
     },
     {
      "id": "t1-8",
@@ -26970,11 +26972,13 @@
     },
     {
      "id": "t1-9",
-     "name": "Errors in Measurements"
+     "name": "Errors in Measurements",
+     "alpExcluded": true
     },
     {
      "id": "t1-10",
-     "name": "Uncertainty in a Measurement"
+     "name": "Uncertainty in a Measurement",
+     "alpExcluded": true
     },
     {
      "id": "t1-11",
@@ -26982,7 +26986,8 @@
     },
     {
      "id": "t1-12",
-     "name": "Precision and Accuracy"
+     "name": "Precision and Accuracy",
+     "alpExcluded": true
     },
     {
      "id": "t1-13",
@@ -27012,7 +27017,8 @@
     },
     {
      "id": "t2-3",
-     "name": "Types of Motion"
+     "name": "Types of Motion",
+     "alpExcluded": true
     },
     {
      "id": "t2-4",
@@ -27032,7 +27038,8 @@
     },
     {
      "id": "t2-8",
-     "name": "Gradient of a Distance-Time Graph"
+     "name": "Gradient of a Distance-Time Graph",
+     "alpExcluded": true
     },
     {
      "id": "t2-9",
@@ -27040,7 +27047,8 @@
     },
     {
      "id": "t2-10",
-     "name": "Gradient of a Speed-time Graph"
+     "name": "Gradient of a Speed-time Graph",
+     "alpExcluded": true
     },
     {
      "id": "t2-11",
@@ -27074,11 +27082,13 @@
     },
     {
      "id": "t3-2",
-     "name": "Fundamental Forces"
+     "name": "Fundamental Forces",
+     "alpExcluded": true
     },
     {
      "id": "t3-3",
-     "name": "Forces in a Free-Body Diagram"
+     "name": "Forces in a Free-Body Diagram",
+     "alpExcluded": true
     },
     {
      "id": "t3-4",
@@ -27086,7 +27096,8 @@
     },
     {
      "id": "t3-5",
-     "name": "Limitations of Newton's Laws of Motion"
+     "name": "Limitations of Newton's Laws of Motion",
+     "alpExcluded": true
     },
     {
      "id": "t3-6",
@@ -27094,7 +27105,8 @@
     },
     {
      "id": "t3-7",
-     "name": "Mechanical and Electronic Balances"
+     "name": "Mechanical and Electronic Balances",
+     "alpExcluded": true
     },
     {
      "id": "t3-8",
@@ -27148,7 +27160,8 @@
     },
     {
      "id": "t4-7",
-     "name": "Centre of Gravity and Centre of Mass"
+     "name": "Centre of Gravity and Centre of Mass",
+     "alpExcluded": true
     },
     {
      "id": "t4-8",
@@ -27164,11 +27177,13 @@
     },
     {
      "id": "t4-11",
-     "name": "Improvement of Stability"
+     "name": "Improvement of Stability",
+     "alpExcluded": true
     },
     {
      "id": "t4-12",
-     "name": "Application of Stability in Real Life"
+     "name": "Application of Stability in Real Life",
+     "alpExcluded": true
     },
     {
      "id": "t4-13",
@@ -27202,7 +27217,8 @@
     },
     {
      "id": "t5-4",
-     "name": "Sources of Energy"
+     "name": "Sources of Energy",
+     "alpExcluded": true
     },
     {
      "id": "t5-5",
@@ -27210,7 +27226,8 @@
     },
     {
      "id": "t5-6",
-     "name": "The Advantages and Disadvantages of Energy Production"
+     "name": "The Advantages and Disadvantages of Energy Production",
+     "alpExcluded": true
     },
     {
      "id": "t5-7",
@@ -27260,11 +27277,13 @@
     },
     {
      "id": "t6-7",
-     "name": "Measurement of Atmospheric Pressure"
+     "name": "Measurement of Atmospheric Pressure",
+     "alpExcluded": true
     },
     {
      "id": "t6-8",
-     "name": "Measurement of Pressure by Manometer"
+     "name": "Measurement of Pressure by Manometer",
+     "alpExcluded": true
     },
     {
      "id": "t6-9",
@@ -27286,7 +27305,8 @@
    "topics": [
     {
      "id": "t7-1",
-     "name": "Kinetic Molecular Theory of Matter"
+     "name": "Kinetic Molecular Theory of Matter",
+     "alpExcluded": true
     },
     {
      "id": "t7-2",
@@ -27298,11 +27318,13 @@
     },
     {
      "id": "t7-4",
-     "name": "Sensitivity, Range and Linearity of Thermometers"
+     "name": "Sensitivity, Range and Linearity of Thermometers",
+     "alpExcluded": true
     },
     {
      "id": "t7-5",
-     "name": "Structure of a Liquid-in-Glass Thermometer"
+     "name": "Structure of a Liquid-in-Glass Thermometer",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -27340,7 +27362,8 @@
     },
     {
      "id": "t8-6",
-     "name": "Uses of Permanent Magnets"
+     "name": "Uses of Permanent Magnets",
+     "alpExcluded": true
     },
     {
      "id": "t8-7",
@@ -27348,7 +27371,8 @@
     },
     {
      "id": "t8-8",
-     "name": "Domain Theory of Magnetism"
+     "name": "Domain Theory of Magnetism",
+     "alpExcluded": true
     },
     {
      "id": "t8-9",
@@ -27356,11 +27380,13 @@
     },
     {
      "id": "t8-10",
-     "name": "Applications of Magnets in Recording Technology"
+     "name": "Applications of Magnets in Recording Technology",
+     "alpExcluded": true
     },
     {
      "id": "t8-11",
-     "name": "Soft Iron as Magnetic Shield"
+     "name": "Soft Iron as Magnetic Shield",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -27386,7 +27412,8 @@
     },
     {
      "id": "t9-4",
-     "name": "Interdisciplinary Research"
+     "name": "Interdisciplinary Research",
+     "alpExcluded": true
     },
     {
      "id": "t9-5",
@@ -27394,7 +27421,8 @@
     },
     {
      "id": "t9-6",
-     "name": "Scientific Base of Technologies and Engineering"
+     "name": "Scientific Base of Technologies and Engineering",
+     "alpExcluded": true
     }
    ],
    "exercises": [

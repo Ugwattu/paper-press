@@ -836,3 +836,36 @@ details>summary .sum-icon{width:16px;height:16px;flex:none;margin-right:7px;vert
 .dlg-note{margin:0 0 8px;font-size:12px;line-height:1.45;color:var(--text3)}
 .content-item.is-all{opacity:.62}
 .pick-tools{margin-top:8px;font-size:12px;color:var(--text3)}.pick-tools summary{cursor:pointer;padding:4px 0}.pick-tools .qb{margin-top:4px}
+
+/* v50.5: font pickers are clearly native dropdowns, in an always-visible Fonts card */
+#selEn,#selUr{appearance:auto;-webkit-appearance:menulist;background-image:none;cursor:pointer;padding-right:11px;border:1px solid var(--border2);box-shadow:inset 0 1px 2px rgba(20,33,56,.04)}
+#fontCard .ctl{margin-top:10px}#fontCard .lab{display:block;font-weight:700;font-size:13px;margin-bottom:5px}
+#urduFaceWrap.hidden{display:none}
+
+/* v50.5: touch screens - 16px fields stop iOS from zooming on focus; bigger steppers and chapter pickers */
+@media(pointer:coarse){input[type=text],input[type=number],select,textarea{font-size:16px}
+ .stepper button{min-width:44px;min-height:44px}.attrow select{font-size:16px!important;height:40px!important}
+ .nav button{min-height:44px}.qb{min-height:36px}}
+
+/* v50.5: slim sidebar on desktop - icon with its label underneath (same as phones) */
+@media(min-width:861px){
+ :root{--nav:84px}
+ .nav{padding:10px 6px;gap:4px;align-items:stretch}
+ .nav>button{flex-direction:column!important;align-items:center!important;justify-content:center;width:100%;min-width:0;gap:4px!important;padding:9px 2px 7px!important;text-align:center;font-size:11.5px!important}
+ .nav button span{align-items:center;text-align:center;font-size:11.5px!important;line-height:1.15}
+ .nav button span small{display:none}
+ .nav button.on::before{left:-6px}
+}
+/* an icon outside a group header must never grow to fill its row (empty-paper notice, any future notice) */
+.grp-icon{width:22px;height:22px;flex:none}
+.empty-paper{flex-wrap:nowrap}.empty-paper>div{min-width:0;flex:1 1 auto}.empty-paper .qb{flex:none;white-space:nowrap}
+
+/* v50.5: chapter rows - title gets the full width, counts and topic filter sit on their own line, rows are spaced */
+.pick-list{gap:9px}
+.pick-list-head{display:none}
+.pick-row{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"main main" "counts topics";align-items:center;gap:2px 10px;padding:4px 10px 10px 4px}
+.pick-row .pick-main{grid-area:main;padding:9px 8px 6px}
+.pick-row .pick-name{display:block;white-space:normal;word-break:normal;overflow-wrap:break-word;hyphens:none;line-height:1.3}
+.pick-row .tcnt{grid-area:counts;justify-self:start;margin-left:46px;padding:0;background:none;font-size:11.5px!important;font-weight:600;color:var(--text3)}
+.pick-row .pick-topics{grid-area:topics;justify-self:end;white-space:nowrap}
+.pick-topics.alp{border-color:color-mix(in srgb,var(--amber) 60%,var(--border));background:color-mix(in srgb,var(--amber) 12%,var(--surface2));color:var(--text)}

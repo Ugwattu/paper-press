@@ -37267,11 +37267,13 @@
     },
     {
      "id": "t1-2",
-     "name": "Relation of biology with other sciences"
+     "name": "Relation of biology with other sciences",
+     "alpExcluded": true
     },
     {
      "id": "t1-3",
-     "name": "Careers in Biology"
+     "name": "Careers in Biology",
+     "alpExcluded": true
     },
     {
      "id": "t1-4",
@@ -37279,7 +37281,8 @@
     },
     {
      "id": "t1-5",
-     "name": "Science as a collaborative field"
+     "name": "Science as a collaborative field",
+     "alpExcluded": true
     },
     {
      "id": "t1-6",
@@ -37291,7 +37294,8 @@
     },
     {
      "id": "t1-8",
-     "name": "Malaria: An example of biological method"
+     "name": "Malaria: An example of biological method",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -37317,7 +37321,8 @@
     },
     {
      "id": "t2-4",
-     "name": "History of classification"
+     "name": "History of classification",
+     "alpExcluded": true
     },
     {
      "id": "t2-5",
@@ -37355,7 +37360,8 @@
     },
     {
      "id": "t3-3",
-     "name": "Structural advantages of plant and animal cells"
+     "name": "Structural advantages of plant and animal cells",
+     "alpExcluded": true
     },
     {
      "id": "t3-4",
@@ -37389,7 +37395,8 @@
     },
     {
      "id": "t4-4",
-     "name": "Comparison between meiosis and mitosis"
+     "name": "Comparison between meiosis and mitosis",
+     "alpExcluded": true
     }
    ],
    "exercises": [

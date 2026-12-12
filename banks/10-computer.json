@@ -26829,7 +26829,8 @@
     },
     {
      "id": "t5-3",
-     "name": "Tools for Visualization"
+     "name": "Tools for Visualization",
+     "alpExcluded": true
     },
     {
      "id": "t5-4",
@@ -26919,11 +26920,13 @@
     },
     {
      "id": "t8-3",
-     "name": "Ethical Business Practices & Digital"
+     "name": "Ethical Business Practices & Digital",
+     "alpExcluded": true
     },
     {
      "id": "t8-4",
-     "name": "Legal Framework & Compliance"
+     "name": "Legal Framework & Compliance",
+     "alpExcluded": true
     },
     {
      "id": "t8-5",

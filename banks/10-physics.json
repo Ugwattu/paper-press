@@ -22064,7 +22064,8 @@
     },
     {
      "id": "t10-2",
-     "name": "Specific Heat Capacity"
+     "name": "Specific Heat Capacity",
+     "alpExcluded": true
     },
     {
      "id": "t10-3",
@@ -22072,7 +22073,8 @@
     },
     {
      "id": "t10-4",
-     "name": "Evaporation"
+     "name": "Evaporation",
+     "alpExcluded": true
     },
     {
      "id": "t10-5",
@@ -22080,7 +22082,8 @@
     },
     {
      "id": "t10-6",
-     "name": "Superconductivity"
+     "name": "Superconductivity",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22106,7 +22109,8 @@
     },
     {
      "id": "t11-3",
-     "name": "Heat Transfer Through Radiation"
+     "name": "Heat Transfer Through Radiation",
+     "alpExcluded": true
     },
     {
      "id": "t11-4",
@@ -22136,11 +22140,13 @@
     },
     {
      "id": "t12-4",
-     "name": "Properties of Waves"
+     "name": "Properties of Waves",
+     "alpExcluded": true
     },
     {
      "id": "t12-5",
-     "name": "Seismic and Tsunami Waves"
+     "name": "Seismic and Tsunami Waves",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22170,11 +22176,13 @@
     },
     {
      "id": "t13-4",
-     "name": "Reflection of Sound-Echo"
+     "name": "Reflection of Sound-Echo",
+     "alpExcluded": true
     },
     {
      "id": "t13-5",
-     "name": "Refraction and Diffraction of Sound"
+     "name": "Refraction and Diffraction of Sound",
+     "alpExcluded": true
     },
     {
      "id": "t13-6",
@@ -22182,7 +22190,8 @@
     },
     {
      "id": "t13-7",
-     "name": "Acoustic Protection of Buildings"
+     "name": "Acoustic Protection of Buildings",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22208,7 +22217,8 @@
     },
     {
      "id": "t14-3",
-     "name": "Optical Fibre"
+     "name": "Optical Fibre",
+     "alpExcluded": true
     },
     {
      "id": "t14-4",
@@ -22216,7 +22226,8 @@
     },
     {
      "id": "t14-5",
-     "name": "Optical Devices"
+     "name": "Optical Devices",
+     "alpExcluded": true
     },
     {
      "id": "t14-6",
@@ -22224,11 +22235,13 @@
     },
     {
      "id": "t14-7",
-     "name": "Gravitational Lens and Acoustic Lens"
+     "name": "Gravitational Lens and Acoustic Lens",
+     "alpExcluded": true
     },
     {
      "id": "t14-8",
-     "name": "Dispersion of Light by Prism"
+     "name": "Dispersion of Light by Prism",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22254,7 +22267,8 @@
     },
     {
      "id": "t15-3",
-     "name": "Applications of Electrostatics"
+     "name": "Applications of Electrostatics",
+     "alpExcluded": true
     },
     {
      "id": "t15-4",
@@ -22266,11 +22280,13 @@
     },
     {
      "id": "t15-6",
-     "name": "Conduction of Electric Charges"
+     "name": "Conduction of Electric Charges",
+     "alpExcluded": true
     },
     {
      "id": "t15-7",
-     "name": "Accumulation of Charges"
+     "name": "Accumulation of Charges",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22300,7 +22316,8 @@
     },
     {
      "id": "t16-4",
-     "name": "Combination of Resistances"
+     "name": "Combination of Resistances",
+     "alpExcluded": true
     },
     {
      "id": "t16-5",
@@ -22312,11 +22329,13 @@
     },
     {
      "id": "t16-7",
-     "name": "Resistor Colour Codes"
+     "name": "Resistor Colour Codes",
+     "alpExcluded": true
     },
     {
      "id": "t16-8",
-     "name": "Common Use of Electricity"
+     "name": "Common Use of Electricity",
+     "alpExcluded": true
     },
     {
      "id": "t16-9",
@@ -22324,7 +22343,8 @@
     },
     {
      "id": "t16-10",
-     "name": "Household Circuits and Safety Measures"
+     "name": "Household Circuits and Safety Measures",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22354,11 +22374,13 @@
     },
     {
      "id": "t17-4",
-     "name": "Electric Motor"
+     "name": "Electric Motor",
+     "alpExcluded": true
     },
     {
      "id": "t17-5",
-     "name": "Use of Magnetic Effects of Current"
+     "name": "Use of Magnetic Effects of Current",
+     "alpExcluded": true
     },
     {
      "id": "t17-6",
@@ -22384,7 +22406,8 @@
     },
     {
      "id": "t18-2",
-     "name": "A.C Generator"
+     "name": "A.C Generator",
+     "alpExcluded": true
     },
     {
      "id": "t18-3",
@@ -22392,15 +22415,18 @@
     },
     {
      "id": "t18-4",
-     "name": "Deflection of Electron Beam in Electric and Magnetic Fields"
+     "name": "Deflection of Electron Beam in Electric and Magnetic Fields",
+     "alpExcluded": true
     },
     {
      "id": "t18-5",
-     "name": "Waveform on Oscilloscope"
+     "name": "Waveform on Oscilloscope",
+     "alpExcluded": true
     },
     {
      "id": "t18-6",
-     "name": "Scattering of Light in the Atmosphere"
+     "name": "Scattering of Light in the Atmosphere",
+     "alpExcluded": true
     },
     {
      "id": "t18-7",
@@ -22426,11 +22452,13 @@
     },
     {
      "id": "t19-2",
-     "name": "Analog and Digital Electronics"
+     "name": "Analog and Digital Electronics",
+     "alpExcluded": true
     },
     {
      "id": "t19-3",
-     "name": "Boolean Logic"
+     "name": "Boolean Logic",
+     "alpExcluded": true
     },
     {
      "id": "t19-4",
@@ -22438,7 +22466,8 @@
     },
     {
      "id": "t19-5",
-     "name": "Applications of Logic Gates"
+     "name": "Applications of Logic Gates",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22452,15 +22481,18 @@
    "topics": [
     {
      "id": "t20-1",
-     "name": "Atomic Structure"
+     "name": "Atomic Structure",
+     "alpExcluded": true
     },
     {
      "id": "t20-2",
-     "name": "Atomic Nucleus"
+     "name": "Atomic Nucleus",
+     "alpExcluded": true
     },
     {
      "id": "t20-3",
-     "name": "Isotopes"
+     "name": "Isotopes",
+     "alpExcluded": true
     },
     {
      "id": "t20-4",
@@ -22468,7 +22500,8 @@
     },
     {
      "id": "t20-5",
-     "name": "Radioactive Decay"
+     "name": "Radioactive Decay",
+     "alpExcluded": true
     },
     {
      "id": "t20-6",
@@ -22484,7 +22517,8 @@
     },
     {
      "id": "t20-9",
-     "name": "Effects and Uses of Nuclear Radiation"
+     "name": "Effects and Uses of Nuclear Radiation",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22502,7 +22536,8 @@
    "topics": [
     {
      "id": "t21-1",
-     "name": "Sun and Planetary Data"
+     "name": "Sun and Planetary Data",
+     "alpExcluded": true
     },
     {
      "id": "t21-2",

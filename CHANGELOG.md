@@ -1,3 +1,18 @@
+## v50.5.0 — ALP applied to every course, Layout tab, font dropdowns, logic fixes (2026-12-11)
+
+- ALP deletions from the PECTAA notification are now recorded as `alpExcluded` topics in all 16 Computer/Physics/Chemistry/Biology banks (classes 9–12) and as fully deleted exercises in the Maths banks (partial deletions and question numbers are not enforceable). With ALP on, those topics are locked and their questions withheld.
+- Layout is a visible step in the sidebar again (Header → Layout → Review). Fonts have their own always-visible card with clear English and Urdu dropdowns.
+- Requested counts (MCQ, short printed, long printed/attempt) are remembered separately from what is printed, so narrowing the topics and widening them again restores the requested counts.
+- A warning appears when “no duplicates” cannot be met, and when part (b) of a “different from (a)” long question comes from the same chapter as part (a).
+- Changing topics now warns about pinned questions that fall outside the new topic selection (they stay, as before).
+- Topic count badges no longer count ALP-excluded questions while ALP is on.
+- Fixed the oversized icon and squeezed text in the “No chapters selected” notice; the desktop sidebar is slim (84 px) with each label under its icon, like on phones.
+- 9-Computer question bank checked against the 2026 textbook: 5 questions that are not in the book were removed (binary search, FM modulation, “instant fix”, Google AlphaGo, linear regression) and 34 questions filed under the wrong chapter were moved to the chapter where the book teaches them (for example Boolean laws, troubleshooting and BSOD now sit in chapter 2, so ALP excludes them).
+- 9-Computer bank, second pass (level check): 16 more questions removed because they go beyond the book at 9th-grade level or cannot be answered (SMTP, “connectionless” protocols, man-in-the-middle attacks, the Transport Layer’s protocols, time complexity, variance, Tableau vs Power BI, multimeter, root cause analysis, single-precision floats, e-mail history trivia, and three questions that refer to a flowchart/example/code that is not included). Stray roman-numeral text was cleaned from 6 questions and 3 typos fixed.
+- Chapter list: the chapter title now has the full row width; counts are spelled out (“110 MCQ · 68 Short · 18 Long”) on their own line, the topic button sits under the title, and rows are spaced. With ALP on, the topic button says how many topics ALP left (“3 of 6 topics · ALP”). Choosing topics for a chapter ticks that chapter so the paper follows; Clear also clears stale topic filters.
+- Bilingual Word export: the Urdu of an MCQ option now follows its English on the same line (it used to start a new paragraph).
+- UI hygiene: every button declares type="button"; the chapter pickers for long questions and the presets sort list have accessible names; phones and tablets get 16px form fields (no zoom-on-focus) and larger +/− and picker targets.
+
 ## v50.4.0 — Selection-scoped random draws, enforced ALP topics, replace without pinning (2026-12-11)
 
 - Random selection never leaves the selected chapters. The part-based and legacy long-question planners no longer fall back to unselected chapters (or the whole book); when no chapter of a scheme slot is ticked, any ticked chapter with long questions is used.

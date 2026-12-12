@@ -1,11 +1,11 @@
 "use strict";
 function syncSheetFrame(pg){sheet.style.width=(pg.w*96/72)+'px';if(state.sheetMode==='two'){sheet.style.padding='0';sheet.style.background='transparent';sheet.style.boxShadow='none';}else{sheet.style.padding=(state.margin*96/72)+'px';sheet.style.background='';sheet.style.boxShadow='';}}
-function render(){plan=makePlan();built=build();const pg=PAGES[state.page];
+function render(){plan=makePlan();built=build();announceBuildNotes();const pg=PAGES[state.page];
  syncSheetFrame(pg);
  sheet.innerHTML=paperInner(state,'screen');
  typesetMathIn(sheet);
  bindSheet();applyZoom();paintLedger();syncUI();updatePrint();saveState();if(typeof esPaint==='function')esPaint();}
-function repaint(){plan=makePlan();built=build();const pg=PAGES[state.page];
+function repaint(){plan=makePlan();built=build();announceBuildNotes();const pg=PAGES[state.page];
  syncSheetFrame(pg);sheet.innerHTML=paperInner(state,'screen');
  typesetMathIn(sheet);
  bindSheet();applyZoom();paintLedger();updatePrint();saveState();}

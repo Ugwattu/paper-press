@@ -38826,7 +38826,8 @@
     },
     {
      "id": "t16-5",
-     "name": "Oxidation - Reduction Reactions"
+     "name": "Oxidation - Reduction Reactions",
+     "alpExcluded": true
     },
     {
      "id": "t16-6",
@@ -38838,23 +38839,28 @@
     },
     {
      "id": "t16-8",
-     "name": "Electrolysis of Dilute and Concentrated Aqueous Solutions of Metal Halides"
+     "name": "Electrolysis of Dilute and Concentrated Aqueous Solutions of Metal Halides",
+     "alpExcluded": true
     },
     {
      "id": "t16-9",
-     "name": "Electrolysis of Concentrated Aqueous Solutions of Metal Halides"
+     "name": "Electrolysis of Concentrated Aqueous Solutions of Metal Halides",
+     "alpExcluded": true
     },
     {
      "id": "t16-10",
-     "name": "Electrolysis of Molten Lead (II) Chloride"
+     "name": "Electrolysis of Molten Lead (II) Chloride",
+     "alpExcluded": true
     },
     {
      "id": "t16-11",
-     "name": "Electrolysis of Dilute Solution of Sulphuric Acid"
+     "name": "Electrolysis of Dilute Solution of Sulphuric Acid",
+     "alpExcluded": true
     },
     {
      "id": "t16-12",
-     "name": "Electrolysis of Dilute Aqueous Solution of Copper (II) Sulphate"
+     "name": "Electrolysis of Dilute Aqueous Solution of Copper (II) Sulphate",
+     "alpExcluded": true
     },
     {
      "id": "t16-13",
@@ -38862,7 +38868,8 @@
     },
     {
      "id": "t16-14",
-     "name": "Corrosion"
+     "name": "Corrosion",
+     "alpExcluded": true
     },
     {
      "id": "t16-15",
@@ -38874,7 +38881,8 @@
     },
     {
      "id": "t16-17",
-     "name": "Order of Reactivity of Metals Using Voltage Data"
+     "name": "Order of Reactivity of Metals Using Voltage Data",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -38892,19 +38900,23 @@
     },
     {
      "id": "t17-2",
-     "name": "Change in Mass during a Chemical Reaction"
+     "name": "Change in Mass during a Chemical Reaction",
+     "alpExcluded": true
     },
     {
      "id": "t17-3",
-     "name": "Change in Temperature during a Chemical Reaction"
+     "name": "Change in Temperature during a Chemical Reaction",
+     "alpExcluded": true
     },
     {
      "id": "t17-4",
-     "name": "Factors Affecting the Rates of Reaction"
+     "name": "Factors Affecting the Rates of Reaction",
+     "alpExcluded": true
     },
     {
      "id": "t17-5",
-     "name": "Importance of Chemical Kinetics in Food Industry"
+     "name": "Importance of Chemical Kinetics in Food Industry",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -38952,7 +38964,8 @@
     },
     {
      "id": "t19-2",
-     "name": "Sulphuric Acid"
+     "name": "Sulphuric Acid",
+     "alpExcluded": true
     },
     {
      "id": "t19-3",
@@ -38964,11 +38977,13 @@
     },
     {
      "id": "t19-5",
-     "name": "Reactivity Series of Metals"
+     "name": "Reactivity Series of Metals",
+     "alpExcluded": true
     },
     {
      "id": "t19-6",
-     "name": "Role of Oxides of Nitrogen in Spreading Air Pollution"
+     "name": "Role of Oxides of Nitrogen in Spreading Air Pollution",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -38998,7 +39013,8 @@
     },
     {
      "id": "t20-5",
-     "name": "Treatment of Domestic Water Supply"
+     "name": "Treatment of Domestic Water Supply",
+     "alpExcluded": true
     },
     {
      "id": "t20-6",
@@ -39006,11 +39022,13 @@
     },
     {
      "id": "t20-7",
-     "name": "Water Scarcity in Pakistan"
+     "name": "Water Scarcity in Pakistan",
+     "alpExcluded": true
     },
     {
      "id": "t20-8",
-     "name": "Elements Essential for Plant Growth"
+     "name": "Elements Essential for Plant Growth",
+     "alpExcluded": true
     },
     {
      "id": "t20-9",
@@ -39044,11 +39062,13 @@
     },
     {
      "id": "t21-4",
-     "name": "Isomerism"
+     "name": "Isomerism",
+     "alpExcluded": true
     },
     {
      "id": "t21-5",
-     "name": "Functional Group"
+     "name": "Functional Group",
+     "alpExcluded": true
     },
     {
      "id": "t21-6",
@@ -39078,11 +39098,13 @@
     },
     {
      "id": "t22-4",
-     "name": "Sources of Organic Compounds"
+     "name": "Sources of Organic Compounds",
+     "alpExcluded": true
     },
     {
      "id": "t22-5",
-     "name": "Refining of Petroleum"
+     "name": "Refining of Petroleum",
+     "alpExcluded": true
     },
     {
      "id": "t22-6",
@@ -39108,15 +39130,18 @@
     },
     {
      "id": "t23-3",
-     "name": "Applications of Alcohols as Fuels"
+     "name": "Applications of Alcohols as Fuels",
+     "alpExcluded": true
     },
     {
      "id": "t23-4",
-     "name": "Role of Ethanol in Industries"
+     "name": "Role of Ethanol in Industries",
+     "alpExcluded": true
     },
     {
      "id": "t23-5",
-     "name": "Impacts of Alcohols on Daily life"
+     "name": "Impacts of Alcohols on Daily life",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -39142,11 +39167,13 @@
     },
     {
      "id": "t24-4",
-     "name": "Industrial Applications of Carboxylic Acids and Esters"
+     "name": "Industrial Applications of Carboxylic Acids and Esters",
+     "alpExcluded": true
     },
     {
      "id": "t24-5",
-     "name": "Carboxylic Acid and Esters in Daily Life"
+     "name": "Carboxylic Acid and Esters in Daily Life",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -39176,7 +39203,8 @@
     },
     {
      "id": "t25-5",
-     "name": "Vitamins"
+     "name": "Vitamins",
+     "alpExcluded": true
     },
     {
      "id": "t25-6",
@@ -39184,7 +39212,8 @@
     },
     {
      "id": "t25-7",
-     "name": "Applications of Biochemistry"
+     "name": "Applications of Biochemistry",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -39206,15 +39235,18 @@
     },
     {
      "id": "t26-3",
-     "name": "Plastics"
+     "name": "Plastics",
+     "alpExcluded": true
     },
     {
      "id": "t26-4",
-     "name": "Importance of Polymers in Textile Industry"
+     "name": "Importance of Polymers in Textile Industry",
+     "alpExcluded": true
     },
     {
      "id": "t26-5",
-     "name": "Adverse effects of plastics"
+     "name": "Adverse effects of plastics",
+     "alpExcluded": true
     }
    ],
    "exercises": [

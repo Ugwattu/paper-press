@@ -14,9 +14,11 @@ const ok = (c, m) => { n++; if (c) console.log('PASS ' + m); else { fails++; con
     if (meta.urdu) {
       ok(rtlParas.length > 10, `${name}: Urdu paragraphs exist (${rtlParas.length})`);
       /* A centred mixed-direction line (e.g. the English OMR heading with an Urdu fragment) is deliberately LTR + centre, so centred paragraphs are exempt. */
-      const notBidi = rtlParas.filter((p) => !/<w:jc w:val="center"\/>/.test(p) && !/<w:pPr>(?:(?!<\/w:pPr>)[\s\S])*<w:bidi\/>/.test(p));
+      /* v50.5: an MCQ option "A. English  اردو" is one deliberately LTR mixed-direction paragraph (Urdu follows English on the same line). */
+      const isMixed = (p) => (p.match(/<w:r>(?:(?!<\/w:r>)[\s\S])*?<\/w:r>/g) || []).some((r) => !r.includes('<w:rtl/>') && /<w:t[^>]*>[^<]*[A-Za-z0-9][^<]*<\/w:t>/.test(r));
+      const notBidi = rtlParas.filter((p) => !isMixed(p) && !/<w:jc w:val="center"\/>/.test(p) && !/<w:pPr>(?:(?!<\/w:pPr>)[\s\S])*<w:bidi\/>/.test(p));
       ok(notBidi.length === 0, `${name}: every Urdu paragraph is <w:bidi/> unless centred mixed-direction (${notBidi.length} are not)`);
-      const wrongJc = rtlParas.filter((p) => /<w:jc w:val="(left|right)"\/>/.test(p));
+      const wrongJc = rtlParas.filter((p) => !isMixed(p) && /<w:jc w:val="(left|right)"\/>/.test(p));
       ok(wrongJc.length === 0, `${name}: no Urdu paragraph carries an explicit left/right jc (Word would mirror it)`);
       ok(/<w:lang w:bidi="ur-PK"\/>/.test(doc), `${name}: Urdu runs are tagged ur-PK`);
     } else ok(rtlParas.length === 0, `${name}: English-only paper contains no RTL runs`);

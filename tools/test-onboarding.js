@@ -17,7 +17,7 @@ const checks=[
  ['tour has Back, Next and End controls',js.includes('tour-skip')&&js.includes('tour-prev')&&js.includes('tour-next')],
  ['navigation exposes an accessible tablist with selected state',html.includes('id="nav" role="tablist"')&&html.includes('aria-selected="true"')&&iface.includes("setAttribute('aria-selected',String(on))")],
  ['mobile navigation has fade scroll cues',css.includes('.nav{mask-image:linear-gradient')&&css.includes('.shead{mask-image:linear-gradient')],
- ['cache and build versions align to v50.4.0',html.includes('app.css?v=50.4.0')&&html.includes('paper.css?v=50.4.0')&&html.includes('bank-loader.js?v=50.4.0')&&html.includes('data-boot="50.4.0"')&&js.includes("APP_BUILD='v50.4.0")]
+ ['cache and build versions align to v50.5.0',html.includes('app.css?v=50.5.0')&&html.includes('paper.css?v=50.5.0')&&html.includes('bank-loader.js?v=50.5.0')&&html.includes('data-boot="50.5.0"')&&js.includes("APP_BUILD='v50.5.0")]
 ];
 for(const [name,ok] of checks){console.log((ok?'PASS ':'FAIL ')+name);if(!ok)process.exitCode=1;}
 console.log(`${checks.filter(x=>x[1]).length}/${checks.length} onboarding checks passed`);

@@ -16,7 +16,7 @@ const checks=[
  ['Back, Next, End tour and keyboard controls are available',runtime.includes('tour-prev')&&runtime.includes('tour-next')&&runtime.includes('tour-skip')&&runtime.includes("e.key==='Escape'")],
  ['reduced motion preference is respected',runtime.includes('prefers-reduced-motion: reduce')&&css.includes('prefers-reduced-motion:reduce')],
  ['tour is user-started and never interrupts first-run setup',runtime.includes('never interrupt first-run setup')&&!/if\(!localStorage\.getItem\(completionKey\)\)\s*setTimeout/.test(runtime)],
- ['cache and build versions align to v50.4.0',runtime.includes("APP_BUILD='v50.4.0")&&html.includes('app.css?v=50.4.0')&&html.includes('paper.css?v=50.4.0')&&html.includes('bank-loader.js?v=50.4.0')&&html.includes('data-boot="50.4.0"')]
+ ['cache and build versions align to v50.5.0',runtime.includes("APP_BUILD='v50.5.0")&&html.includes('app.css?v=50.5.0')&&html.includes('paper.css?v=50.5.0')&&html.includes('bank-loader.js?v=50.5.0')&&html.includes('data-boot="50.5.0"')]
 ];
 for(const [name,ok] of checks){console.log((ok?'PASS ':'FAIL ')+name);if(!ok)process.exitCode=1;}
 console.log(`${checks.filter(x=>x[1]).length}/${checks.length} tutorial checks passed`);

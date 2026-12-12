@@ -44,7 +44,14 @@ function longSlots(){
 const secM=()=>state.incMcq!==false||(state.incShort===false&&state.incLong===false);
 const secS=()=>state.incShort!==false,secL=()=>state.incLong!==false;
 const shortQ0=()=>1+(secM()?1:0),longQ0=()=>shortQ0()+(secS()?state.shortParts:0);
-function makePlan(){
+/* v50.5: requested counts survive narrowing. 'want' holds what the teacher asked for; state holds what is printed after clamping to the pool. */
+const wantCnt={},lastClamp={};
+function restoreWanted(){['mcqCount','shortPrinted','longPrinted','longAttempt'].forEach(k=>{
+ if(lastClamp[k]===undefined||state[k]!==lastClamp[k])wantCnt[k]=state[k];/* changed by the user, a preset or a scheme */
+ else state[k]=wantCnt[k];});}
+function rememberClamp(){['mcqCount','shortPrinted','longPrinted','longAttempt'].forEach(k=>lastClamp[k]=state[k]);}
+function makePlan(inner){
+ if(!inner)restoreWanted();
  const b=B(),sch=activeScheme(),chs=activeCh(),cm={},cs={},cl={};
  chs.forEach(c=>{const k=caps(c);cm[c]=k.m;cs[c]=k.s;cl[c]=k.l;});
  const maxM=sum(cm),maxS=sum(cs),maxL=sum(cl),groupMode=groupedLong(sch);
@@ -53,6 +60,7 @@ function makePlan(){
  state.shortParts=clamp(state.shortParts,1,4);
  state.shortPrinted=clamp(state.shortPrinted,2,Math.max(2,Math.min(8,Math.floor(maxS/state.shortParts)||2)));
  if(!groupMode){state.longPrinted=clamp(state.longPrinted,1,Math.max(1,maxL));state.longAttempt=clamp(state.longAttempt,1,state.longPrinted);}}
+ rememberClamp();
  while(state.shortAttempts.length<4)state.shortAttempts.push(state.shortPrinted);
  for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,state.shortPrinted);
  const wM={};chs.forEach(c=>wM[c]=sch.mcq[c]||0);
@@ -69,7 +77,7 @@ function makePlan(){
  const rem=Object.assign({},cs);let minP=state.shortPrinted;
  parts.forEach(pt=>{const a=alloc(state.shortPrinted,pt.group,pt.w,rem);pt.alloc=a.out;pt.placed=a.placed;
   pt.group.forEach(c=>rem[c]-=a.out[c]);minP=Math.min(minP,a.placed);});
- if(minP<state.shortPrinted&&minP>=2){state.shortPrinted=minP;for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,minP);return makePlan();}
+ if(minP<state.shortPrinted&&minP>=2){state.shortPrinted=minP;lastClamp.shortPrinted=minP;for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,minP);return makePlan(true);}
  parts.forEach((pt,i)=>{pt.q=i+shortQ0();pt.attempt=clamp(state.shortAttempts[i],1,state.shortPrinted);});
  const r=rng(state.seed*7919+state.grade*104729),slots=[],lch=[],lslot=[];
  let longGroups=[];
@@ -100,7 +108,7 @@ function build(){
  Object.keys(overrides).forEach(k=>{if(!keys.has(k))delete overrides[k];});
  Object.keys(sticky).forEach(k=>{if(!keys.has(k))delete sticky[k];});
  slotMap={};slots.forEach(s=>slotMap[s.key]=s);
- const used=new Set(),byKey={};
+ const used=new Set(),byKey={},notes=[];let dupFallback=0;
  slots.forEach(s=>{const ov=overrides[s.key];if(!ov)return;const q=findAny(s.type,ov);
   if(!q||(state.noDup&&used.has(q.id))){delete overrides[s.key];return;}byKey[s.key]=q;used.add(q.id);});
  slots.forEach(s=>{if(byKey[s.key])return;const st=sticky[s.key];
@@ -109,7 +117,7 @@ function build(){
  slots.forEach(s=>{if(byKey[s.key])return;
   const partOk=q=>{if(s.type!=='long'||!q.part)return true;const L=String(s.partLabel||'').replace(/[^a-z]/gi,'').toLowerCase();return !L||q.part===L;};
   let av=pool(s.type,s.ch).filter(partOk).filter(q=>!state.noDup||!used.has(q.id));
-  if(!av.length)av=pool(s.type,s.ch).filter(partOk);
+  if(!av.length){av=pool(s.type,s.ch).filter(partOk);if(av.length&&state.noDup)dupFallback++;}
   if(!av.length)av=pool(s.type,s.ch).slice();
   if(!av.length){byKey[s.key]={id:'na'+s.key,ch:s.ch,en:'—',ur:'',o:[['—',''],['—',''],['—',''],['—','']],a:0,src:'bank'};return;}
   const q=av[Math.floor(r()*av.length)];byKey[s.key]=q;used.add(q.id);});
@@ -125,7 +133,10 @@ function build(){
   })}));
   long=longGroups.flatMap(g=>g.questions);
  }
- return{mcq,short,long,longGroups,longMode:plan.groupMode?'groups':'legacy',slots};
+ if(dupFallback)notes.push(`${dupFallback} question${dupFallback===1?' is':'s are'} repeated: the selected chapters/topics have too few different questions for “no duplicates”. Tick more chapters or topics.`);
+ if(plan.groupMode){let same=0;longGroups.forEach(g=>g.questions.forEach(q=>{const a=q.parts[0];q.parts.forEach((pt,i)=>{if(i>0&&pt.chapterRule&&pt.chapterRule.type==='different-from-a'&&a&&pt.ch===a.ch)same++;});}));
+  if(same)notes.push(`${same} long-question part${same===1?'':'s'} (b) come from the same chapter as part (a), because only one chapter is selected for that rule.`);}
+ return{mcq,short,long,longGroups,longMode:plan.groupMode?'groups':'legacy',slots,notes};
 }
 function qById(sl){const k=sl.key;
  if(sl.type==='mcq')return built.mcq.find(q=>q._key===k);

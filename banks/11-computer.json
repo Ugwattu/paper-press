@@ -15727,7 +15727,8 @@
     },
     {
      "id": "t1-5",
-     "name": "Visual Representation of Software Systems"
+     "name": "Visual Representation of Software Systems",
+     "alpExcluded": true
     },
     {
      "id": "t1-6",
@@ -15781,15 +15782,18 @@
     },
     {
      "id": "t2-8",
-     "name": "Object-Oriented Programming in Python"
+     "name": "Object-Oriented Programming in Python",
+     "alpExcluded": true
     },
     {
      "id": "t2-9",
-     "name": "Advanced Python Concepts"
+     "name": "Advanced Python Concepts",
+     "alpExcluded": true
     },
     {
      "id": "t2-10",
-     "name": "Testing and Debugging in Python"
+     "name": "Testing and Debugging in Python",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -15859,7 +15863,8 @@
     },
     {
      "id": "t5-3",
-     "name": "Building Statistical Models"
+     "name": "Building Statistical Models",
+     "alpExcluded": true
     },
     {
      "id": "t5-4",
@@ -15893,11 +15898,13 @@
     },
     {
      "id": "t6-4",
-     "name": "Introduction to Blockchain Technology"
+     "name": "Introduction to Blockchain Technology",
+     "alpExcluded": true
     },
     {
      "id": "t6-5",
-     "name": "Applications and Implications of Blockchain Technology"
+     "name": "Applications and Implications of Blockchain Technology",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -15919,7 +15926,8 @@
     },
     {
      "id": "t7-3",
-     "name": "The Digital Divide and Its Impacts"
+     "name": "The Digital Divide and Its Impacts",
+     "alpExcluded": true
     },
     {
      "id": "t7-4",
@@ -15983,7 +15991,8 @@
     },
     {
      "id": "t9-5",
-     "name": "Financial Concepts for Business"
+     "name": "Financial Concepts for Business",
+     "alpExcluded": true
     },
     {
      "id": "t9-6",

@@ -22736,11 +22736,13 @@
     },
     {
      "id": "t17-5",
-     "name": "Solubility of Group 2 Sulphates and Hydroxides"
+     "name": "Solubility of Group 2 Sulphates and Hydroxides",
+     "alpExcluded": true
     },
     {
      "id": "t17-6",
-     "name": "Complex Ion Formation"
+     "name": "Complex Ion Formation",
+     "alpExcluded": true
     },
     {
      "id": "t17-7",
@@ -22748,7 +22750,8 @@
     },
     {
      "id": "t17-8",
-     "name": "Uses of Group 2 Compounds"
+     "name": "Uses of Group 2 Compounds",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22794,11 +22797,13 @@
     },
     {
      "id": "t18-9",
-     "name": "Stereoisomerism in Transition Metal Complexes"
+     "name": "Stereoisomerism in Transition Metal Complexes",
+     "alpExcluded": true
     },
     {
      "id": "t18-10",
-     "name": "Redox Reactions of Transition Metal Ions"
+     "name": "Redox Reactions of Transition Metal Ions",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22840,15 +22845,18 @@
     },
     {
      "id": "t19-8",
-     "name": "Mechanisms of Chemical Reactions"
+     "name": "Mechanisms of Chemical Reactions",
+     "alpExcluded": true
     },
     {
      "id": "t19-9",
-     "name": "Isomerism"
+     "name": "Isomerism",
+     "alpExcluded": true
     },
     {
      "id": "t19-10",
-     "name": "Stereochemistry in Drug Development"
+     "name": "Stereochemistry in Drug Development",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22870,7 +22878,8 @@
     },
     {
      "id": "t20-3",
-     "name": "Comparison of Reactivity of Benzene and Alkenes"
+     "name": "Comparison of Reactivity of Benzene and Alkenes",
+     "alpExcluded": true
     },
     {
      "id": "t20-4",
@@ -22882,7 +22891,8 @@
     },
     {
      "id": "t20-6",
-     "name": "Other Reactions of Benzene"
+     "name": "Other Reactions of Benzene",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22908,11 +22918,13 @@
     },
     {
      "id": "t21-4",
-     "name": "Examples of Reactions of Halogenoalkanes"
+     "name": "Examples of Reactions of Halogenoalkanes",
+     "alpExcluded": true
     },
     {
      "id": "t21-5",
-     "name": "Halogenoarenes"
+     "name": "Halogenoarenes",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -22930,7 +22942,8 @@
     },
     {
      "id": "t22-2",
-     "name": "Acidity of Alcohols and Phenols"
+     "name": "Acidity of Alcohols and Phenols",
+     "alpExcluded": true
     },
     {
      "id": "t22-3",
@@ -22968,7 +22981,8 @@
     },
     {
      "id": "t23-3",
-     "name": "Oxidation of Aldehydes and Ketones"
+     "name": "Oxidation of Aldehydes and Ketones",
+     "alpExcluded": true
     },
     {
      "id": "t23-4",
@@ -22988,11 +23002,13 @@
     },
     {
      "id": "t23-8",
-     "name": "Acyl Chlorides"
+     "name": "Acyl Chlorides",
+     "alpExcluded": true
     },
     {
      "id": "t23-9",
-     "name": "Hydrolysis of Acyl Chlorides, Alkyl Halides and Esters"
+     "name": "Hydrolysis of Acyl Chlorides, Alkyl Halides and Esters",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23018,11 +23034,13 @@
     },
     {
      "id": "t24-4",
-     "name": "Alkanenitriles"
+     "name": "Alkanenitriles",
+     "alpExcluded": true
     },
     {
      "id": "t24-5",
-     "name": "Amides"
+     "name": "Amides",
+     "alpExcluded": true
     },
     {
      "id": "t24-6",
@@ -23044,15 +23062,18 @@
     },
     {
      "id": "t25-2",
-     "name": "Retrosynthesis and Synthesis of Some Compounds"
+     "name": "Retrosynthesis and Synthesis of Some Compounds",
+     "alpExcluded": true
     },
     {
      "id": "t25-3",
-     "name": "Synthesis of Pharmaceutical Products"
+     "name": "Synthesis of Pharmaceutical Products",
+     "alpExcluded": true
     },
     {
      "id": "t25-4",
-     "name": "Use of Artificial Intelligence (AI) in Organic Synthesis"
+     "name": "Use of Artificial Intelligence (AI) in Organic Synthesis",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23070,11 +23091,13 @@
     },
     {
      "id": "t26-2",
-     "name": "Nylon"
+     "name": "Nylon",
+     "alpExcluded": true
     },
     {
      "id": "t26-3",
-     "name": "Identification of the Type of Polymer"
+     "name": "Identification of the Type of Polymer",
+     "alpExcluded": true
     },
     {
      "id": "t26-4",
@@ -23082,11 +23105,13 @@
     },
     {
      "id": "t26-5",
-     "name": "Challenge of Non-Degradable Polymers"
+     "name": "Challenge of Non-Degradable Polymers",
+     "alpExcluded": true
     },
     {
      "id": "t26-6",
-     "name": "Polymers in Artificial Organs"
+     "name": "Polymers in Artificial Organs",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23108,7 +23133,8 @@
     },
     {
      "id": "t27-3",
-     "name": "Enzymes as Biocatalysts"
+     "name": "Enzymes as Biocatalysts",
+     "alpExcluded": true
     },
     {
      "id": "t27-4",
@@ -23116,11 +23142,13 @@
     },
     {
      "id": "t27-5",
-     "name": "Nucleic Acids"
+     "name": "Nucleic Acids",
+     "alpExcluded": true
     },
     {
      "id": "t27-6",
-     "name": "Minerals"
+     "name": "Minerals",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23146,7 +23174,8 @@
     },
     {
      "id": "t28-4",
-     "name": "Gas Chromatography"
+     "name": "Gas Chromatography",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23160,11 +23189,13 @@
    "topics": [
     {
      "id": "t29-1",
-     "name": "Index of Hydrogen Deficiency (IHD)"
+     "name": "Index of Hydrogen Deficiency (IHD)",
+     "alpExcluded": true
     },
     {
      "id": "t29-2",
-     "name": "Atomic Spectrum"
+     "name": "Atomic Spectrum",
+     "alpExcluded": true
     },
     {
      "id": "t29-3",
@@ -23180,7 +23211,8 @@
     },
     {
      "id": "t29-6",
-     "name": "Mass Spectrometry"
+     "name": "Mass Spectrometry",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23218,7 +23250,8 @@
     },
     {
      "id": "t30-7",
-     "name": "13C NMR Spectroscopy"
+     "name": "13C NMR Spectroscopy",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23236,7 +23269,8 @@
     },
     {
      "id": "t31-2",
-     "name": "Toxicity and Recycling in Material Use"
+     "name": "Toxicity and Recycling in Material Use",
+     "alpExcluded": true
     },
     {
      "id": "t31-3",
@@ -23256,7 +23290,8 @@
     },
     {
      "id": "t31-7",
-     "name": "Energy Density and Specific Energy"
+     "name": "Energy Density and Specific Energy",
+     "alpExcluded": true
     },
     {
      "id": "t31-8",
@@ -23264,7 +23299,8 @@
     },
     {
      "id": "t31-9",
-     "name": "Solar Energy and Photovoltaic Cells"
+     "name": "Solar Energy and Photovoltaic Cells",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23278,7 +23314,8 @@
    "topics": [
     {
      "id": "t32-1",
-     "name": "Therapeutic Index and Therapeutic Window"
+     "name": "Therapeutic Index and Therapeutic Window",
+     "alpExcluded": true
     },
     {
      "id": "t32-2",
@@ -23290,7 +23327,8 @@
     },
     {
      "id": "t32-4",
-     "name": "Challenges in Treating Viral Infections"
+     "name": "Challenges in Treating Viral Infections",
+     "alpExcluded": true
     },
     {
      "id": "t32-5",
@@ -23306,11 +23344,13 @@
     },
     {
      "id": "t32-8",
-     "name": "Effect of Climate Change on Crops"
+     "name": "Effect of Climate Change on Crops",
+     "alpExcluded": true
     },
     {
      "id": "t32-9",
-     "name": "Genetic Engineering"
+     "name": "Genetic Engineering",
+     "alpExcluded": true
     },
     {
      "id": "t32-10",
@@ -23326,11 +23366,13 @@
     },
     {
      "id": "t32-13",
-     "name": "Applications of Industrial Chemistry"
+     "name": "Applications of Industrial Chemistry",
+     "alpExcluded": true
     },
     {
      "id": "t32-14",
-     "name": "Safety Measures and Precautions"
+     "name": "Safety Measures and Precautions",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -23356,11 +23398,13 @@
     },
     {
      "id": "t33-4",
-     "name": "Water Pollution Due to Human Activities"
+     "name": "Water Pollution Due to Human Activities",
+     "alpExcluded": true
     },
     {
      "id": "t33-5",
-     "name": "Effect of Water Pollution on the Environment"
+     "name": "Effect of Water Pollution on the Environment",
+     "alpExcluded": true
     },
     {
      "id": "t33-6",
@@ -23368,11 +23412,13 @@
     },
     {
      "id": "t33-7",
-     "name": "Protection and Conservation of Water"
+     "name": "Protection and Conservation of Water",
+     "alpExcluded": true
     },
     {
      "id": "t33-8",
-     "name": "Rules and Regulations Regarding Wastewater"
+     "name": "Rules and Regulations Regarding Wastewater",
+     "alpExcluded": true
     }
    ],
    "exercises": [

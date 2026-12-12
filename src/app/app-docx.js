@@ -257,7 +257,8 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
    if(bi){cells.push(cell(QE.nw,QE.rb[i],richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));cells.push(cell(QE.rb[i],QE.R,richTxtP(m.ur,{ur:true,b:s.bStem})));cells.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
    else cells.push(cell(QE.nw,100,richTxtP(m.en,{b:s.bStem})+figureParagraph(m.figure,m.figureAlt,190)));
    rows.push(tr(cells));
-   const optBody=k=>{const o=m.o[k];if(!o)return'';let body=para(richRuns('ABCD'[k]+'. '+o[0],{}));if(bi&&o[1]&&!sameNumericOption(o[0],o[1]))body+=para(richRuns('  '+o[1],{ur:true}),{bidi:true});body+=figureParagraph(m.of&&m.of[k],m.oa&&m.oa[k],105);return body;};
+   const optBody=k=>{const o=m.o[k];if(!o)return'';/* v50.5: English and Urdu of an option share one paragraph, so the Urdu follows on the same line (as in the preview) instead of dropping to a new one */
+    let body=para(richRuns('ABCD'[k]+'. '+o[0],{})+(bi&&o[1]&&!sameNumericOption(o[0],o[1])?richRuns('  '+o[1],{ur:true}):''));body+=figureParagraph(m.of&&m.of[k],m.oa&&m.oa[k],105);return body;};
    const lay=layoutFor(m);
    if(lay===4){const c=[cell(0,QE.nw,'')];for(let k=0;k<4;k++)c.push(cell(QE.nw+k*QE.q4,QE.nw+(k+1)*QE.q4,optBody(k)));c.push(cell(QE.R,100,''));rows.push(tr(c));}
    else if(lay===2){for(let r=0;r<2;r++)rows.push(tr([cell(0,QE.nw,''),cell(QE.nw,QE.B1,optBody(r*2)),cell(QE.B1,QE.R,optBody(r*2+1)),cell(QE.R,100,'')]));}

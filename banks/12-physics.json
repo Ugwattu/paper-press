@@ -31885,7 +31885,8 @@
     },
     {
      "id": "t13-6",
-     "name": "Stellar Evolution"
+     "name": "Stellar Evolution",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -31915,7 +31916,8 @@
     },
     {
      "id": "t14-4",
-     "name": "Simple Harmonic and Uniform Circular Motion"
+     "name": "Simple Harmonic and Uniform Circular Motion",
+     "alpExcluded": true
     },
     {
      "id": "t14-5",
@@ -31923,7 +31925,8 @@
     },
     {
      "id": "t14-6",
-     "name": "Graphical Representation of S.H.M"
+     "name": "Graphical Representation of S.H.M",
+     "alpExcluded": true
     },
     {
      "id": "t14-7",
@@ -31943,7 +31946,8 @@
     },
     {
      "id": "t14-11",
-     "name": "Sharpness of Resonance"
+     "name": "Sharpness of Resonance",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -31973,7 +31977,8 @@
     },
     {
      "id": "t15-4",
-     "name": "Interference of Microwaves"
+     "name": "Interference of Microwaves",
+     "alpExcluded": true
     },
     {
      "id": "t15-5",
@@ -31985,11 +31990,13 @@
     },
     {
      "id": "t15-7",
-     "name": "Newton's Rings"
+     "name": "Newton's Rings",
+     "alpExcluded": true
     },
     {
      "id": "t15-8",
-     "name": "Diffraction Grating"
+     "name": "Diffraction Grating",
+     "alpExcluded": true
     },
     {
      "id": "t15-9",
@@ -32031,7 +32038,8 @@
     },
     {
      "id": "t16-6",
-     "name": "Combined Capacitance of Capacitors"
+     "name": "Combined Capacitance of Capacitors",
+     "alpExcluded": true
     },
     {
      "id": "t16-7",
@@ -32043,7 +32051,8 @@
     },
     {
      "id": "t16-9",
-     "name": "Exponential Decay of Discharging Capacitor"
+     "name": "Exponential Decay of Discharging Capacitor",
+     "alpExcluded": true
     },
     {
      "id": "t16-10",
@@ -32101,15 +32110,18 @@
     },
     {
      "id": "t17-10",
-     "name": "AC Through RC -Series Circuit"
+     "name": "AC Through RC -Series Circuit",
+     "alpExcluded": true
     },
     {
      "id": "t17-11",
-     "name": "AC Through RL-Series Circuit"
+     "name": "AC Through RL-Series Circuit",
+     "alpExcluded": true
     },
     {
      "id": "t17-12",
-     "name": "Rectification"
+     "name": "Rectification",
+     "alpExcluded": true
     },
     {
      "id": "t17-13",
@@ -32151,15 +32163,18 @@
     },
     {
      "id": "t18-5",
-     "name": "Wave - Particle Duality"
+     "name": "Wave - Particle Duality",
+     "alpExcluded": true
     },
     {
      "id": "t18-6",
-     "name": "Electron Microscope"
+     "name": "Electron Microscope",
+     "alpExcluded": true
     },
     {
      "id": "t18-7",
-     "name": "Atomic Spectra"
+     "name": "Atomic Spectra",
+     "alpExcluded": true
     },
     {
      "id": "t18-8",
@@ -32189,7 +32204,8 @@
     },
     {
      "id": "t19-3",
-     "name": "Nuclear Reactor"
+     "name": "Nuclear Reactor",
+     "alpExcluded": true
     },
     {
      "id": "t19-4",
@@ -32201,11 +32217,13 @@
     },
     {
      "id": "t19-6",
-     "name": "Radioactive Tracers"
+     "name": "Radioactive Tracers",
+     "alpExcluded": true
     },
     {
      "id": "t19-7",
-     "name": "Annihilation Reactions"
+     "name": "Annihilation Reactions",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -32235,11 +32253,13 @@
     },
     {
      "id": "t20-4",
-     "name": "Computed Tomography Scanning (CT- Scan)"
+     "name": "Computed Tomography Scanning (CT- Scan)",
+     "alpExcluded": true
     },
     {
      "id": "t20-5",
-     "name": "Positron Emission Tomography Scanning (PET- Scan)"
+     "name": "Positron Emission Tomography Scanning (PET- Scan)",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -32277,11 +32297,13 @@
     },
     {
      "id": "t21-6",
-     "name": "Emission and Absorption Spectra from Stars"
+     "name": "Emission and Absorption Spectra from Stars",
+     "alpExcluded": true
     },
     {
      "id": "t21-7",
-     "name": "Cosmic Redshift: Evidence for an Expanding Universe"
+     "name": "Cosmic Redshift: Evidence for an Expanding Universe",
+     "alpExcluded": true
     },
     {
      "id": "t21-8",
@@ -32293,7 +32315,8 @@
     },
     {
      "id": "t21-10",
-     "name": "Ocean Currents and Wind Patterns"
+     "name": "Ocean Currents and Wind Patterns",
+     "alpExcluded": true
     },
     {
      "id": "t21-11",
@@ -32313,7 +32336,8 @@
     },
     {
      "id": "t21-15",
-     "name": "Satellite Remote Sensing"
+     "name": "Satellite Remote Sensing",
+     "alpExcluded": true
     }
    ],
    "exercises": [

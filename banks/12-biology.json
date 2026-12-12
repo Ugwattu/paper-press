@@ -20215,7 +20215,8 @@
     },
     {
      "id": "t14-3",
-     "name": "Disorders of Urinary Tract"
+     "name": "Disorders of Urinary Tract",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -20249,19 +20250,23 @@
     },
     {
      "id": "t15-6",
-     "name": "Receptors in Human Body"
+     "name": "Receptors in Human Body",
+     "alpExcluded": true
     },
     {
      "id": "t15-7",
-     "name": "Effects of Drugs on Nervous Coordination"
+     "name": "Effects of Drugs on Nervous Coordination",
+     "alpExcluded": true
     },
     {
      "id": "t15-8",
-     "name": "Disorders of Nervous System"
+     "name": "Disorders of Nervous System",
+     "alpExcluded": true
     },
     {
      "id": "t15-9",
-     "name": "Diagnostic Tests for Nervous Disorders"
+     "name": "Diagnostic Tests for Nervous Disorders",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -20283,7 +20288,8 @@
     },
     {
      "id": "t16-3",
-     "name": "Feedback Mechanism in Endocrine System"
+     "name": "Feedback Mechanism in Endocrine System",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -20327,7 +20333,8 @@
     },
     {
      "id": "t18-5",
-     "name": "Polygenic Inheritance and Epistasis"
+     "name": "Polygenic Inheritance and Epistasis",
+     "alpExcluded": true
     },
     {
      "id": "t18-6",
@@ -20377,7 +20384,8 @@
     },
     {
      "id": "t19-7",
-     "name": "Regulating Gene Expression"
+     "name": "Regulating Gene Expression",
+     "alpExcluded": true
     },
     {
      "id": "t19-8",
@@ -20407,7 +20415,8 @@
     },
     {
      "id": "t20-4",
-     "name": "Genetically Modified Organism (GMO)"
+     "name": "Genetically Modified Organism (GMO)",
+     "alpExcluded": true
     },
     {
      "id": "t20-5",
@@ -20485,7 +20494,8 @@
     },
     {
      "id": "t23-4",
-     "name": "Monoclonal Antibodies"
+     "name": "Monoclonal Antibodies",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -20507,7 +20517,8 @@
     },
     {
      "id": "t24-3",
-     "name": "Evidences of Evolution"
+     "name": "Evidences of Evolution",
+     "alpExcluded": true
     },
     {
      "id": "t24-4",
@@ -20529,7 +20540,8 @@
    "topics": [
     {
      "id": "t25-1",
-     "name": "Levels of Ecological Organization"
+     "name": "Levels of Ecological Organization",
+     "alpExcluded": true
     },
     {
      "id": "t25-2",
@@ -20541,7 +20553,8 @@
     },
     {
      "id": "t25-4",
-     "name": "Characteristics of Population"
+     "name": "Characteristics of Population",
+     "alpExcluded": true
     },
     {
      "id": "t25-5",
@@ -20549,7 +20562,8 @@
     },
     {
      "id": "t25-6",
-     "name": "Important Ecosystems of Pakistan"
+     "name": "Important Ecosystems of Pakistan",
+     "alpExcluded": true
     }
    ],
    "exercises": [

@@ -48008,7 +48008,8 @@
     },
     {
      "id": "t1-2",
-     "name": "Taxonomic Hierarchy"
+     "name": "Taxonomic Hierarchy",
+     "alpExcluded": true
     },
     {
      "id": "t1-3",
@@ -48020,19 +48021,23 @@
     },
     {
      "id": "t1-5",
-     "name": "Classification of Vertebrates"
+     "name": "Classification of Vertebrates",
+     "alpExcluded": true
     },
     {
      "id": "t1-6",
-     "name": "Classification of Viruses"
+     "name": "Classification of Viruses",
+     "alpExcluded": true
     },
     {
      "id": "t1-7",
-     "name": "Biodiversity"
+     "name": "Biodiversity",
+     "alpExcluded": true
     },
     {
      "id": "t1-8",
-     "name": "Species and Speciation"
+     "name": "Species and Speciation",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -48054,7 +48059,8 @@
     },
     {
      "id": "t2-3",
-     "name": "Motility in Bacteria"
+     "name": "Motility in Bacteria",
+     "alpExcluded": true
     },
     {
      "id": "t2-4",
@@ -48062,11 +48068,13 @@
     },
     {
      "id": "t2-5",
-     "name": "Bacteria; Ecology & Diversity"
+     "name": "Bacteria; Ecology & Diversity",
+     "alpExcluded": true
     },
     {
      "id": "t2-6",
-     "name": "Importance of Bacteria"
+     "name": "Importance of Bacteria",
+     "alpExcluded": true
     },
     {
      "id": "t2-7",
@@ -48088,15 +48096,18 @@
    "topics": [
     {
      "id": "t3-1",
-     "name": "Cells-the Basic unit of Life"
+     "name": "Cells-the Basic unit of Life",
+     "alpExcluded": true
     },
     {
      "id": "t3-2",
-     "name": "Cell Theory"
+     "name": "Cell Theory",
+     "alpExcluded": true
     },
     {
      "id": "t3-3",
-     "name": "Microscopy"
+     "name": "Microscopy",
+     "alpExcluded": true
     },
     {
      "id": "t3-4",
@@ -48130,15 +48141,18 @@
    "topics": [
     {
      "id": "t4-1",
-     "name": "Biological Molecules"
+     "name": "Biological Molecules",
+     "alpExcluded": true
     },
     {
      "id": "t4-2",
-     "name": "Types of Bonds in Biology"
+     "name": "Types of Bonds in Biology",
+     "alpExcluded": true
     },
     {
      "id": "t4-3",
-     "name": "Condensation (Synthesis) and Hydrolysis"
+     "name": "Condensation (Synthesis) and Hydrolysis",
+     "alpExcluded": true
     },
     {
      "id": "t4-4",
@@ -48188,7 +48202,8 @@
     },
     {
      "id": "t5-4",
-     "name": "Factors Affecting the Rate of Enzyme Action"
+     "name": "Factors Affecting the Rate of Enzyme Action",
+     "alpExcluded": true
     },
     {
      "id": "t5-5",
@@ -48218,7 +48233,8 @@
     },
     {
      "id": "t6-3",
-     "name": "Photorespiration"
+     "name": "Photorespiration",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -48232,19 +48248,23 @@
    "topics": [
     {
      "id": "t7-1",
-     "name": "Applications of Structural Biology"
+     "name": "Applications of Structural Biology",
+     "alpExcluded": true
     },
     {
      "id": "t7-2",
-     "name": "X-Ray Crystallography"
+     "name": "X-Ray Crystallography",
+     "alpExcluded": true
     },
     {
      "id": "t7-3",
-     "name": "Computational Biology"
+     "name": "Computational Biology",
+     "alpExcluded": true
     },
     {
      "id": "t7-4",
-     "name": "Sequence Homology"
+     "name": "Sequence Homology",
+     "alpExcluded": true
     }
    ],
    "exercises": [
@@ -48258,7 +48278,8 @@
    "topics": [
     {
      "id": "t8-1",
-     "name": "Nutrition in Plants"
+     "name": "Nutrition in Plants",
+     "alpExcluded": true
     },
     {
      "id": "t8-2",
@@ -48266,11 +48287,13 @@
     },
     {
      "id": "t8-3",
-     "name": "Support in Plants"
+     "name": "Support in Plants",
+     "alpExcluded": true
     },
     {
      "id": "t8-4",
-     "name": "Water Potential"
+     "name": "Water Potential",
+     "alpExcluded": true
     },
     {
      "id": "t8-5",
@@ -48334,7 +48357,8 @@
     },
     {
      "id": "t10-2",
-     "name": "Transport of Gases"
+     "name": "Transport of Gases",
+     "alpExcluded": true
     },
     {
      "id": "t10-3",
@@ -48360,7 +48384,8 @@
     },
     {
      "id": "t11-2",
-     "name": "Blood Vessels"
+     "name": "Blood Vessels",
+     "alpExcluded": true
     },
     {
      "id": "t11-3",
@@ -48368,7 +48393,8 @@
     },
     {
      "id": "t11-4",
-     "name": "Cardiovascular Disorders"
+     "name": "Cardiovascular Disorders",
+     "alpExcluded": true
     },
     {
      "id": "t11-5",
@@ -48390,7 +48416,8 @@
     },
     {
      "id": "t12-2",
-     "name": "Disorders of Skeletal System"
+     "name": "Disorders of Skeletal System",
+     "alpExcluded": true
     },
     {
      "id": "t12-3",
