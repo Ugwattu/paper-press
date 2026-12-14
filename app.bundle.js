@@ -1,4 +1,4 @@
-/* === src/app/app-core.js === */
+/* === dev/src/app/app-core.js === */
 "use strict";
 /* ══════════ COURSE BANKS ══════════ */
 if(!Array.isArray(PP_COURSES)||!PP_DATA){document.body.innerHTML='<p style="padding:2em;font:16px sans-serif">The course banks failed to load.</p>';throw new Error('course banks missing');}
@@ -40,7 +40,7 @@ const ALLSC=Object.keys(SCOPES);
 const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
- institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',date:'',sectionVal:'',
+ institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,date:'',sectionVal:'',
  showName:true,showRoll:true,showSection:false,showDate:true,infoPos:'top',hdrStyle:'classic',infoStyle:'table',footer:true,
  enFont:'Times New Roman',enSize:11,urFont:'Jameel Noori Nastaleeq',urSize:11,lineH:1.35,pad:4,
  bHeader:true,bBar:true,bInstr:true,bNum:true,bStem:true,bShort:false,bLong:false,
@@ -218,7 +218,7 @@ const ZLABEL={front:'Top of paper',after:'After MCQs',mid:'After short questions
 
 
 ;
-/* === src/app/app-state.js === */
+/* === dev/src/app/app-state.js === */
 "use strict";
 /* ══════════ STATE ACCESSORS ══════════
    First step of reducing shared mutable globals. `state`, `plan`, `built`, `sticky` and `overrides` still live in src/app/app-core.js (older modules use them directly);
@@ -235,7 +235,7 @@ const PPState={
 };
 
 ;
-/* === src/app/app-schemes.js === */
+/* === dev/src/app/app-schemes.js === */
 "use strict";
 /* ══════════ SCHEMES ══════════ */
 const allSchemes=()=>OFFICIAL.concat(customSchemes);
@@ -268,7 +268,7 @@ function schemeChapters(s){const set=new Set();Object.keys(s.mcq).forEach(c=>{if
 
 
 ;
-/* === src/app/app-long.js === */
+/* === dev/src/app/app-long.js === */
 "use strict";
 /* ══════════ GROUPED LONG-QUESTION PLANNER ══════════ */
 /* Kept pure so chapter-rule behavior can be tested without a browser/DOM. */
@@ -315,7 +315,7 @@ if(typeof window!=='undefined')window.PPLongGroups={plan:planLongGroups};
 if(typeof module!=='undefined'&&module.exports)module.exports={planLongGroups};
 
 ;
-/* === src/app/app-planning.js === */
+/* === dev/src/app/app-planning.js === */
 "use strict";
 /* ══════════ PLANNING ══════════ */
 function activeCh(){const b=B();return state.chapters.filter(c=>b.chapters.includes(c)).filter(c=>!state.alp||!b.alpEx.includes(c)).sort((a,b2)=>a-b2);}
@@ -363,10 +363,12 @@ const secM=()=>state.incMcq!==false||(state.incShort===false&&state.incLong===fa
 const secS=()=>state.incShort!==false,secL=()=>state.incLong!==false;
 const shortQ0=()=>1+(secM()?1:0),longQ0=()=>shortQ0()+(secS()?state.shortParts:0);
 /* v50.5: requested counts survive narrowing. 'want' holds what the teacher asked for; state holds what is printed after clamping to the pool. */
-const wantCnt={},lastClamp={};
+const wantCnt={},lastClamp={};let wantAtt=null,lastAtt=null;
 function restoreWanted(){['mcqCount','shortPrinted','longPrinted','longAttempt'].forEach(k=>{
  if(lastClamp[k]===undefined||state[k]!==lastClamp[k])wantCnt[k]=state[k];/* changed by the user, a preset or a scheme */
- else state[k]=wantCnt[k];});}
+ else state[k]=wantCnt[k];});
+ const cur=JSON.stringify(state.shortAttempts);if(lastAtt===null||cur!==lastAtt)wantAtt=(state.shortAttempts||[]).slice();else state.shortAttempts=wantAtt.slice();}
+function rememberAtt(){lastAtt=JSON.stringify(state.shortAttempts);}
 function rememberClamp(){['mcqCount','shortPrinted','longPrinted','longAttempt'].forEach(k=>lastClamp[k]=state[k]);}
 function makePlan(inner){
  if(!inner)restoreWanted();
@@ -381,6 +383,7 @@ function makePlan(inner){
  rememberClamp();
  while(state.shortAttempts.length<4)state.shortAttempts.push(state.shortPrinted);
  for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,state.shortPrinted);
+ rememberAtt();
  const wM={};chs.forEach(c=>wM[c]=sch.mcq[c]||0);
  if(!chs.some(c=>wM[c]>0))chs.forEach(c=>wM[c]=1);
  const mA=secM()?alloc(state.mcqCount,chs,wM,cm):{out:{},placed:0};
@@ -395,7 +398,7 @@ function makePlan(inner){
  const rem=Object.assign({},cs);let minP=state.shortPrinted;
  parts.forEach(pt=>{const a=alloc(state.shortPrinted,pt.group,pt.w,rem);pt.alloc=a.out;pt.placed=a.placed;
   pt.group.forEach(c=>rem[c]-=a.out[c]);minP=Math.min(minP,a.placed);});
- if(minP<state.shortPrinted&&minP>=2){state.shortPrinted=minP;lastClamp.shortPrinted=minP;for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,minP);return makePlan(true);}
+ if(minP<state.shortPrinted&&minP>=2){state.shortPrinted=minP;lastClamp.shortPrinted=minP;for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,minP);rememberAtt();return makePlan(true);}
  parts.forEach((pt,i)=>{pt.q=i+shortQ0();pt.attempt=clamp(state.shortAttempts[i],1,state.shortPrinted);});
  const r=rng(state.seed*7919+state.grade*104729),slots=[],lch=[],lslot=[];
  let longGroups=[];
@@ -518,7 +521,7 @@ function qEdges(s,bi,enText,rows,kind){
 
 
 ;
-/* === src/app/app-paper.js === */
+/* === dev/src/app/app-paper.js === */
 "use strict";
 /* ══════════ BUBBLES ══════════ */
 const bubCache={};
@@ -770,7 +773,7 @@ function wordHtmlDoc(s){const pg=PAGES[s.page];
 
 
 ;
-/* === src/app/app-docx.js === */
+/* === dev/src/app/app-docx.js === */
 "use strict";
 /* ══════════ ZIP + DOCX ══════════ */
 const CRCT=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
@@ -907,12 +910,34 @@ function answerKeyDocxXml(){
   chunk.forEach(r=>{cells.push(tc(txtP(String(r.no),{b:true,align:'center'}),{w:cw}),tc(txtP(r.letter,{align:'center'}),{w:cw}));});
   for(let k=chunk.length;k<per;k++)cells.push(tc('',{w:cw,noBorder:true}),tc('',{w:cw,noBorder:true}));
   trs.push(tr(cells));}
- return pageBreak()+txtP('Answer Key — MCQs ('+state.subject+', '+state.klass+') · Paper '+B().code+' / V-'+String(state.seed).padStart(2,'0'),{b:true,align:'center',after:8})+tbl(grid,trs,{pad:2})+para('',{exact:1});}
+ return pageBreak()+txtP('Answer Key — MCQs ('+state.subject+', '+state.klass+') · Paper '+B().code+' / V-'+String(state.seed).padStart(2,'0')+(state._set?' · Set '+state._set:''),{b:true,align:'center',after:8})+tbl(grid,trs,{pad:2})+para('',{exact:1});}
 function withAnswerKey(files){
  const k=answerKeyDocxXml();if(!k)return files;
  return files.map(f=>{if(f.name!=='word/document.xml')return f;const i=f.data.lastIndexOf('<w:sectPr');if(i<0)throw new Error('Missing Word section properties');return{name:f.name,data:f.data.slice(0,i)+k+f.data.slice(i)};});}
+/* v50.5: paper versions. Same questions and marks; the order of MCQs and of their options differs per set. */
+let _keepMedia=false;
+const SET_LETTERS='ABCD';
+function versionCount(){const n=+state.versions;return n>=2&&n<=4?n:1;}
+function permuteVersion(b,k){
+ if(!k)return b;
+ const r=rng((Number(state.seed)||1)*7919+k*104729),shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+ const fixed=m=>m.o.some(o=>/\b(all|none|both|neither|above|below)\b|\b[a-d]\s*(and|&|,)\s*[a-d]\b/i.test(o[0]||''))||m.o.every(o=>/^\s*[-+]?[\d.,\/\s^²³√π]+\s*[a-zA-Z%°]{0,4}\s*$/.test(o[0]||''));
+ const mcq=shuf(b.mcq).map(m=>{
+  if(!m||!m.o||m.o.length<2||/^na/.test(m.id||'')||fixed(m))return m;
+  const perm=shuf(m.o.map((_,i)=>i)),pick=arr=>Array.isArray(arr)?perm.map(i=>arr[i]):arr;
+  return Object.assign({},m,{o:pick(m.o),of:pick(m.of),oa:pick(m.oa),a:m.a>=0?perm.indexOf(m.a):m.a});});
+ return Object.assign({},b,{mcq});}
+function bodyParts(files){const doc=files.find(x=>x.name==='word/document.xml').data,m=doc.match(/<w:body>([\s\S]*?)(<w:sectPr[\s\S]*?<\/w:sectPr>)<\/w:body>/);if(!m)throw new Error('Could not read a paper version');return{doc,inner:m[1],sect:m[2]};}
+function buildDocxVersions(){
+ const n=versionCount(),saved=built,inners=[],keys=[];let last=null,sect='';
+ try{for(let k=0;k<n;k++){
+   built=permuteVersion(saved,k);state._set=SET_LETTERS[k];_keepMedia=k>0;
+   const files=buildDocxCore(true),p=bodyParts(files);inners.push(p.inner);sect=p.sect;keys.push(answerKeyDocxXml());last={files,doc:p.doc};}
+ }finally{built=saved;delete state._set;_keepMedia=false;}
+ const merged=last.doc.replace(/<w:body>[\s\S]*<\/w:body>/,()=>`<w:body>${inners.join(pageBreak())}${keys.join('')}${sect}</w:body>`);
+ return last.files.map(x=>x.name==='word/document.xml'?{name:x.name,data:merged}:x);}
 function buildDocx(raw){
- const files=withAnswerKey(buildDocxCore(true));return raw?files:zipStore(files);}
+ const files=versionCount()>1?buildDocxVersions():withAnswerKey(buildDocxCore(true));return raw?files:zipStore(files);}
 function buildDocxCore(raw){
  if(state.sheetMode!=='two')return buildDocxSheet(raw,'single');
  const objective=buildDocxSheet(true,'objective'),subjective=buildDocxSheet(true,'subjective',true);
@@ -926,7 +951,7 @@ function buildDocxCore(raw){
  return raw?files:zipStore(files);
 }
 function buildDocxSheet(raw,sheetKind,keepMedia=false){
- if(!keepMedia){media=[];rid=2;mediaMap=new Map();}
+ if(!keepMedia&&!_keepMedia){media=[];rid=2;mediaMap=new Map();}
  const s=Object.assign({},state,{_sheetKind:sheetKind}),bi=urduOn(s),allMarks=plan.marks;
  const mk=sheetKind==='objective'?{mcq:allMarks.mcq,short:0,long:0,total:allMarks.mcq}:sheetKind==='subjective'?{mcq:0,short:allMarks.short,long:allMarks.long,total:allMarks.short+allMarks.long}:allMarks,pg=PAGES[s.page],SN=serials();
  const W=tw(pg.w),H=tw(pg.h),M=tw(s.margin),CW=W-2*M;
@@ -937,10 +962,10 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false){
  const CWX=(G,a,b)=>{const n=G.sp(a,b),o={w:G.w(a,b)};if(n>1)o.span=n;return o;},VA='top',SA='top';
  const shd=s.shade?'E9E4D6':null,zeb=i=>s.zebra&&i%2===1?'F7F4EA':null;
  const Bx=[];const push=x=>Bx.push(x),spacer=pt=>push(para('',{exact:Math.max(1,pt||4)}));
- if(s.footer){push(txtP(`Paper ${B().code}-${s.alp?'ALP':'FULL'} / V-${String(s.seed).padStart(2,'0')}${sheetKind==='single'?'':` / ${sheetKind==='objective'?'Objective':'Subjective'}`}  ·  ${plan.sch.name}  ·  Examiner: ____________________`,{align:'center',sz:s.enSize-2}));spacer(4);}
+ if(s.footer){push(txtP(`Paper ${B().code}-${s.alp?'ALP':'FULL'} / V-${String(s.seed).padStart(2,'0')}${s._set?' / Set '+s._set:''}${sheetKind==='single'?'':` / ${sheetKind==='objective'?'Objective':'Subjective'}`}  ·  ${plan.sch.name}  ·  Examiner: ____________________`,{align:'center',sz:s.enSize-2}));spacer(4);}
  const titleRuns=()=>{let r='';
   if(s.institute.trim())r+=para(run(s.institute,{b:s.bHeader,sz:s.enSize+5}),{align:'center',after:1,lh:1.1});
-  r+=para(run(s.title,{b:s.bHeader,sz:s.enSize+1}),{align:'center',after:1,lh:1.1});
+  r+=para(run(s.title+(s._set?' — Set '+s._set:''),{b:s.bHeader,sz:s.enSize+1}),{align:'center',after:1,lh:1.1});
   if(bi)r+=para(run((s.subjectUr?s.subjectUr+' — ':'')+(B().classUr||''),{ur:true,b:s.bHeader,sz:s.urSize+1}),{bidi:true,align:'center',after:2,lh:1.5});
   return r;};
  const logoTitleX=(()=>{
@@ -1104,7 +1129,7 @@ function docxPackage(bodyXml,s,W,H,M,raw){
 
 
 ;
-/* === src/app/app-esheet.js === */
+/* === dev/src/app/app-esheet.js === */
 "use strict";
 /* ══════════ E-SHEET · printable answer sheet (.docx) ══════════
    Three ways to describe what the sheet contains:
@@ -1393,7 +1418,7 @@ function esWire(){
 }
 
 ;
-/* === src/app/app-analysis.js === */
+/* === dev/src/app/app-analysis.js === */
 "use strict";
 /* ══════════ ANALYSIS ══════════ */
 let lastMeasuredSheetHeight=0;
@@ -1493,7 +1518,7 @@ function paintLedger(){paintSections();
 
 
 ;
-/* === src/app/app-presets.js === */
+/* === dev/src/app/app-presets.js === */
 "use strict";
 /* ══════════ PRESETS ══════════ */
 const saveHidden=()=>LS.set('pp.hiddenFactory.v1',hiddenF);
@@ -1557,7 +1582,7 @@ $('preRestoreF').addEventListener('click',()=>{hiddenF=[];saveHidden();renderPre
 const sheet=$('sheet'),wrap=$('sheetwrap'),stage=$('stage'),qtools=$('qtools');
 
 ;
-/* === src/app/app-history.js === */
+/* === dev/src/app/app-history.js === */
 "use strict";
 /* ══════════ PAPER HISTORY ══════════
    Keeps the last HIST_MAX generated papers (recorded on .docx export, print, and "Save now") so a paper can be regenerated exactly:
@@ -1621,7 +1646,7 @@ function initHistory(){
  paintHistory();}
 
 ;
-/* === src/app/app-render.js === */
+/* === dev/src/app/app-render.js === */
 "use strict";
 function syncSheetFrame(pg){sheet.style.width=(pg.w*96/72)+'px';if(state.sheetMode==='two'){sheet.style.padding='0';sheet.style.background='transparent';sheet.style.boxShadow='none';}else{sheet.style.padding=(state.margin*96/72)+'px';sheet.style.background='';sheet.style.boxShadow='';}}
 function render(){plan=makePlan();built=build();announceBuildNotes();const pg=PAGES[state.page];
@@ -1774,7 +1799,7 @@ $('dList').addEventListener('click',e=>{const topic=e.target.closest('[data-tag-
 
 
 ;
-/* === src/app/app-editors.js === */
+/* === dev/src/app/app-editors.js === */
 "use strict";
 /* ══════════ PRESET FORM ══════════ */
 function openPresetForm(id){
@@ -1902,7 +1927,7 @@ function saveScheme(andUse){
 
 
 ;
-/* === src/app/app-interface.js === */
+/* === dev/src/app/app-interface.js === */
 "use strict";
 /* ══════════ TOAST / EXPORT ══════════ */
 const ICO={ok:CHK,info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.1"/></svg>',warn:WRN,err:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>',mag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3l2.6 5.6 6.4.8-4.7 4.3 1.2 6.3L12 17l-5.5 3 1.2-6.3L3 9.4l6.4-.8z"/></svg>'};
@@ -2206,7 +2231,7 @@ function syncUI(){paintLooks();paintReady();paintNav();
  $('bilingualToggle').classList.toggle('hidden',!bilingual);
  $('numWidthHint').textContent=bilingual?'English and Urdu serial columns are always the same width. No marks column.':'One serial column. No marks column.';
  $('dSearch').placeholder=bilingual?'Search English or Urdu across the whole book…':'Search English across the whole book…';
- paintTimeControls();$('selSheetMode').value=state.sheetMode||'single';$('sheetTabs').classList.toggle('hidden',state.sheetMode!=='two');document.querySelectorAll('#sheetTabs button').forEach(x=>x.classList.toggle('on',x.dataset.sheet===previewSheet));$('iSubject').value=state.subject;$('iSubjectUr').value=state.subjectUr||'';$('iDate').value=state.date;$('iSection').value=state.sectionVal;
+ paintTimeControls();$('selSheetMode').value=state.sheetMode||'single';if($('selVersions'))$('selVersions').value=String(state.versions||1);$('sheetTabs').classList.toggle('hidden',state.sheetMode!=='two');document.querySelectorAll('#sheetTabs button').forEach(x=>x.classList.toggle('on',x.dataset.sheet===previewSheet));$('iSubject').value=state.subject;$('iSubjectUr').value=state.subjectUr||'';$('iDate').value=state.date;$('iSection').value=state.sectionVal;
  $('selEn').value=state.enFont;$('selUr').value=state.urFont;
  $('rEn').value=state.enSize;$('vEn').textContent=state.enSize+' pt';
  $('rUr').value=state.urSize;$('vUr').textContent=state.urSize+' pt';
@@ -2330,6 +2355,7 @@ document.querySelectorAll('.rail .tg[data-tg]').forEach(t=>t.addEventListener('c
  $(id).addEventListener('change',e=>{if(e.target.value===''){state[k]=0;paintTimeControls();markDirty();repaint();}});
 });
 $('btnTimeReset').addEventListener('click',()=>{state.timeObj=0;state.timeSubj=0;markDirty();render();toast('Objective and Subjective timings reset to ALP defaults','ok');});
+$('selVersions').addEventListener('change',e=>{state.versions=+e.target.value||1;markDirty();toast(state.versions>1?'Word download will contain Sets '+'ABCD'.slice(0,state.versions).split('').join(', ')+' with a key for each.':'One version per download.','ok');});
 $('selSheetMode').addEventListener('change',e=>{state.sheetMode=e.target.value==='two'?'two':'single';previewSheet='both';markDirty();render();if(state.autoFit)fitZoom();toast(state.sheetMode==='two'?'Objective and Subjective sheets enabled in one file':'Single-paper mode enabled','ok');});
 document.querySelectorAll('#sheetTabs button').forEach(b=>b.addEventListener('click',()=>{previewSheet=b.dataset.sheet;render();}));
 $('selEn').addEventListener('change',e=>{state.enFont=e.target.value;markDirty();repaint();if(state.autoFit)fitZoom();});
@@ -2479,22 +2505,22 @@ document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)ret
  $('tabSave').addEventListener('click',doDocx);setTab('stage');})();
 
 ;
-/* === src/app/app-runtime.js === */
+/* === dev/src/app/app-runtime.js === */
 "use strict";
 /* ══════════ BUG REPORTS (every report carries its own ID + diagnostics) ══════════ */
-const APP_BUILD='v50.5.0 · 2026-12-11',ISSUES='https://github.com/Ugwattu/paper-press/issues';
+const APP_BUILD=(typeof PP_VERSION==='object'&&PP_VERSION&&PP_VERSION.version)?'v'+PP_VERSION.version+' · '+PP_VERSION.date:'v50.5.0 · 2026-12-12',ISSUES='https://github.com/Ugwattu/paper-press/issues';
 function bugReport(){
- const s=state,b=B(),id='PP-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+ const s=state,b=B();
  const sch=(typeof activeScheme==='function'&&activeScheme())||{},mk=plan&&plan.marks||{};
  const diag=['- App build: '+APP_BUILD,'- Browser: '+navigator.userAgent,'- Screen: '+innerWidth+'×'+innerHeight+' @'+(devicePixelRatio||1)+'x, theme '+document.documentElement.dataset.theme,
   '- Class: '+b.name+' · ALP '+(s.alp?'on':'off')+' · scheme: '+(sch.name||s.schemeId),'- Paper: seed '+s.seed+' · '+built.mcq.length+' MCQ / '+built.short.reduce((n,p)=>n+p.items.length,0)+' short / '+built.long.length+' long · '+(mk.total||'?')+' marks',
   '- Bilingual: '+(urduOn(s)?'yes':'no')+' · OMR: '+(s.omr?'yes ('+s.omrPos+')':'no')+' · page '+s.page+', margin '+s.margin+'pt · fonts '+s.enFont+(urduOn(s)?' / '+s.urFont:''),
   '- Opened the .docx in: (Word / OnlyOffice / other?)'].join('\n');
- const body='**Report ID:** '+id+'\n\n**What happened?**\n\n\n**What did you expect instead?**\n\n\n**Steps to reproduce**\n1. \n2. \n\n<details><summary>Diagnostics (auto-filled — please keep)</summary>\n\n'+diag+'\n\n</details>\n';
- return{id,diag,body,url:ISSUES+'/new?title='+encodeURIComponent('['+id+'] ')+'&body='+encodeURIComponent(body)};}
+ const body='**What happened?**\n\n\n**What did you expect instead?**\n\n\n**Steps to reproduce**\n1. \n2. \n\n<details><summary>Diagnostics (auto-filled — please keep)</summary>\n\n'+diag+'\n\n</details>\n';
+ return{diag,body,url:ISSUES+'/new?title='+encodeURIComponent('Bug report: ')+'&body='+encodeURIComponent(body)};}
 (function(){const a=[$('btnBug'),$('bugLink')].filter(Boolean),upd=e=>{try{e.currentTarget.href=bugReport().url;}catch(x){e.currentTarget.href=ISSUES;}};
  a.forEach(el=>['pointerenter','focus','click','auxclick','contextmenu'].forEach(ev=>el.addEventListener(ev,upd)));
- const cp=$('btnCopyDiag');if(cp)cp.addEventListener('click',async()=>{const r=bugReport();try{await navigator.clipboard.writeText('Report ID: '+r.id+'\n'+r.diag);toast('Diagnostics copied ('+r.id+')','ok');}catch(e){toast('Could not copy — your browser blocked clipboard access.','warn');}});
+ const cp=$('btnCopyDiag');if(cp)cp.addEventListener('click',async()=>{const r=bugReport();try{await navigator.clipboard.writeText(r.diag);toast('Diagnostics copied','ok');}catch(e){toast('Could not copy — your browser blocked clipboard access.','warn');}});
  const bi=$('buildInfo');if(bi)bi.textContent='Build '+APP_BUILD;})();
 /* ══════════ BACKUP & RESTORE ══════════
 */
@@ -2537,7 +2563,7 @@ const SHORTCUTS=[
  ['Ctrl / ⌘ + S','Save as .docx'],['Ctrl / ⌘ + P','Print / PDF'],['Ctrl / ⌘ + Z','Undo'],['Ctrl / ⌘ + Shift + Z','Redo'],
  ['S','Shuffle the paper'],['K','Show / hide answer key'],['B','Bilingual columns (9th/10th only) on / off'],['O','OMR sheet on / off'],
  ['E','Question edit tools on / off'],['T','Chapter tags on / off'],['+  /  −','Zoom in / out'],['0','Zoom 100%'],['F','Fit paper to width'],
- ['[  /  ]','Collapse / expand all settings groups'],['1 – 7','Step: Course · Content · Structure · Header · Layout · Review · Export'],['L','Show / hide the Blueprint panel'],['1 2 3','Settings · Paper · Blueprint (phone layout)'],['?','Show this list'],['Esc','Close panel / dialog']];
+ ['[  /  ]','Collapse / expand all settings groups'],['1 – 7','Step: Course · Content · Structure · Header · Layout · Review · Export'],['L','Show / hide the Blueprint panel'],['1 2 3','Settings · Paper · Blueprint (phone layout)'],['G','Start the guided tour'],['?','Show this list'],['Esc','Close panel / dialog / leave a field']];
 (function(){
  const dlg=$('keysDlg');
  $('keysList').innerHTML=SHORTCUTS.map(([k,d])=>`<kbd>${esc(k)}</kbd><span>${esc(d)}</span>`).join('');
@@ -2546,7 +2572,7 @@ const SHORTCUTS=[
  const flip=(k,label)=>{const el=document.querySelector('.tg[data-tg="'+k+'"]');if(!el)return;el.click();toast(label+(state[k]?' on':' off'),'info');};
  const zoomBy=d=>{state.autoFit=false;state.zoom=clamp(state.zoom+d,40,150);applyZoom();syncUI();saveState();};
  /* Shortcuts use the PHYSICAL key (e.code) so they work with any keyboard layout (Urdu, Arabic, …) and with Caps Lock on. */
- const DIG={Digit1:1,Digit2:2,Digit3:3,Digit4:4,Digit5:5,Numpad1:1,Numpad2:2,Numpad3:3,Numpad4:4,Numpad5:5};
+ const DIG={Digit1:1,Digit2:2,Digit3:3,Digit4:4,Digit5:5,Digit6:6,Digit7:7,Numpad1:1,Numpad2:2,Numpad3:3,Numpad4:4,Numpad5:5,Numpad6:6,Numpad7:7};
  document.addEventListener('keydown',e=>{
   if(e.defaultPrevented||e.isComposing)return;const mod=e.ctrlKey||e.metaKey,c=e.code||'';
   if(mod&&!e.altKey&&!e.shiftKey&&c==='KeyS'){e.preventDefault();doDocx();return;}
@@ -2558,10 +2584,21 @@ const SHORTCUTS=[
   if(c==='KeyS')doShuffle();else if(c==='KeyK')$('miniKey').click();else if(c==='KeyB'){if(isBilingualCourse())flip('showUrdu','Bilingual');else toast('Urdu is not available for this English-only course.','info');}else if(c==='KeyO')flip('omr','OMR sheet');
   else if(c==='KeyE')flip('qTools','Edit tools');else if(c==='KeyT')flip('showTags','Chapter tags');else if(c==='Equal'||c==='NumpadAdd')zoomBy(10);else if(c==='Minus'||c==='NumpadSubtract')zoomBy(-10);
   else if(c==='Digit0'||c==='Numpad0')$('btn100').click();else if(c==='KeyF')$('btnFit').click();else if(c==='BracketLeft')$('grpNone').click();else if(c==='BracketRight')$('grpAll').click();
-  else if(c==='KeyL')$('btnBP').click();else if(c==='Slash'&&e.shiftKey||e.key==='?')open();
+  else if(c==='KeyL')$('btnBP').click();else if(c==='KeyG'){const tb=$('btnTutorial');if(tb)tb.click();}else if(c==='Slash'&&e.shiftKey||e.key==='?')open();
   else if(n){if(tabs){if(n<4)$('tabbar').querySelectorAll('[data-tab]')[n-1].click();else return;}else window.setPane(['course','content','structure','header','layout','edit','library'][n-1]);}else return;
   e.preventDefault();});
 })();
+/* Single-key shortcuts are ignored while a field has focus. Hand focus back when the user clicks elsewhere, picks from a dropdown or presses Esc. */
+(function(){const isField=a=>a&&/^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName);
+ document.addEventListener('pointerdown',e=>{const a=document.activeElement;if(isField(a)&&!(e.target.closest&&e.target.closest('input,select,textarea,label,button,summary')))a.blur();},true);
+ document.addEventListener('change',e=>{const t=e.target;if(t&&t.tagName==='SELECT')t.blur();});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isField(document.activeElement))document.activeElement.blur();});})();
+/* The "More tools" menu closes on any outside click, on Esc, after choosing an item, and when the window loses focus. */
+(function(){const m=document.querySelector('.topbar-overflow');if(!m)return;const close=()=>{if(m.open)m.open=false;};
+ document.addEventListener('pointerdown',e=>{if(m.open&&!m.contains(e.target))close();},true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&m.open){close();const s=m.querySelector('summary');if(s)s.focus();}});
+ m.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('button,a'))setTimeout(close,0);});
+ window.addEventListener('blur',close);})();
 /* ══════════ BOOT ══════════ */
 /* When a new build opens existing data, keep a raw copy of it first (downloadable from Library → Backup & restore). */
 try{if(LS.get('pp.build',null)!==APP_BUILD){const raw={};['pp.state.v7','pp.presets.v7','pp.schemes.v7','pp.theme'].forEach(k=>{const v=localStorage.getItem(k);if(v!==null)raw[k]=v;});
@@ -2587,7 +2624,7 @@ if(saved&&typeof saved==='object'){
  ['contentSelection','contentCatalogCustom','contentExcludedOverrides','questionTags'].forEach(k=>{if(!state[k]||typeof state[k]!=='object'||Array.isArray(state[k]))state[k]={};});
  delete state.time; /* legacy free-text duration replaced by objective/subjective minutes */
  state.timeObj=Number.isFinite(+state.timeObj)?clamp(Math.round(+state.timeObj),0,600):0;state.timeSubj=Number.isFinite(+state.timeSubj)?clamp(Math.round(+state.timeSubj),0,600):0;
- state.sheetMode=state.sheetMode==='two'?'two':'single';
+ state.sheetMode=state.sheetMode==='two'?'two':'single';state.versions=[1,2,3,4].includes(+state.versions)?+state.versions:1;
  if(!state.sid)state.sid=DEFAULT_SUBJECT;
  if(!BOOKS[cid()]){state.grade=DEFAULT_COURSE.classNo||9;state.sid=DEFAULT_SUBJECT;}
  state.chapters=(state.chapters||[]).filter(c=>B().chapters.includes(c));
@@ -2605,12 +2642,14 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
 /* v36 professional onboarding: anchored feature tour with a clear, unblurred spotlight. */
 (()=>{
  const tour=[
-  {section:'STEP 1 OF 6',feature:'Course',title:'Choose the class and subject',body:'Select the grade, then choose the subject whose question bank you want to use. The active-paper card confirms the class and subject currently selected.',tip:'Changing the course can release pinned questions. Paper Press will ask before doing that.',target:'#selectedCourse',pane:'course'},
-  {section:'STEP 2 OF 6',feature:'Chapters',title:'Choose the syllabus coverage',body:'Select the chapters that may contribute questions. ALP can exclude chapters outside the reduced syllabus. Open a chapter to narrow the selection to specific topics or exercises.',tip:'The MCQ · Short · Long counts show how many questions are available in each chapter.',target:'#contentPick',pane:'content'},
-  {section:'STEP 3 OF 6',feature:'Marks',title:'Set the paper structure',body:'Choose which sections to include, then set the number of MCQs, short questions and long questions, their marks, and the attempt instructions. Pairing Scheme controls the long-question chapter pattern.',tip:'Check the total marks and availability hints after changing the counts.',target:'#grpSections',pane:'structure'},
-  {section:'STEP 4 OF 6',feature:'Header',title:'Set the paper identity and appearance',body:'Enter the institute name, test title, printed class and exam details. Header style controls the title block. Open Layout settings for page size, margins, fonts, spacing, columns and OMR options.',tip:'The export readiness check flags the untouched default school title and a missing or placeholder date.',target:'#iTitle',pane:'header'},
-  {section:'STEP 5 OF 6',feature:'Review',title:'Inspect and pin questions',body:'Review the generated paper and check its wording, Urdu text, numbering, marks, page breaks and layout. Pin questions that must stay in their current slots; shuffle replaces only unpinned questions.',tip:'You can release pins individually or all at once. Destructive changes offer confirmation and an undo.',target:'#pinN',pane:'edit'},
-  {section:'STEP 6 OF 6',feature:'Export',title:'Run the checks, then export',body:'Read the readiness warnings and fix any missing answer keys or unfinished header details. Save as Word .docx for an editable document, or use Print to print or save a PDF.',tip:'Keep a backup of important papers and presets using the tools below the main export actions.',target:'#grpExportActions',pane:'library'}
+  {welcome:true,feature:'Welcome',title:'Welcome to Paper Press',body:'Build a board-pattern question paper in a few minutes. This short tour shows the seven steps, and you can leave it at any time.'},
+  {feature:'Course',title:'Choose the class and subject',body:'Pick the grade, then the subject. The question bank and the ALP syllabus change with it.',target:'#selectedCourse',pane:'course'},
+  {feature:'Chapters',title:'Pick chapters or topics',body:'Tick the chapters to draw questions from. Open a chapter to narrow it to specific topics. With ALP on, deleted topics are locked for you.',target:'[aria-label="Quick chapter selection"]',pane:'content'},
+  {feature:'Marks',title:'Set the paper structure',body:'Choose the sections, the number of questions, their marks and the pairing scheme. The paper updates as you change them.',target:'#grpSections',pane:'structure'},
+  {feature:'Header',title:'Add your school details',body:'Enter the institute, test title, class, date and time, then choose a header style that suits your paper.',target:'#iTitle',pane:'header'},
+  {feature:'Layout',title:'Choose fonts and the look',body:'Pick the English and Urdu fonts from the lists, start from a quick look, then fine-tune sizes and spacing.',target:'#fontCard',pane:'layout'},
+  {feature:'Review',title:'Review the questions',body:'Pin the questions you want to keep, swap any single question, or shuffle for a fresh draw. Pinned questions stay in place.',target:'#pinN',pane:'edit'},
+  {feature:'Export',title:'Check and download',body:'Fix any warnings, then save as Word or print to PDF. You can also download several versions (Sets A to D) in one file.',target:'#grpExportActions',pane:'library'}
  ];
  const completionKey='pp.tutorial.v5';
  let at=0,overlay=null,target=null,previousFocus=null,layoutQueued=false;
@@ -2622,14 +2661,14 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
   overlay=document.createElement('div');overlay.className='tour-backdrop';
   overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');
   overlay.setAttribute('aria-label','Paper Press product walkthrough');
-  document.body.appendChild(overlay);
+  document.body.appendChild(overlay);document.body.classList.add('tour-on');
   window.addEventListener('scroll',scheduleLayout,true);
   window.addEventListener('resize',scheduleLayout);
   document.addEventListener('keydown',onTourKeydown,true);
  }
  function close(){
   clearTarget();
-  if(overlay)overlay.remove();overlay=null;
+  if(overlay)overlay.remove();overlay=null;document.body.classList.remove('tour-on');
   window.removeEventListener('scroll',scheduleLayout,true);
   window.removeEventListener('resize',scheduleLayout);
   document.removeEventListener('keydown',onTourKeydown,true);
@@ -2708,27 +2747,29 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
   scheduleLayout();
  }
  function draw(){
-  ensureOverlay();const t=tour[at],progress=Math.round((at+1)/tour.length*100);
+  ensureOverlay();const t=tour[at],steps=tour.length-1,last=at===tour.length-1;
+  const dots=tour.slice(1).map((_,i)=>`<i class="${i+1===at?'on':i+1<at?'done':''}"></i>`).join('');
+  const body=t.welcome?`<span class="tour-logo" aria-hidden="true">P</span><h2>${t.title}</h2><p>${t.body}</p>
+    <ul class="tour-points"><li><b>1</b><span>Choose the class, subject and chapters</span></li><li><b>2</b><span>Set the marks, header and look</span></li><li><b>3</b><span>Review the questions and download the paper</span></li></ul>`
+   :`<div class="tour-step">Step ${at} of ${steps}</div><h2>${t.title}</h2><p>${t.body}</p>`;
   overlay.innerHTML=`<svg class="tour-shade" aria-hidden="true" focusable="false"></svg>
-   <section class="tour-card" aria-live="polite" aria-label="${t.feature}">
-    <header class="tour-card-head"><div class="tour-brand"><span class="tour-brand-mark">P</span><span><strong>Paper Press</strong><small>PRODUCT WALKTHROUGH</small></span></div><button type="button" class="tour-skip">End tour</button></header>
-    <div class="tour-meta"><span class="tour-section">${t.section}</span><span class="tour-count">STEP ${String(at+1).padStart(2,'0')} / ${String(tour.length).padStart(2,'0')}</span></div>
-    <div class="tour-progress-track" role="progressbar" aria-label="Tour progress" aria-valuemin="0" aria-valuemax="${tour.length}" aria-valuenow="${at+1}"><span style="width:${progress}%"></span></div>
-    <div class="tour-feature-label">HIGHLIGHTED FEATURE · ${t.feature}</div>
-    <h2>${t.title}</h2><p>${t.body}</p>
-    <aside class="tour-tip"><span class="tour-tip-label">PRACTICAL TIP</span><span>${t.tip}</span></aside>
-    <footer class="tour-card-footer"><button type="button" class="tour-prev" ${at===0?'disabled':''}>← Back</button><span class="tour-keyhint">ESC TO EXIT</span><button type="button" class="tour-next">${at===tour.length-1?'Finish tour':'Next feature →'}</button></footer>
+   <section class="tour-card${t.welcome?' welcome':''}" aria-live="polite" aria-label="${t.feature}">${body}
+    <footer class="tour-foot">${t.welcome?'<span></span>':`<div class="tour-dots" role="progressbar" aria-label="Tour progress" aria-valuemin="1" aria-valuemax="${steps}" aria-valuenow="${at}">${dots}</div>`}
+     <div class="tour-actions"><button type="button" class="tour-skip">${t.welcome?'Skip for now':last?'Close':'Skip tour'}</button>${at>0?'<button type="button" class="tour-prev">Back</button>':''}<button type="button" class="tour-next">${t.welcome?'Start the tour':last?'Done':'Next'}</button></div></footer>
    </section>`;
   overlay.querySelector('.tour-skip').addEventListener('click',close);
-  overlay.querySelector('.tour-prev').addEventListener('click',()=>move(-1));
+  const pv=overlay.querySelector('.tour-prev');if(pv)pv.addEventListener('click',()=>move(-1));
   overlay.querySelector('.tour-next').addEventListener('click',()=>at<tour.length-1?move(1):close());
   focusStep();
  }
  function start(){at=0;previousFocus=document.activeElement;draw();requestAnimationFrame(()=>overlay?.querySelector('.tour-next')?.focus({preventScroll:true}));}
  const btn=document.getElementById('btnTutorial');if(btn)btn.addEventListener('click',start);
- // The walkthrough is user-started from Guide; never interrupt first-run setup.
+ /* First visit: offer the walkthrough once (never again after it was finished or skipped, and never over existing saved work). Replay: More tools → Guided tour, or press G. */
+ if(!saved&&!localStorage.getItem(completionKey)){let tries=0;const tick=()=>{if(overlay||localStorage.getItem(completionKey))return;if(document.querySelector('dialog[open]')){if(++tries<8)setTimeout(tick,900);return;}start();};setTimeout(tick,1400);}
 })();
 initHistory();
 esLoad();esWire();esPaint();
 /* Offline support: sw.js?v=<build> gives each release its own cache names. Needs https or localhost; failures are harmless. */
-if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(APP_BUILD.split(' ')[0])).catch(e=>console.warn('Service worker not registered:',e&&e.message));});}
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){const hadController=!!navigator.serviceWorker.controller;let announced=false;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadController||announced)return;announced=true;toast('Paper Press was updated to '+APP_BUILD.split(' ')[0]+'. Reload to use it.','ok',{label:'Reload',fn:()=>location.reload()});});
+ window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(APP_BUILD.split(' ')[0])).catch(e=>console.warn('Service worker not registered:',e&&e.message));});}

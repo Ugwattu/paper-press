@@ -1,4 +1,4 @@
-/* Paper Press service worker. Registered as sw.js?v=<APP_BUILD>, so every release gets fresh cache names and the old ones are deleted.
+/* Paper Press service worker. Registered as sw.js?v=<version from version.js>, so every release gets fresh cache names and the old ones are deleted.
    - shell + fonts + MathJax + icons: precached at install, served cache-first (names are versioned, so they cannot go stale)
    - banks: precached, then stale-while-revalidate (instant offline start, picks up edited banks on the next load)
    Cross-origin requests (the MathJax CDN fallbacks) are never intercepted. */
@@ -40,6 +40,20 @@ async function cacheFirst(req) {
   return res;
 }
 
+/* version.js and precache.json are the two files that say what the current release is: always ask the network first, fall back to the cached copy offline. */
+async function networkFirst(req) {
+  const cache = await caches.open(SHELL_CACHE);
+  try {
+    const res = await fetch(req, { cache: 'no-store' });
+    if (res && res.ok) cache.put(new Request(req.url.split('?')[0]), res.clone());
+    return res;
+  } catch (e) {
+    const hit = await cache.match(new Request(req.url.split('?')[0])) || await caches.match(req, { ignoreSearch: true });
+    if (hit) return hit;
+    throw e;
+  }
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -47,6 +61,7 @@ self.addEventListener('fetch', (event) => {
   if (u.origin !== self.location.origin) return;
   if (u.pathname.endsWith('/sw.js')) return;
   if (req.mode === 'navigate') { event.respondWith((async () => (await caches.match(url('index.html'), { ignoreSearch: true })) || fetch(req))()); return; }
+  if (/\/(version\.js|precache\.json)$/.test(u.pathname)) { event.respondWith(networkFirst(req)); return; }
   if (/\/banks\/[^/]+\.json$/.test(u.pathname)) { event.respondWith(staleWhileRevalidate(req)); return; }
   event.respondWith(cacheFirst(req));
 });

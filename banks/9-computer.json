@@ -514,7 +514,7 @@
        "ur": "110111101"
       }
      ],
-     "answer": "",
+     "answer": "B",
      "id": "q-2bc293be0a5697"
     },
     {
@@ -1406,30 +1406,6 @@
      "id": "q-5bf6c85415ef56"
     },
     {
-     "question": "Which of the following is the correct binary equivalent of the octal number 157?",
-     "questionUr": "آکٹل نمبر 157 کے برابر صحیح باائنری کیا ہے؟",
-     "options": [
-      {
-       "en": "1010101",
-       "ur": "1010101"
-      },
-      {
-       "en": "1011111",
-       "ur": "1011111"
-      },
-      {
-       "en": "1111111",
-       "ur": "1111111"
-      },
-      {
-       "en": "1110000",
-       "ur": "1110000"
-      }
-     ],
-     "answer": "",
-     "id": "q-376de3c9814b32"
-    },
-    {
      "question": "Which of the following is a characteristic of the hexadecimal system?",
      "questionUr": "مندرجہ ذیل میں سے کون سا ہیکسا ڈیسیمل نظام کی خصوصیت ہے؟",
      "options": [
@@ -1694,30 +1670,6 @@
      "id": "q-d61fd301bcf657"
     },
     {
-     "question": "What is the binary equivalent of the decimal number 510?",
-     "questionUr": "ڈیسیمل نمبر 510 کا بائنری کیا ہے؟",
-     "options": [
-      {
-       "en": "101₂",
-       "ur": "101₂"
-      },
-      {
-       "en": "100₂",
-       "ur": "100₂"
-      },
-      {
-       "en": "111₂",
-       "ur": "111₂"
-      },
-      {
-       "en": "1001₂",
-       "ur": "1001₂"
-      }
-     ],
-     "answer": "",
-     "id": "q-693c35fe6ce90a"
-    },
-    {
      "question": "Which of the following describes the Von Neumann architecture's main characteristic?",
      "questionUr": "ان میں سے کون سا وان نیو من آرکیٹیکچر کی بنیادی خصوصیت بیان کرتا ہے؟",
      "options": [
@@ -1740,30 +1692,6 @@
      ],
      "answer": "C",
      "id": "q-afe40f8a5a68d2"
-    },
-    {
-     "question": "Which of the following conversions is incorrect?",
-     "questionUr": "مندرجہ ذیل میں سے کون سی تبدیلی غلط ہے؟",
-     "options": [
-      {
-       "en": "1010 (binary) = 10 (decimal)",
-       "ur": "1010 (بائنری)=10 (ڈیسیمل)"
-      },
-      {
-       "en": "111 (binary)=7 (decimal)",
-       "ur": "111 (بائنری)=7 (ڈیسیمل)"
-      },
-      {
-       "en": "12 (octal)=10 (decimal)",
-       "ur": "12 (آکٹل)=10 (ڈیسیمل)"
-      },
-      {
-       "en": "100 (binary)=4 (decimal)",
-       "ur": "100 (بائنری)=4 (ڈیسیمل)"
-      }
-     ],
-     "answer": "",
-     "id": "q-83f8c6d33029e2"
     },
     {
      "question": "Which of the following is NOT a characteristic of the binary numbering system?",
@@ -2052,30 +1980,6 @@
      ],
      "answer": "D",
      "id": "q-d7c97b95b91289"
-    },
-    {
-     "question": "Which conversion is incorrect?",
-     "questionUr": "درج ذیل میں سے کون سی تبدیلی غلط ہے؟",
-     "options": [
-      {
-       "en": "Decimal 10 to Binary is 1010",
-       "ur": "ڈیسیمل 10 سے باائنری 1010 ہے"
-      },
-      {
-       "en": "Decimal 8 to Octal is 10",
-       "ur": "ڈیسیمل 8 تا آکٹیل 10 ہے"
-      },
-      {
-       "en": "Decimal 16 to Hexadecimal is 10",
-       "ur": "ڈیسیمل 16 سے ہیکسا ڈیسیمل 10 ہے"
-      },
-      {
-       "en": "Decimal 5 to Binary is 101",
-       "ur": "ڈیسیمل 5 سے باائنری 101 ہے"
-      }
-     ],
-     "answer": "",
-     "id": "q-c7dfd7d0bc926c"
     },
     {
      "question": "What is the binary equivalent of the decimal number 10?",
@@ -7911,7 +7815,7 @@
        "ur": "ایک کار"
       }
      ],
-     "answer": "",
+     "answer": "A",
      "id": "q-2390de006edf8e"
     },
     {
@@ -16300,7 +16204,7 @@
        "ur": "30 بلین"
       }
      ],
-     "answer": "",
+     "answer": "B",
      "id": "q-92c7a0cfdd46f0"
     },
     {
@@ -24332,11 +24236,6 @@
       "t1-3"
      ]
     },
-    "q-376de3c9814b32": {
-     "topics": [
-      "t1-3"
-     ]
-    },
     "q-05d987b1b774d2": {
      "topics": [
       "t1-3"
@@ -24387,17 +24286,7 @@
       "t1-3"
      ]
     },
-    "q-693c35fe6ce90a": {
-     "topics": [
-      "t1-3"
-     ]
-    },
     "q-afe40f8a5a68d2": {
-     "topics": [
-      "t1-3"
-     ]
-    },
-    "q-83f8c6d33029e2": {
      "topics": [
       "t1-3"
      ]
@@ -24455,11 +24344,6 @@
      "topicSource": "inferred-best-fit"
     },
     "q-d7c97b95b91289": {
-     "topics": [
-      "t1-3"
-     ]
-    },
-    "q-c7dfd7d0bc926c": {
      "topics": [
       "t1-3"
      ]

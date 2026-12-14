@@ -2,7 +2,7 @@
 (function (root) {
  'use strict';
  const LETTERS='ABCD', fail=m=>{throw new Error(m);}, str=v=>v==null?'':String(v), obj=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
- const APP_SCRIPTS=['src/app/app-core.js','src/app/app-state.js','src/app/app-schemes.js','src/app/app-long.js','src/app/app-planning.js','src/app/app-paper.js','src/app/app-docx.js','src/app/app-esheet.js','src/app/app-analysis.js','src/app/app-presets.js','src/app/app-history.js','src/app/app-render.js','src/app/app-editors.js','src/app/app-interface.js','src/app/app-runtime.js'];const APP_BUNDLE='app.bundle.js';
+ const APP_SCRIPTS=['dev/src/app/app-core.js','dev/src/app/app-state.js','dev/src/app/app-schemes.js','dev/src/app/app-long.js','dev/src/app/app-planning.js','dev/src/app/app-paper.js','dev/src/app/app-docx.js','dev/src/app/app-esheet.js','dev/src/app/app-analysis.js','dev/src/app/app-presets.js','dev/src/app/app-history.js','dev/src/app/app-render.js','dev/src/app/app-editors.js','dev/src/app/app-interface.js','dev/src/app/app-runtime.js'];const APP_BUNDLE='app.bundle.js';
  const whole=v=>Number.isInteger(Number(v))&&Number(v)>=0;
  function figureRef(v,at){const x=str(v).trim();if(!x)return'';const n=x.replace(/^figures\//i,'');if(!/^[a-z0-9][a-z0-9._-]*\.(?:png|svg)$/i.test(n))fail(`${at}: figure must be a PNG/SVG filename inside figures/`);return'figures/'+n;}
  function convertLongGroups(groups,course,valid,at){
@@ -125,5 +125,5 @@
   const s=document.createElement('script');s.src=APP_BUNDLE+q;s.onload=()=>{};s.onerror=()=>fail(APP_BUNDLE+' failed to load');document.body.appendChild(s);
  }catch(e){showError(e);}}
  const api={convert,convertPattern,boot,bundle:APP_BUNDLE,scripts:APP_SCRIPTS.slice()};root.PPBanks=api;
- const self=typeof document!=='undefined'&&document.currentScript;if(self&&self.dataset&&self.dataset.boot)boot(self.dataset.boot); /* no inline script needed: the tag carries data-boot="<build>" */if(typeof module!=='undefined'&&module.exports)module.exports=api;
+ const self=typeof document!=='undefined'&&document.currentScript,bootV=(root.PP_VERSION&&root.PP_VERSION.version)||(self&&self.dataset&&self.dataset.boot);if(self&&bootV)boot(bootV); /* no inline script needed: the tag carries data-boot="<build>" */if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);

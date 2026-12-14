@@ -53,3 +53,6 @@ body.dragging .dropzone span{opacity:1}
 .pp-math-source mjx-container[display="true"]{margin:.25em auto;}
 /* v50 · the drag-OMR chip stays out of the way until the OMR block is hovered */
 .omrhandle{opacity:.5;transition:opacity .15s}.omrhandle:hover,.omrhandle:focus-visible,*:hover>.omrhandle{opacity:1}
+
+/* v50.5.1: the screen-only "Drag OMR" pill sits in the small gap above the OMR heading instead of covering any paper text */
+.omrhandle{top:-21px;right:0;left:auto;height:18px;padding:0 8px;font-size:10px}

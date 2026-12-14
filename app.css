@@ -501,21 +501,7 @@ input[type=text],input[type=number],select,textarea{height:40px;border-radius:10
 /* v36 professional onboarding: lightweight cut-out spotlight and anchored guide card */
 .tour-backdrop{position:fixed;inset:0;z-index:10000;isolation:isolate;pointer-events:auto}
 .tour-shade{position:fixed;inset:0;width:100vw;height:100vh;overflow:visible;pointer-events:none}
-.tour-card{position:fixed;z-index:10002;display:flex;flex-direction:column;gap:0;box-sizing:border-box;width:min(408px,calc(100vw - 24px));max-height:calc(100vh - 28px);overflow-y:auto;padding:20px 21px 16px;border:1px solid color-mix(in srgb,var(--border) 75%,var(--accent));border-radius:18px;background:var(--surface);color:var(--text);box-shadow:0 22px 64px rgba(8,15,30,.22),0 4px 14px rgba(8,15,30,.10);scrollbar-width:thin}
-.tour-card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 18px}
-.tour-brand{display:flex;align-items:center;gap:9px;min-width:0}.tour-brand-mark{display:grid;place-items:center;flex:none;width:31px;height:31px;border-radius:10px;background:var(--accent);color:#fff;font-size:17px;font-weight:900;box-shadow:0 3px 9px color-mix(in srgb,var(--accent) 22%,transparent)}
-.tour-brand>span:last-child{display:grid;gap:2px}.tour-brand strong{font-size:12px;line-height:1.1;letter-spacing:-.01em;color:var(--text)}.tour-brand small{font-size:8px;line-height:1.2;letter-spacing:.13em;font-weight:850;color:var(--text3)}
-.tour-skip{border:1px solid var(--border);background:transparent;color:var(--text2);border-radius:8px;padding:6px 9px;font-size:10px;font-weight:750;cursor:pointer;white-space:nowrap}.tour-skip:hover{background:var(--surface2);color:var(--text)}
-.tour-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px}.tour-section{font-size:9px;letter-spacing:.105em;font-weight:900;color:var(--accent)}.tour-count{font-size:9px;letter-spacing:.06em;font-weight:800;color:var(--text3);font-variant-numeric:tabular-nums}
-.tour-progress-track{height:4px;overflow:hidden;border-radius:99px;background:var(--surface3);margin-bottom:18px}.tour-progress-track>span{display:block;height:100%;border-radius:inherit;background:var(--accent);transition:width .22s ease}
-.tour-feature-label{font-size:9px;font-weight:850;letter-spacing:.065em;color:var(--text3);margin-bottom:7px}.tour-card h2{font-size:20px;line-height:1.24;letter-spacing:-.035em;margin:0 0 10px;color:var(--text)}.tour-card p{font-size:12.5px;line-height:1.68;color:var(--text2);margin:0 0 15px}
-.tour-tip{display:grid;gap:5px;padding:11px 12px;margin:0 0 17px;border:1px solid color-mix(in srgb,var(--accent) 17%,var(--border));border-left:3px solid var(--accent);border-radius:10px;background:color-mix(in srgb,var(--accent-weak) 58%,var(--surface));font-size:11px;line-height:1.55;color:var(--text2)}.tour-tip-label{font-size:8px;font-weight:900;letter-spacing:.11em;color:var(--accent)}
-.tour-card-footer{display:flex;align-items:center;gap:9px;padding-top:12px;margin-top:auto;border-top:1px solid var(--border)}.tour-card-footer button{min-height:35px;padding:8px 12px;border:1px solid var(--border);border-radius:9px;background:var(--surface2);color:var(--text);font-size:11px;font-weight:800;cursor:pointer}.tour-card-footer button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}.tour-card-footer button:disabled{opacity:.38;cursor:default}.tour-card-footer .tour-next{margin-left:auto;border-color:var(--accent);background:var(--accent);color:#fff}.tour-card-footer .tour-next:hover{filter:brightness(1.06);color:#fff}.tour-keyhint{margin-left:auto;font-size:8px;letter-spacing:.08em;color:var(--text3);font-weight:800}.tour-card-footer .tour-keyhint+.tour-next{margin-left:0}
-.tour-card button:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 55%,white);outline-offset:2px}
 .tour-spotlight{outline:2px solid var(--accent)!important;outline-offset:5px!important;border-radius:10px!important}
-@media(max-width:760px){.tour-card{width:min(390px,calc(100vw - 24px));padding:17px 17px 13px;border-radius:16px;max-height:min(62vh,calc(100vh - 24px))}.tour-card-head{margin-bottom:14px}.tour-card h2{font-size:18px}.tour-card p{font-size:12px;line-height:1.6}.tour-tip{font-size:10.5px}.tour-keyhint{display:none}}
-@media(max-width:380px){.tour-card{padding:15px 14px 12px}.tour-card h2{font-size:17px}.tour-card p{font-size:11.5px}.tour-card-footer button{padding:7px 9px}}
-@media(prefers-reduced-motion:reduce){.tour-progress-track>span{transition:none}}
 
 /* v37: restore a clearly native dropdown affordance for paper format.
    The global select appearance:none + background shorthand hid the custom arrow. */
@@ -869,3 +855,55 @@ details>summary .sum-icon{width:16px;height:16px;flex:none;margin-right:7px;vert
 .pick-row .tcnt{grid-area:counts;justify-self:start;margin-left:46px;padding:0;background:none;font-size:11.5px!important;font-weight:600;color:var(--text3)}
 .pick-row .pick-topics{grid-area:topics;justify-self:end;white-space:nowrap}
 .pick-topics.alp{border-color:color-mix(in srgb,var(--amber) 60%,var(--border));background:color-mix(in srgb,var(--amber) 12%,var(--surface2));color:var(--text)}
+
+/* v50.5.1 spacing and overlap fixes (found with a real-browser layout audit) */
+.scheme-active{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+.scheme-active b{min-width:0;overflow-wrap:anywhere}
+.pinbar .t,.exl .ex>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.exl .ex,.exl .hit{display:flex;align-items:flex-start;gap:8px}
+.pick-row .tcnt{white-space:normal;min-width:0;line-height:1.35;overflow-wrap:anywhere}
+.pick-row .pick-topics{margin-top:2px}
+.subject-info small{white-space:normal;overflow-wrap:anywhere}
+.pcard .pn{overflow-wrap:anywhere}
+.pick-row.excl .pick-topics{display:none}
+@media(max-width:860px){.nav{gap:2px;padding-left:4px;padding-right:4px}.nav>button{flex:1 1 0;min-width:0;padding-left:0;padding-right:0}.nav>button span{font-size:10px;letter-spacing:-.01em}}
+details[open]>summary+*{margin-top:8px}
+.coursegrid .subject-info{min-width:0;flex:1 1 auto}.subject-info small{display:block}
+.coursegrid .subject-info small{white-space:normal!important;overflow-wrap:anywhere}
+@media(max-width:860px){.nav>button span{font-size:9.5px}}
+@media(max-width:860px){.nav>button span{letter-spacing:-.03em;font-weight:600;font-size:9px}}
+
+/* v50.5.2: comfortable hit areas for checkboxes and sliders; phone tabs use the full width */
+.panel input[type=checkbox],#rail input[type=checkbox],.ctl input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent)}
+input[type=range]{min-height:24px;cursor:pointer}
+@media(max-width:860px){.nav{padding-left:0;padding-right:0;gap:0}.nav>button span{font-size:10px;letter-spacing:-.04em}}
+
+/* v50.5 onboarding tour: welcome screen, compact step cards, progress dots */
+body.tour-on .toasts{display:none}
+.tour-card{position:fixed;z-index:10002;display:flex;flex-direction:column;gap:2px;box-sizing:border-box;width:360px;max-width:calc(100vw - 24px);padding:20px 22px 16px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:16px;box-shadow:0 24px 60px rgba(13,20,35,.28),0 2px 8px rgba(13,20,35,.12);overflow:auto}
+.tour-step{font-size:12px;font-weight:600;color:var(--accent);letter-spacing:.01em}
+.tour-card h2{margin:2px 0 6px;font-size:19px;line-height:1.25;font-weight:700;color:var(--text)}
+.tour-card p{margin:0 0 12px;font-size:14px;line-height:1.55;color:var(--text2)}
+.tour-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:6px}
+.tour-dots{display:flex;align-items:center;gap:6px}
+.tour-dots i{display:block;width:7px;height:7px;border-radius:99px;background:var(--border2);transition:width .2s,background .2s}
+.tour-dots i.done{background:color-mix(in srgb,var(--accent) 45%,var(--border2))}
+.tour-dots i.on{width:20px;background:var(--accent)}
+.tour-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.tour-card button{font:inherit;font-size:13.5px;font-weight:600;border-radius:10px;padding:8px 14px;cursor:pointer;border:1px solid transparent}
+.tour-skip{background:none;color:var(--text3);font-weight:500!important;padding:8px 6px!important}
+.tour-skip:hover{color:var(--text)}
+.tour-prev{background:var(--surface);color:var(--text);border-color:var(--border2)!important}
+.tour-prev:hover{background:var(--surface2)}
+.tour-next{background:var(--accent);color:#fff}
+.tour-next:hover{filter:brightness(1.08)}
+.tour-card button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tour-card.welcome{width:440px;align-items:center;text-align:center;padding:30px 30px 20px}
+.tour-logo{display:grid;place-items:center;width:54px;height:54px;margin-bottom:6px;border-radius:15px;background:var(--accent);color:#fff;font-size:26px;font-weight:800}
+.tour-card.welcome h2{font-size:22px;margin-top:6px}
+.tour-points{list-style:none;margin:2px 0 14px;padding:0;display:grid;gap:8px;width:100%;text-align:left}
+.tour-points li{display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:var(--surface2);font-size:13.5px;color:var(--text)}
+.tour-points b{display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:99px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-size:12px}
+.tour-card.welcome .tour-foot{width:100%}
+@media(max-width:760px){.tour-card{padding:18px 18px 14px}.tour-card.welcome{padding:24px 20px 16px}}
+@media(prefers-reduced-motion:reduce){.tour-dots i{transition:none}}

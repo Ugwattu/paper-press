@@ -2,14 +2,15 @@
   "name": "paper-press",
   "private": true,
   "scripts": {
-    "test": "node tools/build-bundle.js && node tools/validate-banks.js && node tools/test-bank-validation.js && node tools/test-stable-ids.js && node tools/test-header-styles.js && node tools/test-onboarding.js && node tools/test-v50-1-patch.js && node tools/test-v50-2-navigation-repo.js && node tools/test-v50-3-patch.js && node tools/test-chapter-grid.js && node tools/test-boot.js && node tools/test-groups.js && node tools/test-parity.js && node tools/test-docx.js && node tools/test-docx-xml.js && node tools/test-mobile.js && node tools/test-security.js && node tools/test-answer-key.js && node tools/test-history.js && node tools/test-offline.js && node tools/test-csp.js && node tools/contrast.js && node tools/test-a11y.js && node tools/test-persistence.js && node tools/test-shortcuts.js && node tools/test-timing.js && node tools/test-language.js && node tools/test-sheets.js && node tools/test-esheet.js && node tools/test-modules.js && node tools/test-template.js && node tools/test-computer-upper.js && node tools/test-richtext.js && node tools/test-long-groups.js && node tools/test-long-engine.js && node tools/test-science-banks.js && node tools/test-latex.js && node tools/test-maths.js && node tools/test-long-table.js && node tools/test-content-selection.js && node tools/test-selection-ui.js && node tools/test-tutorial.js && node tools/test-v47-book-exercises.js && node tools/test-v50-4-scope.js && node tools/test-v50-5-logic.js && node tools/test-v50-5-docx-options.js",
-    "build": "node tools/build-bundle.js && node tools/build-precache.js",
+    "test": "node dev/tools/build-bundle.js && node dev/tools/validate-banks.js && node dev/tools/test-bank-validation.js && node dev/tools/test-stable-ids.js && node dev/tools/test-header-styles.js && node dev/tools/test-onboarding.js && node dev/tools/test-v50-1-patch.js && node dev/tools/test-v50-2-navigation-repo.js && node dev/tools/test-v50-3-patch.js && node dev/tools/test-chapter-grid.js && node dev/tools/test-boot.js && node dev/tools/test-groups.js && node dev/tools/test-parity.js && node dev/tools/test-docx.js && node dev/tools/test-docx-xml.js && node dev/tools/test-mobile.js && node dev/tools/test-security.js && node dev/tools/test-answer-key.js && node dev/tools/test-history.js && node dev/tools/test-offline.js && node dev/tools/test-csp.js && node dev/tools/contrast.js && node dev/tools/test-a11y.js && node dev/tools/test-persistence.js && node dev/tools/test-shortcuts.js && node dev/tools/test-timing.js && node dev/tools/test-language.js && node dev/tools/test-sheets.js && node dev/tools/test-esheet.js && node dev/tools/test-modules.js && node dev/tools/test-template.js && node dev/tools/test-computer-upper.js && node dev/tools/test-richtext.js && node dev/tools/test-long-groups.js && node dev/tools/test-long-engine.js && node dev/tools/test-science-banks.js && node dev/tools/test-latex.js && node dev/tools/test-maths.js && node dev/tools/test-long-table.js && node dev/tools/test-content-selection.js && node dev/tools/test-selection-ui.js && node dev/tools/test-tutorial.js && node dev/tools/test-v47-book-exercises.js && node dev/tools/test-v50-4-scope.js && node dev/tools/test-v50-5-logic.js && node dev/tools/test-v50-5-docx-options.js && node dev/tools/test-v50-5-app-audit.js && node dev/tools/test-v50-5-offline-complete.js",
+    "build": "node dev/tools/build-bundle.js && node dev/tools/build-precache.js",
     "check": "npm run build && git diff --exit-code app.bundle.js precache.json && npm test",
-    "docx:render": "node tools/render-docx.js",
-    "docx:baselines": "node tools/render-docx.js --update",
-    "vendor": "node tools/vendor-assets.js",
-    "e2e": "playwright test",
-    "e2e:install": "playwright install --with-deps chromium"
+    "docx:render": "node dev/tools/render-docx.js",
+    "docx:baselines": "node dev/tools/render-docx.js --update",
+    "vendor": "node dev/tools/vendor-assets.js",
+    "e2e": "playwright test --config dev/playwright.config.js",
+    "e2e:install": "playwright install --with-deps chromium",
+    "audit:layout": "node dev/tools/audit-layout.js"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
