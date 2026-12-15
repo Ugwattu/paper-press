@@ -2,7 +2,9 @@
 /* ══════════ SCHEMES ══════════ */
 const allSchemes=()=>OFFICIAL.concat(customSchemes);
 const courseSchemes=courseId=>allSchemes().filter(s=>s.courseId===courseId);
-function activeScheme(){return allSchemes().find(s=>s.id===state.schemeId&&s.courseId===cid())||offFor(cid());}
+function baseScheme(){return allSchemes().find(s=>s.id===state.schemeId&&s.courseId===cid())||offFor(cid());}
+/* The scheme in force. A teacher's own long-question numbers (printed, attempt, parts and the marks of each part) sit on top of it. */
+function activeScheme(){const s=baseScheme(),o=state.longOverride;return o&&o.schemeId===s.id&&Array.isArray(o.groups)&&o.groups.length?Object.assign({},s,{longGroups:o.groups}):s;}
 function schemeTotals(s){
  const mcq=sum(s.mcq),parts=s.short.length;
  const printed=s.short.map(p=>sum(p.ch));

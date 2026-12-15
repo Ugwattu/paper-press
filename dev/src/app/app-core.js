@@ -39,7 +39,7 @@ const ALLSC=Object.keys(SCOPES);
 const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
- institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,date:'',sectionVal:'',
+ institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,longOverride:null,date:'',sectionVal:'',
  showName:true,showRoll:true,showSection:false,showDate:true,infoPos:'top',hdrStyle:'classic',infoStyle:'table',footer:true,
  enFont:'Times New Roman',enSize:11,urFont:'Jameel Noori Nastaleeq',urSize:11,lineH:1.35,pad:4,
  bHeader:true,bBar:true,bInstr:true,bNum:true,bStem:true,bShort:false,bLong:false,

@@ -40,7 +40,7 @@ const ALLSC=Object.keys(SCOPES);
 const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
- institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,date:'',sectionVal:'',
+ institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,longOverride:null,date:'',sectionVal:'',
  showName:true,showRoll:true,showSection:false,showDate:true,infoPos:'top',hdrStyle:'classic',infoStyle:'table',footer:true,
  enFont:'Times New Roman',enSize:11,urFont:'Jameel Noori Nastaleeq',urSize:11,lineH:1.35,pad:4,
  bHeader:true,bBar:true,bInstr:true,bNum:true,bStem:true,bShort:false,bLong:false,
@@ -240,7 +240,9 @@ const PPState={
 /* ══════════ SCHEMES ══════════ */
 const allSchemes=()=>OFFICIAL.concat(customSchemes);
 const courseSchemes=courseId=>allSchemes().filter(s=>s.courseId===courseId);
-function activeScheme(){return allSchemes().find(s=>s.id===state.schemeId&&s.courseId===cid())||offFor(cid());}
+function baseScheme(){return allSchemes().find(s=>s.id===state.schemeId&&s.courseId===cid())||offFor(cid());}
+/* The scheme in force. A teacher's own long-question numbers (printed, attempt, parts and the marks of each part) sit on top of it. */
+function activeScheme(){const s=baseScheme(),o=state.longOverride;return o&&o.schemeId===s.id&&Array.isArray(o.groups)&&o.groups.length?Object.assign({},s,{longGroups:o.groups}):s;}
 function schemeTotals(s){
  const mcq=sum(s.mcq),parts=s.short.length;
  const printed=s.short.map(p=>sum(p.ch));
@@ -378,7 +380,7 @@ function makePlan(inner){
  const none=chs.length===0; /* nothing ticked: keep the user's counts untouched and draw from no chapter */
  if(!none){state.mcqCount=clamp(state.mcqCount,1,Math.max(1,maxM));
  state.shortParts=clamp(state.shortParts,1,4);
- state.shortPrinted=clamp(state.shortPrinted,2,Math.max(2,Math.min(8,Math.floor(maxS/state.shortParts)||2)));
+ state.shortPrinted=clamp(state.shortPrinted,2,Math.max(2,Math.min(100,Math.floor(maxS/state.shortParts)||2)));
  if(!groupMode){state.longPrinted=clamp(state.longPrinted,1,Math.max(1,maxL));state.longAttempt=clamp(state.longAttempt,1,state.longPrinted);}}
  rememberClamp();
  while(state.shortAttempts.length<4)state.shortAttempts.push(state.shortPrinted);
@@ -1860,14 +1862,14 @@ function renderSchemeForm(){
  <div class="fld"><label>Note (optional)</label><input type="text" id="sfNote" value="${esc(d.note||'')}" placeholder="Q5 Ch1 · Q6 Ch3 · Q7 Ch6 or 9"></div>
  <div class="sx"><h5>Part I · MCQ weighting <em>${t.mcq} MCQs</em></h5>
   <div class="sxg">${chs.map(c=>`<div class="sxr"><div class="lb">Ch ${c} · ${esc(b.names[c])}</div>${stepper('mcq',c,d.mcq[c]||0,'')}</div>`).join('')}</div>
-  <div class="fld" style="margin:9px 0 0"><label>Marks per MCQ</label><select data-set="mcqMark">${[1,2].map(v=>`<option value="${v}" ${d.mcqMark===v?'selected':''}>${v} mark${v>1?'s':''}</option>`).join('')}</select></div>
+  <div class="fld" style="margin:9px 0 0"><label>Marks per MCQ</label><input type="number" data-set="mcqMark" value="${d.mcqMark}" min="0.25" max="1000" step="0.25" inputmode="decimal"></div>
  </div>
  <div class="sx"><h5>Part II · Short question parts <em>${t.parts} parts</em></h5>
   ${d.short.map((p,i)=>`<div class="slot"><div class="sh"><b>Q. No. ${i+2}</b><span>${sum(p.ch)} printed · attempt ${p.attempt}</span><button class="xb" data-act="delpart" data-p="${i}">✕</button></div>
    <div class="sxg">${chs.map(c=>`<div class="sxr"><div class="lb">Ch ${c}</div>${stepper('sq',c,p.ch[c]||0,`data-p="${i}"`)}</div>`).join('')}</div>
    <div class="sxr" style="margin-top:6px"><div class="lb">Attempt out of ${sum(p.ch)||0}</div>${stepper('att',0,p.attempt,`data-p="${i}"`)}</div></div>`).join('')}
   <button class="qb" data-act="addpart" style="width:100%">+ Add short part</button>
-  <div class="fld" style="margin:9px 0 0"><label>Marks per short answer</label><select data-set="shortMark">${[1,2,3].map(v=>`<option value="${v}" ${d.shortMark===v?'selected':''}>${v} marks</option>`).join('')}</select></div>
+  <div class="fld" style="margin:9px 0 0"><label>Marks per short answer</label><input type="number" data-set="shortMark" value="${d.shortMark}" min="0.25" max="1000" step="0.25" inputmode="decimal"></div>
  </div>
  <div class="sx"><h5>Part III · Long question slots <em>${d.long.length} printed</em></h5>
   <div class="hint" style="margin-bottom:8px">Select <b>one</b> chapter for a compulsory question, or <s>two or more</s> for an “either / or” question.</div>
@@ -1876,7 +1878,7 @@ function renderSchemeForm(){
   <button class="qb" data-act="addslot" style="width:100%">+ Add long slot</button>
   <div class="row2" style="margin-top:9px">
    <div class="fld" style="margin:0"><label>Attempt</label><select data-set="longAttempt">${Array.from({length:Math.max(1,d.long.length)},(_,i)=>i+1).map(v=>`<option value="${v}" ${d.longAttempt===v?'selected':''}>${v}</option>`).join('')}</select></div>
-   <div class="fld" style="margin:0"><label>Marks each</label><select data-set="longMark">${[4,6,8,10].map(v=>`<option value="${v}" ${d.longMark===v?'selected':''}>${v} marks</option>`).join('')}</select></div>
+   <div class="fld" style="margin:0"><label>Marks each</label><input type="number" data-set="longMark" value="${d.longMark}" min="0.25" max="1000" step="0.25" inputmode="decimal"></div>
   </div>
  </div>
  <div class="tot"><div>MCQ <b>${t.mcq*d.mcqMark}</b></div><div>Short <b>${t.short}</b></div><div>Long <b>${t.long}</b></div><div>Paper total <b>${t.total}</b></div></div>`;}
@@ -1898,7 +1900,7 @@ $('dForm').addEventListener('click',e=>{
 $('dForm').addEventListener('change',e=>{
  if(drawerMode!=='scheme'||!schDraft)return;
  const sel=e.target.closest('[data-set]');if(!sel)return;
- schDraft[sel.dataset.set]=+sel.value;
+ {let v=+sel.value;if(/Mark$/.test(sel.dataset.set)){v=Math.min(1000,Math.max(0.25,Math.round((v>0?v:1)*4)/4));sel.value=v;}schDraft[sel.dataset.set]=v;}
  if(sel.dataset.set==='longAttempt')schDraft.longAttempt=clamp(schDraft.longAttempt,1,schDraft.long.length);
  renderSchemeForm();});
 $('dForm').addEventListener('input',e=>{
@@ -2066,7 +2068,7 @@ function buildChips(){
 function buildAttempts(){
  $('attGrid').innerHTML=Array.from({length:state.shortParts},(_,i)=>
   `<div class="attrow"><div class="al">Part ${i+1} → <em>${state.shortAttempts[i]*state.shortMark} marks</em></div>
-   <div class="stepper" data-att="${i}"><button data-d="-1">−</button><b>${state.shortAttempts[i]}</b><button data-d="1">+</button></div></div>`).join('');}
+   <div class="stepper" data-att="${i}"><button data-d="-1">−</button><input type="number" class="stepin" value="${state.shortAttempts[i]}" min="1" max="${state.shortPrinted}" step="1" inputmode="numeric" aria-label="Questions to attempt in part ${i+1}"><button data-d="1">+</button></div></div>`).join('');}
 function buildLongSrc(){
  const first=longQ0(),b=B();
  if(plan.groupMode){
@@ -2188,19 +2190,20 @@ function syncUI(){paintLooks();paintReady();paintNav();
   el.classList.toggle('lock',!has||(state.alp&&B().alpEx.includes(c)));
   el.dataset.lock=!has?'—':'ALP';el.querySelector('.cap').textContent=`${k.m}·${k.s}·${k.l}`;});
  $('chEm').textContent=plan.chs.length+' / '+b.chapters.length;
- $('sMcq').textContent=state.mcqCount;
+ setIn('sMcq',state.mcqCount);
  $('selMcqMark').value=String(state.mcqMark);$('mcqEm').textContent=plan.marks.mcq+' marks';
  $('mcqHint').innerHTML=`Scheme wants <b>${t.mcq}</b>. Bank holds <b>${plan.maxM}</b>. Spread: `+plan.chs.map(c=>`C${c}×${plan.mcqAlloc[c]||0}`).join(' · ');
- $('sParts').textContent=state.shortParts;$('sPrint').textContent=state.shortPrinted;
+ setIn('sParts',state.shortParts);setIn('sPrint',state.shortPrinted);
  $('selShortMark').value=String(state.shortMark);
  $('vAtt').textContent=state.shortAttempts.slice(0,state.shortParts).join('·');
  $('shortEm').textContent=plan.marks.short+' marks';
  const groupMode=plan.groupMode;
- $('sLongP').textContent=groupMode?sch.longGroups.reduce((n,g)=>n+g.questions.length,0):state.longPrinted;
- $('sLongA').textContent=groupMode?sch.longGroups.reduce((n,g)=>n+g.attempt,0):state.longAttempt;
+ setIn('sLongP',groupMode?sch.longGroups.reduce((n,g)=>n+g.questions.length,0):state.longPrinted);
+ setIn('sLongA',groupMode?sch.longGroups.reduce((n,g)=>n+g.attempt,0):state.longAttempt);
  $('selLongMark').value=String(state.longMark);$('selLongMark').disabled=groupMode;$('longEm').textContent=plan.marks.long+' marks';
- document.querySelectorAll('[data-step="longPrinted"] button,[data-step="longAttempt"] button').forEach(x=>x.disabled=groupMode);
- $('longHint').innerHTML=groupMode?`<b>ALP part-based pattern.</b> ${sch.longGroups.map(g=>`${esc(g.name)}: attempt ${g.attempt} of ${g.questions.length}; each question is ${g.questions[0].parts.map(p=>`${p.marks} marks`).join(' + ')}.`).join('<br>')}<br>Part chapters can be adjusted below; marks and attempt counts follow the pairing scheme.`:`Scheme slots: <u>${sch.long.map(a=>a.join('/')).join(' · ')}</u>. Bank holds <b>${plan.maxL}</b> long questions.`;
+ ['sLongP','sLongA','selLongMark'].forEach(id=>{const c=$(id)&&$(id).closest('.ctl');if(c)c.classList.toggle('hidden',groupMode);});
+ renderLongEditor(groupMode,sch);
+ $('longHint').innerHTML=groupMode?`<b>ALP part-based pattern.</b> ${sch.longGroups.map(g=>`${esc(g.name)}: attempt ${g.attempt} of ${g.questions.length}; each question is ${g.questions[0].parts.map(p=>`${p.marks} marks`).join(' + ')}.`).join('<br>')}<br>Set the number printed, the attempt count, the parts and the marks of each part yourself below; Reset to scheme brings the official numbers back.`:`Scheme slots: <u>${sch.long.map(a=>a.join('/')).join(' · ')}</u>. Bank holds <b>${plan.maxL}</b> long questions.`;
  buildAttempts();buildLongSrc();
  $('omrEm').textContent=state.omr?ZLABEL[state.omrPos]:'off';
  $('omrSub').classList.toggle('hidden',!state.omr);
@@ -2255,11 +2258,11 @@ function syncUI(){paintLooks();paintReady();paintNav();
   else{const k=st.dataset.step;
    if(k==='mcqCount'){v=state.mcqCount;min=1;max=plan.maxM;}
    else if(k==='shortParts'){v=state.shortParts;min=1;max=4;}
-   else if(k==='shortPrinted'){v=state.shortPrinted;min=2;max=Math.min(8,Math.floor(plan.maxS/state.shortParts));}
+   else if(k==='shortPrinted'){v=state.shortPrinted;min=2;max=Math.max(2,Math.min(100,Math.floor(plan.maxS/Math.max(1,state.shortParts))));}
    else if(k==='longPrinted'){v=state.longPrinted;min=1;max=plan.maxL;}
    else if(k==='longAttempt'){v=state.longAttempt;min=1;max=state.longPrinted;}
    else return;}
-  const bs=st.querySelectorAll('button');bs[0].disabled=v<=min;bs[1].disabled=v>=max;});
+  const bs=st.querySelectorAll('button');bs[0].disabled=v<=min;bs[1].disabled=v>=max;const inp=st.querySelector('input');if(inp){inp.min=min;inp.max=max;}});
  renderPresets();}
 function bump(el){if(!el)return;el.classList.remove('pulse');void el.offsetWidth;el.classList.add('pulse');}
 
@@ -2316,21 +2319,55 @@ document.querySelectorAll('.qb[data-q]').forEach(b=>b.addEventListener('click',(
  else next=schemeChapters(activeScheme()).filter(c=>bk.chapters.includes(c)&&!(state.alp&&B().alpEx.includes(c)));
  const pinChange=preparePinDrop('chapters',null,next,state.alp);if(pinChange===false)return;
  state.chapters=next;clearDroppedPins(pinChange);markDirty();buildChips();render();notifyDroppedPins(pinChange);}));
-$('selMcqMark').addEventListener('change',e=>{state.mcqMark=+e.target.value;markDirty();render();});
-$('selShortMark').addEventListener('change',e=>{state.shortMark=+e.target.value;markDirty();render();});
-$('selLongMark').addEventListener('change',e=>{state.longMark=+e.target.value;markDirty();render();});
+/* Marks can be any positive number (steps of 0.25, up to 1000). */
+[['selMcqMark','mcqMark'],['selShortMark','shortMark'],['selLongMark','longMark']].forEach(([id,key])=>$(id).addEventListener('change',e=>{
+ let v=parseFloat(e.target.value);if(!(v>0)){e.target.value=state[key];toast('Enter marks greater than 0.','warn');return;}
+ v=Math.min(1000,Math.max(0.25,Math.round(v*4)/4));state[key]=v;e.target.value=v;markDirty();render();}));
+
+/* ══════════ LONG QUESTIONS IN PART-BASED SCHEMES: the teacher sets printed, attempt, parts and each part's marks ══════════ */
+function renderLongEditor(groupMode,sch){
+ const el=$('longGroupEd');if(!el)return;
+ el.classList.toggle('hidden',!groupMode);if(!groupMode){el.innerHTML='';return;}
+ if(el.contains(document.activeElement))return;
+ const o=state.longOverride&&state.longOverride.schemeId===baseScheme().id;
+ el.innerHTML=`<div class="lg-title"><b>Long questions</b><button type="button" class="qb" id="lgReset" ${o?'':'disabled'}>Reset to scheme</button></div>`+sch.longGroups.map((g,gi)=>{
+  const q0=g.questions[0]||{parts:[]},each=q0.parts.reduce((n,p)=>n+p.marks,0);
+  return `<div class="lg" data-gi="${gi}"><div class="lg-name">${esc(g.name)}</div>
+   <div class="lg-row"><label>Printed<input type="number" class="lgin" data-lg="printed" min="1" max="10" step="1" inputmode="numeric" value="${g.questions.length}"></label>
+    <label>Attempt<input type="number" class="lgin" data-lg="attempt" min="1" max="${g.questions.length}" step="1" inputmode="numeric" value="${g.attempt}"></label>
+    <label>Parts<input type="number" class="lgin" data-lg="parts" min="1" max="4" step="1" inputmode="numeric" value="${q0.parts.length}"></label></div>
+   <div class="lg-row">${q0.parts.map((p,pi)=>`<label>Part (${p.label}) marks<input type="number" class="lgin" data-lg="marks" data-pi="${pi}" min="0.25" max="1000" step="0.25" inputmode="decimal" value="${p.marks}"></label>`).join('')}</div>
+   <div class="lg-sum">Each question ${q0.parts.map(p=>p.marks).join(' + ')} = <b>${each}</b> marks · attempt ${g.attempt} of ${g.questions.length} = <b>${g.attempt*each}</b> marks</div></div>`;}).join('');}
+function longEdit(fn){const base=baseScheme();let o=state.longOverride;
+ if(!o||o.schemeId!==base.id)o={schemeId:base.id,groups:JSON.parse(JSON.stringify(base.longGroups||[]))};
+ fn(o.groups);state.longOverride=o;markDirty();render();}
+document.addEventListener('change',e=>{
+ const inp=e.target.closest&&e.target.closest('#longGroupEd [data-lg]');if(!inp)return;
+ const gi=+inp.closest('.lg').dataset.gi,kind=inp.dataset.lg,raw=parseFloat(inp.value);
+ if(!(raw>0)){render();return;}
+ longEdit(groups=>{const g=groups[gi];if(!g)return;
+  if(kind==='printed'){const v=clamp(Math.round(raw),1,10);while(g.questions.length<v){const last=g.questions[g.questions.length-1],used=new Set(g.questions.map(q=>q.id));let n=g.questions.length+1;while(used.has('q'+n))n++;g.questions.push({id:'q'+n,parts:last.parts.map(p=>({label:p.label,marks:p.marks,chapterRule:{type:'any',chapters:[]}}))});}
+   g.questions.length=v;g.attempt=Math.min(g.attempt,v);}
+  else if(kind==='attempt')g.attempt=clamp(Math.round(raw),1,g.questions.length);
+  else if(kind==='parts'){const v=clamp(Math.round(raw),1,4);g.questions.forEach(q=>{while(q.parts.length<v){const last=q.parts[q.parts.length-1];q.parts.push({label:String.fromCharCode(97+q.parts.length),marks:last?last.marks:1,chapterRule:{type:'any',chapters:[]}});}q.parts.length=v;});}
+  else if(kind==='marks'){const m=Math.min(1000,Math.max(0.25,Math.round(raw*4)/4)),pi=+inp.dataset.pi;g.questions.forEach(q=>{if(q.parts[pi])q.parts[pi].marks=m;});}});});
+document.addEventListener('click',e=>{if(e.target.id==='lgReset'&&!e.target.disabled){state.longOverride=null;markDirty();render();}});
+/* Counts can be typed or stepped. stepTarget() says what a stepper edits and its limits. */
+const setIn=(id,v)=>{const e=$(id);if(e&&document.activeElement!==e)e.value=v;};
+function stepTarget(st){
+ if(st.dataset.att!==undefined){const i=+st.dataset.att;return{get:()=>state.shortAttempts[i],set:v=>{state.shortAttempts[i]=v;},min:1,max:state.shortPrinted,what:'questions to attempt in this part'};}
+ const k=st.dataset.step,T={mcqCount:{min:1,max:plan.maxM,what:'MCQs'},shortParts:{min:1,max:4,what:'short-question parts'},shortPrinted:{min:2,max:Math.max(2,Math.min(100,Math.floor(plan.maxS/Math.max(1,state.shortParts)))),what:'short questions per part'},longPrinted:{min:1,max:plan.maxL,what:'long questions'},longAttempt:{min:1,max:state.longPrinted,what:'long questions to attempt'}}[k];
+ return T?Object.assign({get:()=>state[k],set:v=>{state[k]=v;}},T):null;}
 document.addEventListener('click',e=>{
  const btn=e.target.closest('.rail .stepper[data-step] button, .rail .stepper[data-att] button');if(!btn||btn.disabled)return;
- const st=btn.closest('.stepper'),d=+btn.dataset.d;
- if(st.dataset.att!==undefined){const i=+st.dataset.att;state.shortAttempts[i]=clamp(state.shortAttempts[i]+d,1,state.shortPrinted);}
- else{const k=st.dataset.step;
-  if(k==='mcqCount')state.mcqCount=clamp(state.mcqCount+d,1,plan.maxM);
-  else if(k==='shortParts')state.shortParts=clamp(state.shortParts+d,1,4);
-  else if(k==='shortPrinted')state.shortPrinted=clamp(state.shortPrinted+d,2,8);
-  else if(k==='longPrinted')state.longPrinted=clamp(state.longPrinted+d,1,plan.maxL);
-  else if(k==='longAttempt')state.longAttempt=clamp(state.longAttempt+d,1,state.longPrinted);
-  else return;}
- markDirty();render();});
+ const T=stepTarget(btn.closest('.stepper'));if(!T)return;
+ T.set(clamp(T.get()+(+btn.dataset.d),T.min,T.max));markDirty();render();});
+document.addEventListener('change',e=>{
+ const inp=e.target.closest&&e.target.closest('.rail .stepper input');if(!inp)return;
+ const T=stepTarget(inp.closest('.stepper'));if(!T)return;
+ const raw=parseInt(inp.value,10);if(!Number.isFinite(raw)){inp.value=T.get();return;}
+ if(raw>T.max)toast(`Only ${T.max} ${T.what} can be used here (that is all the selected chapters and topics hold).`,'warn');else if(raw<T.min)toast(`At least ${T.min} ${T.what}.`,'warn');
+ T.set(clamp(raw,T.min,T.max));markDirty();render();});
 document.querySelectorAll('#omap .oz').forEach(z=>z.addEventListener('click',()=>{
  state.omrPos=z.dataset.z;markDirty();repaint();syncUI();toast('OMR strip moved to '+ZLABEL[state.omrPos],'mag');}));
 function segWire(id,key){document.querySelectorAll('#'+id+' button').forEach(b=>b.addEventListener('click',()=>{
@@ -2624,7 +2661,7 @@ if(saved&&typeof saved==='object'){
  ['contentSelection','contentCatalogCustom','contentExcludedOverrides','questionTags'].forEach(k=>{if(!state[k]||typeof state[k]!=='object'||Array.isArray(state[k]))state[k]={};});
  delete state.time; /* legacy free-text duration replaced by objective/subjective minutes */
  state.timeObj=Number.isFinite(+state.timeObj)?clamp(Math.round(+state.timeObj),0,600):0;state.timeSubj=Number.isFinite(+state.timeSubj)?clamp(Math.round(+state.timeSubj),0,600):0;
- state.sheetMode=state.sheetMode==='two'?'two':'single';state.versions=[1,2,3,4].includes(+state.versions)?+state.versions:1;
+ state.sheetMode=state.sheetMode==='two'?'two':'single';state.versions=[1,2,3,4].includes(+state.versions)?+state.versions:1;state.longOverride=state.longOverride&&Array.isArray(state.longOverride.groups)&&state.longOverride.schemeId?state.longOverride:null;
  if(!state.sid)state.sid=DEFAULT_SUBJECT;
  if(!BOOKS[cid()]){state.grade=DEFAULT_COURSE.classNo||9;state.sid=DEFAULT_SUBJECT;}
  state.chapters=(state.chapters||[]).filter(c=>B().chapters.includes(c));

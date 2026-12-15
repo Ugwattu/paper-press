@@ -58,14 +58,14 @@ function renderSchemeForm(){
  <div class="fld"><label>Note (optional)</label><input type="text" id="sfNote" value="${esc(d.note||'')}" placeholder="Q5 Ch1 · Q6 Ch3 · Q7 Ch6 or 9"></div>
  <div class="sx"><h5>Part I · MCQ weighting <em>${t.mcq} MCQs</em></h5>
   <div class="sxg">${chs.map(c=>`<div class="sxr"><div class="lb">Ch ${c} · ${esc(b.names[c])}</div>${stepper('mcq',c,d.mcq[c]||0,'')}</div>`).join('')}</div>
-  <div class="fld" style="margin:9px 0 0"><label>Marks per MCQ</label><select data-set="mcqMark">${[1,2].map(v=>`<option value="${v}" ${d.mcqMark===v?'selected':''}>${v} mark${v>1?'s':''}</option>`).join('')}</select></div>
+  <div class="fld" style="margin:9px 0 0"><label>Marks per MCQ</label><input type="number" data-set="mcqMark" value="${d.mcqMark}" min="0.25" max="1000" step="0.25" inputmode="decimal"></div>
  </div>
  <div class="sx"><h5>Part II · Short question parts <em>${t.parts} parts</em></h5>
   ${d.short.map((p,i)=>`<div class="slot"><div class="sh"><b>Q. No. ${i+2}</b><span>${sum(p.ch)} printed · attempt ${p.attempt}</span><button class="xb" data-act="delpart" data-p="${i}">✕</button></div>
    <div class="sxg">${chs.map(c=>`<div class="sxr"><div class="lb">Ch ${c}</div>${stepper('sq',c,p.ch[c]||0,`data-p="${i}"`)}</div>`).join('')}</div>
    <div class="sxr" style="margin-top:6px"><div class="lb">Attempt out of ${sum(p.ch)||0}</div>${stepper('att',0,p.attempt,`data-p="${i}"`)}</div></div>`).join('')}
   <button class="qb" data-act="addpart" style="width:100%">+ Add short part</button>
-  <div class="fld" style="margin:9px 0 0"><label>Marks per short answer</label><select data-set="shortMark">${[1,2,3].map(v=>`<option value="${v}" ${d.shortMark===v?'selected':''}>${v} marks</option>`).join('')}</select></div>
+  <div class="fld" style="margin:9px 0 0"><label>Marks per short answer</label><input type="number" data-set="shortMark" value="${d.shortMark}" min="0.25" max="1000" step="0.25" inputmode="decimal"></div>
  </div>
  <div class="sx"><h5>Part III · Long question slots <em>${d.long.length} printed</em></h5>
   <div class="hint" style="margin-bottom:8px">Select <b>one</b> chapter for a compulsory question, or <s>two or more</s> for an “either / or” question.</div>
@@ -74,7 +74,7 @@ function renderSchemeForm(){
   <button class="qb" data-act="addslot" style="width:100%">+ Add long slot</button>
   <div class="row2" style="margin-top:9px">
    <div class="fld" style="margin:0"><label>Attempt</label><select data-set="longAttempt">${Array.from({length:Math.max(1,d.long.length)},(_,i)=>i+1).map(v=>`<option value="${v}" ${d.longAttempt===v?'selected':''}>${v}</option>`).join('')}</select></div>
-   <div class="fld" style="margin:0"><label>Marks each</label><select data-set="longMark">${[4,6,8,10].map(v=>`<option value="${v}" ${d.longMark===v?'selected':''}>${v} marks</option>`).join('')}</select></div>
+   <div class="fld" style="margin:0"><label>Marks each</label><input type="number" data-set="longMark" value="${d.longMark}" min="0.25" max="1000" step="0.25" inputmode="decimal"></div>
   </div>
  </div>
  <div class="tot"><div>MCQ <b>${t.mcq*d.mcqMark}</b></div><div>Short <b>${t.short}</b></div><div>Long <b>${t.long}</b></div><div>Paper total <b>${t.total}</b></div></div>`;}
@@ -96,7 +96,7 @@ $('dForm').addEventListener('click',e=>{
 $('dForm').addEventListener('change',e=>{
  if(drawerMode!=='scheme'||!schDraft)return;
  const sel=e.target.closest('[data-set]');if(!sel)return;
- schDraft[sel.dataset.set]=+sel.value;
+ {let v=+sel.value;if(/Mark$/.test(sel.dataset.set)){v=Math.min(1000,Math.max(0.25,Math.round((v>0?v:1)*4)/4));sel.value=v;}schDraft[sel.dataset.set]=v;}
  if(sel.dataset.set==='longAttempt')schDraft.longAttempt=clamp(schDraft.longAttempt,1,schDraft.long.length);
  renderSchemeForm();});
 $('dForm').addEventListener('input',e=>{

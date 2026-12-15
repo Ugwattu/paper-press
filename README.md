@@ -12,6 +12,7 @@ Paper Press is a free, offline-capable web app for teachers. Choose a class, sub
 - **ALP built in** — chapters and topics deleted by the PECTAA Smart Syllabus are locked automatically, and the paper never draws from them.
 - **Official pairing schemes** — correct marks, parts and "attempt any" rules, with an automatic marks check.
 - **Live preview, full control** — shuffle, pin a question, swap a single question or browse the bank; the paper updates as you change anything.
+- **You set the numbers** — type how many MCQs, short and long questions you want, and enter marks of any size per question (not just a fixed list). For part-based long questions you also set how many are printed and attempted, how many parts, and the marks of part (a), (b) and so on; totals and the Word file follow.
 - **Word, print and PDF** — a clean `.docx` with header, student fields, OMR sheet and answer key; print or save as PDF from the browser.
 - **Paper versions A–D** — the same questions and marks with a different order of MCQs and options, and a key for every set, in one file.
 - **Works offline** — after the first visit the whole site loads from the browser cache, like an installed app.
@@ -21,7 +22,7 @@ Paper Press is a free, offline-capable web app for teachers. Choose a class, sub
 
 | | |
 |---|---|
-| ![Welcome tour](dev/docs/screenshots/01-welcome.png)<br>**Guided tour for first-time visitors** | ![Marks and pairing scheme](dev/docs/screenshots/03-marks.png)<br>**Paper structure and pairing scheme** |
+| ![Welcome tour](dev/docs/screenshots/01-welcome.png)<br>**Guided tour for first-time visitors** | ![Marks and pairing scheme](dev/docs/screenshots/03-marks.png)<br>**Type your own question counts and marks** |
 | ![Fonts and layout](dev/docs/screenshots/04-layout.png)<br>**Fonts, quick looks and layout** | ![Export](dev/docs/screenshots/05-export.png)<br>**Export, readiness checks and paper versions** |
 
 <p align="center"><img src="dev/docs/screenshots/06-phone-chapters.png" alt="Chapter selection on a phone" width="230"> &nbsp; <img src="dev/docs/screenshots/07-phone-paper.png" alt="Paper preview on a phone" width="230"></p>

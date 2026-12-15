@@ -144,9 +144,9 @@
     <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-objective"></use></svg>Objective · MCQs<em id="mcqEm"></em></h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>Number of MCQs</span></div>
-        <div class="stepper" data-step="mcqCount"><button type="button" data-d="-1">−</button><b id="sMcq">10</b><button type="button" data-d="1">+</button></div></div>
+        <div class="stepper" data-step="mcqCount"><button type="button" data-d="-1">−</button><input type="number" class="stepin" id="sMcq" value="10" min="1" max="999" step="1" inputmode="numeric" aria-label="Number of MCQs"><button type="button" data-d="1">+</button></div></div>
       <div class="ctl"><div class="lab"><span>Marks per MCQ</span></div>
-        <select id="selMcqMark"><option value="1">1 mark each</option><option value="2">2 marks each</option></select></div>
+        <div class="markbox"><input type="number" id="selMcqMark" class="markin" value="1" min="0.25" max="1000" step="0.25" inputmode="decimal" aria-label="Marks per MCQ"><span>marks each</span></div></div>
       <div class="hint" id="mcqHint"></div>
     </div>
   </div>
@@ -154,11 +154,11 @@
     <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-short"></use></svg>Subjective · Short<em id="shortEm"></em></h3>
     <div class="bd">
       <div class="row2">
-        <div class="ctl"><div class="lab"><span>Parts</span></div><div class="stepper" data-step="shortParts"><button type="button" data-d="-1">−</button><b id="sParts">3</b><button type="button" data-d="1">+</button></div></div>
-        <div class="ctl"><div class="lab"><span>Printed / part</span></div><div class="stepper" data-step="shortPrinted"><button type="button" data-d="-1">−</button><b id="sPrint">6</b><button type="button" data-d="1">+</button></div></div>
+        <div class="ctl"><div class="lab"><span>Parts</span></div><div class="stepper" data-step="shortParts"><button type="button" data-d="-1">−</button><input type="number" class="stepin" id="sParts" value="3" min="1" max="999" step="1" inputmode="numeric" aria-label="Number of short-question parts"><button type="button" data-d="1">+</button></div></div>
+        <div class="ctl"><div class="lab"><span>Printed / part</span></div><div class="stepper" data-step="shortPrinted"><button type="button" data-d="-1">−</button><input type="number" class="stepin" id="sPrint" value="6" min="1" max="999" step="1" inputmode="numeric" aria-label="Short questions printed per part"><button type="button" data-d="1">+</button></div></div>
       </div>
       <div class="ctl"><div class="lab"><span>Marks per short answer</span></div>
-        <select id="selShortMark"><option value="1">1 mark each</option><option value="2">2 marks each</option><option value="3">3 marks each</option></select></div>
+        <div class="markbox"><input type="number" id="selShortMark" class="markin" value="2" min="0.25" max="1000" step="0.25" inputmode="decimal" aria-label="Marks per short answer"><span>marks each</span></div></div>
       <div class="ctl"><div class="lab"><span>Attempt count per part</span><b id="vAtt">4·4·4</b></div><div class="attgrid" id="attGrid"></div></div>
     </div>
   </div>
@@ -166,12 +166,13 @@
     <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-long"></use></svg>Subjective · Long<em id="longEm"></em></h3>
     <div class="bd">
       <div class="row2">
-        <div class="ctl"><div class="lab"><span>Printed</span></div><div class="stepper" data-step="longPrinted"><button type="button" data-d="-1">−</button><b id="sLongP">3</b><button type="button" data-d="1">+</button></div></div>
-        <div class="ctl"><div class="lab"><span>Attempt</span></div><div class="stepper" data-step="longAttempt"><button type="button" data-d="-1">−</button><b id="sLongA">2</b><button type="button" data-d="1">+</button></div></div>
+        <div class="ctl"><div class="lab"><span>Printed</span></div><div class="stepper" data-step="longPrinted"><button type="button" data-d="-1">−</button><input type="number" class="stepin" id="sLongP" value="3" min="1" max="999" step="1" inputmode="numeric" aria-label="Number of long questions printed"><button type="button" data-d="1">+</button></div></div>
+        <div class="ctl"><div class="lab"><span>Attempt</span></div><div class="stepper" data-step="longAttempt"><button type="button" data-d="-1">−</button><input type="number" class="stepin" id="sLongA" value="2" min="1" max="999" step="1" inputmode="numeric" aria-label="Number of long questions to attempt"><button type="button" data-d="1">+</button></div></div>
       </div>
       <div class="ctl"><div class="lab"><span>Marks per long answer</span></div>
-        <select id="selLongMark"><option value="4">4 marks each</option><option value="6">6 marks each</option><option value="8">8 marks each</option><option value="10">10 marks each</option></select></div>
+        <div class="markbox"><input type="number" id="selLongMark" class="markin" value="8" min="0.25" max="1000" step="0.25" inputmode="decimal" aria-label="Marks per long answer"><span>marks each</span></div></div>
       <div class="hint" id="longHint"></div>
+      <div class="lged hidden" id="longGroupEd"></div>
     </div>
   </div>
   <div class="stepnav"><button type="button" class="qb" data-go="content"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back</span></button><button type="button" class="qb pri" data-go="library"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Export</span></button></div>

@@ -60,7 +60,7 @@ function makePlan(inner){
  const none=chs.length===0; /* nothing ticked: keep the user's counts untouched and draw from no chapter */
  if(!none){state.mcqCount=clamp(state.mcqCount,1,Math.max(1,maxM));
  state.shortParts=clamp(state.shortParts,1,4);
- state.shortPrinted=clamp(state.shortPrinted,2,Math.max(2,Math.min(8,Math.floor(maxS/state.shortParts)||2)));
+ state.shortPrinted=clamp(state.shortPrinted,2,Math.max(2,Math.min(100,Math.floor(maxS/state.shortParts)||2)));
  if(!groupMode){state.longPrinted=clamp(state.longPrinted,1,Math.max(1,maxL));state.longAttempt=clamp(state.longAttempt,1,state.longPrinted);}}
  rememberClamp();
  while(state.shortAttempts.length<4)state.shortAttempts.push(state.shortPrinted);

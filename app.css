@@ -907,3 +907,33 @@ body.tour-on .toasts{display:none}
 .tour-card.welcome .tour-foot{width:100%}
 @media(max-width:760px){.tour-card{padding:18px 18px 14px}.tour-card.welcome{padding:24px 20px 16px}}
 @media(prefers-reduced-motion:reduce){.tour-dots i{transition:none}}
+
+/* v50.5.3 typed counts and marks */
+.stepper input.stepin{width:56px;min-width:0;padding:4px 2px;text-align:center;font:inherit;font-size:15px;font-weight:700;color:var(--text);background:transparent;border:1px solid transparent;border-radius:8px;-moz-appearance:textfield;appearance:textfield}
+.stepper input.stepin::-webkit-outer-spin-button,.stepper input.stepin::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.stepper input.stepin:hover{border-color:var(--border2)}
+.stepper input.stepin:focus{outline:none;background:var(--surface);border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.stepper input.stepin:disabled{opacity:.55}
+.markbox{display:flex;align-items:center;gap:10px}
+.markbox input.markin,#dForm input[type=number][data-set]{width:96px;padding:8px 10px;font:inherit;font-size:14px;font-weight:600;color:var(--text);background:var(--surface);border:1px solid var(--border2);border-radius:10px}
+.markbox input.markin:focus,#dForm input[type=number][data-set]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.markbox span{font-size:13px;color:var(--text2)}
+
+/* v50.5.4 long-question editor (part-based schemes) */
+.lged{display:grid;gap:10px;margin-top:8px}
+.lged.hidden{display:none}
+.lg-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
+.lg{padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--surface2)}
+.lg-name{font-weight:700;font-size:13px;margin-bottom:8px}
+.lg-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+.lg-row label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--text2)}
+.lgin{width:84px;padding:7px 9px;font:inherit;font-size:14px;font-weight:600;color:var(--text);background:var(--surface);border:1px solid var(--border2);border-radius:9px}
+.lgin:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.lg-sum{font-size:12.5px;color:var(--text2)}.lg-sum b{color:var(--text)}
+@media(pointer:coarse){.lgin{font-size:16px}}
+/* v50.5.4: the typed number inside a stepper shrinks instead of pushing the stepper out of a narrow column */
+.stepper{min-width:0;max-width:100%}
+.stepper input.stepin{flex:1 1 auto;width:auto;min-width:34px}
+.stepper button{flex:none}
+.row2>.ctl{min-width:0}
+#dist .dc>*{max-width:100%;box-sizing:border-box;overflow:hidden}
