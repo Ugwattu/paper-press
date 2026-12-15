@@ -922,15 +922,9 @@ body.tour-on .toasts{display:none}
 /* v50.5.4 long-question editor (part-based schemes) */
 .lged{display:grid;gap:10px;margin-top:8px}
 .lged.hidden{display:none}
-.lg-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
-.lg{padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--surface2)}
-.lg-name{font-weight:700;font-size:13px;margin-bottom:8px}
-.lg-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
-.lg-row label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600;color:var(--text2)}
-.lgin{width:84px;padding:7px 9px;font:inherit;font-size:14px;font-weight:600;color:var(--text);background:var(--surface);border:1px solid var(--border2);border-radius:9px}
-.lgin:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
-.lg-sum{font-size:12.5px;color:var(--text2)}.lg-sum b{color:var(--text)}
-@media(pointer:coarse){.lgin{font-size:16px}}
+.lg{display:flex;flex-direction:column;gap:14px;padding:12px;border:1px solid var(--border);border-radius:12px;background:var(--surface2)}
+.lg .hint b{color:var(--text)}
+.lged .scheme-apply{margin-top:2px}
 /* v50.5.4: the typed number inside a stepper shrinks instead of pushing the stepper out of a narrow column */
 .stepper{min-width:0;max-width:100%}
 .stepper input.stepin{flex:1 1 auto;width:auto;min-width:34px}

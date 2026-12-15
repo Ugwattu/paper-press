@@ -395,17 +395,19 @@ document.querySelectorAll('.qb[data-q]').forEach(b=>b.addEventListener('click',(
 /* ══════════ LONG QUESTIONS IN PART-BASED SCHEMES: the teacher sets printed, attempt, parts and each part's marks ══════════ */
 function renderLongEditor(groupMode,sch){
  const el=$('longGroupEd');if(!el)return;
+ const rb=$('lgReset');if(rb){const on=!!(state.longOverride&&state.longOverride.schemeId===baseScheme().id);rb.classList.toggle('hidden',!groupMode);rb.disabled=!on;rb.querySelector('span').textContent=on?'Reset to scheme':'Matches the scheme';}
  el.classList.toggle('hidden',!groupMode);if(!groupMode){el.innerHTML='';return;}
  if(el.contains(document.activeElement))return;
  const o=state.longOverride&&state.longOverride.schemeId===baseScheme().id;
- el.innerHTML=`<div class="lg-title"><b>Long questions</b><button type="button" class="qb" id="lgReset" ${o?'':'disabled'}>Reset to scheme</button></div>`+sch.longGroups.map((g,gi)=>{
-  const q0=g.questions[0]||{parts:[]},each=q0.parts.reduce((n,p)=>n+p.marks,0);
-  return `<div class="lg" data-gi="${gi}"><div class="lg-name">${esc(g.name)}</div>
-   <div class="lg-row"><label>Printed<input type="number" class="lgin" data-lg="printed" min="1" max="10" step="1" inputmode="numeric" value="${g.questions.length}"></label>
-    <label>Attempt<input type="number" class="lgin" data-lg="attempt" min="1" max="${g.questions.length}" step="1" inputmode="numeric" value="${g.attempt}"></label>
-    <label>Parts<input type="number" class="lgin" data-lg="parts" min="1" max="4" step="1" inputmode="numeric" value="${q0.parts.length}"></label></div>
-   <div class="lg-row">${q0.parts.map((p,pi)=>`<label>Part (${p.label}) marks<input type="number" class="lgin" data-lg="marks" data-pi="${pi}" min="0.25" max="1000" step="0.25" inputmode="decimal" value="${p.marks}"></label>`).join('')}</div>
-   <div class="lg-sum">Each question ${q0.parts.map(p=>p.marks).join(' + ')} = <b>${each}</b> marks · attempt ${g.attempt} of ${g.questions.length} = <b>${g.attempt*each}</b> marks</div></div>`;}).join('');}
+ const stp=(kind,val,min,max,label,extra='',step=1)=>`<div class="stepper"><button type="button" data-lgd="-1" aria-label="Decrease ${label}">−</button><input type="number" class="stepin" data-lg="${kind}" ${extra} min="${min}" max="${max}" step="${step}" inputmode="${step<1?'decimal':'numeric'}" value="${val}" aria-label="${label}"><button type="button" data-lgd="1" aria-label="Increase ${label}">+</button></div>`;
+ el.innerHTML=sch.longGroups.map((g,gi)=>{
+  const q0=g.questions[0]||{parts:[]},each=q0.parts.reduce((n,p)=>n+p.marks,0),nm=esc(g.name);
+  return `<div class="lg" data-gi="${gi}"><div class="lab"><span>${nm}</span><b>${g.attempt*each} marks</b></div>
+   <div class="row2"><div class="ctl"><div class="lab"><span>Printed</span></div>${stp('printed',g.questions.length,1,10,nm+' printed')}</div>
+    <div class="ctl"><div class="lab"><span>Attempt</span></div>${stp('attempt',g.attempt,1,g.questions.length,nm+' attempt')}</div></div>
+   <div class="ctl"><div class="lab"><span>Parts per question</span></div>${stp('parts',q0.parts.length,1,4,nm+' parts')}</div>
+   <div class="row2">${q0.parts.map((p,pi)=>`<div class="ctl"><div class="lab"><span>Part (${p.label}) marks</span></div>${stp('marks',p.marks,0.25,1000,nm+' part ('+p.label+') marks','data-pi="'+pi+'"',0.25)}</div>`).join('')}</div>
+   <div class="hint">Each question ${q0.parts.map(p=>p.marks).join(' + ')} = <b>${each}</b> marks · attempt ${g.attempt} of ${g.questions.length} = <b>${g.attempt*each}</b> marks</div></div>`;}).join(''); }
 function longEdit(fn){const base=baseScheme();let o=state.longOverride;
  if(!o||o.schemeId!==base.id)o={schemeId:base.id,groups:JSON.parse(JSON.stringify(base.longGroups||[]))};
  fn(o.groups);state.longOverride=o;markDirty();render();}
@@ -419,7 +421,8 @@ document.addEventListener('change',e=>{
   else if(kind==='attempt')g.attempt=clamp(Math.round(raw),1,g.questions.length);
   else if(kind==='parts'){const v=clamp(Math.round(raw),1,4);g.questions.forEach(q=>{while(q.parts.length<v){const last=q.parts[q.parts.length-1];q.parts.push({label:String.fromCharCode(97+q.parts.length),marks:last?last.marks:1,chapterRule:{type:'any',chapters:[]}});}q.parts.length=v;});}
   else if(kind==='marks'){const m=Math.min(1000,Math.max(0.25,Math.round(raw*4)/4)),pi=+inp.dataset.pi;g.questions.forEach(q=>{if(q.parts[pi])q.parts[pi].marks=m;});}});});
-document.addEventListener('click',e=>{if(e.target.id==='lgReset'&&!e.target.disabled){state.longOverride=null;markDirty();render();}});
+document.addEventListener('click',e=>{const sb=e.target.closest&&e.target.closest('#longGroupEd [data-lgd]');if(sb&&!sb.disabled){const inp=sb.parentNode.querySelector('input'),v=(parseFloat(inp.value)||0)+(+sb.dataset.lgd);sb.blur();inp.value=Math.min(+inp.max,Math.max(+inp.min,v));inp.dispatchEvent(new Event('change',{bubbles:true}));return;}})
+document.addEventListener('click',e=>{const rb=e.target.closest&&e.target.closest('#lgReset');if(rb&&!rb.disabled){rb.blur();state.longOverride=null;markDirty();render();}});
 /* Counts can be typed or stepped. stepTarget() says what a stepper edits and its limits. */
 const setIn=(id,v)=>{const e=$(id);if(e&&document.activeElement!==e)e.value=v;};
 function stepTarget(st){
