@@ -33,7 +33,7 @@ function recordHistory(){
  histSave([e,...list.filter(x=>histSig(x)!==histSig(e))]);paintHistory();return true;}
 function histRegenerate(id){
  const e=histLoad().find(x=>x.id===id);if(!e)return toast('That history entry is gone.','err');
- const book=BOOKS[e.course];if(!book||!book.hasQuestions)return toast('That course is no longer available.','err');
+ const book=BOOKS[e.course];if(book&&book.loading)return toast('That course is still loading — try again in a moment.','info');if(!book||!book.hasQuestions)return toast('That course is no longer available.','err');
  if(e.scheme&&!allSchemes().some(s=>s.id===e.scheme.id)){customSchemes.push(e.scheme);LS.set('pp.schemes.v7',customSchemes);}
  PPState.patch(JSON.parse(JSON.stringify(e.cfg)));const state=PPState.get();
  const m=e.course.match(/^(\d+)-(.+)$/);state.grade=+m[1];state.sid=m[2];coursePickerGrade=state.grade;

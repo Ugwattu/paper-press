@@ -11,7 +11,8 @@ function repaint(){plan=makePlan();built=build();announceBuildNotes();const pg=P
  bindSheet();applyZoom();paintLedger();updatePrint();saveState();}
 function applyZoom(){const z=state.zoom/100;sheet.style.setProperty('--z',`scale(${z})`);
  sheet.style.transform=`scale(${z})`;wrap.style.width=(sheet.offsetWidth*z)+'px';wrap.style.height=(sheet.offsetHeight*z)+'px';positionTools();}
-function fitZoom(){if(stage.clientWidth<50)return;const floor=window.innerWidth<=760?65:40;const z=clamp(Math.floor((stage.clientWidth-40)/sheet.offsetWidth*100),floor,150);
+/* Fit the whole page width into the stage. A phone needs about 40% for an A4 page, so the old 65% floor cut the right-hand (Urdu) column off. */
+function fitZoom(){if(stage.clientWidth<50)return;const pad=window.innerWidth<=760?14:40;const z=clamp(Math.floor((stage.clientWidth-pad)/sheet.offsetWidth*100),25,150);
  state.zoom=z;state.autoFit=true;$('rZm').value=z;$('vZm').textContent=z+'%';applyZoom();}
 const pStyle=document.createElement('style');document.head.appendChild(pStyle);
 function updatePrint(){const pg=PAGES[state.page];pStyle.textContent=`@media print{@page{size:${pg.w}pt ${pg.h}pt;margin:${state.margin}pt;}}`;}

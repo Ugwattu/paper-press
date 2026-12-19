@@ -2,7 +2,7 @@
 
 The version lives in ONE small file at the repository root: **`version.js`**.
 
-    self.PP_VERSION = { "version": "50.5.0", "date": "2026-12-12" };
+    self.PP_VERSION = { "version": "50.6.0", "date": "2026-12-17" };
 
 1. Open `version.js` in any text editor.
 2. Change `"version"` (for example to `"50.6.0"`) and, if you like, `"date"`. Keep the quotes and commas.

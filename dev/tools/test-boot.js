@@ -18,6 +18,8 @@ server.listen(0, '127.0.0.1', async () => {
   const w = dom.window; let ok = false;
   for (let i = 0; i < 60 && !ok; i++) { await new Promise((r) => setTimeout(r, 100)); const s = w.document.getElementById('sheet'); ok = !!(s && s.textContent.length > 200 && /Paper CS-09/.test(s.textContent)); }
   const title = ok ? w.document.getElementById('tMarks').textContent : '';
+  /* progressive loading: the first course renders at once, the other courses are attached in the background */
+  for (let i = 0; i < 100 && !w.PP_ALL_LOADED; i++) await new Promise((r) => setTimeout(r, 100));
   let pickerOK = false;
   if (ok) {
     const grades = w.document.querySelectorAll('#gradeCard [data-grade]'), courses = w.document.querySelectorAll('#courseGrid [data-course]');

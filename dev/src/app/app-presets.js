@@ -13,7 +13,7 @@ function captureConfig(sc){const cfg={};sc.forEach(s=>SCOPES[s].keys.forEach(k=>
 function applyPreset(p){if(!p)return;
  const cBefore=cid();
  p.scopes.forEach(s=>SCOPES[s].keys.forEach(k=>{if(p.cfg[k]!==undefined)state[k]=JSON.parse(JSON.stringify(p.cfg[k]));}));
- if(!BOOKS[cid()]||!B().hasQuestions){state.grade=9;state.sid=DEFAULT_SUBJECT;}
+ if(!BOOKS[cid()]||BOOKS[cid()].loading||!B().hasQuestions){const rb=B();state.grade=rb.grade;state.sid=rb.sid;}
  if(cid()!==cBefore){if(!p.cfg||p.cfg.timeObj===undefined)state.timeObj=0;if(!p.cfg||p.cfg.timeSubj===undefined)state.timeSubj=0;state.klass=B().name;syncSubject(state.grade,state.sid);coursePickerGrade=state.grade;overrides={};sticky={};activeSlot=null;paintCourseUI();}
  state.chapters=(state.chapters||[]).filter(c=>B().chapters.includes(c));
  if(!allSchemes().some(s=>s.id===state.schemeId&&s.courseId===cid()))state.schemeId=(offFor(cid())||{}).id||'';

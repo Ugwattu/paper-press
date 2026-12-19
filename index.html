@@ -26,6 +26,7 @@
   <symbol id="i-header" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M13 2v7h7M8 13h8M8 17h5"/></symbol>
   <symbol id="i-review" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-export" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M13 2v7h7M12 12v7M8.5 15.5 12 19l3.5-3.5"/></symbol>
+  <symbol id="i-library" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
   <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
   <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
@@ -63,6 +64,7 @@
       <button type="button" class="ibtn" id="btnBP" title="Paper blueprint (L)" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span class="tx">Blueprint</span></button>
     </div>
   </details>
+  <button type="button" class="ibtn" id="btnLibrary" title="Library: presets, history, backup and help" aria-label="Open Library"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-library"></use></svg><span class="tx">Library</span></button>
   <button type="button" class="ibtn" id="btnTutorial" title="Start guided tour" aria-label="Start guided tour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.1 1.9c-1.1.9-1.7 1.2-1.7 2.6M12 17h.01"/></svg><span class="tx">Guide</span></button>
   <button type="button" class="ibtn pri" id="topExp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 20h16"/></svg><span class="tx">Save .docx</span></button>
 </header>
@@ -96,6 +98,15 @@
         <div class="r1"><div class="tt"><b id="alpTitle">ALP SMART SYLLABUS</b><small id="alpSub"></small></div><div class="bigsw"></div></div>
         <div class="desc" id="alpDesc"></div>
       </div>
+    </div>
+  </div>
+  <div class="grp g-p">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-language"></use></svg>Paper language</h3>
+    <div class="bd">
+      <div class="tgs">
+        <div class="tg" id="bilingualToggle" data-tg="showUrdu"><div><span>Bilingual Urdu column</span><small>off = English full width</small></div><div class="sw"></div></div>
+      </div>
+      <div class="hint">Turns the Urdu column on or off for the whole paper. Courses without Urdu ignore it.</div>
     </div>
   </div>
   <div class="stepnav"><span></span><button type="button" class="qb pri" data-go="content"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Next</span></button></div>
@@ -143,7 +154,8 @@
   <div class="grp g-a" id="grpMcq">
     <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-objective"></use></svg>Objective · MCQs<em id="mcqEm"></em></h3>
     <div class="bd">
-      <div class="ctl"><div class="lab"><span>Number of MCQs</span></div>
+      <div class="hint">Type a number, or use − / +. Marks can be any value in steps of 0.25.</div>
+        <div class="ctl"><div class="lab"><span>Number of MCQs</span></div>
         <div class="stepper" data-step="mcqCount"><button type="button" data-d="-1">−</button><input type="number" class="stepin" id="sMcq" value="10" min="1" max="999" step="1" inputmode="numeric" aria-label="Number of MCQs"><button type="button" data-d="1">+</button></div></div>
       <div class="ctl"><div class="lab"><span>Marks per MCQ</span></div>
         <div class="markbox"><input type="number" id="selMcqMark" class="markin" value="1" min="0.25" max="1000" step="0.25" inputmode="decimal" aria-label="Marks per MCQ"><span>marks each</span></div></div>
@@ -173,21 +185,11 @@
         <div class="markbox"><input type="number" id="selLongMark" class="markin" value="8" min="0.25" max="1000" step="0.25" inputmode="decimal" aria-label="Marks per long answer"><span>marks each</span></div></div>
       <div class="hint" id="longHint"></div>
       <div class="lged hidden" id="longGroupEd"></div>
-      <button type="button" class="qb grn scheme-apply hidden" id="lgReset" disabled><span>Matches the scheme</span></button>
     </div>
   </div>
-  <div class="stepnav"><button type="button" class="qb" data-go="content"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back</span></button><button type="button" class="qb pri" data-go="library"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Export</span></button></div>
-</section>
-<section class="pane" id="panel-header" role="tabpanel" aria-labelledby="tab-header" tabindex="0" data-pane="header">
-  <div class="grp">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-header"></use></svg>Header &amp; Student Fields</h3>
+  <div class="grp g-a">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-ready"></use></svg>Paper time &amp; format</h3>
     <div class="bd">
-      <div class="ctl"><div class="lab"><span>Header style</span></div>
-        <div class="seg hdr-style-grid" id="segHdr"><button type="button" data-v="classic" title="Centered title with four-column metadata">Classic</button><button type="button" data-v="banner" title="Shaded title band with metadata row">Banner</button><button type="button" data-v="ruled" title="Title followed by horizontal metadata rules">Ruled</button><button type="button" data-v="split" title="Left details, centered title, right timing">Split</button><button type="button" data-v="centered" title="Centered title and balanced boxed metadata">Centered</button><button type="button" data-v="minimal" title="Clean title with one compact metadata line">Minimal</button><button type="button" data-v="boxed" title="Framed title block and separate metadata row">Boxed</button><button type="button" data-v="academy" title="Formal academy-style title framed by rules">Academy</button><button type="button" data-v="compact" title="Title on left and compact details on right">Compact</button></div>
-        <div class="hint">Layout of the title block and the Class · Subject · Marks · Time strip.</div></div>
-      <div class="ctl"><div class="lab"><span>Institute</span></div><input type="text" id="iInst"></div>
-      <div class="ctl"><div class="lab"><span>Test title</span></div><input type="text" id="iTitle"></div>
-      <div class="ctl"><div class="lab"><span>Class (printed)</span></div><input type="text" id="iClass"></div>
       <div class="ctl"><div class="lab"><span>Paper format</span></div>
         <select id="selSheetMode"><option value="single">Single paper</option><option value="two">Objective + Subjective sheets (one file)</option></select>
         <div class="hint">Two sheets are exported together in one Word file. Each sheet has its own header, student fields, marks and duration.</div></div>
@@ -200,12 +202,36 @@
         <div class="row2 time-actions"><button class="qb" type="button" id="btnTimeReset">Reset to ALP default</button><div class="hint" id="timeSummary">Single-paper duration: 2 Hours</div></div>
         <div class="hint">Each paper section has its own duration. These minute values are saved with presets; the single-paper header prints their combined time.</div>
       </div>
+    </div>
+  </div>
+  <div class="stepnav"><button type="button" class="qb" data-go="content"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back</span></button><button type="button" class="qb pri" data-go="library"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Export</span></button></div>
+</section>
+<section class="pane" id="panel-header" role="tabpanel" aria-labelledby="tab-header" tabindex="0" data-pane="header">
+  <div class="grp g-m">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-header"></use></svg>Header text</h3>
+    <div class="bd">
+      <div class="ctl"><div class="lab"><span>Institute</span></div><input type="text" id="iInst"></div>
+      <div class="ctl"><div class="lab"><span>Test title</span></div><input type="text" id="iTitle"></div>
+      <div class="ctl"><div class="lab"><span>Class (printed)</span></div><input type="text" id="iClass"></div>
       <div class="ctl"><div class="lab"><span>Subject</span></div><input type="text" id="iSubject"></div>
       <div class="ctl" id="subjectUrWrap"><div class="lab"><span>Subject (Urdu)</span></div><input type="text" id="iSubjectUr" dir="rtl" lang="ur"></div>
       <div class="row2">
         <div class="ctl"><div class="lab"><span>Date (prefilled)</span></div><input type="text" id="iDate" placeholder="empty = fill-in line"></div>
         <div class="ctl"><div class="lab"><span>Section (prefilled)</span></div><input type="text" id="iSection" placeholder="empty = fill-in line"></div>
       </div>
+    </div>
+  </div>
+  <div class="grp g-m">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-looks"></use></svg>Header style</h3>
+    <div class="bd">
+      <div class="ctl"><div class="lab"><span>Header style</span></div>
+        <div class="seg hdr-style-grid" id="segHdr"><button type="button" data-v="classic" title="Centered title with four-column metadata">Classic</button><button type="button" data-v="banner" title="Shaded title band with metadata row">Banner</button><button type="button" data-v="ruled" title="Title followed by horizontal metadata rules">Ruled</button><button type="button" data-v="split" title="Left details, centered title, right timing">Split</button><button type="button" data-v="centered" title="Centered title and balanced boxed metadata">Centered</button><button type="button" data-v="minimal" title="Clean title with one compact metadata line">Minimal</button><button type="button" data-v="boxed" title="Framed title block and separate metadata row">Boxed</button><button type="button" data-v="academy" title="Formal academy-style title framed by rules">Academy</button><button type="button" data-v="compact" title="Title on left and compact details on right">Compact</button></div>
+        <div class="hint">Layout of the title block and the Class · Subject · Marks · Time strip.</div></div>
+    </div>
+  </div>
+  <div class="grp g-m">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-edit"></use></svg>Student fields</h3>
+    <div class="bd">
       <div class="tgs">
         <div class="tg" data-tg="showName"><div><span>Name field</span></div><div class="sw"></div></div>
         <div class="tg" data-tg="showRoll"><div><span>Roll number field</span></div><div class="sw"></div></div>
@@ -348,13 +374,21 @@
 </section>
 <section class="pane" id="panel-edit" role="tabpanel" aria-labelledby="tab-edit" tabindex="0" data-pane="edit">
   <div class="grp g-g">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-language"></use></svg>Language &amp; Preview</h3>
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-language"></use></svg>Preview options</h3>
     <div class="bd">
       <div class="tgs">
-        <div class="tg" id="bilingualToggle" data-tg="showUrdu"><div><span>Bilingual Urdu column</span><small>off = English full width</small></div><div class="sw"></div></div>
         <div class="tg" data-tg="showKey"><div><span>Answer key overlay</span><small>preview only</small></div><div class="sw"></div></div>
         <div class="tg" data-tg="showTags"><div><span>Chapter tags</span><small>preview only</small></div><div class="sw"></div></div>
       </div>
+    </div>
+  </div>
+  <div class="grp g-v">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-preview"></use></svg>Preview controls</h3>
+    <div class="bd">
+      <div class="ctl"><div class="lab"><span>Preview zoom</span><b id="vZm">100%</b></div><input type="range" id="rZm" min="25" max="200" step="1"></div>
+      <div class="actg"><button type="button" class="act" id="btnFit">Fit width</button><button type="button" class="act" id="btn100">100%</button></div>
+      <button type="button" class="act wide shf" id="btnShuffle" title="Pinned questions stay in place; unpinned slots change"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>Shuffle paper</button>
+      <button type="button" class="act wide" id="btnDoc" title="Legacy Word-compatible HTML .doc; DOCX is recommended">Legacy HTML .doc</button>
     </div>
   </div>
   <div class="grp g-m">
@@ -370,7 +404,7 @@
       <div class="hint"><u>Click any question</u> → 🎲 replace from your selected chapters/topics · ☰ <s>browse every chapter</s> · 📌 pin to keep it through shuffles.</div>
     </div>
   </div>
-  <div class="stepnav"><button type="button" class="qb" data-go="header"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back to Header</span></button><button type="button" class="qb pri" data-go="library"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Export</span></button></div>
+  <div class="stepnav"><button type="button" class="qb" data-go="layout"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back to Layout</span></button><button type="button" class="qb pri" data-go="library"><svg class="action-icon" aria-hidden="true"><use href="#i-next"></use></svg><span>Export</span></button></div>
 </section>
 <section class="pane" id="panel-library" role="tabpanel" aria-labelledby="tab-library" tabindex="0" data-pane="library">
   <div class="grp g-g export-actions" id="grpExportActions">
@@ -418,70 +452,6 @@
   </div>
   </details>
 
-  <details class="export-fold">
-    <summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-presets"></use></svg>Presets · saved setups</summary>
-  <div class="grp g-m">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-presets"></use></svg>Presets<em id="preEm">0 saved</em></h3>
-    <div class="bd">
-      <button type="button" class="act sav wide" id="btnSavePreset" style="height:38px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>Save current setup as preset</button>
-      <div class="psearch"><input type="text" id="preSearch" placeholder="Search presets…" aria-label="Search saved presets"><select id="preSort" aria-label="Sort saved presets" style="width:100px;flex:none"><option value="new">Newest</option><option value="name">A–Z</option><option value="marks">Marks</option><option value="grade">Grade</option></select></div>
-      <button type="button" class="qb hidden" id="preRestoreF"></button>
-      <div class="seg mag" id="segPreFilter"><button type="button" data-v="all">All</button><button type="button" data-v="course">This course</button><button type="button" data-v="mine">Mine</button><button type="button" data-v="factory">Factory</button><button type="button" data-v="g9">9th</button><button type="button" data-v="g10">10th</button></div>
-      <div class="bulkbar hidden" id="bulkBar"><span id="bulkTxt">0 selected</span><button type="button" class="qb mag" id="bulkDel" style="flex:none;width:76px">Delete</button><button type="button" class="qb" id="bulkClr" style="flex:none;width:56px">Clear</button></div>
-      <div class="plist" id="preList"></div>
-      <div class="row2"><button type="button" class="filebtn" id="preExport">Export JSON</button><button type="button" class="filebtn" id="preImport">Import JSON</button></div>
-      <input type="file" id="preFile" aria-label="Import presets file" accept="application/json,.json" class="hidden">
-    </div>
-  </div>
-  </details>
-
-  <details class="export-fold">
-    <summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-preview"></use></svg>Preview controls &amp; legacy format</summary>
-  <div class="grp g-v">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-preview"></use></svg>Preview controls</h3>
-    <div class="bd">
-      <div class="ctl"><div class="lab"><span>Preview zoom</span><b id="vZm">100%</b></div><input type="range" id="rZm" min="40" max="200" step="1"></div>
-      <div class="actg"><button type="button" class="act" id="btnFit">Fit width</button><button type="button" class="act" id="btn100">100%</button></div>
-      <button type="button" class="act wide shf" id="btnShuffle" title="Pinned questions stay in place; unpinned slots change"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>Shuffle paper</button>
-      <button type="button" class="act wide" id="btnDoc" title="Legacy Word-compatible HTML .doc; DOCX is recommended">Legacy HTML .doc</button>
-    </div>
-  </div>
-  </details>
-  <details class="export-tools">
-    <summary>Backup, history &amp; help</summary>
-<div class="grp g-v">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-backup"></use></svg>Backup &amp; restore<em>all your data</em></h3>
-    <div class="bd">
-      <div class="hint">One file with your presets, schemes, current paper, settings and logo. Browsers can clear site data, so keep a copy somewhere safe.</div>
-      <div class="actg"><button type="button" class="act sav" id="btnBackup" aria-label="Back up all Paper Press data">Back up</button><button type="button" class="act" id="btnRestore">Restore…</button></div>
-      <button type="button" class="act wide hidden" id="btnAutoBackup"></button>
-      <input type="file" id="backupFile" aria-label="Choose backup file to restore" accept="application/json,.json" hidden>
-      <div class="hint" id="backupInfo"></div>
-    </div>
-  </div>
-  <div class="grp g-v">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-history"></use></svg>Paper history<em>regenerate exactly</em></h3>
-    <div class="bd">
-      <div class="hint">The last 20 papers you exported or printed, with seed, scheme, chapters and pins. Question text is not copied; regenerating rebuilds the paper from your bank.</div>
-      <div id="historyList" class="hist-list" aria-live="polite"></div>
-      <div class="actg"><button type="button" class="act sav" id="btnHistSave">Save now</button><button type="button" class="act" id="btnHistClear">Clear history</button></div>
-      <div class="hint" id="historyUsage"></div>
-    </div>
-  </div>
-  <div class="grp g-a">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-help"></use></svg>Help &amp; feedback</h3>
-    <div class="bd">
-      <a class="act wide" id="bugLink" href="https://github.com/Ugwattu/paper-press/issues/new" target="_blank" rel="noopener noreferrer">Report a bug or request a feature</a>
-      <button type="button" class="act wide" id="btnCopyDiag">Copy diagnostics</button>
-      <div class="hint">Opens a GitHub issue pre-filled with your app, browser and paper details. If you can, attach your backup file too.</div>
-      <div class="hint" id="buildInfo"></div>
-    </div>
-  </div>
-  </details>
-  <div class="grp g-a reset-paper" id="grpResetPaper">
-    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-reset"></use></svg>Reset current paper</h3>
-    <div class="bd"><div class="hint">Returns the paper settings to their defaults. Your schemes, presets and saved question tags are kept. A confirmation and Undo are provided.</div><button type="button" class="act wide rst" id="btnReset"><svg class="action-icon" aria-hidden="true"><use href="#i-reset"></use></svg><span>Reset paper…</span></button></div>
-  </div>
   <div class="stepnav"><button type="button" class="qb" data-go="edit"><svg class="action-icon" aria-hidden="true"><use href="#i-back"></use></svg><span>Back to Review</span></button><span></span></div>
 </section>
   </div>
@@ -550,6 +520,65 @@
   <div class="dlist" id="dList"></div>
   <div class="dbody hidden" id="dForm"></div>
   <div class="dfoot" id="dFoot"></div>
+</aside>
+<aside class="drawer libdrawer" id="libDrawer" inert role="dialog" aria-modal="true" aria-label="Library">
+  <div class="dhead"><div class="r1"><h3>Library<small>Presets, history, backup and help</small></h3><button type="button" class="dclose" id="libClose" aria-label="Close Library">✕</button></div>
+    <div class="seg libtabs" role="tablist" aria-label="Library sections"><button type="button" role="tab" data-lib="presets" aria-selected="true">Presets</button><button type="button" role="tab" data-lib="history" aria-selected="false">History &amp; backup</button><button type="button" role="tab" data-lib="help" aria-selected="false">Help</button></div></div>
+  <div class="dbody libbody">
+    <div class="libpane" data-lib="presets">
+  <div class="grp g-m">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-presets"></use></svg>Presets<em id="preEm">0 saved</em></h3>
+    <div class="bd">
+      <button type="button" class="act sav wide" id="btnSavePreset" style="height:38px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg>Save current setup as preset</button>
+      <div class="psearch"><input type="text" id="preSearch" placeholder="Search presets…" aria-label="Search saved presets"><select id="preSort" aria-label="Sort saved presets" style="width:100px;flex:none"><option value="new">Newest</option><option value="name">A–Z</option><option value="marks">Marks</option><option value="grade">Grade</option></select></div>
+      <button type="button" class="qb hidden" id="preRestoreF"></button>
+      <div class="seg mag" id="segPreFilter"><button type="button" data-v="all">All</button><button type="button" data-v="course">This course</button><button type="button" data-v="mine">Mine</button><button type="button" data-v="factory">Factory</button><button type="button" data-v="g9">9th</button><button type="button" data-v="g10">10th</button></div>
+      <div class="bulkbar hidden" id="bulkBar"><span id="bulkTxt">0 selected</span><button type="button" class="qb mag" id="bulkDel" style="flex:none;width:76px">Delete</button><button type="button" class="qb" id="bulkClr" style="flex:none;width:56px">Clear</button></div>
+      <div class="plist" id="preList"></div>
+      <div class="row2"><button type="button" class="filebtn" id="preExport">Export JSON</button><button type="button" class="filebtn" id="preImport">Import JSON</button></div>
+      <input type="file" id="preFile" aria-label="Import presets file" accept="application/json,.json" class="hidden">
+    </div>
+  </div>
+    </div>
+    <div class="libpane hidden" data-lib="history">
+  <div class="grp g-v">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-history"></use></svg>Paper history<em>regenerate exactly</em></h3>
+    <div class="bd">
+      <div class="hint">The last 20 papers you exported or printed, with seed, scheme, chapters and pins. Question text is not copied; regenerating rebuilds the paper from your bank.</div>
+      <div id="historyList" class="hist-list" aria-live="polite"></div>
+      <div class="actg"><button type="button" class="act sav" id="btnHistSave">Save now</button><button type="button" class="act" id="btnHistClear">Clear history</button></div>
+      <div class="hint" id="historyUsage"></div>
+    </div>
+  </div>
+<div class="grp g-v">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-backup"></use></svg>Backup &amp; restore<em>all your data</em></h3>
+    <div class="bd">
+      <div class="hint">One file with your presets, schemes, current paper, settings and logo. Browsers can clear site data, so keep a copy somewhere safe.</div>
+      <div class="actg"><button type="button" class="act sav" id="btnBackup" aria-label="Back up all Paper Press data">Back up</button><button type="button" class="act" id="btnRestore">Restore…</button></div>
+      <button type="button" class="act wide hidden" id="btnAutoBackup"></button>
+      <input type="file" id="backupFile" aria-label="Choose backup file to restore" accept="application/json,.json" hidden>
+      <div class="hint" id="backupInfo"></div>
+    </div>
+  </div>
+  <div class="grp g-a reset-paper" id="grpResetPaper">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-reset"></use></svg>Reset current paper</h3>
+    <div class="bd"><div class="hint">Returns the paper settings to their defaults. Your schemes, presets and saved question tags are kept. A confirmation and Undo are provided.</div><button type="button" class="act wide rst" id="btnReset"><svg class="action-icon" aria-hidden="true"><use href="#i-reset"></use></svg><span>Reset paper…</span></button></div>
+  </div>
+    </div>
+    <div class="libpane hidden" data-lib="help">
+  <div class="grp g-a">
+    <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-help"></use></svg>Help &amp; feedback</h3>
+    <div class="bd">
+      <a class="act wide" id="bugLink" href="https://github.com/Ugwattu/paper-press/issues/new" target="_blank" rel="noopener noreferrer">Report a bug or request a feature</a>
+      <button type="button" class="act wide" id="btnCopyDiag">Copy diagnostics</button>
+      <button type="button" class="act wide" id="btnHelpTour">Take the guided tour</button>
+      <button type="button" class="act wide" id="btnHelpKeys">Keyboard shortcuts</button>
+      <div class="hint">Opens a GitHub issue pre-filled with your app, browser and paper details. If you can, attach your backup file too.</div>
+      <div class="hint" id="buildInfo"></div>
+    </div>
+  </div>
+    </div>
+  </div>
 </aside>
 <div class="busy" id="busy" role="status" aria-live="polite"><div class="bx"><div class="sp2"></div><b>Building your .docx</b><small>packaging WordprocessingML + images…</small></div></div>
 <div class="toasts" id="toasts" role="status" aria-live="polite"></div>

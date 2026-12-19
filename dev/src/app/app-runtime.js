@@ -12,8 +12,8 @@ function bugReport(){
  return{diag,body,url:ISSUES+'/new?title='+encodeURIComponent('Bug report: ')+'&body='+encodeURIComponent(body)};}
 (function(){const a=[$('btnBug'),$('bugLink')].filter(Boolean),upd=e=>{try{e.currentTarget.href=bugReport().url;}catch(x){e.currentTarget.href=ISSUES;}};
  a.forEach(el=>['pointerenter','focus','click','auxclick','contextmenu'].forEach(ev=>el.addEventListener(ev,upd)));
- const cp=$('btnCopyDiag');if(cp)cp.addEventListener('click',async()=>{const r=bugReport();try{await navigator.clipboard.writeText(r.diag);toast('Diagnostics copied','ok');}catch(e){toast('Could not copy — your browser blocked clipboard access.','warn');}});
- const bi=$('buildInfo');if(bi)bi.textContent='Build '+APP_BUILD;})();
+ const ht=$('btnHelpTour');if(ht)ht.addEventListener('click',()=>{const t=$('btnTutorial');if(t)t.click();});const hk=$('btnHelpKeys');if(hk)hk.addEventListener('click',()=>{const k=$('btnKeys');if(k)k.click();});const cp=$('btnCopyDiag');if(cp)cp.addEventListener('click',async()=>{const r=bugReport();try{await navigator.clipboard.writeText(r.diag);toast('Diagnostics copied','ok');}catch(e){toast('Could not copy — your browser blocked clipboard access.','warn');}});
+ const bi=$('buildInfo');const paintBuild=()=>{if(!bi)return;const all=Object.values(BOOKS),done=all.filter(b=>!b.loading).length,sw=!('serviceWorker' in navigator)||!/^https?:$/.test(location.protocol)?'':(navigator.serviceWorker.controller?' · offline copy ready':' · offline copy preparing…');bi.textContent='Build '+APP_BUILD+' · '+(done===all.length?'all '+all.length+' courses loaded':done+' of '+all.length+' courses loaded')+sw;};paintBuild();window.addEventListener('pp-courses-loaded',paintBuild);if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('controllerchange',paintBuild);if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.ready.then(()=>setTimeout(paintBuild,300));})();
 /* ══════════ BACKUP & RESTORE ══════════
 */
 (function(){
@@ -80,6 +80,18 @@ const SHORTCUTS=[
   else if(n){if(tabs){if(n<4)$('tabbar').querySelectorAll('[data-tab]')[n-1].click();else return;}else window.setPane(['course','content','structure','header','layout','edit','library'][n-1]);}else return;
   e.preventDefault();});
 })();
+/* ══════════ LIBRARY DRAWER: presets, history, backup, help and reset live here, not in the Export step ══════════ */
+(function(){const dr=$('libDrawer'),btn=$('btnLibrary');if(!dr||!btn)return;let ret=null;
+ const tabs=[...dr.querySelectorAll('.libtabs button')],panes=[...dr.querySelectorAll('.libpane')];
+ const show=name=>{tabs.forEach(t=>t.setAttribute('aria-selected',String(t.dataset.lib===name)));panes.forEach(p=>p.classList.toggle('hidden',p.dataset.lib!==name));try{sessionStorage.setItem('pp.lib.tab',name);}catch(e){}};
+ const last=()=>{try{return sessionStorage.getItem('pp.lib.tab');}catch(e){return null;}};
+ const open=name=>{ret=document.activeElement;if($('drawer').classList.contains('on'))closeDrawer();dr.inert=false;dr.classList.add('on');$('scrim').classList.add('on');show(name||last()||'presets');setTimeout(()=>$('libClose').focus(),60);};
+ const close=()=>{if(!dr.classList.contains('on'))return;dr.classList.remove('on');dr.inert=true;if(!$('drawer').classList.contains('on'))$('scrim').classList.remove('on');if(ret&&ret.focus&&document.contains(ret))ret.focus();ret=null;};
+ btn.addEventListener('click',()=>dr.classList.contains('on')?close():open());
+ $('libClose').addEventListener('click',close);$('scrim').addEventListener('click',close);
+ tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.lib)));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('on')){e.preventDefault();close();}});
+ window.openLibrary=open;window.closeLibrary=close;})();
 /* Single-key shortcuts are ignored while a field has focus. Hand focus back when the user clicks elsewhere, picks from a dropdown or presses Esc. */
 (function(){const isField=a=>a&&/^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName);
  document.addEventListener('pointerdown',e=>{const a=document.activeElement;if(isField(a)&&!(e.target.closest&&e.target.closest('input,select,textarea,label,button,summary')))a.blur();},true);
@@ -118,10 +130,10 @@ if(saved&&typeof saved==='object'){
  state.timeObj=Number.isFinite(+state.timeObj)?clamp(Math.round(+state.timeObj),0,600):0;state.timeSubj=Number.isFinite(+state.timeSubj)?clamp(Math.round(+state.timeSubj),0,600):0;
  state.sheetMode=state.sheetMode==='two'?'two':'single';state.versions=[1,2,3,4].includes(+state.versions)?+state.versions:1;state.longOverride=state.longOverride&&Array.isArray(state.longOverride.groups)&&state.longOverride.schemeId?state.longOverride:null;
  if(!state.sid)state.sid=DEFAULT_SUBJECT;
- if(!BOOKS[cid()]){state.grade=DEFAULT_COURSE.classNo||9;state.sid=DEFAULT_SUBJECT;}
+ if(!BOOKS[cid()]||BOOKS[cid()].loading){const rb=Object.values(BOOKS).find(ready)||BOOKS[DEFAULT_COURSE.courseId];state.grade=rb.grade;state.sid=rb.sid;}
  state.chapters=(state.chapters||[]).filter(c=>B().chapters.includes(c));
  state.longPick=state.longPick||{};
- for(const course in state.questionTags||{}){const book=BOOKS[course];if(!book)continue;const tags=state.questionTags[course]||{},migrated={};for(const oldId in tags){const m=oldId.match(/-c(\d+)-(m|s|l)(\d+)$/);if(!m){migrated[oldId]=tags[oldId];continue;}const ch=+m[1],type={m:'mcq',s:'short',l:'long'}[m[2]],q=(book[type][ch]||[])[+m[3]];if(q)migrated[q.id]=tags[oldId];}state.questionTags[course]=migrated;}
+ for(const course in state.questionTags||{}){const book=BOOKS[course];if(!book||book.loading)continue;const tags=state.questionTags[course]||{},migrated={};for(const oldId in tags){const m=oldId.match(/-c(\d+)-(m|s|l)(\d+)$/);if(!m){migrated[oldId]=tags[oldId];continue;}const ch=+m[1],type={m:'mcq',s:'short',l:'long'}[m[2]],q=(book[type][ch]||[])[+m[3]];if(q)migrated[q.id]=tags[oldId];}state.questionTags[course]=migrated;}
 }
 if(!allSchemes().some(s=>s.id===state.schemeId&&s.courseId===cid()))state.schemeId=(offFor(cid())||{}).id||'';
 coursePickerGrade=state.grade;buildCourseUI();
@@ -134,14 +146,14 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
 /* v36 professional onboarding: anchored feature tour with a clear, unblurred spotlight. */
 (()=>{
  const tour=[
-  {welcome:true,feature:'Welcome',title:'Welcome to Paper Press',body:'Build a board-pattern question paper in a few minutes. This short tour shows the seven steps, and you can leave it at any time.'},
+  {welcome:true,feature:'Welcome',title:'Welcome to Paper Press',body:'Build a board-pattern question paper in a few minutes. This short tour shows the seven steps, and you can leave it at any time. Your courses finish loading in the background, so you can start right away.'},
   {feature:'Course',title:'Choose the class and subject',body:'Pick the grade, then the subject. The question bank and the ALP syllabus change with it.',target:'#selectedCourse',pane:'course'},
   {feature:'Chapters',title:'Pick chapters or topics',body:'Tick the chapters to draw questions from. Open a chapter to narrow it to specific topics. With ALP on, deleted topics are locked for you.',target:'[aria-label="Quick chapter selection"]',pane:'content'},
-  {feature:'Marks',title:'Set the paper structure',body:'Choose the sections, the number of questions, their marks and the pairing scheme. The paper updates as you change them.',target:'#grpSections',pane:'structure'},
+  {feature:'Marks',title:'Set the paper structure',body:'Type how many questions you want and the marks for each, any value you like. For part-based long questions you can also set the parts and the marks of part (a), (b) and so on.',target:'#grpSections',pane:'structure'},
   {feature:'Header',title:'Add your school details',body:'Enter the institute, test title, class, date and time, then choose a header style that suits your paper.',target:'#iTitle',pane:'header'},
   {feature:'Layout',title:'Choose fonts and the look',body:'Pick the English and Urdu fonts from the lists, start from a quick look, then fine-tune sizes and spacing.',target:'#fontCard',pane:'layout'},
   {feature:'Review',title:'Review the questions',body:'Pin the questions you want to keep, swap any single question, or shuffle for a fresh draw. Pinned questions stay in place.',target:'#pinN',pane:'edit'},
-  {feature:'Export',title:'Check and download',body:'Fix any warnings, then save as Word or print to PDF. You can also download several versions (Sets A to D) in one file.',target:'#grpExportActions',pane:'library'}
+  {feature:'Export',title:'Check and download',body:'Fix any warnings, then save as Word or print to PDF. You can also download several versions (Sets A to D) in one file. Presets, history and backups are in the Library, in the top bar.',target:'#grpExportActions',pane:'library'}
  ];
  const completionKey='pp.tutorial.v5';
  let at=0,overlay=null,target=null,previousFocus=null,layoutQueued=false;
@@ -264,4 +276,8 @@ esLoad();esWire();esPaint();
 /* Offline support: sw.js?v=<build> gives each release its own cache names. Needs https or localhost; failures are harmless. */
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){const hadController=!!navigator.serviceWorker.controller;let announced=false;
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadController||announced)return;announced=true;toast('Paper Press was updated to '+APP_BUILD.split(' ')[0]+'. Reload to use it.','ok',{label:'Reload',fn:()=>location.reload()});});
- window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(APP_BUILD.split(' ')[0])).catch(e=>console.warn('Service worker not registered:',e&&e.message));});}
+ /* The app script is loaded after the page's own load event, so waiting for 'load' would never fire. Register straight away when the page has already loaded. */
+ /* The offline copy is made only after the other courses have finished loading, so the two never compete for bandwidth. */
+ let swDone=false;const registerSW=()=>{if(swDone)return;swDone=true;navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(APP_BUILD.split(' ')[0])).catch(e=>console.warn('Service worker not registered:',e&&e.message));};
+ const whenIdle=()=>{if(window.PP_ALL_LOADED||!(window.PP_PENDING&&window.PP_PENDING.length))setTimeout(registerSW,400);else{window.addEventListener('pp-courses-loaded',()=>setTimeout(registerSW,600),{once:true});setTimeout(registerSW,30000);}};
+ if(document.readyState==='complete')whenIdle();else window.addEventListener('load',whenIdle);}

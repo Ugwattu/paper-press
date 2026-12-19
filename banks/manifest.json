@@ -1,366 +1,1320 @@
 {
-  "version": 2,
-  "_help": "One course per entry. file is relative to this folder. Optional top-level \"groups\" ([{id,label}]) and per-course \"groups\" ([ids]) drive the Pre-Medical / Pre-Engineering / ICS / FA filter in the course picker; a course can belong to several groups without copying its bank.",
-  "courses": [
-    {
-      "id": "9-computer",
-      "class": 9,
-      "subject": "computer",
-      "file": "9-computer.json",
-      "expected": {
-        "marks": 50,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+ "version": 2,
+ "_help": "One course per entry. file is relative to this folder. Optional top-level \"groups\" ([{id,label}]) and per-course \"groups\" ([ids]) drive the Pre-Medical / Pre-Engineering / ICS / FA filter in the course picker; a course can belong to several groups without copying its bank.",
+ "courses": [
+  {
+   "id": "9-computer",
+   "class": 9,
+   "subject": "computer",
+   "file": "9-computer.json",
+   "expected": {
+    "marks": 50,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "9-physics",
-      "class": 9,
-      "subject": "physics",
-      "file": "9-physics.json",
-      "expected": {
-        "marks": 60,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "9-computer",
+    "classNo": 9,
+    "subjectId": "computer",
+    "classLabel": "9th",
+    "classUr": "جماعت نہم",
+    "code": "CS-09",
+    "marks": 50,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "9-chemistry",
-      "class": 9,
-      "subject": "chemistry",
-      "file": "9-chemistry.json",
-      "expected": {
-        "marks": 60,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual",
+    "subject": "Computer Science & Entrepreneurship",
+    "subjectUr": "کمپیوٹر سائنس اینڈ انٹرپرینیورشپ",
+    "alpSummary": "Active ALP chapters: 1, 3, 4, 5, 6, 7, 8, 9. Excluded chapters: 2. See exclusion rules for topic-level exclusions.",
+    "alpCh": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "alpEx": [
+     2
+    ],
+    "questionCount": 1455,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "id": "9-physics",
+   "class": 9,
+   "subject": "physics",
+   "file": "9-physics.json",
+   "expected": {
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "9-biology",
-      "class": 9,
-      "subject": "biology",
-      "file": "9-biology.json",
-      "expected": {
-        "marks": 60,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "9-physics",
+    "classNo": 9,
+    "subjectId": "physics",
+    "classLabel": "9th",
+    "classUr": "جماعت نہم",
+    "code": "PHY-09",
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "9-maths",
-      "class": 9,
-      "subject": "maths",
-      "file": "9-maths.json",
-      "expected": {
-        "marks": 75,
-        "times": {
-          "objective": 20,
-          "subjective": 130,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual",
+    "subject": "Physics",
+    "subjectUr": "طبیعیات",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "alpEx": [],
+    "questionCount": 2184,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "id": "9-chemistry",
+   "class": 9,
+   "subject": "chemistry",
+   "file": "9-chemistry.json",
+   "expected": {
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "10-computer",
-      "class": 10,
-      "subject": "computer",
-      "file": "10-computer.json",
-      "expected": {
-        "marks": 50,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "9-chemistry",
+    "classNo": 9,
+    "subjectId": "chemistry",
+    "classLabel": "9th",
+    "classUr": "جماعت نہم",
+    "code": "CHEM-09",
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "10-physics",
-      "class": 10,
-      "subject": "physics",
-      "file": "10-physics.json",
-      "expected": {
-        "marks": 60,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual",
+    "subject": "Chemistry",
+    "subjectUr": "کیمیا",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "alpEx": [
+     12,
+     13
+    ],
+    "questionCount": 2506,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  },
+  {
+   "id": "9-biology",
+   "class": 9,
+   "subject": "biology",
+   "file": "9-biology.json",
+   "expected": {
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "10-chemistry",
-      "class": 10,
-      "subject": "chemistry",
-      "file": "10-chemistry.json",
-      "expected": {
-        "marks": 60,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "inferred"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "9-biology",
+    "classNo": 9,
+    "subjectId": "biology",
+    "classLabel": "9th",
+    "classUr": "جماعت نہم",
+    "code": "BIO-09",
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "10-biology",
-      "class": 10,
-      "subject": "biology",
-      "file": "10-biology.json",
-      "expected": {
-        "marks": 60,
-        "times": {
-          "objective": 15,
-          "subjective": 105,
-          "basis": "inferred"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual",
+    "subject": "Biology",
+    "subjectUr": "حیاتیات",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "alpEx": [
+     11
+    ],
+    "questionCount": 2625,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  },
+  {
+   "id": "9-maths",
+   "class": 9,
+   "subject": "maths",
+   "file": "9-maths.json",
+   "expected": {
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "stated"
     },
-    {
-      "id": "10-maths",
-      "class": 10,
-      "subject": "maths",
-      "file": "10-maths.json",
-      "expected": {
-        "marks": 75,
-        "times": {
-          "objective": 20,
-          "subjective": 130,
-          "basis": "stated"
-        },
-        "language": "bilingual"
-      }
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "9-maths",
+    "classNo": 9,
+    "subjectId": "maths",
+    "classLabel": "9th",
+    "classUr": "جماعت نہم",
+    "code": "MATH-09",
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "stated"
     },
-    {
-      "id": "11-computer",
-      "class": 11,
-      "subject": "computer",
-      "file": "11-computer.json",
-      "expected": {
-        "marks": 75,
-        "times": {
-          "objective": 20,
-          "subjective": 130,
-          "basis": "stated"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "ics",
-        "fa"
-      ]
+    "language": "bilingual",
+    "subject": "Mathematics",
+    "subjectUr": "ریاضی",
+    "alpSummary": "PECTAA 2026–27 ALP and pairing scheme for Class 9 Mathematics. The official chapter numbering and pairing distributions are encoded below. Topic/exercise exclusions are recorded in exclusionRules where transcribed; consult the applicable revised notification for the complete deletion schedule. Question arrays are intentionally empty for the author to populate with original questions.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "alpEx": [
+     8
+    ],
+    "questionCount": 2404,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  },
+  {
+   "id": "10-computer",
+   "class": 10,
+   "subject": "computer",
+   "file": "10-computer.json",
+   "expected": {
+    "marks": 50,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "11-physics",
-      "class": 11,
-      "subject": "physics",
-      "file": "11-physics.json",
-      "expected": {
-        "marks": 85,
-        "times": {
-          "objective": 20,
-          "subjective": 160,
-          "basis": "stated"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-medical",
-        "pre-engineering",
-        "ics"
-      ]
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "10-computer",
+    "classNo": 10,
+    "subjectId": "computer",
+    "classLabel": "10th",
+    "classUr": "جماعت دہم",
+    "code": "CS-10",
+    "marks": 50,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "11-chemistry",
-      "class": 11,
-      "subject": "chemistry",
-      "file": "11-chemistry.json",
-      "expected": {
-        "marks": 85,
-        "times": {
-          "objective": 20,
-          "subjective": 160,
-          "basis": "stated"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-medical",
-        "pre-engineering"
-      ]
+    "language": "bilingual",
+    "subject": "Computer Science & Entrepreneurship",
+    "subjectUr": "کمپیوٹر سائنس اینڈ انٹرپرینیورشپ",
+    "alpSummary": "Active ALP chapters: 1, 3, 4, 5, 6, 7, 8. Excluded chapters: 2. See exclusion rules for topic-level exclusions.",
+    "alpCh": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "alpEx": [
+     2
+    ],
+    "questionCount": 1802,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "id": "10-physics",
+   "class": 10,
+   "subject": "physics",
+   "file": "10-physics.json",
+   "expected": {
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "11-biology",
-      "class": 11,
-      "subject": "biology",
-      "file": "11-biology.json",
-      "expected": {
-        "marks": 85,
-        "times": {
-          "objective": 20,
-          "subjective": 160,
-          "basis": "stated"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-medical"
-      ]
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "10-physics",
+    "classNo": 10,
+    "subjectId": "physics",
+    "classLabel": "10th",
+    "classUr": "جماعت دہم",
+    "code": "PHY-10",
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "stated"
     },
-    {
-      "id": "11-maths",
-      "class": 11,
-      "subject": "maths",
-      "file": "11-maths.json",
-      "expected": {
-        "marks": 100,
-        "times": {
-          "objective": 30,
-          "subjective": 150,
-          "basis": "stated"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-engineering",
-        "ics",
-        "fa"
-      ]
+    "language": "bilingual",
+    "subject": "Physics",
+    "subjectUr": "طبیعیات",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled.",
+    "alpCh": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "alpEx": [],
+    "questionCount": 1677,
+    "chapterNumbers": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  },
+  {
+   "id": "10-chemistry",
+   "class": 10,
+   "subject": "chemistry",
+   "file": "10-chemistry.json",
+   "expected": {
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "inferred"
     },
-    {
-      "id": "12-computer",
-      "class": 12,
-      "subject": "computer",
-      "file": "12-computer.json",
-      "expected": {
-        "marks": 75,
-        "times": {
-          "objective": 20,
-          "subjective": 130,
-          "basis": "inferred"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "ics",
-        "fa"
-      ]
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "10-chemistry",
+    "classNo": 10,
+    "subjectId": "chemistry",
+    "classLabel": "10th",
+    "classUr": "جماعت دہم",
+    "code": "CHEM-10",
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "inferred"
     },
-    {
-      "id": "12-physics",
-      "class": 12,
-      "subject": "physics",
-      "file": "12-physics.json",
-      "expected": {
-        "marks": 85,
-        "times": {
-          "objective": 20,
-          "subjective": 160,
-          "basis": "inferred"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-medical",
-        "pre-engineering",
-        "ics"
-      ]
+    "language": "bilingual",
+    "subject": "Chemistry",
+    "subjectUr": "کیمیا",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled. Chapter titles for 10-chemistry were rechecked against the 2026–27 PECTAA ALP notification.",
+    "alpCh": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "alpEx": [],
+    "questionCount": 2722,
+    "chapterNumbers": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
+   }
+  },
+  {
+   "id": "10-biology",
+   "class": 10,
+   "subject": "biology",
+   "file": "10-biology.json",
+   "expected": {
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "inferred"
     },
-    {
-      "id": "12-chemistry",
-      "class": 12,
-      "subject": "chemistry",
-      "file": "12-chemistry.json",
-      "expected": {
-        "marks": 85,
-        "times": {
-          "objective": 20,
-          "subjective": 160,
-          "basis": "inferred"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-medical",
-        "pre-engineering"
-      ]
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "10-biology",
+    "classNo": 10,
+    "subjectId": "biology",
+    "classLabel": "10th",
+    "classUr": "جماعت دہم",
+    "code": "BIO-10",
+    "marks": 60,
+    "times": {
+     "objective": 15,
+     "subjective": 105,
+     "basis": "inferred"
     },
-    {
-      "id": "12-biology",
-      "class": 12,
-      "subject": "biology",
-      "file": "12-biology.json",
-      "expected": {
-        "marks": 85,
-        "times": {
-          "objective": 20,
-          "subjective": 160,
-          "basis": "stated"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-medical"
-      ]
+    "language": "bilingual",
+    "subject": "Biology",
+    "subjectUr": "حیاتیات",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled. Chapter titles for 10-biology were rechecked against the 2026–27 PECTAA ALP notification.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "alpEx": [],
+    "questionCount": 1224,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  },
+  {
+   "id": "10-maths",
+   "class": 10,
+   "subject": "maths",
+   "file": "10-maths.json",
+   "expected": {
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "stated"
     },
-    {
-      "id": "12-maths",
-      "class": 12,
-      "subject": "maths",
-      "file": "12-maths.json",
-      "expected": {
-        "marks": 100,
-        "times": {
-          "objective": 30,
-          "subjective": 150,
-          "basis": "inferred"
-        },
-        "language": "english"
-      },
-      "groups": [
-        "pre-engineering",
-        "ics",
-        "fa"
-      ]
-    }
-  ],
-  "groups": [
-    {
-      "id": "pre-medical",
-      "label": "Pre-Medical"
+    "language": "bilingual"
+   },
+   "summary": {
+    "courseId": "10-maths",
+    "classNo": 10,
+    "subjectId": "maths",
+    "classLabel": "10th",
+    "classUr": "جماعت دہم",
+    "code": "MATH-10",
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "stated"
     },
-    {
-      "id": "pre-engineering",
-      "label": "Pre-Engineering"
+    "language": "bilingual",
+    "subject": "Mathematics",
+    "subjectUr": "ریاضی",
+    "alpSummary": "PECTAA 2026–27 ALP and pairing scheme for Class 10 Mathematics. The official chapter numbering and pairing distributions are encoded below. Topic/exercise exclusions are recorded in exclusionRules where transcribed; consult the applicable revised notification for the complete deletion schedule. Question arrays are intentionally empty for the author to populate with original questions.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "alpEx": [],
+    "questionCount": 2179,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "id": "11-computer",
+   "class": 11,
+   "subject": "computer",
+   "file": "11-computer.json",
+   "expected": {
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "stated"
     },
-    {
-      "id": "ics",
-      "label": "ICS"
+    "language": "english"
+   },
+   "groups": [
+    "ics",
+    "fa"
+   ],
+   "summary": {
+    "courseId": "11-computer",
+    "classNo": 11,
+    "subjectId": "computer",
+    "classLabel": "1st year",
+    "classUr": "",
+    "code": "CS-11",
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "stated"
     },
-    {
-      "id": "fa",
-      "label": "FA"
-    }
-  ]
+    "language": "english",
+    "subject": "Computer Science & Entrepreneurship",
+    "subjectUr": "",
+    "alpSummary": "PECTAA 2026–27 ALP for Computer Science & Entrepreneurship, Grade 11 (notification 06-11-2026). Units 1–9 remain in the ALP scope; topic and exercise exclusions are recorded in exclusionRules. The official scheme is 15 MCQs, three short groups (attempt 6 of 9 in each), and five long questions (attempt 3). Question content has not yet been authored.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "alpEx": [],
+    "questionCount": 1309,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "id": "11-physics",
+   "class": 11,
+   "subject": "physics",
+   "file": "11-physics.json",
+   "expected": {
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-medical",
+    "pre-engineering",
+    "ics"
+   ],
+   "summary": {
+    "courseId": "11-physics",
+    "classNo": 11,
+    "subjectId": "physics",
+    "classLabel": "1st year",
+    "classUr": "",
+    "code": "PHY-11",
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english",
+    "subject": "Physics",
+    "subjectUr": "",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "alpEx": [],
+    "questionCount": 2747,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "id": "11-chemistry",
+   "class": 11,
+   "subject": "chemistry",
+   "file": "11-chemistry.json",
+   "expected": {
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-medical",
+    "pre-engineering"
+   ],
+   "summary": {
+    "courseId": "11-chemistry",
+    "classNo": 11,
+    "subjectId": "chemistry",
+    "classLabel": "1st year",
+    "classUr": "",
+    "code": "CHEM-11",
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english",
+    "subject": "Chemistry",
+    "subjectUr": "",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled. Chapter titles for 11-chemistry were rechecked against the 2026–27 PECTAA ALP notification.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "alpEx": [
+     15,
+     16
+    ],
+    "questionCount": 5410,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "id": "11-biology",
+   "class": 11,
+   "subject": "biology",
+   "file": "11-biology.json",
+   "expected": {
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-medical"
+   ],
+   "summary": {
+    "courseId": "11-biology",
+    "classNo": 11,
+    "subjectId": "biology",
+    "classLabel": "1st year",
+    "classUr": "",
+    "code": "BIO-11",
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english",
+    "subject": "Biology",
+    "subjectUr": "",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "alpEx": [
+     7
+    ],
+    "questionCount": 4212,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "id": "11-maths",
+   "class": 11,
+   "subject": "maths",
+   "file": "11-maths.json",
+   "expected": {
+    "marks": 100,
+    "times": {
+     "objective": 30,
+     "subjective": 150,
+     "basis": "stated"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-engineering",
+    "ics",
+    "fa"
+   ],
+   "summary": {
+    "courseId": "11-maths",
+    "classNo": 11,
+    "subjectId": "maths",
+    "classLabel": "1st year",
+    "classUr": "",
+    "code": "MATH-11",
+    "marks": 100,
+    "times": {
+     "objective": 30,
+     "subjective": 150,
+     "basis": "stated"
+    },
+    "language": "english",
+    "subject": "Mathematics",
+    "subjectUr": "",
+    "alpSummary": "PECTAA 2026–27 ALP and pairing scheme for Class 11 Mathematics. The official chapter numbering and pairing distributions are encoded below. Topic/exercise exclusions are recorded in exclusionRules where transcribed; consult the applicable revised notification for the complete deletion schedule. Question arrays are intentionally empty for the author to populate with original questions.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "alpEx": [
+     8
+    ],
+    "questionCount": 2158,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "id": "12-computer",
+   "class": 12,
+   "subject": "computer",
+   "file": "12-computer.json",
+   "expected": {
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "inferred"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "ics",
+    "fa"
+   ],
+   "summary": {
+    "courseId": "12-computer",
+    "classNo": 12,
+    "subjectId": "computer",
+    "classLabel": "2nd year",
+    "classUr": "",
+    "code": "CS-12",
+    "marks": 75,
+    "times": {
+     "objective": 20,
+     "subjective": 130,
+     "basis": "inferred"
+    },
+    "language": "english",
+    "subject": "Computer Science & Entrepreneurship",
+    "subjectUr": "",
+    "alpSummary": "PECTAA 2026–27 ALP for Computer Science & Entrepreneurship, Grade 12 (notification 1258, dated 14-11-2026). Unit 5 is fully excluded; Units 1–4 and 6–9 remain in scope subject to topic and exercise exclusions recorded in exclusionRules. The official scheme is 15 MCQs, three short groups (attempt 6 of 9 in each), and five long questions (attempt 3). Question content has not yet been authored.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9
+    ],
+    "alpEx": [
+     5
+    ],
+    "questionCount": 1384,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "id": "12-physics",
+   "class": 12,
+   "subject": "physics",
+   "file": "12-physics.json",
+   "expected": {
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "inferred"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-medical",
+    "pre-engineering",
+    "ics"
+   ],
+   "summary": {
+    "courseId": "12-physics",
+    "classNo": 12,
+    "subjectId": "physics",
+    "classLabel": "2nd year",
+    "classUr": "",
+    "code": "PHY-12",
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "inferred"
+    },
+    "language": "english",
+    "subject": "Physics",
+    "subjectUr": "",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled. Chapter titles for 12-physics were rechecked against the 2026–27 PECTAA ALP notification.",
+    "alpCh": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "alpEx": [],
+    "questionCount": 2304,
+    "chapterNumbers": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  },
+  {
+   "id": "12-chemistry",
+   "class": 12,
+   "subject": "chemistry",
+   "file": "12-chemistry.json",
+   "expected": {
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "inferred"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-medical",
+    "pre-engineering"
+   ],
+   "summary": {
+    "courseId": "12-chemistry",
+    "classNo": 12,
+    "subjectId": "chemistry",
+    "classLabel": "2nd year",
+    "classUr": "",
+    "code": "CHEM-12",
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "inferred"
+    },
+    "language": "english",
+    "subject": "Chemistry",
+    "subjectUr": "",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled. Chapter titles for 12-chemistry were rechecked against the 2026–27 PECTAA ALP notification.",
+    "alpCh": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "alpEx": [],
+    "questionCount": 2148,
+    "chapterNumbers": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ]
+   }
+  },
+  {
+   "id": "12-biology",
+   "class": 12,
+   "subject": "biology",
+   "file": "12-biology.json",
+   "expected": {
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-medical"
+   ],
+   "summary": {
+    "courseId": "12-biology",
+    "classNo": 12,
+    "subjectId": "biology",
+    "classLabel": "2nd year",
+    "classUr": "",
+    "code": "BIO-12",
+    "marks": 85,
+    "times": {
+     "objective": 20,
+     "subjective": 160,
+     "basis": "stated"
+    },
+    "language": "english",
+    "subject": "Biology",
+    "subjectUr": "",
+    "alpSummary": "PECTAA Smart Syllabus / ALP and Pairing Scheme for Academic Session 2026–27 / BISE Exam-2027. The pattern below encodes the official paper distribution. Topic-level ALP rules are represented in exclusionRules where transcribed; consult the applicable PECTAA notification for the complete page/exercise deletion list. No questions are prefilled. Entirely deleted chapters: 22.",
+    "alpCh": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     23,
+     24,
+     25
+    ],
+    "alpEx": [
+     22
+    ],
+    "questionCount": 2095,
+    "chapterNumbers": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "id": "12-maths",
+   "class": 12,
+   "subject": "maths",
+   "file": "12-maths.json",
+   "expected": {
+    "marks": 100,
+    "times": {
+     "objective": 30,
+     "subjective": 150,
+     "basis": "inferred"
+    },
+    "language": "english"
+   },
+   "groups": [
+    "pre-engineering",
+    "ics",
+    "fa"
+   ],
+   "summary": {
+    "courseId": "12-maths",
+    "classNo": 12,
+    "subjectId": "maths",
+    "classLabel": "2nd year",
+    "classUr": "",
+    "code": "MATH-12",
+    "marks": 100,
+    "times": {
+     "objective": 30,
+     "subjective": 150,
+     "basis": "inferred"
+    },
+    "language": "english",
+    "subject": "Mathematics",
+    "subjectUr": "",
+    "alpSummary": "PECTAA 2026–27 ALP and pairing scheme for Class 12 Mathematics. The official chapter numbering and pairing distributions are encoded below. Topic/exercise exclusions are recorded in exclusionRules where transcribed; consult the applicable revised notification for the complete deletion schedule. Question arrays are intentionally empty for the author to populate with original questions.",
+    "alpCh": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "alpEx": [],
+    "questionCount": 1649,
+    "chapterNumbers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  }
+ ],
+ "groups": [
+  {
+   "id": "pre-medical",
+   "label": "Pre-Medical"
+  },
+  {
+   "id": "pre-engineering",
+   "label": "Pre-Engineering"
+  },
+  {
+   "id": "ics",
+   "label": "ICS"
+  },
+  {
+   "id": "fa",
+   "label": "FA"
+  }
+ ]
 }

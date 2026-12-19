@@ -25,7 +25,7 @@ try { new vm.Script(source.join('\n'), { filename: 'combined-app-modules.js' });
 catch (e) { sharedOK = false; console.error(`  combined modules: ${e.message}`); }
 check('modules have no duplicate global lexical declarations', sharedOK);
 const loader = fs.readFileSync(path.join(root, 'bank-loader.js'), 'utf8');
-check('loader injects one app bundle and parallelizes bank loads', loader.includes('APP_BUNDLE') && loader.includes('app.bundle.js') && loader.includes('Promise.all(man.courses.map') && loader.includes("cache:'default'"));
+check('loader injects one app bundle, preloads it and loads the first course before the rest', loader.includes('APP_BUNDLE') && loader.includes('app.bundle.js') && loader.includes('Promise.all((lazy?[first]:man.courses).map(loadOne))')&&loader.includes('PP_PENDING')&&loader.includes('rel=\'preload\'') && loader.includes("cache:'default'"));
 check('jsdom harness executes each module as a separate script', /for \(const file of scripts\) new vm\.Script\(read\(file\)/.test(fs.readFileSync(path.join(__dirname, '_app.js'), 'utf8')));
 check('static feature tests read from the module list', ['test-timing.js', 'test-language.js', 'test-sheets.js'].every((f) => fs.readFileSync(path.join(__dirname, f), 'utf8').includes("require('./_source.js')")));
 check('generated app bundle exactly matches ordered module sources', fs.readFileSync(path.join(root,bundle),'utf8')===source.map((s,i)=>`/* === ${scripts[i]} === */\n`+s).join('\n;\n'));

@@ -35,6 +35,8 @@ test('switch course, generate a paper, undo and redo', async ({ page }) => {
 
 test('save a backup and restore it', async ({ page }, info) => {
   await boot(page); await openRail(page);
+  await page.locator('#btnLibrary').click();
+  await page.locator('.libtabs [data-lib="history"]').click();
   const [dl] = await Promise.all([page.waitForEvent('download'), page.locator('#btnBackup').click()]);
   const file = info.outputPath('backup.json'); await dl.saveAs(file);
   const j = JSON.parse(fs.readFileSync(file, 'utf8')); expect(j.app).toBe('paper-press-backup'); expect(Object.keys(j.data)).toContain('pp.state.v7');

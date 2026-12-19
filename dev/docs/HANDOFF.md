@@ -119,3 +119,13 @@ Keep existing storage names: `pp.history.v1` (new in v40), `pp.state.v7`, `pp.pr
 - Removed the two unreferenced legacy Class 9/10 Computer Science bank files; the manifest uses the current course banks.
 
 - `REBUILD-SUMMARY.md`: rebuild scope, coverage, dedup and verification summary.
+
+## Loading sequence (v50.6.0)
+
+1. `index.html` loads `version.js`, the styles and `bank-loader.js`; the loader starts preloading `app.bundle.js` and, if a saved paper exists, speculatively requests that course's bank.
+2. It fetches `banks/manifest.json` (about 27 KB; every course carries a small `summary` written by `npm run build`).
+3. It loads only the **current course's bank** (saved paper, otherwise the first course), converts it, builds `PP_COURSES`/`PP_DATA` with **stubs** (`meta.loading = true`) for the other courses, and injects the bundle. The app is usable at this point (about 0.4 s on a fast connection, 0.4 MB downloaded).
+4. After the bundle runs, the remaining banks load in the background (two at a time, same class first) and are handed to `PP_ATTACH(id, data)`, which upgrades each stub **in place**, recomputes `OFFICIAL`/`ALLCH` and repaints the course picker. When the last one arrives `PP_ALL_LOADED` is set and `pp-courses-loaded` is dispatched.
+5. The service worker is registered only after step 4, so the offline copy never competes with course loading. Its install requests the same `?v=` URLs the page used, so the browser reuses what it just downloaded.
+
+Rules for new code: never call `BOOKS[x]` data for a course that may still be loading without checking `ready(book)` (`B()` already returns a loaded course); a stub has `loading: true`, `hasQuestions: true`, the real `questionCount` and chapter numbers, and no questions. Banks without a manifest `summary` (or alias courses) make the loader fall back to loading everything first.

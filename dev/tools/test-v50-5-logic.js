@@ -177,5 +177,12 @@ check('layout fixes are present: scheme name spacing, stacked titles, OMR pill c
   assert(/\.nav>button\{flex:1 1 0;min-width:0/.test(css), 'phone tabs do not fit');
 });
 
+check('preview fits a phone: the fit zoom may go down to 25% and uses a small margin on narrow screens', () => {
+  const r = fs.readFileSync(require('path').join(__dirname, '..', 'src', 'app', 'app-render.js'), 'utf8');
+  assert(/function fitZoom\(\)\{[^}]*innerWidth<=760\?14:40[^}]*,25,150\)/.test(r), 'fitZoom must clamp to 25..150 with a 14px margin on phones');
+  assert(!/innerWidth<=760\?65:40/.test(r), 'old 65% phone floor is back');
+  assert(/id="rZm" min="25"/.test(html), 'zoom slider cannot reach 25%');
+});
+
 console.log(`${total - failed}/${total} v50.5 logic checks passed`);
 process.exit(failed ? 1 : 0);

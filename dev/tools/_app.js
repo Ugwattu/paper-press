@@ -16,10 +16,16 @@ function loadApp(opts) {
   if (opts.storage) for (const k of Object.keys(opts.storage)) w.localStorage.setItem(k, opts.storage[k]); /* an existing browser profile */
   const manifest = JSON.parse(read('banks/manifest.json'));
   w.PP_COURSES = []; w.PP_DATA = {}; w.PP_GROUPS = manifest.groups || [];
-  manifest.courses.forEach((b) => { const c = convert(JSON.parse(read('banks/' + b.file)), b.file); w.PP_COURSES.push(Object.assign({}, c.meta, { groups: b.groups || [] })); w.PP_DATA[b.id] = { raw: c.raw, meta: c.meta, patterns: c.patterns }; });
+  const { stubMeta } = require('../../bank-loader.js');
+  const load = (b) => { const c = convert(JSON.parse(read('banks/' + b.file)), b.file); return { raw: c.raw, meta: c.meta, patterns: c.patterns }; };
+  manifest.courses.forEach((b) => {
+    if (opts.lazy && b.id !== opts.lazy) { const meta = stubMeta(b); w.PP_COURSES.push(Object.assign({}, meta, { groups: b.groups || [] })); w.PP_DATA[b.id] = { raw: {}, meta, patterns: [] }; return; } /* progressive start: only one course is loaded */
+    const d = load(b); w.PP_COURSES.push(Object.assign({}, d.meta, { groups: b.groups || [] })); w.PP_DATA[b.id] = d;
+  });
   const ctx = dom.getInternalVMContext();
   new vm.Script(read('version.js'), { filename: 'version.js' }).runInContext(ctx); /* index.html loads version.js first, like a browser */
   for (const file of scripts) new vm.Script(read(file), { filename: file }).runInContext(ctx);
-  return { dom, ev: (code) => vm.runInContext(code, ctx), realCanvas: !!nc };
+  const attach = (id) => { w.__next = load(manifest.courses.find((b) => b.id === id)); vm.runInContext(`PP_ATTACH(${JSON.stringify(id)},__next)`, ctx); };
+  return { dom, ev: (code) => vm.runInContext(code, ctx), realCanvas: !!nc, attach };
 }
 module.exports = { loadApp };

@@ -12,17 +12,25 @@ function hydrate(courseId){
   B.long[c]=(r.l||[]).map((a,i)=>({id:a[6]||`legacy-${courseId}-c${c}-l${i}`,ch:c,en:a[0],ur:a[1],src:a[2]==='c'?'composed':'bank',ex:!!a[3],figure:a[4]||'',figureAlt:a[5]||'',part:a[7]||'',content:(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[a[6]])||(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[i])||{topics:[],exercises:[]}}));}
  B.hasQuestions=B.chapters.some(c=>(B.mcq[c]||[]).length||(B.short[c]||[]).length||(B.long[c]||[]).length);
  B.questionCount=B.chapters.reduce((n,c)=>n+(B.mcq[c]||[]).length+(B.short[c]||[]).length+(B.long[c]||[]).length,0);
+ /* a course whose bank is still downloading: shown in the picker from its summary, selectable once PP_ATTACH replaces it */
+ if(m.loading){B.loading=true;B.hasQuestions=true;B.questionCount=m.questionCount||0;B.chapters=(m.chapterNumbers||[]).slice();}
  return B;
 }
 const BOOKS=Object.fromEntries(PP_COURSES.map(c=>[c.courseId,hydrate(c.courseId)]));
-const OFFICIAL=Object.values(BOOKS).flatMap(b=>b.patterns);
+let OFFICIAL=Object.values(BOOKS).flatMap(b=>b.patterns);
 const DEFAULT_COURSE=PP_COURSES[0]||{courseId:'1-subject',classNo:1,subjectId:'subject'};const DEFAULT_SUBJECT=DEFAULT_COURSE.subjectId;
 const cid=()=>`${state.grade}-${state.sid||DEFAULT_SUBJECT}`;
-const B=()=>BOOKS[cid()]||BOOKS[DEFAULT_COURSE.courseId]||Object.values(BOOKS)[0];
+const ready=b=>b&&!b.loading;
+const B=()=>{const b=BOOKS[cid()];return ready(b)?b:(Object.values(BOOKS).find(ready)||b||BOOKS[DEFAULT_COURSE.courseId]);};
 const isBilingualCourse=()=>B().lang==='bilingual';
 const urduOn=(s=state)=>isBilingualCourse()&&!!(s&&s.showUrdu);
 const offFor=courseId=>OFFICIAL.find(s=>s.courseId===courseId)||null;
-const ALLCH=Array.from(new Set(Object.values(BOOKS).flatMap(b=>b.chapters))).sort((a,b)=>a-b);
+let ALLCH=Array.from(new Set(Object.values(BOOKS).flatMap(b=>b.chapters))).sort((a,b)=>a-b);
+/* progressive loading: the loader hands over each remaining bank here; the stub book is upgraded in place so every reference to it stays valid */
+function PP_ATTACH(id,data){const cur=BOOKS[id];if(!cur)return;PP_DATA[id]=data;const full=hydrate(id);Object.keys(cur).forEach(k=>delete cur[k]);Object.assign(cur,full);
+ OFFICIAL=Object.values(BOOKS).flatMap(b=>b.patterns);ALLCH=Array.from(new Set(Object.values(BOOKS).flatMap(b=>b.chapters))).sort((a,b)=>a-b);
+ if(typeof paintCourseUI==='function')try{paintCourseUI();}catch(e){}}
+window.PP_ATTACH=PP_ATTACH;
 const GRADE_LABELS=Object.fromEntries([...new Set(PP_COURSES.map(c=>c.classNo))].map(g=>[g,PP_COURSES.find(c=>c.classNo===g)?.classLabel||String(g)]));
 const SUBJECT_LABELS=Object.fromEntries([...new Set(PP_COURSES.map(c=>c.subjectId))].map(sid=>[sid,PP_COURSES.find(c=>c.subjectId===sid)?.subject||sid]));
 
@@ -37,7 +45,7 @@ const SCOPES={
  page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu']}
 };
 const ALLSC=Object.keys(SCOPES);
-const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
+const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
  institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,longOverride:null,date:'',sectionVal:'',
@@ -1536,7 +1544,7 @@ function captureConfig(sc){const cfg={};sc.forEach(s=>SCOPES[s].keys.forEach(k=>
 function applyPreset(p){if(!p)return;
  const cBefore=cid();
  p.scopes.forEach(s=>SCOPES[s].keys.forEach(k=>{if(p.cfg[k]!==undefined)state[k]=JSON.parse(JSON.stringify(p.cfg[k]));}));
- if(!BOOKS[cid()]||!B().hasQuestions){state.grade=9;state.sid=DEFAULT_SUBJECT;}
+ if(!BOOKS[cid()]||BOOKS[cid()].loading||!B().hasQuestions){const rb=B();state.grade=rb.grade;state.sid=rb.sid;}
  if(cid()!==cBefore){if(!p.cfg||p.cfg.timeObj===undefined)state.timeObj=0;if(!p.cfg||p.cfg.timeSubj===undefined)state.timeSubj=0;state.klass=B().name;syncSubject(state.grade,state.sid);coursePickerGrade=state.grade;overrides={};sticky={};activeSlot=null;paintCourseUI();}
  state.chapters=(state.chapters||[]).filter(c=>B().chapters.includes(c));
  if(!allSchemes().some(s=>s.id===state.schemeId&&s.courseId===cid()))state.schemeId=(offFor(cid())||{}).id||'';
@@ -1620,7 +1628,7 @@ function recordHistory(){
  histSave([e,...list.filter(x=>histSig(x)!==histSig(e))]);paintHistory();return true;}
 function histRegenerate(id){
  const e=histLoad().find(x=>x.id===id);if(!e)return toast('That history entry is gone.','err');
- const book=BOOKS[e.course];if(!book||!book.hasQuestions)return toast('That course is no longer available.','err');
+ const book=BOOKS[e.course];if(book&&book.loading)return toast('That course is still loading — try again in a moment.','info');if(!book||!book.hasQuestions)return toast('That course is no longer available.','err');
  if(e.scheme&&!allSchemes().some(s=>s.id===e.scheme.id)){customSchemes.push(e.scheme);LS.set('pp.schemes.v7',customSchemes);}
  PPState.patch(JSON.parse(JSON.stringify(e.cfg)));const state=PPState.get();
  const m=e.course.match(/^(\d+)-(.+)$/);state.grade=+m[1];state.sid=m[2];coursePickerGrade=state.grade;
@@ -1662,7 +1670,8 @@ function repaint(){plan=makePlan();built=build();announceBuildNotes();const pg=P
  bindSheet();applyZoom();paintLedger();updatePrint();saveState();}
 function applyZoom(){const z=state.zoom/100;sheet.style.setProperty('--z',`scale(${z})`);
  sheet.style.transform=`scale(${z})`;wrap.style.width=(sheet.offsetWidth*z)+'px';wrap.style.height=(sheet.offsetHeight*z)+'px';positionTools();}
-function fitZoom(){if(stage.clientWidth<50)return;const floor=window.innerWidth<=760?65:40;const z=clamp(Math.floor((stage.clientWidth-40)/sheet.offsetWidth*100),floor,150);
+/* Fit the whole page width into the stage. A phone needs about 40% for an A4 page, so the old 65% floor cut the right-hand (Urdu) column off. */
+function fitZoom(){if(stage.clientWidth<50)return;const pad=window.innerWidth<=760?14:40;const z=clamp(Math.floor((stage.clientWidth-pad)/sheet.offsetWidth*100),25,150);
  state.zoom=z;state.autoFit=true;$('rZm').value=z;$('vZm').textContent=z+'%';applyZoom();}
 const pStyle=document.createElement('style');document.head.appendChild(pStyle);
 function updatePrint(){const pg=PAGES[state.page];pStyle.textContent=`@media print{@page{size:${pg.w}pt ${pg.h}pt;margin:${state.margin}pt;}}`;}
@@ -2103,13 +2112,14 @@ function paintCourseUI(){
  $('gradeCard').querySelectorAll('[data-grade]').forEach(b=>b.classList.toggle('on',+b.dataset.grade===coursePickerGrade));
  const gg=gradeGroups(coursePickerGrade),bar=$('groupBar');if(coursePickerGroup!=='all'&&!gg.some(g=>g.id===coursePickerGroup))coursePickerGroup='all';
  if(bar){bar.classList.toggle('hidden',!gg.length);bar.innerHTML=gg.length?[{id:'all',label:'All subjects'}].concat(gg).map(g=>`<button type="button" class="chip${g.id===coursePickerGroup?' on':''}" data-group="${esc(g.id)}" aria-pressed="${g.id===coursePickerGroup}">${esc(g.label)}</button>`).join(''):'';}
- $('courseGrid').innerHTML=COURSE_SUBJECTS(coursePickerGrade).map(sid=>{const id=`${coursePickerGrade}-${sid}`,b=BOOKS[id],available=!!(b&&b.hasQuestions),active=id===cid();
-  return `<button type="button" data-course="${id}" class="${active?'on':''} ${available?'available':'coming'}" aria-pressed="${active}" ${available?'':'disabled'}><span class="subject-symbol">${SUBJECT_ICON[sid]||sid.slice(0,2).toUpperCase()}</span><span class="subject-info"><b>${SUBJECT_LABELS[sid]}</b><small>${available?b.questionCount+' questions available':'Question bank coming soon'}</small></span><span class="subject-state">${active?'✓ Selected':available?'Open':'Soon'}</span></button>`;
+ $('courseGrid').innerHTML=COURSE_SUBJECTS(coursePickerGrade).map(sid=>{const id=`${coursePickerGrade}-${sid}`,b=BOOKS[id],available=!!(b&&b.hasQuestions),loading=!!(b&&b.loading),active=id===cid();
+  return `<button type="button" data-course="${id}" class="${active?'on':''} ${available?'available':'coming'}${loading?' loading':''}" aria-pressed="${active}" ${available&&!loading?'':'disabled'}><span class="subject-symbol">${SUBJECT_ICON[sid]||sid.slice(0,2).toUpperCase()}</span><span class="subject-info"><b>${SUBJECT_LABELS[sid]}</b><small>${available?b.questionCount+' questions available':'Question bank coming soon'}</small></span><span class="subject-state">${active?'✓ Selected':loading?'Loading…':available?'Open':'Soon'}</span></button>`;
  }).join('');
  const current=BOOKS[cid()];$('selectedCourse').innerHTML=current?`<span class="selected-check">✓</span><span><small>Current paper course</small><b>${esc(current.name)} · ${esc(current.subject)}</b></span>`:'';
 }
 function setCourse(id){
  const b=BOOKS[id];if(!b||!b.hasQuestions){toast('Questions have not been added for this course yet.','info');return;}
+ if(b.loading){toast('This course is still loading — one moment.','info');return;}
  if(id===cid())return;
  const pinChange=preparePinDrop('course',id,[],false);if(pinChange===false)return;
  state.grade=b.grade;state.sid=b.sid;state.klass=b.classLabel;state.subject=b.subject;state.subjectUr=b.subjectUr;
@@ -2327,19 +2337,17 @@ document.querySelectorAll('.qb[data-q]').forEach(b=>b.addEventListener('click',(
 /* ══════════ LONG QUESTIONS IN PART-BASED SCHEMES: the teacher sets printed, attempt, parts and each part's marks ══════════ */
 function renderLongEditor(groupMode,sch){
  const el=$('longGroupEd');if(!el)return;
- const rb=$('lgReset');if(rb){const on=!!(state.longOverride&&state.longOverride.schemeId===baseScheme().id);rb.classList.toggle('hidden',!groupMode);rb.disabled=!on;rb.querySelector('span').textContent=on?'Reset to scheme':'Matches the scheme';}
  el.classList.toggle('hidden',!groupMode);if(!groupMode){el.innerHTML='';return;}
  if(el.contains(document.activeElement))return;
  const o=state.longOverride&&state.longOverride.schemeId===baseScheme().id;
- const stp=(kind,val,min,max,label,extra='',step=1)=>`<div class="stepper"><button type="button" data-lgd="-1" aria-label="Decrease ${label}">−</button><input type="number" class="stepin" data-lg="${kind}" ${extra} min="${min}" max="${max}" step="${step}" inputmode="${step<1?'decimal':'numeric'}" value="${val}" aria-label="${label}"><button type="button" data-lgd="1" aria-label="Increase ${label}">+</button></div>`;
- el.innerHTML=sch.longGroups.map((g,gi)=>{
-  const q0=g.questions[0]||{parts:[]},each=q0.parts.reduce((n,p)=>n+p.marks,0),nm=esc(g.name);
-  return `<div class="lg" data-gi="${gi}"><div class="lab"><span>${nm}</span><b>${g.attempt*each} marks</b></div>
-   <div class="row2"><div class="ctl"><div class="lab"><span>Printed</span></div>${stp('printed',g.questions.length,1,10,nm+' printed')}</div>
-    <div class="ctl"><div class="lab"><span>Attempt</span></div>${stp('attempt',g.attempt,1,g.questions.length,nm+' attempt')}</div></div>
-   <div class="ctl"><div class="lab"><span>Parts per question</span></div>${stp('parts',q0.parts.length,1,4,nm+' parts')}</div>
-   <div class="row2">${q0.parts.map((p,pi)=>`<div class="ctl"><div class="lab"><span>Part (${p.label}) marks</span></div>${stp('marks',p.marks,0.25,1000,nm+' part ('+p.label+') marks','data-pi="'+pi+'"',0.25)}</div>`).join('')}</div>
-   <div class="hint">Each question ${q0.parts.map(p=>p.marks).join(' + ')} = <b>${each}</b> marks · attempt ${g.attempt} of ${g.questions.length} = <b>${g.attempt*each}</b> marks</div></div>`;}).join(''); }
+ el.innerHTML=`<div class="lg-title"><b>Long questions</b><button type="button" class="qb" id="lgReset" ${o?'':'disabled'}>Reset to scheme</button></div>`+sch.longGroups.map((g,gi)=>{
+  const q0=g.questions[0]||{parts:[]},each=q0.parts.reduce((n,p)=>n+p.marks,0);
+  return `<div class="lg" data-gi="${gi}"><div class="lg-name">${esc(g.name)}</div>
+   <div class="lg-row"><label>Printed<input type="number" class="lgin" data-lg="printed" min="1" max="10" step="1" inputmode="numeric" value="${g.questions.length}"></label>
+    <label>Attempt<input type="number" class="lgin" data-lg="attempt" min="1" max="${g.questions.length}" step="1" inputmode="numeric" value="${g.attempt}"></label>
+    <label>Parts<input type="number" class="lgin" data-lg="parts" min="1" max="4" step="1" inputmode="numeric" value="${q0.parts.length}"></label></div>
+   <div class="lg-row">${q0.parts.map((p,pi)=>`<label>Part (${p.label}) marks<input type="number" class="lgin" data-lg="marks" data-pi="${pi}" min="0.25" max="1000" step="0.25" inputmode="decimal" value="${p.marks}"></label>`).join('')}</div>
+   <div class="lg-sum">Each question ${q0.parts.map(p=>p.marks).join(' + ')} = <b>${each}</b> marks · attempt ${g.attempt} of ${g.questions.length} = <b>${g.attempt*each}</b> marks</div></div>`;}).join('');}
 function longEdit(fn){const base=baseScheme();let o=state.longOverride;
  if(!o||o.schemeId!==base.id)o={schemeId:base.id,groups:JSON.parse(JSON.stringify(base.longGroups||[]))};
  fn(o.groups);state.longOverride=o;markDirty();render();}
@@ -2353,8 +2361,7 @@ document.addEventListener('change',e=>{
   else if(kind==='attempt')g.attempt=clamp(Math.round(raw),1,g.questions.length);
   else if(kind==='parts'){const v=clamp(Math.round(raw),1,4);g.questions.forEach(q=>{while(q.parts.length<v){const last=q.parts[q.parts.length-1];q.parts.push({label:String.fromCharCode(97+q.parts.length),marks:last?last.marks:1,chapterRule:{type:'any',chapters:[]}});}q.parts.length=v;});}
   else if(kind==='marks'){const m=Math.min(1000,Math.max(0.25,Math.round(raw*4)/4)),pi=+inp.dataset.pi;g.questions.forEach(q=>{if(q.parts[pi])q.parts[pi].marks=m;});}});});
-document.addEventListener('click',e=>{const sb=e.target.closest&&e.target.closest('#longGroupEd [data-lgd]');if(sb&&!sb.disabled){const inp=sb.parentNode.querySelector('input'),v=(parseFloat(inp.value)||0)+(+sb.dataset.lgd);sb.blur();inp.value=Math.min(+inp.max,Math.max(+inp.min,v));inp.dispatchEvent(new Event('change',{bubbles:true}));return;}})
-document.addEventListener('click',e=>{const rb=e.target.closest&&e.target.closest('#lgReset');if(rb&&!rb.disabled){rb.blur();state.longOverride=null;markDirty();render();}});
+document.addEventListener('click',e=>{if(e.target.id==='lgReset'&&!e.target.disabled){state.longOverride=null;markDirty();render();}});
 /* Counts can be typed or stepped. stepTarget() says what a stepper edits and its limits. */
 const setIn=(id,v)=>{const e=$(id);if(e&&document.activeElement!==e)e.value=v;};
 function stepTarget(st){
@@ -2422,7 +2429,7 @@ function doShuffle(){state.seed=state.seed%99+1;sticky={};
  setTimeout(()=>{repaint();syncUI();},170);setTimeout(()=>sheet.classList.remove('turn'),640);
  toast('Unpinned questions re-drawn — Set V-'+String(state.seed).padStart(2,'0'),'info');}
 /* phone zoom: step the paper preview; the stage scrolls sideways when the paper is wider than the screen */
-function stepZoom(d){state.zoom=clamp(Math.round(state.zoom+d),40,200);state.autoFit=false;$('rZm').value=state.zoom;$('vZm').textContent=state.zoom+'%';applyZoom();}
+function stepZoom(d){state.zoom=clamp(Math.round(state.zoom+d),25,200);state.autoFit=false;$('rZm').value=state.zoom;$('vZm').textContent=state.zoom+'%';applyZoom();}
 $('miniZoomIn').addEventListener('click',()=>stepZoom(+20));$('miniZoomOut').addEventListener('click',()=>stepZoom(-20));
 $('miniZoomFit').addEventListener('click',()=>{state.autoFit=true;fitZoom();});
 $('btnShuffle').addEventListener('click',doShuffle);$('miniShuffle').addEventListener('click',doShuffle);
@@ -2560,8 +2567,8 @@ function bugReport(){
  return{diag,body,url:ISSUES+'/new?title='+encodeURIComponent('Bug report: ')+'&body='+encodeURIComponent(body)};}
 (function(){const a=[$('btnBug'),$('bugLink')].filter(Boolean),upd=e=>{try{e.currentTarget.href=bugReport().url;}catch(x){e.currentTarget.href=ISSUES;}};
  a.forEach(el=>['pointerenter','focus','click','auxclick','contextmenu'].forEach(ev=>el.addEventListener(ev,upd)));
- const cp=$('btnCopyDiag');if(cp)cp.addEventListener('click',async()=>{const r=bugReport();try{await navigator.clipboard.writeText(r.diag);toast('Diagnostics copied','ok');}catch(e){toast('Could not copy — your browser blocked clipboard access.','warn');}});
- const bi=$('buildInfo');if(bi)bi.textContent='Build '+APP_BUILD;})();
+ const ht=$('btnHelpTour');if(ht)ht.addEventListener('click',()=>{const t=$('btnTutorial');if(t)t.click();});const hk=$('btnHelpKeys');if(hk)hk.addEventListener('click',()=>{const k=$('btnKeys');if(k)k.click();});const cp=$('btnCopyDiag');if(cp)cp.addEventListener('click',async()=>{const r=bugReport();try{await navigator.clipboard.writeText(r.diag);toast('Diagnostics copied','ok');}catch(e){toast('Could not copy — your browser blocked clipboard access.','warn');}});
+ const bi=$('buildInfo');const paintBuild=()=>{if(!bi)return;const all=Object.values(BOOKS),done=all.filter(b=>!b.loading).length,sw=!('serviceWorker' in navigator)||!/^https?:$/.test(location.protocol)?'':(navigator.serviceWorker.controller?' · offline copy ready':' · offline copy preparing…');bi.textContent='Build '+APP_BUILD+' · '+(done===all.length?'all '+all.length+' courses loaded':done+' of '+all.length+' courses loaded')+sw;};paintBuild();window.addEventListener('pp-courses-loaded',paintBuild);if('serviceWorker' in navigator)navigator.serviceWorker.addEventListener('controllerchange',paintBuild);if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.ready.then(()=>setTimeout(paintBuild,300));})();
 /* ══════════ BACKUP & RESTORE ══════════
 */
 (function(){
@@ -2628,6 +2635,18 @@ const SHORTCUTS=[
   else if(n){if(tabs){if(n<4)$('tabbar').querySelectorAll('[data-tab]')[n-1].click();else return;}else window.setPane(['course','content','structure','header','layout','edit','library'][n-1]);}else return;
   e.preventDefault();});
 })();
+/* ══════════ LIBRARY DRAWER: presets, history, backup, help and reset live here, not in the Export step ══════════ */
+(function(){const dr=$('libDrawer'),btn=$('btnLibrary');if(!dr||!btn)return;let ret=null;
+ const tabs=[...dr.querySelectorAll('.libtabs button')],panes=[...dr.querySelectorAll('.libpane')];
+ const show=name=>{tabs.forEach(t=>t.setAttribute('aria-selected',String(t.dataset.lib===name)));panes.forEach(p=>p.classList.toggle('hidden',p.dataset.lib!==name));try{sessionStorage.setItem('pp.lib.tab',name);}catch(e){}};
+ const last=()=>{try{return sessionStorage.getItem('pp.lib.tab');}catch(e){return null;}};
+ const open=name=>{ret=document.activeElement;if($('drawer').classList.contains('on'))closeDrawer();dr.inert=false;dr.classList.add('on');$('scrim').classList.add('on');show(name||last()||'presets');setTimeout(()=>$('libClose').focus(),60);};
+ const close=()=>{if(!dr.classList.contains('on'))return;dr.classList.remove('on');dr.inert=true;if(!$('drawer').classList.contains('on'))$('scrim').classList.remove('on');if(ret&&ret.focus&&document.contains(ret))ret.focus();ret=null;};
+ btn.addEventListener('click',()=>dr.classList.contains('on')?close():open());
+ $('libClose').addEventListener('click',close);$('scrim').addEventListener('click',close);
+ tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.lib)));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('on')){e.preventDefault();close();}});
+ window.openLibrary=open;window.closeLibrary=close;})();
 /* Single-key shortcuts are ignored while a field has focus. Hand focus back when the user clicks elsewhere, picks from a dropdown or presses Esc. */
 (function(){const isField=a=>a&&/^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName);
  document.addEventListener('pointerdown',e=>{const a=document.activeElement;if(isField(a)&&!(e.target.closest&&e.target.closest('input,select,textarea,label,button,summary')))a.blur();},true);
@@ -2666,10 +2685,10 @@ if(saved&&typeof saved==='object'){
  state.timeObj=Number.isFinite(+state.timeObj)?clamp(Math.round(+state.timeObj),0,600):0;state.timeSubj=Number.isFinite(+state.timeSubj)?clamp(Math.round(+state.timeSubj),0,600):0;
  state.sheetMode=state.sheetMode==='two'?'two':'single';state.versions=[1,2,3,4].includes(+state.versions)?+state.versions:1;state.longOverride=state.longOverride&&Array.isArray(state.longOverride.groups)&&state.longOverride.schemeId?state.longOverride:null;
  if(!state.sid)state.sid=DEFAULT_SUBJECT;
- if(!BOOKS[cid()]){state.grade=DEFAULT_COURSE.classNo||9;state.sid=DEFAULT_SUBJECT;}
+ if(!BOOKS[cid()]||BOOKS[cid()].loading){const rb=Object.values(BOOKS).find(ready)||BOOKS[DEFAULT_COURSE.courseId];state.grade=rb.grade;state.sid=rb.sid;}
  state.chapters=(state.chapters||[]).filter(c=>B().chapters.includes(c));
  state.longPick=state.longPick||{};
- for(const course in state.questionTags||{}){const book=BOOKS[course];if(!book)continue;const tags=state.questionTags[course]||{},migrated={};for(const oldId in tags){const m=oldId.match(/-c(\d+)-(m|s|l)(\d+)$/);if(!m){migrated[oldId]=tags[oldId];continue;}const ch=+m[1],type={m:'mcq',s:'short',l:'long'}[m[2]],q=(book[type][ch]||[])[+m[3]];if(q)migrated[q.id]=tags[oldId];}state.questionTags[course]=migrated;}
+ for(const course in state.questionTags||{}){const book=BOOKS[course];if(!book||book.loading)continue;const tags=state.questionTags[course]||{},migrated={};for(const oldId in tags){const m=oldId.match(/-c(\d+)-(m|s|l)(\d+)$/);if(!m){migrated[oldId]=tags[oldId];continue;}const ch=+m[1],type={m:'mcq',s:'short',l:'long'}[m[2]],q=(book[type][ch]||[])[+m[3]];if(q)migrated[q.id]=tags[oldId];}state.questionTags[course]=migrated;}
 }
 if(!allSchemes().some(s=>s.id===state.schemeId&&s.courseId===cid()))state.schemeId=(offFor(cid())||{}).id||'';
 coursePickerGrade=state.grade;buildCourseUI();
@@ -2682,14 +2701,14 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
 /* v36 professional onboarding: anchored feature tour with a clear, unblurred spotlight. */
 (()=>{
  const tour=[
-  {welcome:true,feature:'Welcome',title:'Welcome to Paper Press',body:'Build a board-pattern question paper in a few minutes. This short tour shows the seven steps, and you can leave it at any time.'},
+  {welcome:true,feature:'Welcome',title:'Welcome to Paper Press',body:'Build a board-pattern question paper in a few minutes. This short tour shows the seven steps, and you can leave it at any time. Your courses finish loading in the background, so you can start right away.'},
   {feature:'Course',title:'Choose the class and subject',body:'Pick the grade, then the subject. The question bank and the ALP syllabus change with it.',target:'#selectedCourse',pane:'course'},
   {feature:'Chapters',title:'Pick chapters or topics',body:'Tick the chapters to draw questions from. Open a chapter to narrow it to specific topics. With ALP on, deleted topics are locked for you.',target:'[aria-label="Quick chapter selection"]',pane:'content'},
-  {feature:'Marks',title:'Set the paper structure',body:'Choose the sections, the number of questions, their marks and the pairing scheme. The paper updates as you change them.',target:'#grpSections',pane:'structure'},
+  {feature:'Marks',title:'Set the paper structure',body:'Type how many questions you want and the marks for each, any value you like. For part-based long questions you can also set the parts and the marks of part (a), (b) and so on.',target:'#grpSections',pane:'structure'},
   {feature:'Header',title:'Add your school details',body:'Enter the institute, test title, class, date and time, then choose a header style that suits your paper.',target:'#iTitle',pane:'header'},
   {feature:'Layout',title:'Choose fonts and the look',body:'Pick the English and Urdu fonts from the lists, start from a quick look, then fine-tune sizes and spacing.',target:'#fontCard',pane:'layout'},
   {feature:'Review',title:'Review the questions',body:'Pin the questions you want to keep, swap any single question, or shuffle for a fresh draw. Pinned questions stay in place.',target:'#pinN',pane:'edit'},
-  {feature:'Export',title:'Check and download',body:'Fix any warnings, then save as Word or print to PDF. You can also download several versions (Sets A to D) in one file.',target:'#grpExportActions',pane:'library'}
+  {feature:'Export',title:'Check and download',body:'Fix any warnings, then save as Word or print to PDF. You can also download several versions (Sets A to D) in one file. Presets, history and backups are in the Library, in the top bar.',target:'#grpExportActions',pane:'library'}
  ];
  const completionKey='pp.tutorial.v5';
  let at=0,overlay=null,target=null,previousFocus=null,layoutQueued=false;
@@ -2812,4 +2831,8 @@ esLoad();esWire();esPaint();
 /* Offline support: sw.js?v=<build> gives each release its own cache names. Needs https or localhost; failures are harmless. */
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){const hadController=!!navigator.serviceWorker.controller;let announced=false;
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadController||announced)return;announced=true;toast('Paper Press was updated to '+APP_BUILD.split(' ')[0]+'. Reload to use it.','ok',{label:'Reload',fn:()=>location.reload()});});
- window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(APP_BUILD.split(' ')[0])).catch(e=>console.warn('Service worker not registered:',e&&e.message));});}
+ /* The app script is loaded after the page's own load event, so waiting for 'load' would never fire. Register straight away when the page has already loaded. */
+ /* The offline copy is made only after the other courses have finished loading, so the two never compete for bandwidth. */
+ let swDone=false;const registerSW=()=>{if(swDone)return;swDone=true;navigator.serviceWorker.register('sw.js?v='+encodeURIComponent(APP_BUILD.split(' ')[0])).catch(e=>console.warn('Service worker not registered:',e&&e.message));};
+ const whenIdle=()=>{if(window.PP_ALL_LOADED||!(window.PP_PENDING&&window.PP_PENDING.length))setTimeout(registerSW,400);else{window.addEventListener('pp-courses-loaded',()=>setTimeout(registerSW,600),{once:true});setTimeout(registerSW,30000);}};
+ if(document.readyState==='complete')whenIdle();else window.addEventListener('load',whenIdle);}

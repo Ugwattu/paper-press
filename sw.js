@@ -7,13 +7,28 @@ const BUILD = new URL(self.location.href).searchParams.get('v') || 'dev';
 const SHELL_CACHE = 'pp-shell-' + BUILD, BANK_CACHE = 'pp-banks-' + BUILD;
 const url = (p) => new URL(p, self.registration.scope).href;
 
+/* The page requests banks and the app bundle as <file>?v=<version>. Using the same URL here lets the browser reuse what it just downloaded
+   (a quick revalidation) instead of fetching ~19 MB a second time. Entries are stored under the plain URL. */
+const VER = BUILD.replace(/^v/, '');
+const withV = (p) => (/^banks\/|^app\.bundle\.js$/.test(p) ? p + '?v=' + encodeURIComponent(VER) : p);
+async function precacheOne(cache, p) {
+  const fresh = /^(version\.js|precache\.json)$/.test(p);
+  const res = await fetch(new Request(url(withV(p)), { cache: fresh ? 'reload' : 'no-cache' }));
+  if (!res.ok) throw new Error(p + ' ' + res.status);
+  await cache.put(new Request(url(p)), res);
+}
+async function pool(items, size, fn) {
+  const queue = items.slice(), run = async () => { while (queue.length) await fn(queue.shift()); };
+  await Promise.all(Array.from({ length: size }, run));
+}
+
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const res = await fetch(url('precache.json'), { cache: 'reload' });
     if (!res.ok) throw new Error('precache.json unavailable');
     const list = await res.json();
     const shell = await caches.open(SHELL_CACHE), banks = await caches.open(BANK_CACHE);
-    await Promise.all([shell.addAll([...list.shell, ...list.assets].map((p) => new Request(url(p), { cache: 'reload' }))), banks.addAll(list.banks.map((p) => new Request(url(p), { cache: 'reload' })))]);
+    await pool([...list.shell, ...list.assets].map((p) => [shell, p]).concat(list.banks.map((p) => [banks, p])), 6, ([cache, p]) => precacheOne(cache, p));
     await self.skipWaiting();
   })());
 });

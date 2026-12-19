@@ -20,6 +20,7 @@ check('precache lists version.js and carries the same version', () => { const p 
 check('service worker asks the network first for version.js and precache.json', () => { const s = read('sw.js'); assert(/version\\\.js\|precache\\\.json/.test(s) && s.includes('networkFirst')); });
 check('page registers the worker with the version from version.js and offers a reload after an update', () => { const r = read('dev/src/app/app-runtime.js'); assert(r.includes("register('sw.js?v='+encodeURIComponent(APP_BUILD") && r.includes("label:'Reload'")); });
 check('the running app shows exactly what version.js says', () => assert(ev('APP_BUILD') === 'v' + ver[1] + ' · ' + dt[1], ev('APP_BUILD')));
+check('the service worker is registered even though the app script loads after the page load event', () => { const r = read('dev/src/app/app-runtime.js'); assert(r.includes("document.readyState==='complete'") && r.includes('registerSW'), 'registration still waits only for the load event'); });
 check('APP_BUILD is built from PP_VERSION', () => assert(read('dev/src/app/app-runtime.js').includes("'v'+PP_VERSION.version+' · '+PP_VERSION.date")));
 
 /* --- keyboard --- */
@@ -72,5 +73,15 @@ check('guided tour: welcome screen, then seven steps that each highlight a real 
 });
 check('toasts are hidden while the tour is open', () => { d.getElementById('btnTutorial').click(); assert(d.body.classList.contains('tour-on')); d.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true })); assert(!d.body.classList.contains('tour-on')); });
 check('Escape ends the tour', () => { d.getElementById('btnTutorial').click(); d.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true })); assert(!d.querySelector('.tour-backdrop')); });
+
+check('Help panel can replay the tour and open the shortcut list', () => {
+  assert(d.getElementById('btnHelpTour') && d.getElementById('btnHelpKeys'), 'help buttons missing');
+  d.getElementById('btnHelpTour').click(); assert(d.querySelector('.tour-card.welcome'), 'tour did not start from Help'); d.dispatchEvent(new w.KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }));
+});
+check('build line reports the course loading status', () => { const t = d.getElementById('buildInfo').textContent; assert(/Build v\d+\.\d+\.\d+/.test(t) && /courses loaded/.test(t), t); });
+check('tour and hints describe typed counts and marks', () => {
+  const r = read('dev/src/app/app-runtime.js'), h = read('index.html');
+  assert(/Type how many questions you want and the marks for each/.test(r), 'tour Marks step is outdated'); assert(/Type a number, or use/.test(h), 'Marks hint missing');
+});
 
 setTimeout(() => { total++; if (menuPending && menuPending.open) { failed++; console.error('FAIL More tools menu stays open after choosing an item'); } console.log(`${total - failed}/${total} v50.5 app-audit checks passed`); process.exit(failed ? 1 : 0); }, 50);

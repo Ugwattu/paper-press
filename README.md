@@ -15,8 +15,8 @@ Paper Press is a free, offline-capable web app for teachers. Choose a class, sub
 - **You set the numbers** — type how many MCQs, short and long questions you want, and enter marks of any size per question (not just a fixed list). For part-based long questions you also set how many are printed and attempted, how many parts, and the marks of part (a), (b) and so on; totals and the Word file follow.
 - **Word, print and PDF** — a clean `.docx` with header, student fields, OMR sheet and answer key; print or save as PDF from the browser.
 - **Paper versions A–D** — the same questions and marks with a different order of MCQs and options, and a key for every set, in one file.
-- **Works offline** — after the first visit the whole site loads from the browser cache, like an installed app.
-- **Phone friendly** — build a paper from a phone; a guided tour helps first-time users.
+- **Starts fast, works offline** — the app opens as soon as your course is loaded (about 0.4 MB) and the other 19 courses arrive in the background; after the first visit everything loads from the browser cache like an installed app.
+- **Phone friendly** — build a paper from a phone; the preview fits the screen width, and a guided tour helps first-time users.
 
 ## Screenshots
 
@@ -25,7 +25,7 @@ Paper Press is a free, offline-capable web app for teachers. Choose a class, sub
 | ![Welcome tour](dev/docs/screenshots/01-welcome.png)<br>**Guided tour for first-time visitors** | ![Marks and pairing scheme](dev/docs/screenshots/03-marks.png)<br>**Type your own question counts and marks** |
 | ![Fonts and layout](dev/docs/screenshots/04-layout.png)<br>**Fonts, quick looks and layout** | ![Export](dev/docs/screenshots/05-export.png)<br>**Export, readiness checks and paper versions** |
 
-<p align="center"><img src="dev/docs/screenshots/06-phone-chapters.png" alt="Chapter selection on a phone" width="230"> &nbsp; <img src="dev/docs/screenshots/07-phone-paper.png" alt="Paper preview on a phone" width="230"></p>
+<p align="center"><img src="dev/docs/screenshots/08-library.png" alt="Library drawer: presets, history, backup and help" width="300"> &nbsp; <img src="dev/docs/screenshots/06-phone-chapters.png" alt="Chapter selection on a phone" width="230"> &nbsp; <img src="dev/docs/screenshots/07-phone-paper.png" alt="Paper preview on a phone" width="230"></p>
 
 ## How it works
 
@@ -36,6 +36,8 @@ Paper Press is a free, offline-capable web app for teachers. Choose a class, sub
 5. **Layout** — pick English and Urdu fonts and a paper look.
 6. **Review** — pin, swap or shuffle questions.
 7. **Export** — fix any warnings, then save as Word or print.
+
+Presets, paper history, backup/restore, help and reset live in the **Library** (top bar), not in the steps.
 
 Keyboard shortcuts: **1–7** switch steps, **S** shuffles, **K** toggles the answer key, **G** starts the tour, **?** lists them all.
 
@@ -71,7 +73,7 @@ python -m http.server 8000      # then open http://localhost:8000/
 The version number lives in one small file, **`version.js`**:
 
 ```js
-self.PP_VERSION = { "version": "50.5.0", "date": "2026-12-12" };
+self.PP_VERSION = { "version": "50.6.0", "date": "2026-12-17" };
 ```
 
 Edit the two values, save, and upload. No commands are needed. Every browser that has the site cached notices the new number on its next online visit, downloads the whole site again and shows "Updated — Reload". Raise the third number for small fixes and the middle number for new features or question-bank changes. If you add or remove files, run `npm run build` once to refresh the offline file list (`precache.json`).
@@ -91,7 +93,7 @@ Edit the two values, save, and upload. No commands are needed. Every browser tha
 
 ```sh
 npm install                 # once
-npm run build               # rebuild app.bundle.js and precache.json from dev/src
+npm run build               # refresh manifest summaries, rebuild app.bundle.js and precache.json from dev/src
 npm test                    # validate the banks and run the regression suite
 npm run audit:layout        # real-browser spacing/overlap audit (needs: npx playwright install chromium)
 npm run e2e                 # Playwright browser tests

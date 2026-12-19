@@ -1,5 +1,7 @@
 # Question banks: authoring guide
 
+> After editing any bank, run `npm run build`. It refreshes the small per-course summaries in `banks/manifest.json` that let the app start with one course and load the rest in the background (a test fails if a summary is stale).
+
 How to add or edit a course bank (moved out of the README). All paths are relative to the repository root.
 
 ## Editing a course bank

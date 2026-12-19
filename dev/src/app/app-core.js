@@ -11,17 +11,25 @@ function hydrate(courseId){
   B.long[c]=(r.l||[]).map((a,i)=>({id:a[6]||`legacy-${courseId}-c${c}-l${i}`,ch:c,en:a[0],ur:a[1],src:a[2]==='c'?'composed':'bank',ex:!!a[3],figure:a[4]||'',figureAlt:a[5]||'',part:a[7]||'',content:(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[a[6]])||(B.questionContent[c]&&B.questionContent[c].long&&B.questionContent[c].long[i])||{topics:[],exercises:[]}}));}
  B.hasQuestions=B.chapters.some(c=>(B.mcq[c]||[]).length||(B.short[c]||[]).length||(B.long[c]||[]).length);
  B.questionCount=B.chapters.reduce((n,c)=>n+(B.mcq[c]||[]).length+(B.short[c]||[]).length+(B.long[c]||[]).length,0);
+ /* a course whose bank is still downloading: shown in the picker from its summary, selectable once PP_ATTACH replaces it */
+ if(m.loading){B.loading=true;B.hasQuestions=true;B.questionCount=m.questionCount||0;B.chapters=(m.chapterNumbers||[]).slice();}
  return B;
 }
 const BOOKS=Object.fromEntries(PP_COURSES.map(c=>[c.courseId,hydrate(c.courseId)]));
-const OFFICIAL=Object.values(BOOKS).flatMap(b=>b.patterns);
+let OFFICIAL=Object.values(BOOKS).flatMap(b=>b.patterns);
 const DEFAULT_COURSE=PP_COURSES[0]||{courseId:'1-subject',classNo:1,subjectId:'subject'};const DEFAULT_SUBJECT=DEFAULT_COURSE.subjectId;
 const cid=()=>`${state.grade}-${state.sid||DEFAULT_SUBJECT}`;
-const B=()=>BOOKS[cid()]||BOOKS[DEFAULT_COURSE.courseId]||Object.values(BOOKS)[0];
+const ready=b=>b&&!b.loading;
+const B=()=>{const b=BOOKS[cid()];return ready(b)?b:(Object.values(BOOKS).find(ready)||b||BOOKS[DEFAULT_COURSE.courseId]);};
 const isBilingualCourse=()=>B().lang==='bilingual';
 const urduOn=(s=state)=>isBilingualCourse()&&!!(s&&s.showUrdu);
 const offFor=courseId=>OFFICIAL.find(s=>s.courseId===courseId)||null;
-const ALLCH=Array.from(new Set(Object.values(BOOKS).flatMap(b=>b.chapters))).sort((a,b)=>a-b);
+let ALLCH=Array.from(new Set(Object.values(BOOKS).flatMap(b=>b.chapters))).sort((a,b)=>a-b);
+/* progressive loading: the loader hands over each remaining bank here; the stub book is upgraded in place so every reference to it stays valid */
+function PP_ATTACH(id,data){const cur=BOOKS[id];if(!cur)return;PP_DATA[id]=data;const full=hydrate(id);Object.keys(cur).forEach(k=>delete cur[k]);Object.assign(cur,full);
+ OFFICIAL=Object.values(BOOKS).flatMap(b=>b.patterns);ALLCH=Array.from(new Set(Object.values(BOOKS).flatMap(b=>b.chapters))).sort((a,b)=>a-b);
+ if(typeof paintCourseUI==='function')try{paintCourseUI();}catch(e){}}
+window.PP_ATTACH=PP_ATTACH;
 const GRADE_LABELS=Object.fromEntries([...new Set(PP_COURSES.map(c=>c.classNo))].map(g=>[g,PP_COURSES.find(c=>c.classNo===g)?.classLabel||String(g)]));
 const SUBJECT_LABELS=Object.fromEntries([...new Set(PP_COURSES.map(c=>c.subjectId))].map(sid=>[sid,PP_COURSES.find(c=>c.subjectId===sid)?.subject||sid]));
 
@@ -36,7 +44,7 @@ const SCOPES={
  page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu']}
 };
 const ALLSC=Object.keys(SCOPES);
-const FIRST_BOOK=Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
+const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
  institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,longOverride:null,date:'',sectionVal:'',
