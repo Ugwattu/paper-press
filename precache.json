@@ -1,5 +1,5 @@
 {
- "build": "v50.6.0",
+ "build": "v50.6.1",
  "shell": [
   "./",
   "index.html",
