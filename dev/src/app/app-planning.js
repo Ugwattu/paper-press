@@ -134,6 +134,7 @@ function normRepeatKey(q){
  const fig=q.figure?('|fig:'+String(q.figure).trim().toLowerCase()):'';
  return s.length>=12?(s+fig):'';
 }
+function answerLineCount(marks){const m=Math.max(0.5,Number(marks)||1);return clamp(Math.ceil(m*1.5),2,24);}
 function findPaperRepeats(b){
  b=b||built;if(!b)return[];
  const entries=[];
@@ -233,13 +234,13 @@ function infoSpec(s){
 let _mc=null;
 function textPt(txt,bold,pt,font){try{_mc=_mc||document.createElement('canvas').getContext('2d');_mc.font=`${bold?'bold ':''}${pt}pt \"${font}\",serif`;return _mc.measureText(txt).width*0.75;}catch(e){return 0;}}
 /* share of the table width (in %) the English instruction needs to stay on one line: text + cell padding + a little safety */
-function fitSplit(s,txt){const need=textPt(txt,s.bInstr,s.enSize,s.enFont)+2*(s.pad+1.5)+9,pct=Math.ceil(need/(PAGES[s.page].w-2*s.margin)*100);return clamp(pct||58,45,76);}
+function fitSplit(s,txt){const avail=s._cwPt||(PAGES[s.page].w-2*s.margin),need=textPt(txt,s.bInstr,s.enSize,s.enFont)+2*(s.pad+1.5)+9,pct=Math.ceil(need/avail*100);return clamp(pct||58,45,76);}
 function plainQ(t){return String(t||'').replace(/\$/g,'').replace(/\\[a-zA-Z]+/g,'x').replace(/[{}]/g,'');}
 /* Auto-fit for one question row: share of the table (in %) where the English cell ends and the Urdu cell begins,
    so both sides stay on as few lines as possible. Falls back to the fixed split when text cannot be measured. */
 function rowFit(s,en,ur,nw,R,def){
  if(!s.qAuto)return def;
- const W=PAGES[s.page].w-2*s.margin,pad=2*(s.pad+1.5)+6,mid=R-nw;
+ const W=s._cwPt||(PAGES[s.page].w-2*s.margin),pad=2*(s.pad+1.5)+6,mid=R-nw;
  const wid=(t,f,sz)=>Math.max(0,...plainQ(t).split('\n').map(l=>textPt(l,false,sz,f)));
  const a=wid(en,s.enFont,s.enSize),b=wid(ur,s.urFont,s.urSize);
  if(!a||!b)return def;

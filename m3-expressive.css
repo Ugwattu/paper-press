@@ -1,0 +1,1322 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   Paper Press — Material Design 3 Expressive (High-Contrast Edition)
+   Professional M3 Expressive design system with WCAG AA/AAA contrast in
+   both Light and Dark modes, crisp tonal surface separation, subtle
+   hairline boundaries, expressive shape scale with tactile morphing,
+   spring motion physics, and print-authentic paper.css preservation.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ── M3 Expressive Tonal Palette (Light) — Royal Cobalt / Slate ── */
+  --md-sys-color-primary: #2850D6;
+  --md-sys-color-primary-hover: #1E3FB3;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-container: #DCE5FF;
+  --md-sys-color-on-primary-container: #0C2366;
+
+  --md-sys-color-secondary: #435068;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #DCE4F5;
+  --md-sys-color-on-secondary-container: #132038;
+
+  --md-sys-color-tertiary: #8E2B66;
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: #FCE4F2;
+  --md-sys-color-on-tertiary-container: #42082B;
+
+  --md-sys-color-success: #047857;
+  --md-sys-color-on-success: #FFFFFF;
+  --md-sys-color-success-container: #D1FAE5;
+  --md-sys-color-on-success-container: #023E2D;
+
+  --md-sys-color-warning: #B45309;
+  --md-sys-color-warning-container: #FEF3C7;
+  --md-sys-color-on-warning-container: #451A03;
+
+  --md-sys-color-error: #BE123C;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #FFE4E6;
+  --md-sys-color-on-error-container: #4C0519;
+
+  /* 5-tier Tonal Surface Hierarchy (Distinct & Crisp) */
+  --md-sys-color-surface: #F4F6FB;
+  --md-sys-color-surface-container-lowest: #FFFFFF;
+  --md-sys-color-surface-container-low: #F3F5FA;
+  --md-sys-color-surface-container: #EAEFF7;
+  --md-sys-color-surface-container-high: #E2E8F2;
+  --md-sys-color-surface-container-highest: #D7DFED;
+
+  /* Crisp Ink & Outline Roles */
+  --md-sys-color-on-surface: #0F172A;
+  --md-sys-color-on-surface-variant: #334155;
+  --md-sys-color-outline: #64748B;
+  --md-sys-color-outline-variant: #CFD7E6;
+  --md-sys-color-input-border: #B5C1D6;
+
+  --md-sys-color-inverse-surface: #1E2534;
+  --md-sys-color-inverse-on-surface: #F1F5F9;
+  --md-sys-color-scrim: rgba(15, 23, 42, 0.48);
+
+  /* ── M3 Expressive Shape Scale ── */
+  --md-sys-shape-sm: 10px;
+  --md-sys-shape-md: 12px;
+  --md-sys-shape-lg: 16px;
+  --md-sys-shape-xl: 20px;
+  --md-sys-shape-2xl: 26px;
+  --md-sys-shape-full: 9999px;
+
+  /* ── M3 Expressive Spring Motion Physics ── */
+  --md-sys-motion-spatial: cubic-bezier(0.38, 1.2, 0.22, 1);
+  --md-sys-motion-effects: cubic-bezier(0.31, 0.94, 0.34, 1);
+  --md-sys-dur-fast: 150ms;
+  --md-sys-dur-med: 240ms;
+
+  /* ── Clean Elevation Shadows ── */
+  --md-sys-elev-1: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --md-sys-elev-2: 0 2px 6px rgba(15, 23, 42, 0.08), 0 6px 16px rgba(15, 23, 42, 0.06);
+  --md-sys-elev-3: 0 6px 18px rgba(15, 23, 42, 0.14), 0 16px 40px rgba(15, 23, 42, 0.12);
+
+  /* ── Map Legacy Paper Press Tokens ── */
+  --bg: var(--md-sys-color-surface-container);
+  --surface: var(--md-sys-color-surface-container-lowest);
+  --surface2: var(--md-sys-color-surface-container-low);
+  --surface3: var(--md-sys-color-surface-container-high);
+  --border: var(--md-sys-color-outline-variant);
+  --border2: var(--md-sys-color-input-border);
+  --text: var(--md-sys-color-on-surface);
+  --text2: var(--md-sys-color-on-surface-variant);
+  --text3: #475569;
+  --text4: #64748B;
+
+  --accent: var(--md-sys-color-primary);
+  --accent2: var(--md-sys-color-primary-hover);
+  --accent-solid: #2850D6;
+  --accent-solid-hover: #1E3FB3;
+  --on-accent-solid: #FFFFFF;
+  --accent-weak: var(--md-sys-color-primary-container);
+  --primary-fill: var(--accent-solid);
+
+  --obj: var(--md-sys-color-warning);
+  --short: var(--md-sys-color-success);
+  --long: #5B3FC4;
+  --ok: var(--md-sys-color-success);
+  --ok-solid: #047857;
+  --danger: var(--md-sys-color-error);
+  --pink: var(--md-sys-color-tertiary);
+  --shadow: var(--md-sys-elev-3);
+
+  --top: 60px;
+  --nav: 86px;
+  --panel: 396px;
+}
+
+html[data-theme="dark"] {
+  /* ── M3 Expressive Tonal Palette (Dark) — High-Contrast Slate/Cobalt ── */
+  --md-sys-color-primary: #8AB4FF;
+  --md-sys-color-primary-hover: #A8C7FF;
+  --md-sys-color-on-primary: #06215E;
+  --md-sys-color-primary-container: #1E3469;
+  --md-sys-color-on-primary-container: #DCE7FF;
+
+  --md-sys-color-secondary: #B9C7DF;
+  --md-sys-color-on-secondary: #1E2C43;
+  --md-sys-color-secondary-container: #26334B;
+  --md-sys-color-on-secondary-container: #E0E8F8;
+
+  --md-sys-color-tertiary: #F9A8D4;
+  --md-sys-color-on-tertiary: #4C0C31;
+  --md-sys-color-tertiary-container: #53203E;
+  --md-sys-color-on-tertiary-container: #FCE7F3;
+
+  --md-sys-color-success: #4ADE9E;
+  --md-sys-color-on-success: #003824;
+  --md-sys-color-success-container: #0D4433;
+  --md-sys-color-on-success-container: #C6F6E2;
+
+  --md-sys-color-warning: #FBBF24;
+  --md-sys-color-warning-container: #4A3208;
+  --md-sys-color-on-warning-container: #FEF0C7;
+
+  --md-sys-color-error: #FDA4AF;
+  --md-sys-color-on-error: #4C0519;
+  --md-sys-color-error-container: #5C1829;
+  --md-sys-color-on-error-container: #FFE4E6;
+
+  /* Dark 5-tier Tonal Surface Hierarchy */
+  --md-sys-color-surface: #0D1117;
+  --md-sys-color-surface-container-lowest: #1A2130;
+  --md-sys-color-surface-container-low: #141A26;
+  --md-sys-color-surface-container: #10151F;
+  --md-sys-color-surface-container-high: #222B3D;
+  --md-sys-color-surface-container-highest: #2C374E;
+
+  --md-sys-color-on-surface: #F1F5F9;
+  --md-sys-color-on-surface-variant: #CBD5E1;
+  --md-sys-color-outline: #7C8CA8;
+  --md-sys-color-outline-variant: #2D374B;
+  --md-sys-color-input-border: #3D4A64;
+
+  --md-sys-color-inverse-surface: #E2E8F0;
+  --md-sys-color-inverse-on-surface: #141A26;
+  --md-sys-color-scrim: rgba(0, 0, 0, 0.65);
+
+  --md-sys-elev-1: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --md-sys-elev-2: 0 4px 14px rgba(0, 0, 0, 0.45);
+  --md-sys-elev-3: 0 10px 30px rgba(0, 0, 0, 0.6);
+
+  --bg: var(--md-sys-color-surface);
+  --surface: var(--md-sys-color-surface-container-lowest);
+  --surface2: var(--md-sys-color-surface-container-low);
+  --surface3: var(--md-sys-color-surface-container-high);
+  --border: var(--md-sys-color-outline-variant);
+  --border2: var(--md-sys-color-input-border);
+  --text: var(--md-sys-color-on-surface);
+  --text2: var(--md-sys-color-on-surface-variant);
+  --text3: #94A3B8;
+  --text4: #7C8CA8;
+
+  /* Solid button fills stay deep blue so white text is ALWAYS 5.1:1+ contrast! */
+  --accent-solid: #2E56D6;
+  --accent-solid-hover: #3D66E8;
+  --on-accent-solid: #FFFFFF;
+  --primary-fill: var(--accent-solid);
+  --ok-solid: #047857;
+  --long: #B39DFF;
+}
+
+/* ── Global Typography & Base ── */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: -0.004em;
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--md-sys-color-primary);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--md-sys-color-outline) 50%, transparent);
+  border-radius: var(--md-sys-shape-full);
+  border: 2.5px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: color-mix(in srgb, var(--md-sys-color-outline) 78%, transparent);
+  background-clip: content-box;
+}
+
+/* ── Universal Fix: ALL solid primary/ok buttons use --accent-solid + #FFFFFF ──
+   Guarantees >= 5.1:1 contrast in BOTH Light and Dark themes! */
+.ibtn.pri,
+.qb.grn,
+.act.sav,
+.pcard .pab.go,
+.dfoot .pri,
+.sheet-tabs button.on,
+.nav button.on b,
+.stepnav .qb.pri,
+.stepnav-sticky .qb.pri,
+.pick-topics.has,
+.es-go,
+.dlg-mode button.on,
+.tour-next,
+.tour-logo,
+.step-num,
+.tabbar .sv,
+.qtools button:hover,
+.pcard .pchk.on,
+.pcard.sel .pchk,
+.pick-row.on .pick-box {
+  background: var(--accent-solid);
+  border-color: var(--accent-solid);
+  color: var(--on-accent-solid);
+}
+.ibtn.pri:hover:not([disabled]),
+.qb.grn:hover:not([disabled]),
+.act.sav:hover:not([disabled]),
+.pcard .pab.go:hover:not([disabled]),
+.dfoot .pri:hover:not([disabled]),
+.stepnav .qb.pri:hover:not([disabled]),
+.stepnav-sticky .qb.pri:hover:not([disabled]),
+.es-go:hover:not([disabled]),
+.tour-next:hover:not([disabled]) {
+  background: var(--accent-solid-hover);
+  border-color: var(--accent-solid-hover);
+  color: var(--on-accent-solid);
+}
+.nav-export {
+  background: var(--accent-solid) !important;
+  color: var(--on-accent-solid) !important;
+  border-color: transparent !important;
+  box-shadow: var(--md-sys-elev-1);
+}
+.nav-export:hover {
+  background: var(--accent-solid-hover) !important;
+  color: var(--on-accent-solid) !important;
+}
+.nav-export .step-idx,
+.nav-export svg,
+.nav-export span {
+  color: var(--on-accent-solid) !important;
+  opacity: 0.96;
+}
+.act.exp {
+  background: var(--ok-solid);
+  border-color: var(--ok-solid);
+  color: #FFFFFF;
+}
+.act.exp:hover:not([disabled]) {
+  background: #065F46;
+  border-color: #065F46;
+  color: #FFFFFF;
+}
+
+/* ── Top App Bar ── */
+.topbar {
+  height: var(--top);
+  padding: 0 14px;
+  gap: 8px;
+  background: var(--md-sys-color-surface-container-low);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.brand { gap: 11px; margin-right: 4px; }
+.sigil {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--accent-solid);
+  box-shadow: var(--md-sys-elev-1);
+  overflow: hidden;
+  transition: border-radius var(--md-sys-dur-med) var(--md-sys-motion-spatial),
+              transform var(--md-sys-dur-med) var(--md-sys-motion-spatial);
+}
+.sigil svg { width: 36px; height: 36px; display: block; }
+.brand:hover .sigil { border-radius: 50%; transform: scale(1.05); }
+
+.brand h1 {
+  font-size: 16.5px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--md-sys-color-on-surface);
+}
+.brand h1 em { color: var(--md-sys-color-primary); font-style: normal; }
+.brand p {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text3);
+}
+
+/* Topbar badges & stats */
+.save-status,
+.topbar .gbadge,
+.topbar .modebadge {
+  height: 30px;
+  padding: 0 11px;
+  border-radius: var(--md-sys-shape-full);
+  font-size: 12px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+.topbar .gbadge {
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  border-color: color-mix(in srgb, var(--md-sys-color-outline) 20%, transparent);
+}
+.topbar .modebadge {
+  background: var(--md-sys-color-success-container);
+  color: var(--md-sys-color-on-success-container);
+}
+.topbar .modebadge i { width: 7px; height: 7px; background: var(--md-sys-color-success); }
+.topbar .modebadge.off {
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface-variant);
+  border-color: var(--md-sys-color-outline-variant);
+}
+.topbar .modebadge.off i { background: var(--md-sys-color-outline); }
+
+.topbar .stat {
+  height: 32px;
+  align-items: center;
+  gap: 5px;
+  padding: 0 10px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-lowest);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 500;
+}
+.topbar .stat b {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--md-sys-color-on-surface);
+}
+.topbar .stat.mk b { color: var(--md-sys-color-warning); }
+.topbar .stat.it b { color: var(--md-sys-color-primary); }
+.topbar .stat.pn b { color: var(--md-sys-color-tertiary); }
+.topbar .stat .ind-icon { width: 14px; height: 14px; color: var(--text3); }
+
+.topdiv { width: 1px; height: 22px; background: var(--md-sys-color-outline-variant); }
+
+/* ── M3 Expressive Buttons (Pill with Tactile Shape Morph) ── */
+.ibtn,
+.qb,
+.act,
+.mini,
+.filebtn {
+  border-radius: var(--md-sys-shape-full);
+  font-weight: 600;
+  transition:
+    background var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-radius var(--md-sys-dur-med) var(--md-sys-motion-spatial),
+    transform var(--md-sys-dur-fast) var(--md-sys-motion-spatial),
+    box-shadow var(--md-sys-dur-fast) var(--md-sys-motion-effects);
+}
+.ibtn {
+  height: 38px;
+  padding: 0 14px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 13px;
+}
+.ibtn:hover:not([disabled]) {
+  background: var(--md-sys-color-surface-container-high);
+  border-color: var(--md-sys-color-input-border);
+  color: var(--md-sys-color-on-surface);
+}
+.ibtn:active:not([disabled]),
+.qb:active:not([disabled]),
+.act:active:not([disabled]),
+.mini:active:not([disabled]) {
+  border-radius: 12px;
+  transform: scale(0.97);
+}
+.ibtn.ico {
+  width: 38px;
+  padding: 0;
+}
+.ibtn.on {
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 35%, transparent);
+  border-radius: 12px;
+}
+.ibtn.pri {
+  box-shadow: var(--md-sys-elev-1);
+}
+.ibtn.pri:hover:not([disabled]) {
+  box-shadow: var(--md-sys-elev-2);
+}
+
+.topbar-overflow > summary.ibtn {
+  list-style: none;
+}
+.topbar-overflow > summary.ibtn::-webkit-details-marker { display: none; }
+.topbar-overflow .topbar-menu {
+  border-radius: 18px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  background: var(--md-sys-color-surface-container-lowest);
+  box-shadow: var(--md-sys-elev-3);
+  padding: 8px;
+}
+html[data-theme="dark"] .topbar-overflow .topbar-menu {
+  background: var(--md-sys-color-surface-container-high);
+}
+
+/* ── Navigation Rail (Clean M3 Expressive Pill Tabs — Zero Overlap) ── */
+.nav {
+  gap: 6px;
+  padding: 12px 8px 14px;
+  background: var(--md-sys-color-surface-container-low);
+  border-right: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.nav button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 10px 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 11.5px;
+  font-weight: 600;
+  transition:
+    background var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-radius var(--md-sys-dur-med) var(--md-sys-motion-spatial),
+    transform var(--md-sys-dur-fast) var(--md-sys-motion-spatial);
+}
+.nav button::before { display: none !important; content: none !important; }
+.nav button:hover:not(.nav-export) {
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+}
+.nav button.on:not(.nav-export) {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 28%, transparent);
+  border-radius: 18px;
+  font-weight: 700;
+}
+.nav button.on:not(.nav-export) svg {
+  color: var(--md-sys-color-primary);
+}
+.nav button:active { transform: scale(0.95); }
+.nav .step-idx {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text3);
+  opacity: 0.85;
+}
+.nav button.on:not(.nav-export) .step-idx {
+  color: var(--md-sys-color-on-primary-container);
+  opacity: 1;
+}
+
+/* ── Control Rail & Pane Header ── */
+.rail {
+  background: var(--md-sys-color-surface-container);
+  border-right: 1px solid var(--md-sys-color-outline-variant);
+}
+.panehead {
+  padding: 14px 16px 12px;
+  background: var(--md-sys-color-surface-container-low);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+  margin-bottom: 0;
+}
+.panehead h2 {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--md-sys-color-on-surface);
+}
+.railtools .qb {
+  height: 30px;
+  padding: 0 11px;
+  border: 0;
+  background: transparent;
+  color: var(--md-sys-color-primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+.railtools .qb:hover {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+.panes {
+  padding: 12px 14px 36px;
+}
+
+/* ── M3 Expressive Settings Cards (.grp) ── */
+.grp {
+  margin-bottom: 12px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 20px;
+  background: var(--md-sys-color-surface-container-lowest);
+  box-shadow: var(--md-sys-elev-1);
+  overflow: hidden;
+  transition:
+    box-shadow var(--md-sys-dur-med) var(--md-sys-motion-effects),
+    border-color var(--md-sys-dur-fast) var(--md-sys-motion-effects);
+}
+.grp:hover {
+  border-color: var(--md-sys-color-input-border);
+  box-shadow: var(--md-sys-elev-2);
+}
+.grp > h3 {
+  padding: 13px 15px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--md-sys-color-on-surface);
+}
+.grp > h3:hover {
+  background: color-mix(in srgb, var(--md-sys-color-surface-container-high) 45%, transparent);
+}
+.grp > h3 em {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 9px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface-variant);
+}
+
+/* Distinct Tonal Squircle Icon Badges */
+.grp > h3 .grp-icon,
+.grp.g-g > h3 .grp-icon,
+.grp.g-a > h3 .grp-icon,
+#grpShort > h3 .grp-icon,
+#grpLong > h3 .grp-icon,
+.rail .panes #grpLong > h3 .grp-icon {
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+.grp.g-g > h3 .grp-icon,
+#grpShort > h3 .grp-icon {
+  background: var(--md-sys-color-success-container);
+  color: var(--md-sys-color-on-success-container);
+}
+.grp.g-a > h3 .grp-icon {
+  background: var(--md-sys-color-warning-container);
+  color: var(--md-sys-color-on-warning-container);
+}
+.grp.g-m > h3 .grp-icon,
+#grpLong > h3 .grp-icon,
+.rail .panes #grpLong > h3 .grp-icon {
+  background: var(--md-sys-color-tertiary-container);
+  color: var(--md-sys-color-on-tertiary-container);
+}
+.grp > h3::after {
+  border-right: 2px solid var(--md-sys-color-on-surface-variant);
+  border-bottom: 2px solid var(--md-sys-color-on-surface-variant);
+}
+.grp > .bd {
+  gap: 13px;
+  padding: 4px 15px 16px;
+}
+
+/* ── High-Contrast Outlined Inputs & Selects ── */
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  height: 40px;
+  padding: 0 12px;
+  border: 1.5px solid var(--md-sys-color-input-border);
+  border-radius: var(--md-sys-shape-md);
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+html[data-theme="dark"] input[type="text"],
+html[data-theme="dark"] input[type="number"],
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+  background: var(--md-sys-color-surface-container);
+}
+input[type="text"]:hover,
+input[type="number"]:hover,
+select:hover,
+textarea:hover {
+  border-color: var(--md-sys-color-outline);
+}
+input[type="text"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+  outline: 0;
+  border-color: var(--md-sys-color-primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--md-sys-color-primary) 22%, transparent);
+}
+textarea { height: auto; padding: 10px 12px; }
+select { padding-right: 34px; }
+
+.lab {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--md-sys-color-on-surface-variant);
+}
+.lab b {
+  font-weight: 700;
+  color: var(--md-sys-color-on-surface);
+}
+.hint {
+  font-size: 12px;
+  color: var(--text3);
+}
+
+/* ── Expressive Sliders ── */
+input[type="range"] { height: 24px; }
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-highest);
+}
+input[type="range"]::-moz-range-track {
+  height: 6px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-highest);
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -6px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--accent-solid);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.32);
+}
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--accent-solid);
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.32);
+}
+
+/* ── Chips, Quick Picks & Marks Jump Strip ── */
+.marks-jump {
+  gap: 6px;
+  padding: 6px 0 10px;
+  background: linear-gradient(to bottom, var(--md-sys-color-surface-container) 82%, transparent);
+}
+.mj-pill,
+.qchip {
+  height: 32px;
+  padding: 0 12px;
+  border: 1px solid var(--md-sys-color-input-border);
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 600;
+  transition:
+    background var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-radius var(--md-sys-dur-med) var(--md-sys-motion-spatial);
+}
+.mj-pill:hover,
+.qchip:hover {
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+}
+.mj-pill.active,
+.qchip.on,
+.qchip.active {
+  background: var(--md-sys-color-primary-container);
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 45%, transparent);
+  color: var(--md-sys-color-on-primary-container);
+  border-radius: 10px;
+  font-weight: 700;
+}
+.mj-pill.active b {
+  color: var(--md-sys-color-primary);
+}
+.qchip.qchip-add {
+  border: 1.5px dashed var(--md-sys-color-primary);
+  color: var(--md-sys-color-primary);
+  background: transparent;
+}
+.qchip.qchip-add:hover {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+/* ── Connected Segmented Button Groups (.seg) ── */
+.seg {
+  display: flex;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container);
+}
+.seg button {
+  flex: 1;
+  min-height: 32px;
+  border: 0;
+  border-radius: var(--md-sys-shape-full);
+  background: transparent;
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition:
+    background var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-radius var(--md-sys-dur-med) var(--md-sys-motion-spatial);
+}
+.seg button:hover:not(.on) {
+  background: var(--md-sys-color-surface-container-highest);
+  color: var(--md-sys-color-on-surface);
+}
+.seg button.on {
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-primary);
+  border-radius: 12px;
+  font-weight: 700;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.14);
+}
+html[data-theme="dark"] .seg button.on {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+/* ── Quick Look Cards (.look) ── */
+.look {
+  border-radius: 14px;
+  border: 1.5px solid var(--md-sys-color-outline-variant);
+  background: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface);
+}
+.look:hover {
+  border-color: var(--md-sys-color-input-border);
+  background: var(--md-sys-color-surface-container-high);
+}
+.look.on {
+  border-color: var(--md-sys-color-primary);
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+
+/* ── M3 Expressive Switches (.sw, .tg, .es-chk) ── */
+.tg.tg-check {
+  padding: 10px 12px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 14px;
+  background: var(--md-sys-color-surface-container-low);
+}
+.tg.tg-check:hover {
+  background: var(--md-sys-color-surface-container-high);
+}
+.sw {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-highest);
+  border: 2px solid var(--md-sys-color-outline);
+  transition: background var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+              border-color var(--md-sys-dur-fast) var(--md-sys-motion-effects);
+}
+.sw::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 3px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--md-sys-color-outline);
+  transform: translateY(-50%);
+  box-shadow: none;
+  transition: transform var(--md-sys-dur-med) var(--md-sys-motion-spatial),
+              width var(--md-sys-dur-fast) var(--md-sys-motion-spatial),
+              height var(--md-sys-dur-fast) var(--md-sys-motion-spatial),
+              background var(--md-sys-dur-fast) var(--md-sys-motion-effects);
+}
+.tg.on .sw,
+.tg.tg-check input[type="checkbox"]:checked + .sw {
+  background: var(--accent-solid);
+  border-color: var(--accent-solid);
+}
+.tg.on .sw::after,
+.tg.tg-check input[type="checkbox"]:checked + .sw::after {
+  width: 16px;
+  height: 16px;
+  background: #FFFFFF;
+  transform: translate(18px, -50%);
+}
+.tg.tg-inline .sw { width: 38px; height: 22px; }
+.tg.tg-inline .sw::after { width: 10px; height: 10px; left: 3px; top: 50%; transform: translateY(-50%); }
+.tg.tg-inline.on .sw::after { width: 14px; height: 14px; transform: translate(14px, -50%); }
+
+.es-chk input[type="checkbox"] {
+  width: 40px;
+  height: 22px;
+  border: 2px solid var(--md-sys-color-outline);
+  background: var(--md-sys-color-surface-container-highest);
+}
+.es-chk input[type="checkbox"]::after {
+  top: 50%;
+  left: 3px;
+  width: 10px;
+  height: 10px;
+  background: var(--md-sys-color-outline);
+  box-shadow: none;
+  transform: translateY(-50%);
+}
+.es-chk input[type="checkbox"]:checked {
+  background: var(--accent-solid);
+  border-color: var(--accent-solid);
+}
+.es-chk input[type="checkbox"]:checked::after {
+  width: 14px;
+  height: 14px;
+  background: #FFFFFF;
+  transform: translate(16px, -50%);
+}
+
+/* ── Secondary / Action Buttons inside Rail ── */
+.qb {
+  border-radius: var(--md-sys-shape-full);
+  border: 1px solid var(--md-sys-color-input-border);
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  font-weight: 600;
+}
+.qb:hover:not([disabled]) {
+  background: var(--md-sys-color-surface-container-high);
+}
+.qb.mag {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 30%, transparent);
+}
+.qb.mag:hover:not([disabled]) {
+  filter: brightness(0.95);
+}
+
+/* ── Paper Stage & Clean Rounded Toolbar (.shead) ── */
+.stage {
+  background: #E2E7F0;
+  padding: 16px 26px 90px;
+}
+html[data-theme="dark"] .stage {
+  background: #0B0F17;
+}
+.shead {
+  padding: 8px 12px;
+  border-radius: 18px;
+  background: var(--md-sys-color-surface-container-lowest);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  box-shadow: var(--md-sys-elev-1);
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.tl {
+  height: 30px;
+  padding: 0 11px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 600;
+}
+.tl i { background: var(--md-sys-color-primary); }
+.tl.am i { background: var(--md-sys-color-warning); }
+.tl.cy i { background: var(--md-sys-color-success); }
+.tl.mg i { background: var(--md-sys-color-tertiary); }
+
+.mini {
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface-variant);
+  font-size: 12px;
+  font-weight: 600;
+}
+.mini:hover {
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+}
+.mini.on {
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 40%, transparent);
+}
+
+/* ── Floating Quick Actions on Paper Hover ── */
+.qtools {
+  padding: 5px;
+  border: 0;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  box-shadow: var(--md-sys-elev-3);
+}
+.qtl { color: var(--md-sys-color-inverse-on-surface); }
+.qtools button {
+  border-radius: var(--md-sys-shape-full);
+  background: color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 16%, transparent);
+  color: var(--md-sys-color-inverse-on-surface);
+}
+
+/* ── Blueprint Panel ── */
+.ledger {
+  background: var(--md-sys-color-surface-container-low);
+  border-left: 1px solid var(--md-sys-color-outline-variant);
+  box-shadow: var(--md-sys-elev-3);
+}
+.ledger .card,
+.card {
+  padding: 15px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 18px;
+  background: var(--md-sys-color-surface-container-lowest);
+  box-shadow: var(--md-sys-elev-1);
+}
+.bt b { color: var(--md-sys-color-primary); font-weight: 800; }
+.mbar {
+  height: 26px;
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-high);
+}
+.ms.a { background: var(--md-sys-color-warning); }
+.ms.b { background: var(--md-sys-color-success); }
+.ms.c { background: var(--accent-solid); }
+.rows > div {
+  border-radius: 12px;
+  background: var(--md-sys-color-surface-container-low);
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-outline-variant) 60%, transparent);
+}
+
+/* ── Drawer, Cards, Dialogs & Toasts ── */
+.scrim { background: var(--md-sys-color-scrim); backdrop-filter: blur(2px); }
+.drawer {
+  border-radius: 22px 0 0 22px;
+  background: var(--md-sys-color-surface-container-low);
+  border-left: 1px solid var(--md-sys-color-outline-variant);
+  box-shadow: var(--md-sys-elev-3);
+}
+.dhead {
+  background: var(--md-sys-color-surface-container-low);
+  border-bottom: 1px solid var(--md-sys-color-outline-variant);
+}
+.dclose {
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-surface-container-high);
+  color: var(--md-sys-color-on-surface);
+}
+.dclose:hover { background: var(--md-sys-color-surface-container-highest); }
+.dfoot {
+  background: var(--md-sys-color-surface-container-low);
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+}
+.qcard {
+  border: 1.5px solid var(--md-sys-color-outline-variant);
+  border-radius: 16px;
+  background: var(--md-sys-color-surface-container-lowest);
+}
+.qcard:hover { border-color: var(--md-sys-color-input-border); box-shadow: var(--md-sys-elev-1); }
+.qcard.cur {
+  border-color: var(--md-sys-color-primary);
+  background: var(--md-sys-color-primary-container);
+  color: var(--md-sys-color-on-primary-container);
+}
+.qcard .chb {
+  border-radius: var(--md-sys-shape-full);
+  background: var(--md-sys-color-secondary-container);
+  color: var(--md-sys-color-on-secondary-container);
+}
+.slot {
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 16px;
+  background: var(--md-sys-color-surface-container-low);
+}
+
+.bx,
+dialog#keysDlg,
+dialog {
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 24px;
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  box-shadow: var(--md-sys-elev-3);
+}
+dialog::backdrop { background: var(--md-sys-color-scrim); backdrop-filter: blur(2px); }
+
+.toast {
+  border: 0;
+  border-radius: var(--md-sys-shape-full);
+  padding: 11px 18px;
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  box-shadow: var(--md-sys-elev-3);
+}
+
+/* ── Mobile Navigation & Responsive ── */
+@media (max-width: 860px) {
+  .topbar { height: 56px; padding: 0 10px; }
+  .nav {
+    border-right: 0;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+    padding: 6px 8px;
+    gap: 4px;
+  }
+  .nav button { padding: 6px 8px; border-radius: 12px; }
+  .shead { border-radius: 14px; padding: 6px 8px; }
+  .drawer { border-radius: 22px 22px 0 0; }
+  .tabbar {
+    background: var(--md-sys-color-surface-container-low);
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom, 0px));
+    gap: 4px;
+  }
+  .tabbar button {
+    border-radius: var(--md-sys-shape-full);
+    color: var(--md-sys-color-on-surface-variant);
+  }
+  .tabbar button.on {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   v3 Surgical Fixes — Grids, Toast Controls, Threaded Advanced Settings
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* 1. Multi-row .seg grids: NEVER force single-row flex pill on grids */
+.seg.hdr-style-grid,
+#segHdr {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 6px !important;
+  padding: 6px !important;
+  border-radius: 18px !important;
+}
+#segHdr button {
+  flex: none !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 54px !important;
+  padding: 8px 4px 7px !important;
+  border-radius: 12px !important;
+  border: 1px solid transparent !important;
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+#segHdr button.on {
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 50%, transparent) !important;
+  background: var(--md-sys-color-primary-container) !important;
+  color: var(--md-sys-color-on-primary-container) !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12) !important;
+}
+#segHdr button:hover:not(.on) {
+  background: var(--md-sys-color-surface-container-highest) !important;
+}
+
+/* Preset filter 2x3 symmetrical grid */
+#segPreFilter {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 5px !important;
+  padding: 5px !important;
+  border-radius: 16px !important;
+}
+#segPreFilter button {
+  flex: none !important;
+  width: 100% !important;
+  min-height: 34px !important;
+  padding: 0 8px !important;
+  border-radius: 11px !important;
+  font-size: 12px !important;
+  white-space: nowrap !important;
+}
+#segPreFilter button.on {
+  border-radius: 11px !important;
+}
+
+/* Ensure 4-button .seg controls stay crisp without overflow */
+#segInfoStyle button,
+#segOpt button {
+  padding: 0 5px;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+/* 2. High-contrast Toast / Snackbar controls (fixes invisible × in dark mode) */
+.toast {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px 10px 14px;
+  border-radius: 16px;
+  background: var(--md-sys-color-inverse-surface);
+  color: var(--md-sys-color-inverse-on-surface);
+  box-shadow: var(--md-sys-elev-3);
+}
+.toast.ok { box-shadow: var(--md-sys-elev-3), inset 4px 0 0 var(--md-sys-color-success); }
+.toast.warn { box-shadow: var(--md-sys-elev-3), inset 4px 0 0 var(--md-sys-color-warning); }
+.toast.err { box-shadow: var(--md-sys-elev-3), inset 4px 0 0 var(--md-sys-color-error); }
+.toast > svg,
+.toast .ic {
+  color: var(--md-sys-color-inverse-on-surface);
+}
+.toast-msg {
+  color: var(--md-sys-color-inverse-on-surface);
+  font-weight: 500;
+}
+.toast-close {
+  display: inline-grid !important;
+  place-items: center !important;
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  min-height: 30px !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 24%, transparent) !important;
+  background: color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 10%, transparent) !important;
+  color: var(--md-sys-color-inverse-on-surface) !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+  transition: background var(--md-sys-dur-fast) var(--md-sys-motion-effects);
+}
+.toast-close:hover {
+  background: color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 22%, transparent) !important;
+  color: var(--md-sys-color-inverse-on-surface) !important;
+}
+.toast-action {
+  border-radius: var(--md-sys-shape-full) !important;
+  border: 1px solid color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 30%, transparent) !important;
+  background: color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 14%, transparent) !important;
+  color: var(--md-sys-color-inverse-on-surface) !important;
+  padding: 4px 10px !important;
+}
+.toast-action:hover {
+  background: color-mix(in srgb, var(--md-sys-color-inverse-on-surface) 24%, transparent) !important;
+}
+
+/* 3. Threaded Advanced Layout Settings (Disclosure Chevron + Vertical Guide Rail) */
+details.adv {
+  margin: 10px 0 4px;
+}
+details.adv > summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 14px;
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: 16px;
+  background: var(--md-sys-color-surface-container-lowest);
+  color: var(--md-sys-color-on-surface);
+  font-size: 13.5px;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  box-shadow: var(--md-sys-elev-1);
+  transition:
+    background var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    border-color var(--md-sys-dur-fast) var(--md-sys-motion-effects),
+    color var(--md-sys-dur-fast) var(--md-sys-motion-effects);
+}
+details.adv > summary::-webkit-details-marker { display: none; }
+details.adv > summary:hover {
+  background: var(--md-sys-color-surface-container-high);
+  border-color: var(--md-sys-color-input-border);
+}
+details.adv > summary .sum-icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  color: var(--md-sys-color-primary);
+}
+details.adv > summary small {
+  margin-left: 2px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--text3);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+details.adv > summary::after {
+  content: "";
+  margin-left: auto;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid var(--md-sys-color-on-surface-variant);
+  border-bottom: 2px solid var(--md-sys-color-on-surface-variant);
+  transform: rotate(-45deg);
+  transition: transform var(--md-sys-dur-med) var(--md-sys-motion-spatial),
+              border-color var(--md-sys-dur-fast) var(--md-sys-motion-effects);
+}
+details.adv[open] > summary {
+  background: var(--md-sys-color-primary-container);
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 45%, transparent);
+  color: var(--md-sys-color-on-primary-container);
+  border-radius: 16px;
+  margin-bottom: 10px;
+}
+details.adv[open] > summary small {
+  color: var(--md-sys-color-on-primary-container);
+  opacity: 0.8;
+}
+details.adv[open] > summary::after {
+  transform: rotate(45deg) translateY(-2px);
+  border-color: var(--md-sys-color-primary);
+}
+
+/* Connected Thread Container for child cards inside Advanced settings */
+details.adv > .grp,
+details.adv > div {
+  position: relative;
+  margin-left: 16px;
+}
+details.adv[open] {
+  position: relative;
+}
+/* Vertical thread line linking summary to every nested .grp card */
+details.adv[open] > .grp::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: -12px;
+  bottom: 0;
+  width: 2px;
+  background: color-mix(in srgb, var(--md-sys-color-primary) 42%, var(--md-sys-color-outline-variant));
+  border-radius: 2px;
+}
+details.adv[open] > .grp:last-of-type::before {
+  bottom: auto;
+  height: 36px;
+}
+details.adv[open] > .grp::after {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: 24px;
+  width: 14px;
+  height: 2px;
+  background: color-mix(in srgb, var(--md-sys-color-primary) 42%, var(--md-sys-color-outline-variant));
+  border-radius: 2px;
+}
+/* Subtle tint on child cards so they visually read as nested children */
+details.adv[open] > .grp {
+  border-color: color-mix(in srgb, var(--md-sys-color-primary) 28%, var(--md-sys-color-outline-variant));
+  border-radius: 18px;
+  overflow: visible;
+}
+details.adv[open] > .grp > h3 {
+  border-radius: 18px 18px 0 0;
+}
+details.adv[open] > .grp.closed > h3 {
+  border-radius: 18px;
+}

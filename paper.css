@@ -31,6 +31,7 @@ body.dragging .dropzone span{opacity:1}
  .sheet{transform:none!important;box-shadow:none!important;width:auto!important;padding:0!important;background:#fff!important}
  .pp-sheet-page{box-shadow:none!important;margin:0!important}
  .pp-sheet-page:not(:last-child){page-break-after:always;break-after:page}
+ .pp-nup-grid{box-shadow:none!important;margin:0!important;break-inside:avoid}
  .sheet tr.qsel>td{background:transparent!important}
  .pinb,.xch,.omrhandle,.dropzone{display:none!important}
 }
@@ -56,6 +57,18 @@ body.dragging .dropzone span{opacity:1}
 
 /* v50.5.1: the screen-only "Drag OMR" pill sits in the small gap above the OMR heading instead of covering any paper text */
 .omrhandle{top:-21px;right:0;left:auto;height:18px;padding:0 8px;font-size:10px}
+
+/* 2-up (two A5 on A4 landscape) & 4-up (four A6 on A4 portrait) print sheets */
+.pp-nup-grid{display:grid;background:#fff;box-sizing:border-box;overflow:hidden}
+.pp-nup-grid.nup-2{grid-template-columns:1fr 1fr;width:841.9pt;height:595.3pt}
+.pp-nup-grid.nup-4{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;width:595.3pt;height:841.9pt}
+.pp-nup-cell{position:relative;overflow:hidden;box-sizing:border-box;background:#fff}
+.pp-nup-grid.nup-2 .pp-nup-cell:nth-child(2){border-left:1px dashed #94a3b8}
+.pp-nup-grid.nup-4 .pp-nup-cell:nth-child(2n){border-left:1px dashed #94a3b8}
+.pp-nup-grid.nup-4 .pp-nup-cell:nth-child(n+3){border-top:1px dashed #94a3b8}
+.pp-nup-inner{transform-origin:top left;box-sizing:border-box;background:#fff;width:595.3pt}
+.pp-nup-clone{pointer-events:none;user-select:none}
+.pp-ans-row td{background:#fff!important}
 
 /* v50.6.1: phone Urdu size. Phones do not have Jameel Noori Nastaleeq installed, so the preview fell back to the bundled Noto Nastaliq Urdu,
    which draws much larger at the same pt size. This alias is the same font shrunk with size-adjust so the fallback matches Jameel's size.

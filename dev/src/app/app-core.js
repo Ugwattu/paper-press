@@ -41,7 +41,7 @@ const SCOPES={
  header:{label:'Header, student fields & logo',keys:['institute','title','klass','subject','subjectUr','timeObj','timeSubj','sheetMode','date','sectionVal','showName','showRoll','showSection','showDate','infoPos','hdrStyle','infoStyle','footer','logo','logoName','logoH','logoPos']},
  type:{label:'Fonts, sizes & bold',keys:['enFont','enSize','urFont','urSize','lineH','pad','bHeader','bBar','bInstr','bNum','bStem','bShort','bLong']},
  omr:{label:'OMR layout & position',keys:['omr','omrRule','omrUrdu','omrPos','omrCols','bubSize','omrPad','omrAlign','omrWidth','omrGapT','omrGapB','omrNewPage','answerKey']},
- page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu','shuffleOpts']}
+ page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu','shuffleOpts','nUp','ansLines']}
 };
 const ALLSC=Object.keys(SCOPES);
 const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,pairing:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
@@ -52,7 +52,7 @@ const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[
  enFont:'Times New Roman',enSize:11,urFont:'Jameel Noori Nastaleeq',urSize:11,lineH:1.35,pad:4,
  bHeader:true,bBar:true,bInstr:true,bNum:true,bStem:true,bShort:false,bLong:false,
  omr:true,omrRule:true,omrUrdu:true,omrPos:'front',omrCols:4,bubSize:13,omrPad:4,omrAlign:'center',omrWidth:100,omrGapT:6,omrGapB:8,omrNewPage:false,
- hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,
+ hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,nUp:1,ansLines:false,
  showUrdu:true,showKey:false,answerKey:false,showTags:false,
  qTools:true,noDup:true,shuffleOpts:true,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
 const CFG_KEYS=new Set([].concat(...Object.values(SCOPES).map(s=>s.keys)));
@@ -63,7 +63,7 @@ function cleanToken(k,v,fallback){if(k==='enFont'||k==='urFont'){const t=String(
 function cleanCfg(c){const o={};if(!c||typeof c!=='object')return o;CFG_KEYS.forEach(k=>{if(!(k in c)||!(k in DEF))return;const v=c[k],d=DEF[k];
  if(typeof v!==typeof d||Array.isArray(v)!==Array.isArray(d))return;
  if(typeof v==='string'){if(k==='logo'){o[k]=(v===''||(safeImgSrc(v)&&v.length<2e6))?v:'';return;}o[k]=cleanToken(k,v.slice(0,300),d);return;}
- if(typeof v==='number'){if(isFinite(v))o[k]=(k==='timeObj'||k==='timeSubj')?clamp(Math.round(v),0,600):v;return;}o[k]=JSON.parse(JSON.stringify(v));});return o;}
+ if(typeof v==='number'){if(isFinite(v))o[k]=(k==='timeObj'||k==='timeSubj')?clamp(Math.round(v),0,600):k==='nUp'?([1,2,4].includes(v)?v:1):v;return;}o[k]=JSON.parse(JSON.stringify(v));});return o;}
 function cleanScheme(s){if(!s||typeof s!=='object'||!s.mcq||(!Array.isArray(s.long)&&!Array.isArray(s.longGroups))||!Array.isArray(s.short))return null;
  const courseId=s.courseId||(Number(s.grade||DEFAULT_COURSE.classNo)+'-'+(s.sid||DEFAULT_SUBJECT)),book=BOOKS[courseId];if(!book)return null;
  const chs=book.chapters,n=(v,d)=>Number.isFinite(+v)?Math.max(0,Math.min(100,Math.round(+v))):d,
@@ -203,6 +203,15 @@ function paintTimeControls(){
 const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){warnStorage();return false;}}};
+function paintSaveStatus(status){
+ const el=document.getElementById('saveStatus');if(!el)return;
+ const labels={saving:'Saving…',saved:'Saved','error':'Not saved'};
+ const messages={saving:'Saving paper settings to this device…',saved:'Paper settings are saved in this browser on this device.',error:'Paper settings could not be saved. Check browser storage and download a backup.'};
+ const label=labels[status]||labels.saved;
+ el.dataset.state=status in labels?status:'saved';
+ const text=el.querySelector('span');if(text)text.textContent=label;
+ el.title=messages[el.dataset.state];el.setAttribute('aria-label',messages[el.dataset.state]);
+}
 let _stW=false;function warnStorage(){if(_stW)return;_stW=true;try{toast('Browser storage is full or blocked — your changes will not be remembered. Export your presets to keep them.','warn');}catch(e){}}
 let _persistStatus='unknown',_persistAsked=false,_persistPromise=null;
 function updatePersistUI(){
@@ -242,11 +251,11 @@ function idbOpen(){return new Promise((res,rej)=>{if(!window.indexedDB)return re
 function idbGet(k){return idbOpen().then(db=>new Promise(res=>{const q=db.transaction(IDBS).objectStore(IDBS).get(k);q.onsuccess=()=>res(q.result||'');q.onerror=()=>res('');})).catch(()=>'');}
 function idbSet(k,v){return idbOpen().then(db=>new Promise(res=>{const t=db.transaction(IDBS,'readwrite');t.objectStore(IDBS).put(v,k);t.oncomplete=()=>res(true);t.onerror=()=>res(false);})).catch(()=>false);}
 let _saveT=null,_logoLoaded=false,_lastLogo=null,_hT=null,_rest=false;
-function saveState(){clearTimeout(_saveT);_saveT=setTimeout(flushState,400);if(!_rest){clearTimeout(_hT);_hT=setTimeout(()=>histPush(),600);}}
+function saveState(){paintSaveStatus('saving');clearTimeout(_saveT);_saveT=setTimeout(flushState,400);if(!_rest){clearTimeout(_hT);_hT=setTimeout(()=>histPush(),600);}}
 function flushState(){clearTimeout(_saveT);_saveT=null;if(window.__ppRestoring)return;const rest=Object.assign({},state),logo=rest.logo||'';
  /* a logo that IndexedDB has not confirmed yet stays inside the saved state, so a reload or a closed tab can never lose it */
- if(logo&&logo!==_lastLogo){LS.set('pp.state.v7',rest);idbSet('logo',logo).then(ok=>{if(ok&&state.logo===logo){_lastLogo=logo;saveState();}});requestPersistStorage();return;}
- rest.logo='';LS.set('pp.state.v7',rest);
+ if(logo&&logo!==_lastLogo){const ok=LS.set('pp.state.v7',rest);paintSaveStatus(ok?'saved':'error');idbSet('logo',logo).then(saved=>{if(saved&&state.logo===logo){_lastLogo=logo;saveState();}});requestPersistStorage();return;}
+ rest.logo='';const ok=LS.set('pp.state.v7',rest);paintSaveStatus(ok?'saved':'error');
  if(state.dirty||state.chapters.length)requestPersistStorage();
  if(!logo&&_logoLoaded&&_lastLogo){_lastLogo='';idbSet('logo','');}}
 window.addEventListener('pagehide',flushState);document.addEventListener('visibilitychange',()=>{if(document.hidden)flushState();});

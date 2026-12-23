@@ -192,7 +192,7 @@ function setCourse(id){
 const LOOKS=[
  {id:'classic',name:'Classic board',desc:'Times 11 pt, balanced spacing',patch:{enFont:'Times New Roman',enSize:11,urSize:11,lineH:1.35,pad:4,borderW:.75,numW:10,margin:24,shade:true,zebra:false}},
  {id:'compact',name:'Compact',desc:'10 pt, tight rows, fits more per page',patch:{enFont:'Times New Roman',enSize:10,urSize:10,lineH:1.2,pad:2.5,borderW:.5,numW:8,margin:18,shade:false,zebra:false}},
- {id:'large',name:'Large print',desc:'13–14 pt, roomy rows',patch:{enFont:'Times New Roman',enSize:13,urSize:14,lineH:1.45,pad:5,borderW:1,numW:11,margin:28,shade:true,zebra:false}},
+ {id:'large',name:'Large print',desc:'14 pt, wide spacing, easy to read',patch:{enFont:'Times New Roman',enSize:14,urSize:15,lineH:1.5,pad:5.5,borderW:1,numW:11,margin:28,shade:true,zebra:false}},
  {id:'clean',name:'Clean',desc:'Arial 10.5 pt, light lines, striped rows',patch:{enFont:'Arial',enSize:10.5,urSize:11,lineH:1.4,pad:4,borderW:.5,numW:9,margin:22,shade:true,zebra:true}}
 ];
 const lookActive=()=>{const l=LOOKS.find(l=>Object.keys(l.patch).every(k=>String(state[k])===String(l.patch[k])));return l?l.id:'';};
@@ -280,6 +280,58 @@ function applyQuickTime(total){
  markDirty();paintTimeControls();repaint();
  toast('Exam time set to '+formatDuration(total),'ok');
 }
+function measurePageCount(){
+ const nUp=[2,4].includes(+state.nUp)?+state.nUp:1,pg=nUp>1?PAGES.a4:PAGES[state.page];
+ const usable=Math.max(100,pg.h*96/72-state.margin*2*96/72);
+ const el=nUp>1?$('nupMeasure'):$('sheet');
+ const h=el?Math.max(el.offsetHeight||0,el.scrollHeight||0):0;
+ let est=h>0&&Number.isFinite(h)?Math.max(1,Math.ceil(h/usable)):null;
+ if(est&&state.omr&&built&&built.mcq&&built.mcq.length&&state.omrNewPage)est++;
+ return est;
+}
+function fitToOnePage(){
+ if(!built||!activeCh().length){toast('Select at least one chapter first.','warn');return;}
+ const snap=captureAppSnapshot();
+ const curEst=()=>{repaint();return measurePageCount()||1;};
+ let est=curEst();
+ if(est<=1){toast('This paper already fits on 1 page.','ok');return;}
+ /* Progressive steps: margins & gaps FIRST, font size LAST, never below 10 pt */
+ const steps=[
+  ()=>{if(state.margin>20)state.margin=20;else return false;},
+  ()=>{if(state.margin>16)state.margin=16;else return false;},
+  ()=>{if(state.margin>14)state.margin=14;else return false;},
+  ()=>{if(state.margin>12)state.margin=12;else return false;},
+  ()=>{let ch=false;if(state.pad>3){state.pad=3;ch=true;}if(state.omrPad>2.5){state.omrPad=2.5;ch=true;}if(state.omrGapT>2){state.omrGapT=2;ch=true;}if(state.omrGapB>3){state.omrGapB=3;ch=true;}if(!ch)return false;},
+  ()=>{let ch=false;if(state.pad>2){state.pad=2;ch=true;}if(state.omrPad>1.5){state.omrPad=1.5;ch=true;}if(state.omrGapT>0){state.omrGapT=0;ch=true;}if(state.omrGapB>2){state.omrGapB=2;ch=true;}if(!ch)return false;},
+  ()=>{if(state.pad>1){state.pad=1;}else return false;},
+  ()=>{if(state.lineH>1.25)state.lineH=1.25;else return false;},
+  ()=>{if(state.lineH>1.18)state.lineH=1.18;else return false;},
+  ()=>{if(state.lineH>1.12)state.lineH=1.12;else return false;},
+  ()=>{if(state.lineH>1.05)state.lineH=1.05;else return false;}
+ ];
+ for(const fn of steps){if(fn()===false)continue;est=curEst();if(est<=1)break;}
+ while(est>1&&(state.enSize>10||(urduOn()&&state.urSize>10))){
+  if(state.enSize>10)state.enSize=Math.max(10,Math.round((state.enSize-0.5)*2)/2);
+  if(urduOn()&&state.urSize>10)state.urSize=Math.max(10,Math.round((state.urSize-0.5)*2)/2);
+  est=curEst();
+ }
+ markDirty();syncUI();if(state.autoFit)fitZoom();
+ const undoAct={label:'Undo',fn:()=>restoreAppSnapshot(snap)};
+ if(est<=1){
+  if(state.enSize<11||(urduOn()&&state.urSize<11))toast(`Fits on 1 page, but font is ${state.enSize} pt (below recommended 11 pt). Test-print before copying.`,'warn',undoAct);
+  else toast(`Fitted to 1 page by tightening margins and spacing (font stayed ${state.enSize} pt).`,'ok',undoAct);
+ }else{
+  toast(`Still ${est} pages even at the 10 pt minimum. Try fewer questions or turn off the OMR sheet.`,'warn',undoAct);
+ }
+}
+function paintReadabilityWarn(){
+ const w=$('readabilityWarn');if(!w)return;
+ const enSmall=state.enSize<11,urSmall=urduOn()&&state.urSize<11;
+ if(!enSmall&&!urSmall){w.classList.add('hidden');w.textContent='';return;}
+ const parts=[];if(enSmall)parts.push(`English ${state.enSize} pt`);if(urSmall)parts.push(`Urdu ${state.urSize} pt`);
+ w.textContent=`Small text warning: ${parts.join(', ')} — below the recommended 11 pt for exam readability. Never print under 10 pt.`;
+ w.classList.remove('hidden');
+}
 function paintQuickChips(){
  const mc=$('marksChips');
  if(mc){
@@ -305,6 +357,9 @@ function paintQuickChips(){
  const mq=$('marginQuick');
  if(mq){mq.querySelectorAll('[data-margin]').forEach(b=>{const on=+b.dataset.margin===Number(state.margin);b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
  if($('vMgQuick'))$('vMgQuick').textContent=state.margin+' pt';
+ const nup=$('nUpChips');
+ if(nup){const cur=[2,4].includes(+state.nUp)?+state.nUp:1;nup.querySelectorAll('[data-nup]').forEach(b=>{const on=+b.dataset.nup===cur;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
+ paintReadabilityWarn();
 }
 function paintRepeatCheck(){
  const card=$('repeatCheckCard');if(!card)return;
@@ -338,6 +393,7 @@ function paperChecks(){
  if(state.noDup===false)out.push({lvl:'info',t:'Duplicate questions are allowed',d:'The same question can appear twice.'});
  const repeats=typeof findPaperRepeats==='function'?findPaperRepeats():[];
  if(repeats.length)out.push({lvl:'warn',t:`${repeats.length} possible repeat${repeats.length>1?'s':''} on this paper`,d:repeats.slice(0,3).map(x=>`${x.labels.join(' & ')} (${x.kind==='id'?'same question':'matching wording'})`).join('; ')+(repeats.length>3?' …':'')+'.',slot:repeats[0].slots[1],actionLabel:'Go to repeated question'});
+ if(state.enSize<11||(urduOn()&&state.urSize<11))out.push({lvl:'warn',t:`Small font size (${state.enSize} pt${urduOn()&&state.urSize<11?' · Urdu '+state.urSize+' pt':''})`,d:'Readability guidance recommends at least 11–12 pt main text and never under 10 pt.',pane:'layout',actionLabel:'Open Layout'});
  return out;}
 function paintReady(){const el=$('readyList');if(!el)return;const r=paperChecks(),worst=r.some(x=>x.lvl==='bad')?'bad':r.some(x=>x.lvl==='warn')?'warn':'ok';
  const icon={ok:'✓',info:'i',warn:'!',bad:'✕'};
@@ -563,7 +619,7 @@ document.querySelectorAll('#segOmrCols button').forEach(b=>b.addEventListener('c
  ['rLogo','logoH','vLogo',v=>v+' pt'],['rEn','enSize','vEn',v=>v+' pt'],['rUr','urSize','vUr',v=>v+' pt'],
  ['rLh','lineH','vLh',v=>v.toFixed(2)],['rPad','pad','vPad',v=>v+' pt'],['rBw','borderW','vBw',v=>v+' pt'],
  ['rNumW','numW','vNumW',v=>v+'%'],['rInsSplit','insSplit','vInsSplit',v=>v+'%'],['rMg','margin','vMg',v=>v+' pt']]
-.forEach(([id,k,vid,f])=>{$(id).addEventListener('input',e=>{state[k]=parseFloat(e.target.value);$(vid).textContent=f(state[k]);bump($(vid));markDirty();repaintSoon();if(k==='margin')paintQuickChips();if(state.autoFit&&k==='margin'){_post.add(fitZoom);}});});
+.forEach(([id,k,vid,f])=>{$(id).addEventListener('input',e=>{state[k]=parseFloat(e.target.value);$(vid).textContent=f(state[k]);bump($(vid));markDirty();repaintSoon();if(k==='margin'||k==='enSize'||k==='urSize')paintQuickChips();if(state.autoFit&&k==='margin'){_post.add(fitZoom);}});});
 $('rZm').addEventListener('input',e=>{state.zoom=+e.target.value;state.autoFit=false;$('vZm').textContent=state.zoom+'%';bump($('vZm'));applyZoom();});
 document.querySelectorAll('.rail .tg[data-tg]').forEach(t=>t.addEventListener('click',()=>{
  const k=t.dataset.tg;state[k]=!state[k];markDirty();
@@ -582,6 +638,9 @@ const _titEl=$('titleChips');if(_titEl)_titEl.addEventListener('click',e=>{const
 const _dcEl=$('dateChips');if(_dcEl)_dcEl.addEventListener('click',e=>{const b=e.target.closest('[data-date-mode]');if(!b)return;const m=b.dataset.dateMode;state.date=m==='today'?formatQuickDate(0):m==='tomorrow'?formatQuickDate(1):'';if(m!=='blank')state.showDate=true;$('iDate').value=state.date;markDirty();paintQuickChips();repaint();syncUI();});
 const _scEl=$('sectionChips');if(_scEl)_scEl.addEventListener('click',e=>{const b=e.target.closest('[data-section-val]');if(!b)return;state.sectionVal=b.dataset.sectionVal;if(state.sectionVal)state.showSection=true;$('iSection').value=state.sectionVal;markDirty();paintQuickChips();repaint();syncUI();});
 const _mqEl=$('marginQuick');if(_mqEl)_mqEl.addEventListener('click',e=>{const b=e.target.closest('[data-margin]');if(!b)return;state.margin=+b.dataset.margin;$('rMg').value=state.margin;$('vMg').textContent=state.margin+' pt';if($('vMgQuick'))$('vMgQuick').textContent=state.margin+' pt';markDirty();paintQuickChips();repaint();if(state.autoFit)fitZoom();toast('Margin set to '+state.margin+' pt','info');});
+const _nupEl=$('nUpChips');if(_nupEl)_nupEl.addEventListener('click',e=>{const b=e.target.closest('[data-nup]');if(!b)return;state.nUp=+b.dataset.nup;markDirty();paintQuickChips();repaint();if(state.autoFit)fitZoom();toast(state.nUp>1?`${state.nUp} copies per A4 ready for preview, Print / PDF, and Word .docx`:'Single copy per page','ok');});
+const _fit1=$('btnFitOnePage');if(_fit1)_fit1.addEventListener('click',fitToOnePage);
+const _mFit1=$('miniFitOne');if(_mFit1)_mFit1.addEventListener('click',fitToOnePage);
 const _rcEl=$('repeatCheckCard');if(_rcEl)_rcEl.addEventListener('click',e=>{const b=e.target.closest('[data-jump-slot]');if(!b)return;const slot=b.dataset.jumpSlot;if(window.innerWidth<=860){const stageTab=document.querySelector('#tabbar [data-tab="stage"]');if(stageTab)stageTab.click();}activeSlot=slot;highlight();requestAnimationFrame(()=>{const target=sheet.querySelector(`[data-slot="${CSS.escape(slot)}"]`);if(target)target.scrollIntoView({behavior:'smooth',block:'center'});});});
 ['iTitle','iDate','iSection'].forEach(id=>{const el=$(id);if(el)el.addEventListener('input',paintQuickChips);});
 $('selVersions').addEventListener('change',e=>{state.versions=+e.target.value||1;markDirty();toast(state.versions>1?'Word download will contain Sets '+'ABCD'.slice(0,state.versions).split('').join(', ')+' with a key for each.':'One version per download.','ok');});

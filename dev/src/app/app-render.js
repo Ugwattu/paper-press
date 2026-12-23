@@ -1,5 +1,9 @@
 "use strict";
-function syncSheetFrame(pg){sheet.style.width=(pg.w*96/72)+'px';if(state.sheetMode==='two'){sheet.style.padding='0';sheet.style.background='transparent';sheet.style.boxShadow='none';}else{sheet.style.padding=(state.margin*96/72)+'px';sheet.style.background='';sheet.style.boxShadow='';}}
+function syncSheetFrame(pg){
+ const nUp=[2,4].includes(+state.nUp)?+state.nUp:1;
+ if(nUp===2){sheet.style.width=(PAGES.a4.h*96/72)+'px';sheet.style.padding='0';sheet.style.background='#fff';sheet.style.boxShadow='';return;}
+ if(nUp===4){sheet.style.width=(PAGES.a4.w*96/72)+'px';sheet.style.padding='0';sheet.style.background='#fff';sheet.style.boxShadow='';return;}
+ sheet.style.width=(pg.w*96/72)+'px';if(state.sheetMode==='two'){sheet.style.padding='0';sheet.style.background='transparent';sheet.style.boxShadow='none';}else{sheet.style.padding=(state.margin*96/72)+'px';sheet.style.background='';sheet.style.boxShadow='';}}
 function render(){plan=makePlan();built=build();announceBuildNotes();const pg=PAGES[state.page];
  syncSheetFrame(pg);
  sheet.innerHTML=paperInner(state,'screen');
@@ -15,7 +19,11 @@ function applyZoom(){const z=state.zoom/100;sheet.style.setProperty('--z',`scale
 function fitZoom(){if(stage.clientWidth<50)return;const pad=window.innerWidth<=760?14:40;const z=clamp(Math.floor((stage.clientWidth-pad)/sheet.offsetWidth*100),25,150);
  state.zoom=z;state.autoFit=true;$('rZm').value=z;$('vZm').textContent=z+'%';applyZoom();}
 const pStyle=document.createElement('style');document.head.appendChild(pStyle);
-function updatePrint(){const pg=PAGES[state.page];pStyle.textContent=`@media print{@page{size:${pg.w}pt ${pg.h}pt;margin:${state.margin}pt;}}`;}
+function updatePrint(){
+ const nUp=[2,4].includes(+state.nUp)?+state.nUp:1;
+ if(nUp===2){pStyle.textContent='@media print{@page{size:841.9pt 595.3pt;margin:0;}}';return;}
+ if(nUp===4){pStyle.textContent='@media print{@page{size:595.3pt 841.9pt;margin:0;}}';return;}
+ const pg=PAGES[state.page];pStyle.textContent=`@media print{@page{size:${pg.w}pt ${pg.h}pt;margin:${state.margin}pt;}}`;}
 function markDirty(){if(state.presetId)state.dirty=true;}
 function bindSheet(){
  sheet.querySelectorAll('[data-slot]').forEach(t=>t.addEventListener('click',e=>{

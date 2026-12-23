@@ -49,6 +49,17 @@ function paperInnerSheet(s,mode){
  const wH=s.bHeader?'bold':'normal',wB=s.bBar?'bold':'normal',wI=s.bInstr?'bold':'normal',wN=s.bNum?'bold':'normal',wS=s.bStem?'bold':'normal',wO='normal',wQ=s.bShort?'bold':'normal',wL=s.bLong?'bold':'normal';
  const dz=z=>screen&&sheetKind!=='subjective'&&built.mcq.length?`<div class="dropzone" data-zone="${z}"><span>Drop OMR — ${ZLABEL[z]}</span></div>`:'';
  const hasM=sheetKind!=='subjective'&&built.mcq.length>0,hasS=sheetKind!=='objective'&&built.short.some(p=>p.items.length>0),hasL=sheetKind!=='objective'&&built.long.length>0,PR=['I','II','III'],PU=['اول','دوم','سوم'];let partNo=0;
+ const ansLineH=Math.max(16,Math.round(FS*1.55));
+ const ansLinesRow=(count,colspan,partCounts)=>{
+  if(!s.ansLines||count<1)return'';
+  const rows=[];
+  if(Array.isArray(partCounts)&&partCounts.length>1){
+   partCounts.forEach(({label,n})=>{for(let k=0;k<n;k++)rows.push(`<div style="height:${ansLineH}pt;border-bottom:0.6pt solid #8a8a8a;box-sizing:border-box;display:flex;align-items:flex-end;font-size:${Math.max(7,FS-3)}pt;color:#555;padding-bottom:1pt;">${k===0?'('+esc(label)+')':''}</div>`);});
+  }else{
+   for(let k=0;k<count;k++)rows.push(`<div style="height:${ansLineH}pt;border-bottom:0.6pt solid #8a8a8a;box-sizing:border-box;"></div>`);
+  }
+  return `<tr class="pp-ans-row"><td colspan="${colspan}" style="${cb}padding:0 ${s.pad+2}pt ${Math.max(4,s.pad)}pt;background:#fff;">${rows.join('')}</td></tr>`;
+ };
  const omrPos=sheetKind==='single'?s.omrPos:(s.omrPos==='front'?'front':'end');
  const mcqEn=`Q. No. 1: Choose the Best option and fill the Bubble.  (${built.mcq.length} × ${s.mcqMark} = ${mk.mcq})`;
  let QE=qEdges(s,bi,mcqEn,(built.mcq||[]).map(m=>[m.en,m.ur]),'mcq'),GM=mkGrid(QE.mcq,100),GT=mkGrid(QE.two,100),g6=GM.cols,g4=GT.cols;
@@ -153,7 +164,8 @@ function paperInnerSheet(s,mode){
   p.items.forEach((q,i)=>{const sk=screen?` data-slot="${q._key}"`:'',S=SN[q._key];
    h+=`<tr${sk} style="${zb(i)}"><td style="${cc}font-weight:${wN};">${S.no}${pin(q)}${cross(q)}</td><td${cs(GT,QE.nw,bi?QE.rb[i]:100)} style="${cell}font-weight:${wQ};">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
    if(bi)h+=`<td${cs(GT,QE.rb[i],QE.R)} style="${uc}font-weight:${wQ};">${richHtml(q.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
-   h+='</tr>';});
+   h+='</tr>';
+   if(s.ansLines)h+=ansLinesRow(answerLineCount(s.shortMark),GT.sp(0,100));});
   h+='</table>';});}
  h+=dz('mid');
  if(s.omr&&hasM&&omrPos==='mid')h+=omrHTML(s,showKey,screen);
@@ -172,6 +184,7 @@ function paperInnerSheet(s,mode){
     h+=`<tr style="${z}"><td style="${cc}font-weight:${wN};">${S.no}</td><td${cs(GT,QE.nw,bi?QE.rb[qi]:100)} style="${cell}font-weight:${wL};">${q.parts.map(partHTML).join('')}</td>`;
     if(bi)h+=`<td${cs(GT,QE.rb[qi],QE.R)} style="${uc}font-weight:${wL};">${q.parts.map(partUr).join('')}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
     h+='</tr>';
+    if(s.ansLines){const pc=q.parts.map(pt=>({label:pt.label,n:answerLineCount(pt.marks)}));h+=ansLinesRow(pc.reduce((a,x)=>a+x.n,0),GT.sp(0,100),pc);}
    });
    h+='</table>';
   });
@@ -185,7 +198,8 @@ function paperInnerSheet(s,mode){
   built.long.forEach((q,i)=>{const sk=screen?` data-slot="${q._key}"`:'',S=SN[q._key];
    h+=`<tr${sk} style="${zb(i)}"><td style="${cc}font-weight:${wN};">${S.no}${pin(q)}${cross(q)}</td><td${cs(GT,QE.nw,bi?QE.rb[i]:100)} style="${cell}font-weight:${wL};">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
    if(bi)h+=`<td${cs(GT,QE.rb[i],QE.R)} style="${uc}font-weight:${wL};">${richHtml(q.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
-   h+='</tr>';});
+   h+='</tr>';
+   if(s.ansLines)h+=ansLinesRow(answerLineCount(s.longMark),GT.sp(0,100));});
   h+='</table>';
  }
  }
@@ -202,6 +216,15 @@ function answerKeyHTML(s,mode){
  const brk=mode==='screen'?'':'page-break-before:always;break-before:page;';
  return `<div class="pp-answer-key" style="${brk}width:100%;box-sizing:border-box;background:#fff;${mode==='screen'?`min-height:${pg.h}pt;padding:${s.margin}pt;margin:0 0 16pt;`:''}font-family:'${esc(s.enFont)}',serif;font-size:${s.enSize}pt;color:#000;"><div style="text-align:center;font-weight:bold;font-size:${s.enSize+3}pt;margin-bottom:8pt;">Answer Key — MCQs (${esc(s.subject)}, ${esc(s.klass)}) · Paper ${esc(B().code)} / V-${String(s.seed).padStart(2,'0')}</div><table style="border-collapse:collapse;margin:0 auto;">${trs.join('')}</table></div>`;}
 function paperInner(s,mode,forceBoth=false){
+ const nUp=mode==='screen'&&!forceBoth&&([2,4].includes(+s.nUp)?+s.nUp:1);
+ if(nUp>1){
+  const a4=PAGES.a4,scale=nUp===2?(a4.h/2)/a4.w:0.5,ns=Object.assign({},s,{page:'a4'});
+  const mainCopy=paperInnerBody(ns,'screen',false);
+  const cloneCopy=paperInnerBody(ns,'export',false);
+  const wrapCell=(html,i)=>`<div class="pp-nup-cell${i>0?' pp-nup-clone':''}"${i>0?' aria-hidden="true"':''}><div class="pp-nup-inner"${i===0?' id="nupMeasure"':''} style="width:${a4.w}pt;padding:${s.margin}pt;transform:scale(${scale.toFixed(5)});">${html}</div></div>`;
+  const cells=Array.from({length:nUp},(_,i)=>wrapCell(i===0?mainCopy:cloneCopy,i)).join('');
+  return `<div class="pp-nup-grid nup-${nUp}">${cells}</div>`+answerKeyHTML(ns,mode);
+ }
  return paperInnerBody(s,mode,forceBoth)+answerKeyHTML(s,mode);}
 function paperInnerBody(s,mode,forceBoth=false){
  if(s.sheetMode!=='two')return paperInnerSheet(s,mode);

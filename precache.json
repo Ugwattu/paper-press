@@ -1,9 +1,10 @@
 {
- "build": "v1.1.4",
+ "build": "v1.1.5",
  "shell": [
   "./",
   "index.html",
   "app.css",
+  "m3-expressive.css",
   "paper.css",
   "app.bundle.js",
   "bank-loader.js",
