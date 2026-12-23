@@ -8,7 +8,7 @@ function presetMarks(p){const c=p.cfg,on=k=>(c[k]!==undefined?c[k]:state[k])!==f
  let sh=0;if(on('incShort'))for(let i=0;i<parts;i++)sh+=(att[i]||0)*sm;
  const sid=c.sid||state.sid,grade=c.grade||state.grade,scheme=allSchemes().find(x=>x.id===(c.schemeId||state.schemeId)&&x.courseId===`${grade}-${sid}`),lng=scheme&&scheme.longGroups&&scheme.longGroups.length?scheme.longGroups.reduce((n,g)=>n+(g.totalMarks!=null?g.totalMarks:g.attempt*(g.questions[0]||{parts:[]}).parts.reduce((m,p)=>m+p.marks,0)),0):(c.longAttempt!=null?c.longAttempt:state.longAttempt)*(c.longMark!=null?c.longMark:state.longMark);
  return mc+sh+(on('incLong')?lng:0);}
-function savePresets(){LS.set('pp.presets.v7',presets);}
+function savePresets(){LS.set('pp.presets.v7',presets);if(typeof requestPersistStorage==='function')requestPersistStorage();}
 function captureConfig(sc){const cfg={};sc.forEach(s=>SCOPES[s].keys.forEach(k=>{cfg[k]=JSON.parse(JSON.stringify(state[k]));}));return cfg;}
 function applyPreset(p){if(!p)return;
  const cBefore=cid();

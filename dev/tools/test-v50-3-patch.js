@@ -70,7 +70,7 @@ server.listen(0, '127.0.0.1', async () => {
   check('unticked chapter offers "All topics/exercises" not a bare "Topics"', /^\s*All (topics|exercises)/.test(withTopics.querySelector('[data-open-topics]').textContent.trim()));
   withTopics.querySelector('[data-open-topics]').click(); await sleep(200);
   const row = () => d.querySelector('#contentPick .pick-row[data-ch="' + rowCh + '"]');
-  check('opening topics for an unticked chapter ticks it and opens the dialog', row().classList.contains('on') && !!d.getElementById('topicDlg'));
+  check('opening topics for an unticked chapter opens the dialog without ticking it', !row().classList.contains('on') && !!d.getElementById('topicDlg'));
   check('dialog starts in "Use all" mode with items locked on', d.querySelector('[data-dlg-mode="all"]').classList.contains('on') && [...d.querySelectorAll('#topicDlg .content-item input')].every((i) => i.disabled || i.checked));
   d.querySelector('[data-dlg-mode="some"]').click(); await sleep(100);
   const firstBox = d.querySelector('#topicDlg .content-item input:not([disabled])');

@@ -30,7 +30,7 @@ function histSig(e){return JSON.stringify([e.course,e.seed,e.schemeId,e.chapters
 function recordHistory(){
  if(!PPState.built()||!PPState.plan()||!B().hasQuestions)return false;
  const e=histSnapshot(),list=histLoad();if(list.length&&histSig(list[0])===histSig(e))return false;
- histSave([e,...list.filter(x=>histSig(x)!==histSig(e))]);paintHistory();return true;}
+ histSave([e,...list.filter(x=>histSig(x)!==histSig(e))]);paintHistory();if(typeof requestPersistStorage==='function')requestPersistStorage();return true;}
 function histRegenerate(id){
  const e=histLoad().find(x=>x.id===id);if(!e)return toast('That history entry is gone.','err');
  const book=BOOKS[e.course];if(book&&book.loading)return toast('That course is still loading — try again in a moment.','info');if(!book||!book.hasQuestions)return toast('That course is no longer available.','err');

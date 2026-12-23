@@ -14,7 +14,7 @@ function analyse(){
  if(secS())conf.push({label:'Short parts × printed',ok:state.shortParts===t.parts&&t.printed.every(p=>p===state.shortPrinted),got:state.shortParts+'×'+state.shortPrinted});
  if(secS())conf.push({label:'Attempt per short part',ok:built.short.every((p,i)=>p.attempt===(sch.short[i%sch.short.length].attempt)),got:built.short.map(p=>p.attempt).join('·')});
  const lok=built.longMode==='groups'?built.longGroups.every(g=>g.questions.every(q=>q.parts.every((p,i)=>p.candidates.includes(p.ch)&&(p.chapterRule.type!=='different-from-a'||p.ch!==q.parts[0].ch)))):built.long.length===sch.long.length&&built.long.every((q,i)=>sch.long[i].includes(q.ch));
- if(secL())conf.push({label:built.longMode==='groups'?'Long parts follow chapter rules':'Long chapters follow scheme',ok:lok,got:built.longMode==='groups'?built.longGroups.flatMap(g=>g.questions.flatMap(q=>q.parts.map(p=>p.label+':'+p.ch))).join(' · '):built.long.map(q=>q.ch).join('·')});
+ if(secL()&&state.pairing!==false)conf.push({label:built.longMode==='groups'?'Long parts follow chapter rules':'Long chapters follow scheme',ok:lok,got:built.longMode==='groups'?built.longGroups.flatMap(g=>g.questions.flatMap(q=>q.parts.map(p=>p.label+':'+p.ch))).join(' · '):built.long.map(q=>q.ch).join('·')});
  if(secM()&&secS()&&secL())conf.push({label:'Paper totals '+t.total+' marks',ok:plan.marks.total===t.total,got:plan.marks.total+''});
  if(state.alp){conf.push({label:'Excluded unit '+b.alpEx.join(', ')+' absent',ok:!all.some(a=>b.alpEx.includes(a.ch)),got:all.some(a=>b.alpEx.includes(a.ch))?'present':'absent'});
   conf.push({label:'Excluded topics withheld',ok:exItems===0,got:exItems+' items'});}

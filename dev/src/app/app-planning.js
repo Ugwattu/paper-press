@@ -15,7 +15,7 @@ function qAlpExcluded(q,c,cat){if(!q)return false;if(q.ex)return true;cat=cat||c
 const alpBlocked=(q,c,cat)=>!!state.alp&&qAlpExcluded(q,c,cat);
 function contentSelection(c){return((state.contentSelection||{})[cid()]||{})[c]||{topics:[],exercises:[],includeUntagged:true};}
 function questionTags(q){const base=q.content||{},custom=(((state.questionTags||{})[cid()]||{})[q.id]||{});return{topics:[...new Set([...(base.topics||[]),...(custom.topics||[])])],exercises:[...new Set([...(base.exercises||[]),...(custom.exercises||[])])]};}
-function contentMatches(q,c,cat){const sel=contentSelection(c),catalog=cat||contentConfig(c),topics=(sel.topics||[]).filter(id=>!state.alp||!catalog.topics.some(x=>x.id===id&&x.alpExcluded)),exercises=(sel.exercises||[]).filter(id=>!state.alp||!catalog.exercises.some(x=>x.id===id&&x.alpExcluded));if(!topics.length&&!exercises.length)return !(state.alp&&((sel.topics||[]).length||(sel.exercises||[]).length));const tags=questionTags(q),qt=tags.topics||[],qe=tags.exercises||[];if(sel.includeUntagged===true&&!qt.length&&!qe.length)return true;return topics.some(id=>qt.includes(id))||exercises.some(id=>qe.includes(id));}
+function contentMatches(q,c,cat){const sel=contentSelection(c),catalog=cat||contentConfig(c),topics=(sel.topics||[]).filter(id=>!state.alp||!catalog.topics.some(x=>x.id===id&&x.alpExcluded)),exercises=(sel.exercises||[]).filter(id=>!state.alp||!catalog.exercises.some(x=>x.id===id&&x.alpExcluded));if(!topics.length&&!exercises.length)return !sel.some&&!(state.alp&&((sel.topics||[]).length||(sel.exercises||[]).length));const tags=questionTags(q),qt=tags.topics||[],qe=tags.exercises||[];if(sel.includeUntagged===true&&!qt.length&&!qe.length)return true;return topics.some(id=>qt.includes(id))||exercises.some(id=>qe.includes(id));}
 function pool(t,c){const a=(B()[t][c]||[]),cat=contentConfig(c);return a.filter(q=>!alpBlocked(q,c,cat)&&contentMatches(q,c,cat));}
 /* In scope = from a selected (and, under ALP, allowed) chapter, inside the ticked topics/exercises and not ALP-excluded.
    Random draws and unpinned replacements must always be in scope; only an explicit pin may sit outside it. */
@@ -40,6 +40,10 @@ function longSlots(){
   if(!av.length)av=chs.slice();
   return{allow,av};});
 }
+/* Pairing off: chapter rules are ignored and long parts take turns over the selected chapters, so (a) and (b) differ. */
+function unpairedGroups(groups){return groups.map(g=>Object.assign({},g,{questions:g.questions.map(q=>Object.assign({},q,{parts:q.parts.map((pt,i)=>Object.assign({},pt,{chapterRule:{type:i?'different-from-a':'any',chapters:[]}}))}))}));}
+function spreadPicks(groups,chs){const out={};if(!chs.length)return out;let n=state.seed;
+ groups.forEach((g,gi)=>g.questions.forEach((q,qi)=>{q.parts.forEach((pt,pi)=>{out[`lg${gi}.q${qi}.p${pi}`]=chs[(n+pi)%chs.length];});n++;}));return out;}
 /* Paper sections: any of MCQ / short / long can be switched off (never all three). Numbering follows what is printed. */
 const secM=()=>state.incMcq!==false||(state.incShort===false&&state.incLong===false);
 const secS=()=>state.incShort!==false,secL=()=>state.incLong!==false;
@@ -66,16 +70,20 @@ function makePlan(inner){
  while(state.shortAttempts.length<4)state.shortAttempts.push(state.shortPrinted);
  for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,state.shortPrinted);
  rememberAtt();
- const wM={};chs.forEach(c=>wM[c]=sch.mcq[c]||0);
+ const paired=state.pairing!==false;
+ const wM={};chs.forEach(c=>wM[c]=paired?(sch.mcq[c]||0):1);
  if(!chs.some(c=>wM[c]>0))chs.forEach(c=>wM[c]=1);
  const mA=secM()?alloc(state.mcqCount,chs,wM,cm):{out:{},placed:0};
  const parts=[];
  for(let p=0;p<(secS()?state.shortParts:0);p++){
   const src=sch.short[p%sch.short.length]||{ch:{},attempt:4};
-  let group=Object.keys(src.ch).map(Number).filter(c=>chs.includes(c)&&src.ch[c]>0);
-  if(!group.length)group=chs.filter((_,i)=>i%state.shortParts===p);
+  let group=Object.keys(src.ch).map(Number).filter(c=>paired&&chs.includes(c)&&src.ch[c]>0);
+  /* Partial syllabus: a part left with one chapter is mixed with the other selected chapters. A full-syllabus paper keeps the scheme. */
+  const widen=paired&&group.length===1&&chs.length>1&&sch.short.some(x=>Object.keys(x.ch).some(c=>x.ch[c]>0&&!chs.includes(+c)));
+  if(widen)group=group.concat(chs.filter(c=>c!==group[0]));
+  if(!paired&&chs.length)group=chs.map((_,i)=>chs[(i+p)%chs.length]);
   if(!group.length)group=chs.slice();
-  const w={};group.forEach(c=>w[c]=src.ch[c]||1);
+  const w={};group.forEach(c=>w[c]=paired&&!widen?(src.ch[c]||1):1);
   parts.push({group,w});}
  const rem=Object.assign({},cs);let minP=state.shortPrinted;
  parts.forEach(pt=>{const a=alloc(state.shortPrinted,pt.group,pt.w,rem);pt.alloc=a.out;pt.placed=a.placed;
@@ -85,7 +93,7 @@ function makePlan(inner){
  const r=rng(state.seed*7919+state.grade*104729),slots=[],lch=[],lslot=[];
  let longGroups=[];
  if(groupMode){
-  longGroups=(secL()&&!none)?PPLongGroups.plan(sch.longGroups,{activeChapters:chs,allChapters:b.chapters,strict:true,longCounts:cl,picks:state.longPick,random:r,startNo:longQ0()}):[];
+  longGroups=(secL()&&!none)?PPLongGroups.plan(paired?sch.longGroups:unpairedGroups(sch.longGroups),{activeChapters:chs,allChapters:b.chapters,strict:true,longCounts:cl,picks:paired?state.longPick:Object.assign(spreadPicks(sch.longGroups,chs.filter(c=>cl[c]>0)),state.longPick),random:r,startNo:longQ0()}):[];
   longGroups.forEach((g,gi)=>g.questions.forEach((q,qi)=>q.parts.forEach((pt,pi)=>{
    slots.push({key:pt.key,type:'long',ch:pt.chapter,planCh:pt.chapter,label:`Q.${q.no} (${pt.label})`,groupIndex:gi,questionIndex:qi,partIndex:pi});lch.push(pt.chapter);
   })));
@@ -93,13 +101,58 @@ function makePlan(inner){
   const old=longSlots();
   for(let i=0;i<((secL()&&!none)?state.longPrinted:0);i++){
    const sl=old[i%old.length]||{allow:chs,av:chs},forced=state.longPick[i];
-   const c=(forced&&sl.av.includes(forced))?forced:sl.av[Math.floor(r()*sl.av.length)];
+   const pool_=paired?sl.av:(chs.some(x=>cl[x]>0)?chs.filter(x=>cl[x]>0):chs);
+    const c=(forced&&pool_.includes(forced))?forced:pool_[paired?Math.floor(r()*pool_.length):(i+state.seed)%pool_.length];
    lch.push(c);lslot.push(i%old.length);slots.push({key:'l'+i,type:'long',ch:c,planCh:c,label:'Q.'+(longQ0()+i),legacyIndex:i});
   }
  }
  const sT=parts.reduce((a,p)=>a+p.attempt*state.shortMark,0),longMarks=groupMode?longGroups.reduce((n,g)=>n+g.totalMarks,0):(secL()?state.longAttempt*state.longMark:0);
  const marks={mcq:mA.placed*state.mcqMark,short:sT,long:longMarks};marks.total=marks.mcq+marks.short+marks.long;
  return{chs,cm,cs,cl,maxM,maxS,maxL,mcqAlloc:mA.out,parts,longChs:lch,longSlot:lslot,slots:groupMode?[]:longSlots(),longGroups,groupMode,marks,sch};
+}
+function hashStr(s){let h=2166136261;const x=String(s||'');for(let i=0;i<x.length;i++){h^=x.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+const OPT_LETTER_REF_RE=/\bboth\s+\(?[a-d]\)?\s*(?:and|&|,)\s*\(?[a-d]\)?\b|\b\(?[a-d]\)?\s*(?:and|&)\s*\(?[a-d]\)?\b|\boption\s+[a-d]\b/i;
+const OPT_PIN_LAST_RE=/\b(?:all|none|both|neither)\s+of\s+(?:the\s+)?(?:above|these|them|the\s+following)\b|\b(?:all|none|both)\s+(?:are|is)\s+correct\b|\b(?:all|none|both)\s+(?:above|below)\b|^\s*(?:all|none|both|neither)\s*[.!?]?\s*$|یہ\s*سب|تمام\s*درست|ان\s*میں\s*سے\s*تمام|ان\s*میں\s*سے\s*کوئی\s*(?:بھی\s*)?نہیں|^\s*کوئی\s*(?:بھی\s*)?نہیں\s*[.۔!؟]?\s*$|مندرجہ\s*بالا\s*(?:تمام|سب|دونوں|میں\s*سے\s*کوئی\s*(?:بھی\s*)?نہیں)|اوپر\s*والے\s*سب|^\s*دونوں\s*(?:درست(?:\s*ہیں)?)?\s*[.۔!؟]?\s*$/i;
+const OPT_NUMERIC_RE=/^\s*[-+]?[\d.,\/\s^²³√π°%]+\s*[a-zA-Z%°]{0,4}\s*$/;
+function shuffleMcqOptions(m,rand){
+ if(!m||!Array.isArray(m.o)||m.o.length<2||/^na/.test(m.id||''))return m;
+ const texts=m.o.map(o=>String((o&&o[0])||''));
+ if(texts.some(t=>OPT_LETTER_REF_RE.test(t)))return m;
+ if(texts.every(t=>OPT_NUMERIC_RE.test(t)))return m;
+ const movable=[],pinned=[];
+ m.o.forEach((o,i)=>{const en=String((o&&o[0])||''),ur=String((o&&o[1])||'');if(OPT_PIN_LAST_RE.test(en)||OPT_PIN_LAST_RE.test(ur))pinned.push(i);else movable.push(i);});
+ if(movable.length<2)return m;
+ for(let i=movable.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[movable[i],movable[j]]=[movable[j],movable[i]];}
+ const perm=movable.concat(pinned),pick=arr=>Array.isArray(arr)?perm.map(i=>arr[i]):arr;
+ const nextA=(m.a>=0&&m.a<m.o.length)?perm.indexOf(m.a):m.a;
+ return Object.assign({},m,{o:pick(m.o),of:pick(m.of),oa:pick(m.oa),a:nextA});
+}
+function normRepeatKey(q){
+ if(!q)return'';
+ let s=String(q.en||'').replace(/<[^>]+>/g,' ').toLowerCase().replace(/\s+/g,' ').trim();
+ s=s.replace(/[_\s.,;:!?]+$/,'').replace(/\s+_{2,}\s*/g,' _ ');
+ const fig=q.figure?('|fig:'+String(q.figure).trim().toLowerCase()):'';
+ return s.length>=12?(s+fig):'';
+}
+function findPaperRepeats(b){
+ b=b||built;if(!b)return[];
+ const entries=[];
+ (b.mcq||[]).forEach((q,i)=>{if(q&&!/^na/.test(q.id||''))entries.push({q,label:'MCQ '+(i+1)});});
+ (b.short||[]).forEach(p=>(p.items||[]).forEach((q,i)=>{if(q&&!/^na/.test(q.id||''))entries.push({q,label:`Q.${p.q} (${i+1})`});}));
+ (b.long||[]).forEach((q,i)=>{
+  if(q&&q.parts&&q.parts.length)q.parts.forEach(pt=>{if(pt&&!/^na/.test(pt.id||''))entries.push({q:pt,label:`Q.${q.no} (${pt.label})`});});
+  else if(q&&!/^na/.test(q.id||''))entries.push({q,label:'Q.'+(longQ0()+i)});
+ });
+ const byId=new Map(),byText=new Map(),out=[],pairSeen=new Set();
+ const add=(kind,a,bItem)=>{const pair=[a.q._key,bItem.q._key].sort().join('|');if(pairSeen.has(pair))return;pairSeen.add(pair);
+  out.push({kind,labels:[a.label,bItem.label],slots:[a.q._key,bItem.q._key],chs:[a.q.ch,bItem.q.ch],preview:plainRichText(a.q.en||'').trim().slice(0,70)});};
+ for(const item of entries){
+  if(byId.has(item.q.id))add('id',byId.get(item.q.id),item);
+  else byId.set(item.q.id,item);
+  const tk=normRepeatKey(item.q);
+  if(tk){if(byText.has(tk)){const prev=byText.get(tk);if(prev.q.id!==item.q.id)add('text',prev,item);}else byText.set(tk,item);}
+ }
+ return out;
 }
 function build(){
  const slots=[];let mi=0;
@@ -126,7 +179,7 @@ function build(){
   const q=av[Math.floor(r()*av.length)];byKey[s.key]=q;used.add(q.id);});
  const mcq=[],short=plan.parts.map(p=>({q:p.q,attempt:p.attempt,items:[],alloc:p.alloc,group:p.group})),legacyLong=[];
  slots.forEach(s=>{const q=Object.assign({},byKey[s.key]);q._key=s.key;s.ch=q.ch;
-  if(s.type==='mcq')mcq.push(q);else if(s.type==='short')short[s.part].items.push(q);else if(!plan.groupMode)legacyLong.push(q);});
+  if(s.type==='mcq'){const m=state.shuffleOpts!==false?shuffleMcqOptions(q,rng(hashStr(q.id+'|'+state.seed+'|'+state.grade))):q;mcq.push(m);}else if(s.type==='short')short[s.part].items.push(q);else if(!plan.groupMode)legacyLong.push(q);});
  short.forEach(p=>{if(!p.items.length)p.attempt=0;});
  let long=legacyLong,longGroups=[];
  if(plan.groupMode){

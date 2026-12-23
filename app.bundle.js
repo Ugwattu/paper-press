@@ -37,15 +37,15 @@ const SUBJECT_LABELS=Object.fromEntries([...new Set(PP_COURSES.map(c=>c.subjectI
 /* ══════════ STATE ══════════ */
 const SCOPES={
  syllabus:{label:'Class, subject, ALP, chapters & content',keys:['grade','sid','alp','chapters','contentSelection']},
- scheme:{label:'Pairing scheme & long sources',keys:['schemeId','longPick']},
+ scheme:{label:'Pairing scheme & long sources',keys:['schemeId','longPick','pairing']},
  counts:{label:'Question counts & marks',keys:['incMcq','incShort','incLong','mcqCount','mcqMark','shortParts','shortPrinted','shortMark','shortAttempts','longPrinted','longAttempt','longMark']},
  header:{label:'Header, student fields & logo',keys:['institute','title','klass','subject','subjectUr','timeObj','timeSubj','sheetMode','date','sectionVal','showName','showRoll','showSection','showDate','infoPos','hdrStyle','infoStyle','footer','logo','logoName','logoH','logoPos']},
  type:{label:'Fonts, sizes & bold',keys:['enFont','enSize','urFont','urSize','lineH','pad','bHeader','bBar','bInstr','bNum','bStem','bShort','bLong']},
  omr:{label:'OMR layout & position',keys:['omr','omrRule','omrUrdu','omrPos','omrCols','bubSize','omrPad','omrAlign','omrWidth','omrGapT','omrGapB','omrNewPage','answerKey']},
- page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu']}
+ page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu','shuffleOpts']}
 };
 const ALLSC=Object.keys(SCOPES);
-const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
+const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,pairing:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
  institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,longOverride:null,date:'',sectionVal:'',
@@ -55,7 +55,7 @@ const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[
  omr:true,omrRule:true,omrUrdu:true,omrPos:'front',omrCols:4,bubSize:13,omrPad:4,omrAlign:'center',omrWidth:100,omrGapT:6,omrGapB:8,omrNewPage:false,
  hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,
  showUrdu:true,showKey:false,answerKey:false,showTags:false,
- qTools:true,noDup:true,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
+ qTools:true,noDup:true,shuffleOpts:true,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
 const CFG_KEYS=new Set([].concat(...Object.values(SCOPES).map(s=>s.keys)));
 /* Values that are interpolated into style/attribute context must be plain tokens: strip quote/angle/brace/semicolon characters from font names and validate enums. */
 const CFG_ENUMS={omrAlign:['left','center','right'],logoPos:['left','center','right'],omrPos:['front','end'],sheetMode:['single','two']};
@@ -205,6 +205,39 @@ const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){warnStorage();return false;}}};
 let _stW=false;function warnStorage(){if(_stW)return;_stW=true;try{toast('Browser storage is full or blocked — your changes will not be remembered. Export your presets to keep them.','warn');}catch(e){}}
+let _persistStatus='unknown',_persistAsked=false,_persistPromise=null;
+function updatePersistUI(){
+ const info=document.getElementById('persistInfo'),btn=document.getElementById('btnProtectStorage');
+ if(info){const row=info.closest('.persist-row');if(row){row.classList.remove('ok','warn');}
+  if(_persistStatus==='granted'){info.textContent='Browser storage is protected from automatic cleanup.';if(row)row.classList.add('ok');}
+  else if(_persistStatus==='denied'){info.textContent='Storage not guaranteed — the browser may clear saved work. Install the app or keep a backup.';if(row)row.classList.add('warn');}
+  else if(_persistStatus==='unsupported'){info.textContent='Persistent storage is unavailable here. Back up regularly to keep your work safe.';}
+  else{info.textContent='Browser storage protection is not requested yet.';}}
+ if(btn)btn.hidden=!(_persistStatus==='denied'||_persistStatus==='unknown')||!(navigator.storage&&typeof navigator.storage.persist==='function');
+}
+function requestPersistStorage(force){
+ if(!navigator.storage||typeof navigator.storage.persist!=='function'){_persistStatus='unsupported';updatePersistUI();return Promise.resolve(false);}
+ if(_persistStatus==='granted')return Promise.resolve(true);
+ if(_persistAsked&&!force)return _persistPromise||Promise.resolve(false);
+ _persistAsked=true;
+ const check=(typeof navigator.storage.persisted==='function'?navigator.storage.persisted().catch(()=>false):Promise.resolve(false));
+ _persistPromise=check.then(already=>already?true:navigator.storage.persist().catch(()=>false)).then(ok=>{_persistStatus=ok?'granted':'denied';updatePersistUI();return ok;}).catch(()=>{_persistStatus='denied';updatePersistUI();return false;});
+ return _persistPromise;
+}
+function recordExportCount(){const n=(Number(LS.get('pp.exportCount',0))||0)+1;LS.set('pp.exportCount',n);return n;}
+function maybeRemindBackup(){
+ const last=Number(LS.get('pp.lastBackup',0))||0,rem=Number(LS.get('pp.backupRemindAt',0))||0,now=Date.now();
+ const day=86400000;if(rem&&now-rem<7*day)return false;
+ const savedPresets=(Array.isArray(presets)?presets.length:0),savedSchemes=(Array.isArray(customSchemes)?customSchemes.length:0),exports=Number(LS.get('pp.exportCount',0))||0;
+ const hasWork=savedPresets>0||savedSchemes>0||exports>=3;
+ if(!hasWork)return false;
+ const stale=last>0?(now-last>=14*day):(exports>=3||savedPresets>=2||savedSchemes>=1);
+ if(!stale)return false;
+ LS.set('pp.backupRemindAt',now);
+ const msg=last>0?'It has been over 2 weeks since your last backup. Save a copy so your presets and papers stay safe.':'Keep your saved work safe — browsers can clear site data. Download a backup copy.';
+ toast(msg,'info',{label:'Back up',fn:()=>{const b=document.getElementById('btnBackup');if(b)b.click();}});
+ return true;
+}
 const IDBN='paper-press',IDBS='kv';
 function idbOpen(){return new Promise((res,rej)=>{if(!window.indexedDB)return rej();const r=indexedDB.open(IDBN,1);r.onupgradeneeded=()=>r.result.createObjectStore(IDBS);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
 function idbGet(k){return idbOpen().then(db=>new Promise(res=>{const q=db.transaction(IDBS).objectStore(IDBS).get(k);q.onsuccess=()=>res(q.result||'');q.onerror=()=>res('');})).catch(()=>'');}
@@ -213,8 +246,9 @@ let _saveT=null,_logoLoaded=false,_lastLogo=null,_hT=null,_rest=false;
 function saveState(){clearTimeout(_saveT);_saveT=setTimeout(flushState,400);if(!_rest){clearTimeout(_hT);_hT=setTimeout(()=>histPush(),600);}}
 function flushState(){clearTimeout(_saveT);_saveT=null;if(window.__ppRestoring)return;const rest=Object.assign({},state),logo=rest.logo||'';
  /* a logo that IndexedDB has not confirmed yet stays inside the saved state, so a reload or a closed tab can never lose it */
- if(logo&&logo!==_lastLogo){LS.set('pp.state.v7',rest);idbSet('logo',logo).then(ok=>{if(ok&&state.logo===logo){_lastLogo=logo;saveState();}});return;}
+ if(logo&&logo!==_lastLogo){LS.set('pp.state.v7',rest);idbSet('logo',logo).then(ok=>{if(ok&&state.logo===logo){_lastLogo=logo;saveState();}});requestPersistStorage();return;}
  rest.logo='';LS.set('pp.state.v7',rest);
+ if(state.dirty||state.chapters.length)requestPersistStorage();
  if(!logo&&_logoLoaded&&_lastLogo){_lastLogo='';idbSet('logo','');}}
 window.addEventListener('pagehide',flushState);document.addEventListener('visibilitychange',()=>{if(document.hidden)flushState();});
 function downscaleLogo(url,max){return new Promise(res=>{const im=new Image();im.onload=()=>{if(!im.width||!im.height)return res(url);const k=Math.min(1,max/Math.max(im.width,im.height));if(k>=1&&url.length<300000)return res(url);
@@ -257,7 +291,7 @@ function schemeTotals(s){
  const sh=s.short.reduce((a,p)=>a+p.attempt*s.shortMark,0),groups=s.longGroups||[],long=groups.length?groups.reduce((n,g)=>n+(g.totalMarks!=null?g.totalMarks:g.attempt*(g.questions[0]||{parts:[]}).parts.reduce((m,p)=>m+p.marks,0)),0):s.longAttempt*s.longMark;
  return{mcq,parts,printed,short:sh,long,longGroups:groups,total:mcq*s.mcqMark+sh+long};
 }
-function saveSchemes(){LS.set('pp.schemes.v7',customSchemes);}
+function saveSchemes(){LS.set('pp.schemes.v7',customSchemes);if(typeof requestPersistStorage==='function')requestPersistStorage();}
 function applySchemeCounts(silent){
  const s=activeScheme(),t=schemeTotals(s);
  state.mcqCount=t.mcq;state.mcqMark=s.mcqMark;
@@ -343,7 +377,7 @@ function qAlpExcluded(q,c,cat){if(!q)return false;if(q.ex)return true;cat=cat||c
 const alpBlocked=(q,c,cat)=>!!state.alp&&qAlpExcluded(q,c,cat);
 function contentSelection(c){return((state.contentSelection||{})[cid()]||{})[c]||{topics:[],exercises:[],includeUntagged:true};}
 function questionTags(q){const base=q.content||{},custom=(((state.questionTags||{})[cid()]||{})[q.id]||{});return{topics:[...new Set([...(base.topics||[]),...(custom.topics||[])])],exercises:[...new Set([...(base.exercises||[]),...(custom.exercises||[])])]};}
-function contentMatches(q,c,cat){const sel=contentSelection(c),catalog=cat||contentConfig(c),topics=(sel.topics||[]).filter(id=>!state.alp||!catalog.topics.some(x=>x.id===id&&x.alpExcluded)),exercises=(sel.exercises||[]).filter(id=>!state.alp||!catalog.exercises.some(x=>x.id===id&&x.alpExcluded));if(!topics.length&&!exercises.length)return !(state.alp&&((sel.topics||[]).length||(sel.exercises||[]).length));const tags=questionTags(q),qt=tags.topics||[],qe=tags.exercises||[];if(sel.includeUntagged===true&&!qt.length&&!qe.length)return true;return topics.some(id=>qt.includes(id))||exercises.some(id=>qe.includes(id));}
+function contentMatches(q,c,cat){const sel=contentSelection(c),catalog=cat||contentConfig(c),topics=(sel.topics||[]).filter(id=>!state.alp||!catalog.topics.some(x=>x.id===id&&x.alpExcluded)),exercises=(sel.exercises||[]).filter(id=>!state.alp||!catalog.exercises.some(x=>x.id===id&&x.alpExcluded));if(!topics.length&&!exercises.length)return !sel.some&&!(state.alp&&((sel.topics||[]).length||(sel.exercises||[]).length));const tags=questionTags(q),qt=tags.topics||[],qe=tags.exercises||[];if(sel.includeUntagged===true&&!qt.length&&!qe.length)return true;return topics.some(id=>qt.includes(id))||exercises.some(id=>qe.includes(id));}
 function pool(t,c){const a=(B()[t][c]||[]),cat=contentConfig(c);return a.filter(q=>!alpBlocked(q,c,cat)&&contentMatches(q,c,cat));}
 /* In scope = from a selected (and, under ALP, allowed) chapter, inside the ticked topics/exercises and not ALP-excluded.
    Random draws and unpinned replacements must always be in scope; only an explicit pin may sit outside it. */
@@ -368,6 +402,10 @@ function longSlots(){
   if(!av.length)av=chs.slice();
   return{allow,av};});
 }
+/* Pairing off: chapter rules are ignored and long parts take turns over the selected chapters, so (a) and (b) differ. */
+function unpairedGroups(groups){return groups.map(g=>Object.assign({},g,{questions:g.questions.map(q=>Object.assign({},q,{parts:q.parts.map((pt,i)=>Object.assign({},pt,{chapterRule:{type:i?'different-from-a':'any',chapters:[]}}))}))}));}
+function spreadPicks(groups,chs){const out={};if(!chs.length)return out;let n=state.seed;
+ groups.forEach((g,gi)=>g.questions.forEach((q,qi)=>{q.parts.forEach((pt,pi)=>{out[`lg${gi}.q${qi}.p${pi}`]=chs[(n+pi)%chs.length];});n++;}));return out;}
 /* Paper sections: any of MCQ / short / long can be switched off (never all three). Numbering follows what is printed. */
 const secM=()=>state.incMcq!==false||(state.incShort===false&&state.incLong===false);
 const secS=()=>state.incShort!==false,secL=()=>state.incLong!==false;
@@ -394,16 +432,20 @@ function makePlan(inner){
  while(state.shortAttempts.length<4)state.shortAttempts.push(state.shortPrinted);
  for(let i=0;i<4;i++)state.shortAttempts[i]=clamp(state.shortAttempts[i],1,state.shortPrinted);
  rememberAtt();
- const wM={};chs.forEach(c=>wM[c]=sch.mcq[c]||0);
+ const paired=state.pairing!==false;
+ const wM={};chs.forEach(c=>wM[c]=paired?(sch.mcq[c]||0):1);
  if(!chs.some(c=>wM[c]>0))chs.forEach(c=>wM[c]=1);
  const mA=secM()?alloc(state.mcqCount,chs,wM,cm):{out:{},placed:0};
  const parts=[];
  for(let p=0;p<(secS()?state.shortParts:0);p++){
   const src=sch.short[p%sch.short.length]||{ch:{},attempt:4};
-  let group=Object.keys(src.ch).map(Number).filter(c=>chs.includes(c)&&src.ch[c]>0);
-  if(!group.length)group=chs.filter((_,i)=>i%state.shortParts===p);
+  let group=Object.keys(src.ch).map(Number).filter(c=>paired&&chs.includes(c)&&src.ch[c]>0);
+  /* Partial syllabus: a part left with one chapter is mixed with the other selected chapters. A full-syllabus paper keeps the scheme. */
+  const widen=paired&&group.length===1&&chs.length>1&&sch.short.some(x=>Object.keys(x.ch).some(c=>x.ch[c]>0&&!chs.includes(+c)));
+  if(widen)group=group.concat(chs.filter(c=>c!==group[0]));
+  if(!paired&&chs.length)group=chs.map((_,i)=>chs[(i+p)%chs.length]);
   if(!group.length)group=chs.slice();
-  const w={};group.forEach(c=>w[c]=src.ch[c]||1);
+  const w={};group.forEach(c=>w[c]=paired&&!widen?(src.ch[c]||1):1);
   parts.push({group,w});}
  const rem=Object.assign({},cs);let minP=state.shortPrinted;
  parts.forEach(pt=>{const a=alloc(state.shortPrinted,pt.group,pt.w,rem);pt.alloc=a.out;pt.placed=a.placed;
@@ -413,7 +455,7 @@ function makePlan(inner){
  const r=rng(state.seed*7919+state.grade*104729),slots=[],lch=[],lslot=[];
  let longGroups=[];
  if(groupMode){
-  longGroups=(secL()&&!none)?PPLongGroups.plan(sch.longGroups,{activeChapters:chs,allChapters:b.chapters,strict:true,longCounts:cl,picks:state.longPick,random:r,startNo:longQ0()}):[];
+  longGroups=(secL()&&!none)?PPLongGroups.plan(paired?sch.longGroups:unpairedGroups(sch.longGroups),{activeChapters:chs,allChapters:b.chapters,strict:true,longCounts:cl,picks:paired?state.longPick:Object.assign(spreadPicks(sch.longGroups,chs.filter(c=>cl[c]>0)),state.longPick),random:r,startNo:longQ0()}):[];
   longGroups.forEach((g,gi)=>g.questions.forEach((q,qi)=>q.parts.forEach((pt,pi)=>{
    slots.push({key:pt.key,type:'long',ch:pt.chapter,planCh:pt.chapter,label:`Q.${q.no} (${pt.label})`,groupIndex:gi,questionIndex:qi,partIndex:pi});lch.push(pt.chapter);
   })));
@@ -421,13 +463,58 @@ function makePlan(inner){
   const old=longSlots();
   for(let i=0;i<((secL()&&!none)?state.longPrinted:0);i++){
    const sl=old[i%old.length]||{allow:chs,av:chs},forced=state.longPick[i];
-   const c=(forced&&sl.av.includes(forced))?forced:sl.av[Math.floor(r()*sl.av.length)];
+   const pool_=paired?sl.av:(chs.some(x=>cl[x]>0)?chs.filter(x=>cl[x]>0):chs);
+    const c=(forced&&pool_.includes(forced))?forced:pool_[paired?Math.floor(r()*pool_.length):(i+state.seed)%pool_.length];
    lch.push(c);lslot.push(i%old.length);slots.push({key:'l'+i,type:'long',ch:c,planCh:c,label:'Q.'+(longQ0()+i),legacyIndex:i});
   }
  }
  const sT=parts.reduce((a,p)=>a+p.attempt*state.shortMark,0),longMarks=groupMode?longGroups.reduce((n,g)=>n+g.totalMarks,0):(secL()?state.longAttempt*state.longMark:0);
  const marks={mcq:mA.placed*state.mcqMark,short:sT,long:longMarks};marks.total=marks.mcq+marks.short+marks.long;
  return{chs,cm,cs,cl,maxM,maxS,maxL,mcqAlloc:mA.out,parts,longChs:lch,longSlot:lslot,slots:groupMode?[]:longSlots(),longGroups,groupMode,marks,sch};
+}
+function hashStr(s){let h=2166136261;const x=String(s||'');for(let i=0;i<x.length;i++){h^=x.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+const OPT_LETTER_REF_RE=/\bboth\s+\(?[a-d]\)?\s*(?:and|&|,)\s*\(?[a-d]\)?\b|\b\(?[a-d]\)?\s*(?:and|&)\s*\(?[a-d]\)?\b|\boption\s+[a-d]\b/i;
+const OPT_PIN_LAST_RE=/\b(?:all|none|both|neither)\s+of\s+(?:the\s+)?(?:above|these|them|the\s+following)\b|\b(?:all|none|both)\s+(?:are|is)\s+correct\b|\b(?:all|none|both)\s+(?:above|below)\b|^\s*(?:all|none|both|neither)\s*[.!?]?\s*$|یہ\s*سب|تمام\s*درست|ان\s*میں\s*سے\s*تمام|ان\s*میں\s*سے\s*کوئی\s*(?:بھی\s*)?نہیں|^\s*کوئی\s*(?:بھی\s*)?نہیں\s*[.۔!؟]?\s*$|مندرجہ\s*بالا\s*(?:تمام|سب|دونوں|میں\s*سے\s*کوئی\s*(?:بھی\s*)?نہیں)|اوپر\s*والے\s*سب|^\s*دونوں\s*(?:درست(?:\s*ہیں)?)?\s*[.۔!؟]?\s*$/i;
+const OPT_NUMERIC_RE=/^\s*[-+]?[\d.,\/\s^²³√π°%]+\s*[a-zA-Z%°]{0,4}\s*$/;
+function shuffleMcqOptions(m,rand){
+ if(!m||!Array.isArray(m.o)||m.o.length<2||/^na/.test(m.id||''))return m;
+ const texts=m.o.map(o=>String((o&&o[0])||''));
+ if(texts.some(t=>OPT_LETTER_REF_RE.test(t)))return m;
+ if(texts.every(t=>OPT_NUMERIC_RE.test(t)))return m;
+ const movable=[],pinned=[];
+ m.o.forEach((o,i)=>{const en=String((o&&o[0])||''),ur=String((o&&o[1])||'');if(OPT_PIN_LAST_RE.test(en)||OPT_PIN_LAST_RE.test(ur))pinned.push(i);else movable.push(i);});
+ if(movable.length<2)return m;
+ for(let i=movable.length-1;i>0;i--){const j=Math.floor(rand()*(i+1));[movable[i],movable[j]]=[movable[j],movable[i]];}
+ const perm=movable.concat(pinned),pick=arr=>Array.isArray(arr)?perm.map(i=>arr[i]):arr;
+ const nextA=(m.a>=0&&m.a<m.o.length)?perm.indexOf(m.a):m.a;
+ return Object.assign({},m,{o:pick(m.o),of:pick(m.of),oa:pick(m.oa),a:nextA});
+}
+function normRepeatKey(q){
+ if(!q)return'';
+ let s=String(q.en||'').replace(/<[^>]+>/g,' ').toLowerCase().replace(/\s+/g,' ').trim();
+ s=s.replace(/[_\s.,;:!?]+$/,'').replace(/\s+_{2,}\s*/g,' _ ');
+ const fig=q.figure?('|fig:'+String(q.figure).trim().toLowerCase()):'';
+ return s.length>=12?(s+fig):'';
+}
+function findPaperRepeats(b){
+ b=b||built;if(!b)return[];
+ const entries=[];
+ (b.mcq||[]).forEach((q,i)=>{if(q&&!/^na/.test(q.id||''))entries.push({q,label:'MCQ '+(i+1)});});
+ (b.short||[]).forEach(p=>(p.items||[]).forEach((q,i)=>{if(q&&!/^na/.test(q.id||''))entries.push({q,label:`Q.${p.q} (${i+1})`});}));
+ (b.long||[]).forEach((q,i)=>{
+  if(q&&q.parts&&q.parts.length)q.parts.forEach(pt=>{if(pt&&!/^na/.test(pt.id||''))entries.push({q:pt,label:`Q.${q.no} (${pt.label})`});});
+  else if(q&&!/^na/.test(q.id||''))entries.push({q,label:'Q.'+(longQ0()+i)});
+ });
+ const byId=new Map(),byText=new Map(),out=[],pairSeen=new Set();
+ const add=(kind,a,bItem)=>{const pair=[a.q._key,bItem.q._key].sort().join('|');if(pairSeen.has(pair))return;pairSeen.add(pair);
+  out.push({kind,labels:[a.label,bItem.label],slots:[a.q._key,bItem.q._key],chs:[a.q.ch,bItem.q.ch],preview:plainRichText(a.q.en||'').trim().slice(0,70)});};
+ for(const item of entries){
+  if(byId.has(item.q.id))add('id',byId.get(item.q.id),item);
+  else byId.set(item.q.id,item);
+  const tk=normRepeatKey(item.q);
+  if(tk){if(byText.has(tk)){const prev=byText.get(tk);if(prev.q.id!==item.q.id)add('text',prev,item);}else byText.set(tk,item);}
+ }
+ return out;
 }
 function build(){
  const slots=[];let mi=0;
@@ -454,7 +541,7 @@ function build(){
   const q=av[Math.floor(r()*av.length)];byKey[s.key]=q;used.add(q.id);});
  const mcq=[],short=plan.parts.map(p=>({q:p.q,attempt:p.attempt,items:[],alloc:p.alloc,group:p.group})),legacyLong=[];
  slots.forEach(s=>{const q=Object.assign({},byKey[s.key]);q._key=s.key;s.ch=q.ch;
-  if(s.type==='mcq')mcq.push(q);else if(s.type==='short')short[s.part].items.push(q);else if(!plan.groupMode)legacyLong.push(q);});
+  if(s.type==='mcq'){const m=state.shuffleOpts!==false?shuffleMcqOptions(q,rng(hashStr(q.id+'|'+state.seed+'|'+state.grade))):q;mcq.push(m);}else if(s.type==='short')short[s.part].items.push(q);else if(!plan.groupMode)legacyLong.push(q);});
  short.forEach(p=>{if(!p.items.length)p.attempt=0;});
  let long=legacyLong,longGroups=[];
  if(plan.groupMode){
@@ -1445,7 +1532,7 @@ function analyse(){
  if(secS())conf.push({label:'Short parts × printed',ok:state.shortParts===t.parts&&t.printed.every(p=>p===state.shortPrinted),got:state.shortParts+'×'+state.shortPrinted});
  if(secS())conf.push({label:'Attempt per short part',ok:built.short.every((p,i)=>p.attempt===(sch.short[i%sch.short.length].attempt)),got:built.short.map(p=>p.attempt).join('·')});
  const lok=built.longMode==='groups'?built.longGroups.every(g=>g.questions.every(q=>q.parts.every((p,i)=>p.candidates.includes(p.ch)&&(p.chapterRule.type!=='different-from-a'||p.ch!==q.parts[0].ch)))):built.long.length===sch.long.length&&built.long.every((q,i)=>sch.long[i].includes(q.ch));
- if(secL())conf.push({label:built.longMode==='groups'?'Long parts follow chapter rules':'Long chapters follow scheme',ok:lok,got:built.longMode==='groups'?built.longGroups.flatMap(g=>g.questions.flatMap(q=>q.parts.map(p=>p.label+':'+p.ch))).join(' · '):built.long.map(q=>q.ch).join('·')});
+ if(secL()&&state.pairing!==false)conf.push({label:built.longMode==='groups'?'Long parts follow chapter rules':'Long chapters follow scheme',ok:lok,got:built.longMode==='groups'?built.longGroups.flatMap(g=>g.questions.flatMap(q=>q.parts.map(p=>p.label+':'+p.ch))).join(' · '):built.long.map(q=>q.ch).join('·')});
  if(secM()&&secS()&&secL())conf.push({label:'Paper totals '+t.total+' marks',ok:plan.marks.total===t.total,got:plan.marks.total+''});
  if(state.alp){conf.push({label:'Excluded unit '+b.alpEx.join(', ')+' absent',ok:!all.some(a=>b.alpEx.includes(a.ch)),got:all.some(a=>b.alpEx.includes(a.ch))?'present':'absent'});
   conf.push({label:'Excluded topics withheld',ok:exItems===0,got:exItems+' items'});}
@@ -1539,7 +1626,7 @@ function presetMarks(p){const c=p.cfg,on=k=>(c[k]!==undefined?c[k]:state[k])!==f
  let sh=0;if(on('incShort'))for(let i=0;i<parts;i++)sh+=(att[i]||0)*sm;
  const sid=c.sid||state.sid,grade=c.grade||state.grade,scheme=allSchemes().find(x=>x.id===(c.schemeId||state.schemeId)&&x.courseId===`${grade}-${sid}`),lng=scheme&&scheme.longGroups&&scheme.longGroups.length?scheme.longGroups.reduce((n,g)=>n+(g.totalMarks!=null?g.totalMarks:g.attempt*(g.questions[0]||{parts:[]}).parts.reduce((m,p)=>m+p.marks,0)),0):(c.longAttempt!=null?c.longAttempt:state.longAttempt)*(c.longMark!=null?c.longMark:state.longMark);
  return mc+sh+(on('incLong')?lng:0);}
-function savePresets(){LS.set('pp.presets.v7',presets);}
+function savePresets(){LS.set('pp.presets.v7',presets);if(typeof requestPersistStorage==='function')requestPersistStorage();}
 function captureConfig(sc){const cfg={};sc.forEach(s=>SCOPES[s].keys.forEach(k=>{cfg[k]=JSON.parse(JSON.stringify(state[k]));}));return cfg;}
 function applyPreset(p){if(!p)return;
  const cBefore=cid();
@@ -1625,7 +1712,7 @@ function histSig(e){return JSON.stringify([e.course,e.seed,e.schemeId,e.chapters
 function recordHistory(){
  if(!PPState.built()||!PPState.plan()||!B().hasQuestions)return false;
  const e=histSnapshot(),list=histLoad();if(list.length&&histSig(list[0])===histSig(e))return false;
- histSave([e,...list.filter(x=>histSig(x)!==histSig(e))]);paintHistory();return true;}
+ histSave([e,...list.filter(x=>histSig(x)!==histSig(e))]);paintHistory();if(typeof requestPersistStorage==='function')requestPersistStorage();return true;}
 function histRegenerate(id){
  const e=histLoad().find(x=>x.id===id);if(!e)return toast('That history entry is gone.','err');
  const book=BOOKS[e.course];if(book&&book.loading)return toast('That course is still loading — try again in a moment.','info');if(!book||!book.hasQuestions)return toast('That course is no longer available.','err');
@@ -2007,9 +2094,10 @@ async function doDocx(){
   await preloadMathAssets();
   const bytes=await zipPack(buildDocx(true));
   const name=`${B().code}-${state.alp?'ALP':'FULL'}-V${String(state.seed).padStart(2,'0')}-${plan.marks.total}marks.docx`;
-  download(bytes,name,'application/vnd.openxmlformats-officedocument.wordprocessingml.document');recordHistory();
+  download(bytes,name,'application/vnd.openxmlformats-officedocument.wordprocessingml.document');recordHistory();if(typeof recordExportCount==='function')recordExportCount();if(typeof requestPersistStorage==='function')requestPersistStorage();
   stamp('DOCX SAVED',`${(bytes.length/1024).toFixed(0)} KB · ${plan.marks.total} MARKS`);
   toast('Saved '+name,'ok');
+  if(typeof maybeRemindBackup==='function')setTimeout(maybeRemindBackup,900);
  }catch(err){console.error(err);toast('Could not build .docx — '+(err&&err.message?err.message:'unexpected export error'),'err');}
  finally{$('busy').classList.remove('on');$('topExp').disabled=false;$('btnExp').disabled=false;exporting=false;}}
 function doDoc(){if(!confirm('This exports the legacy HTML-based .doc format. It is less reliable than the modern .docx export. Continue?'))return;download('\ufeff'+wordHtmlDoc(state),`${B().code}-V${String(state.seed).padStart(2,'0')}.doc`,'application/msword;charset=utf-8');
@@ -2031,32 +2119,32 @@ function buildContentSelection(){
  let totM=0,totS=0,totL=0,nCh=0,nSel=0;
 
  const chNums=b.chapters.slice().sort((x,y)=>x-y);
- const modeOf=(c,sel)=>(((sel.topics||[]).length+(sel.exercises||[]).length)>0||(window.__topicSome||{})[c])?'some':'all';
+ const modeOf=(c,sel)=>(sel.some||((sel.topics||[]).length+(sel.exercises||[]).length)>0)?'some':'all';
  const item=(c,sel,kind,key,x)=>`<label class="content-item ${state.alp&&x.alpExcluded?'is-excluded':''} ${modeOf(c,sel)==='all'?'is-all':''}" data-name="${esc(x.name.toLowerCase())}"><input type="checkbox" data-content-kind="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" ${(modeOf(c,sel)==='all'&&!(state.alp&&x.alpExcluded))||sel[kind].includes(x.id)?'checked':''} ${state.alp&&x.alpExcluded?'disabled aria-disabled="true" title="Excluded by ALP — turn ALP off to use it"':modeOf(c,sel)==='all'?'disabled':''}><span class="item-name">${esc(x.name)}</span>${cnt(c,key,x.id)}${x.alpExcluded?'<span class="alp-pill" title="Excluded in ALP">ALP</span>':''}${state.alp?'':`<button type="button" class="alp-override" data-content-alp="${kind}" data-content-ch="${c}" data-content-id="${esc(x.id)}" title="Mark whether this item is part of the ALP syllabus (takes effect when ALP is on)">${x.alpExcluded?'Allow in ALP':'Exclude in ALP'}</button>`}</label>`;
  const block=(c,sel,kind,key,label,items)=>`<div class="tree-sub"><div class="tree-subhead"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#${kind==='exercises'?'i-exercise':'i-topics'}"></use></svg><b>${label}</b>${modeOf(c,sel)==='all'?`<span>all ${items.length} used</span>`:`<span>${(sel[kind]||[]).length}/${items.length}</span><button class="qb" data-content-all="${kind}" data-content-ch="${c}">Tick all</button><button class="qb" data-content-none="${kind}" data-content-ch="${c}">Untick all</button>`}<button class="qb" data-content-add="${kind}" data-content-ch="${c}">＋ Add</button></div>${items.length?items.map(x=>item(c,sel,kind,key,x)).join(''):'<div class="content-empty">Nothing listed for this chapter yet.</div>'}</div>`;
  const rowsHtml=chNums.map(c=>{
   const cat=contentConfig(c),sel=state.contentSelection[course][c]||{topics:[],exercises:[],includeUntagged:false};state.contentSelection[course][c]=sel;
   const excluded=state.alp&&b.alpEx.includes(c),on=state.chapters.includes(c)&&!excluded,k=caps(c),picked=(sel.topics||[]).length+(sel.exercises||[]).length,hasList=cat.topics.length+cat.exercises.length>0,usable=a=>a.filter(x=>!(state.alp&&x.alpExcluded)).length,tot=usable(cat.topics)+usable(cat.exercises),alpOut=(cat.topics.length+cat.exercises.length)-tot,word=cat.topics.length?'topics':'exercises';
   if(on){nCh++;totM+=k.m;totS+=k.s;totL+=k.l;nSel+=picked;}
-  return `<div class="pick-row ${on?'on':''} ${excluded?'excl':''}" data-ch="${c}"><button type="button" class="pick-main" data-chapter-toggle="${c}" aria-pressed="${on}" ${excluded?'disabled':''}><span class="pick-box">${on?'✓':''}</span><span class="pick-no">${c}</span><span class="pick-copy"><span class="pick-name">${esc(b.names[c])}</span>${excluded?'<small class="alp-reason">Excluded by ALP · outside the reduced syllabus</small>':''}</span></button><span class="tcnt" aria-label="MCQ ${k.m}, Short ${k.s}, Long ${k.l}" title="MCQ ${k.m} · Short ${k.s} · Long ${k.l}">${k.m} MCQ · ${k.s} Short · ${k.l} Long</span>${hasList?`<button type="button" class="pick-topics ${picked&&on?'has':''} ${!picked&&alpOut?'alp':''}" data-open-topics="${c}" ${excluded?'disabled':''} title="${picked?'Only the ticked items are used. Open to change.':(alpOut?alpOut+' '+word+' removed by the ALP are locked; all other '+word+' are used.':'Every question in this chapter can be used. Open to narrow it down.')}"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-topics"></use></svg>${picked?picked+' of '+tot+' '+word:(alpOut?tot+' of '+(tot+alpOut)+' '+word+' · ALP':'All '+word)} ›</button>`:'<span class="pick-topics none">—</span>'}</div>`;
+  return `<div class="pick-row ${on?'on':''} ${excluded?'excl':''}" data-ch="${c}"><button type="button" class="pick-main" data-chapter-toggle="${c}" aria-pressed="${on}" ${excluded?'disabled':''}><span class="pick-box">${on?'✓':''}</span><span class="pick-no">${c}</span><span class="pick-copy"><span class="pick-name">${esc(b.names[c])}</span>${excluded?'<small class="alp-reason">Excluded by ALP · outside the reduced syllabus</small>':''}</span></button><span class="tcnt" aria-label="MCQ ${k.m}, Short ${k.s}, Long ${k.l}" title="MCQ ${k.m} · Short ${k.s} · Long ${k.l}">${k.m} MCQ · ${k.s} Short · ${k.l} Long</span>${hasList?`<button type="button" class="pick-topics ${picked&&on?'has':''} ${!picked&&alpOut?'alp':''}" data-open-topics="${c}" ${excluded?'disabled':''} title="${picked||sel.some?'Only the ticked items are used. Open to change.':(alpOut?alpOut+' '+word+' removed by the ALP are locked; all other '+word+' are used.':'Every question in this chapter can be used. Open to narrow it down.')}"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-topics"></use></svg>${picked||sel.some?picked+' of '+tot+' '+word:(alpOut?tot+' of '+(tot+alpOut)+' '+word+' · ALP':'All '+word)} ›</button>`:'<span class="pick-topics none">—</span>'}</div>`;
  }).join('');
  const dch=window.__topicCh,dcat=dch?contentConfig(+dch):null,dsel=dch?(state.contentSelection[course][dch]||{topics:[],exercises:[],includeUntagged:false}):null;
- const dword=dch&&dcat.topics.length?'topics':'exercises',dm=dch?modeOf(+dch,dsel):'all',dn=dch?(dsel.topics||[]).length+(dsel.exercises||[]).length:0,dmode=dch?`<div class="dlg-mode" role="group" aria-label="Which ${dword} to use"><button type="button" data-dlg-mode="all" class="${dm==='all'?'on':''}" aria-pressed="${dm==='all'}">Use all ${dword}</button><button type="button" data-dlg-mode="some" class="${dm==='some'?'on':''}" aria-pressed="${dm==='some'}">Choose ${dword}</button></div><p class="dlg-note" role="status">${dm==='all'?'Every question in this chapter can be used.':dn?`Only questions linked to the ${dn} ticked item${dn===1?'':'s'} are used.`:'Tick what you want. Until you tick one, every question in this chapter is used.'}</p>`:'';
+ const dword=dch&&dcat.topics.length?'topics':'exercises',dm=dch?modeOf(+dch,dsel):'all',dn=dch?(dsel.topics||[]).length+(dsel.exercises||[]).length:0,dmode=dch?`<div class="dlg-mode" role="group" aria-label="Which ${dword} to use"><button type="button" data-dlg-mode="all" class="${dm==='all'?'on':''}" aria-pressed="${dm==='all'}">Use all ${dword}</button><button type="button" data-dlg-mode="some" class="${dm==='some'?'on':''}" aria-pressed="${dm==='some'}">Choose ${dword}</button></div><p class="dlg-note" role="status">${dm==='all'?'Every question in this chapter can be used.':dn?`Only questions linked to the ${dn} ticked item${dn===1?'':'s'} are used.`:'Nothing ticked: no questions are taken from this chapter. Tick what you want.'}</p>`:'';
  const dlg=dch?`<dialog id="topicDlg" class="topic-dlg"><div class="dlg-head"><div><small>Chapter ${dch}</small><h3>${esc(b.names[dch])}</h3></div><button type="button" class="qb" data-dlg-close>Done</button></div>${dmode}<input type="search" id="contentSearch" placeholder="Find a topic…" aria-label="Find a topic"><div class="dlg-body">${dcat.topics.length||!dcat.exercises.length?block(+dch,dsel,'topics','topics','Topics',dcat.topics):''}${dcat.exercises.length?block(+dch,dsel,'exercises','exercises','Exercises',dcat.exercises):''}</div>${modeOf(+dch,dsel)==='some'?`<div class="content-footer"><label class="untagged-opt"><input type="checkbox" data-content-untagged="${dch}" ${dsel.includeUntagged===true?'checked':''}><span>Also include questions that have no topic</span></label></div>`:''}</dialog>`:'';
  $('contentPick').innerHTML=`<div class="pick-sum"><b>${nCh}</b> of ${chNums.length} chapters selected · <b>${totM}</b> MCQ · <b>${totS}</b> short · <b>${totL}</b> long available${nSel?` · <b>${nSel}</b> topic/exercise filters`:''}</div>${nCh?'':'<div class="pick-empty" role="status"><b>No chapters selected yet.</b> Tick the chapters you want questions from, or use <em>Select all</em>, <em>ALP set</em> or <em>Scheme set</em> above. No questions are drawn from unselected chapters.</div>'}<div class="pick-list-head"><span>Chapter</span><span>MCQ · Short · Long</span><span></span></div><div class="pick-list">${rowsHtml}</div><details class="pick-tools"><summary>Tag tools</summary><button class="qb export-tags" data-content-export title="Download chapter topic and exercise tags as a JSON file">Export topic / exercise tags</button></details>${dlg}`;
  $('contentPick').querySelectorAll('[data-chapter-toggle]').forEach(x=>x.addEventListener('click',()=>{const chip=$('chGrid').querySelector('.chip[data-ch="'+x.dataset.chapterToggle+'"]');if(chip)chip.click();}));
- $('contentPick').querySelectorAll('[data-open-topics]').forEach(x=>x.addEventListener('click',()=>{const c=x.dataset.openTopics;if(!state.chapters.includes(+c)){const chip=$('chGrid').querySelector('.chip[data-ch="'+c+'"]');if(chip)chip.click();}window.__topicCh=c;buildContentSelection();}));
- $('contentPick').querySelectorAll('[data-dlg-mode]').forEach(x=>x.addEventListener('click',()=>{const c=+window.__topicCh;window.__topicSome=window.__topicSome||{};if(x.dataset.dlgMode==='all'){delete window.__topicSome[c];state.contentSelection[course][c]={topics:[],exercises:[],includeUntagged:false};autoTickChapter();markDirty();render();warnPinsOutsideTopics();}else{window.__topicSome[c]=true;buildContentSelection();}}));
+ $('contentPick').querySelectorAll('[data-open-topics]').forEach(x=>x.addEventListener('click',()=>{window.__topicCh=x.dataset.openTopics;buildContentSelection();}));
+ $('contentPick').querySelectorAll('[data-dlg-mode]').forEach(x=>x.addEventListener('click',()=>{const c=+window.__topicCh;if(x.dataset.dlgMode==='all'){state.contentSelection[course][c]={topics:[],exercises:[],includeUntagged:false};autoTickChapter();markDirty();render();warnPinsOutsideTopics();}else{state.contentSelection[course][c].some=true;markDirty();render();}}));
  const dl=$('topicDlg');if(dl){const close=()=>{window.__topicCh=null;if(dl.close)try{dl.close();}catch(e){}buildContentSelection();};dl.querySelector('[data-dlg-close]').addEventListener('click',close);dl.addEventListener('cancel',e=>{e.preventDefault();close();});dl.addEventListener('click',e=>{if(e.target===dl)close();});if(dl.showModal){try{dl.showModal();}catch(e){dl.setAttribute('open','');}}else dl.setAttribute('open','');}
  const cs=$('contentSearch');if(cs)cs.addEventListener('input',()=>{const q=cs.value.trim().toLowerCase();$('contentPick').querySelectorAll('#topicDlg .content-item').forEach(it=>{it.style.display=!q||it.dataset.name.includes(q)?'':'none';});});
  $('contentPick').querySelectorAll('[data-content-tab]').forEach(x=>x.addEventListener('click',()=>{const c=x.dataset.contentCh,kind=x.dataset.contentTab,details=x.closest('details');details.querySelectorAll('[data-content-tab]').forEach(t=>t.classList.toggle('active',t===x));details.querySelectorAll('[data-content-panel]').forEach(panel=>panel.classList.toggle('active',panel.dataset.contentPanel===kind));}));
- $('contentPick').querySelectorAll('[data-content-kind]').forEach(x=>x.addEventListener('change',()=>{const c=+x.dataset.contentCh,sel=state.contentSelection[course][c],arr=sel[x.dataset.contentKind],id=x.dataset.contentId;if(x.checked){if(!arr.includes(id))arr.push(id);}else sel[x.dataset.contentKind]=arr.filter(v=>v!==id);autoTickChapter();markDirty();render();warnPinsOutsideTopics();}));
+ $('contentPick').querySelectorAll('[data-content-kind]').forEach(x=>x.addEventListener('change',()=>{const c=+x.dataset.contentCh,sel=state.contentSelection[course][c],arr=sel[x.dataset.contentKind],id=x.dataset.contentId;sel.some=true;if(x.checked){if(!arr.includes(id))arr.push(id);}else sel[x.dataset.contentKind]=arr.filter(v=>v!==id);autoTickChapter();markDirty();render();warnPinsOutsideTopics();}));
  $('contentPick').querySelectorAll('[data-content-untagged]').forEach(x=>x.addEventListener('change',()=>{state.contentSelection[course][+x.dataset.contentUntagged].includeUntagged=x.checked;autoTickChapter();markDirty();render();warnPinsOutsideTopics();}));
  $('contentPick').querySelectorAll('[data-content-add]').forEach(x=>x.addEventListener('click',()=>{const label=prompt('Name this '+(x.dataset.contentAdd==='topics'?'topic':'exercise')+' in Chapter '+x.dataset.contentCh);if(!label||!label.trim())return;addContentCatalogItem(+x.dataset.contentCh,x.dataset.contentAdd,label);markDirty();render();}));
  $('contentPick').querySelector('[data-content-export]').addEventListener('click',()=>{const out={courseId:course,contentCatalog:{},questionContent:JSON.parse(JSON.stringify(b.questionContent||{}))};b.chapters.forEach(c=>{const cat=contentConfig(c);if(cat.topics.length||cat.exercises.length)out.contentCatalog[c]={topics:cat.topics,exercises:cat.exercises};});const tags=(state.questionTags||{})[course]||{};Object.keys(tags).forEach(qid=>{const q=[...b.chapters.flatMap(c=>[...(b.mcq[c]||[]),...(b.short[c]||[]),...(b.long[c]||[])])].find(x=>x.id===qid);if(!q)return;const c=String(q.ch),type=(b.mcq[c]||[]).some(x=>x.id===qid)?'mcq':(b.short[c]||[]).some(x=>x.id===qid)?'short':'long';out.questionContent[c]=out.questionContent[c]||{};out.questionContent[c][type]=out.questionContent[c][type]||{};out.questionContent[c][type][qid]=tags[qid];});download(JSON.stringify(out,null,2),course+'-content-tags.json','application/json');toast('Topic/exercise metadata exported for '+course,'ok');});
  $('contentPick').querySelectorAll('[data-content-alp]').forEach(x=>x.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();if(state.alp){toast('Turn ALP off to change which topics ALP excludes.','warn');return;}const course=cid(),ch=x.dataset.contentCh,kind=x.dataset.contentAlp,id=x.dataset.contentId;state.contentExcludedOverrides=state.contentExcludedOverrides||{};state.contentExcludedOverrides[course]=state.contentExcludedOverrides[course]||{};state.contentExcludedOverrides[course][ch]=state.contentExcludedOverrides[course][ch]||{topics:{},exercises:{}};const o=state.contentExcludedOverrides[course][ch][kind],cur=contentConfig(+ch)[kind].find(it=>it.id===id);o[id]=!(cur&&cur.alpExcluded);const sel=state.contentSelection[course][ch];if(o[id])sel[kind]=sel[kind].filter(v=>v!==id);markDirty();render();}));
- $('contentPick').querySelectorAll('[data-content-all]').forEach(x=>x.addEventListener('click',()=>{const c=+x.dataset.contentCh,kind=x.dataset.contentAll,cat=contentConfig(c),sel=state.contentSelection[course][c];sel[kind]=cat[kind].filter(it=>!(state.alp&&it.alpExcluded)).map(it=>it.id);autoTickChapter();markDirty();render();warnPinsOutsideTopics();}));
- $('contentPick').querySelectorAll('[data-content-none]').forEach(x=>x.addEventListener('click',()=>{state.contentSelection[course][+x.dataset.contentCh][x.dataset.contentNone]=[];markDirty();render();}));
+ $('contentPick').querySelectorAll('[data-content-all]').forEach(x=>x.addEventListener('click',()=>{const c=+x.dataset.contentCh,kind=x.dataset.contentAll,cat=contentConfig(c),sel=state.contentSelection[course][c];sel.some=true;sel[kind]=cat[kind].filter(it=>!(state.alp&&it.alpExcluded)).map(it=>it.id);autoTickChapter();markDirty();render();warnPinsOutsideTopics();}));
+ $('contentPick').querySelectorAll('[data-content-none]').forEach(x=>x.addEventListener('click',()=>{const sel=state.contentSelection[course][+x.dataset.contentCh];sel.some=true;sel[x.dataset.contentNone]=[];markDirty();render();}));
  $('contentPick').querySelectorAll('[data-content-clear]').forEach(x=>x.addEventListener('click',()=>{state.contentSelection[course][+x.dataset.contentClear]={topics:[],exercises:[],includeUntagged:false};markDirty();render();}));
 }
 function assignQuestionTag(qid,ch,kind){const cat=contentConfig(+ch)[kind];const choices=cat.map(x=>x.name+' ['+x.id+']').join('\n');let label=prompt('Enter a '+(kind==='topics'?'topic':'exercise')+' name for this question. Existing items: '+(choices||'none'));if(!label||!label.trim())return;const existing=cat.find(x=>x.name.toLowerCase()===label.trim().toLowerCase()),id=existing?existing.id:addContentCatalogItem(+ch,kind,label);state.questionTags=state.questionTags||{};state.questionTags[cid()]=state.questionTags[cid()]||{};state.questionTags[cid()][qid]=state.questionTags[cid()][qid]||{topics:[],exercises:[]};const tags=state.questionTags[cid()][qid][kind];if(!tags.includes(id))tags.push(id);markDirty();buildContentSelection();toast('Question tagged: '+label,'ok');}
@@ -2144,6 +2232,116 @@ function schemeApplyNeeded(s){
  const attempts=s.short.map(p=>p.attempt);
  return state.mcqCount!==t.mcq||state.mcqMark!==s.mcqMark||state.shortParts!==t.parts||state.shortPrinted!==Math.max(2,...t.printed)||state.shortAttempts.slice(0,t.parts).join(',')!==attempts.join(',')||state.shortMark!==s.shortMark||state.longPrinted!==longPrinted||state.longAttempt!==longAttempt||state.longMark!==s.longMark||Object.keys(state.longPick||{}).length>0;
 }
+function formatQuickDate(offsetDays){
+ const d=new Date();d.setDate(d.getDate()+(offsetDays||0));
+ try{return d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});}
+ catch(e){return d.toISOString().slice(0,10);}
+}
+function totalMarksChipTargets(){
+ const base=[20,25,30,50,60,75],off=Number(B().marks)||0;
+ if(off&&!base.includes(off))base.push(off);
+ return base.sort((a,b)=>a-b);
+}
+function applyTotalMarksPreset(target){
+ if(!activeCh().length){toast('Select at least one chapter first.','warn');return;}
+ const sch=baseScheme(),t=schemeTotals(sch);
+ if(target===t.total&&secM()&&secS()&&secL()){
+  state.longOverride=null;applySchemeCounts(false);return;
+ }
+ const mm=Math.max(0.25,Number(state.mcqMark)||1),sm=Math.max(0.25,Number(state.shortMark)||2);
+ const maxM=plan.maxM||0,maxS=plan.maxS||0,maxL=plan.maxL||0;
+ const onM=secM(),onS=secS(),onL=secL();
+ const groupMode=groupedLong(sch);
+ /* Desired share: 20% MCQ, 50% Short, 30% Long (scaled over active sections) */
+ const activeW=(onM?0.2:0)+(onS?0.5:0)+(onL?0.3:0)||1;
+ let rem=target;
+ if(onL&&target>=20){
+  const lShare=target*(0.3/activeW);
+  if(groupMode){
+   const g0=(sch.longGroups||[])[0];
+   if(g0){
+    const q0=g0.questions[0]||{parts:[{label:'a',marks:4}]};
+    const partsN=Math.max(1,q0.parts.length);
+    let eachL=Math.max(partsN,Math.round(lShare));
+    if(target<=30)eachL=Math.max(partsN,Math.min(Math.round(target*0.3),eachL));
+    const att=target>=50&&lShare>=eachL*1.5?2:1;
+    const each=Math.max(partsN,Math.round(eachL/att));
+    const perPart=Math.floor(each/partsN),extra=each-perPart*partsN;
+    const newGroups=[{id:g0.id||'g1',name:g0.name||'Long questions',attempt:att,questions:Array.from({length:Math.min(att+1,Math.max(att,maxL||att))},(_,qi)=>({id:'q'+(qi+1),parts:q0.parts.map((pt,pi)=>({label:pt.label||String.fromCharCode(97+pi),marks:perPart+(pi<extra?1:0),chapterRule:pt.chapterRule||{type:'any',chapters:[]}}))}))}];
+    state.longOverride={schemeId:sch.id,groups:newGroups};
+    rem-=att*each;
+   }
+  }else{
+   const lm=Math.max(1,Number(state.longMark)||6);
+   const att=clamp(Math.round(lShare/lm),1,Math.max(1,Math.min(maxL||1,Math.floor(rem/lm)||1)));
+   if(att*lm<=rem){state.longAttempt=att;state.longPrinted=clamp(att+1,att,Math.max(att,maxL||att));rem-=att*lm;}
+  }
+ }
+ if(onM){
+  const mTarget=onS?target*(0.2/activeW):rem;
+  const wantM=Math.round(mTarget/mm);
+  const capM=Math.min(maxM||wantM,Math.max(1,Math.floor(rem/mm)));
+  state.mcqCount=clamp(wantM,1,Math.max(1,capM));
+  rem-=state.mcqCount*mm;
+ }
+ if(onS){
+  const wantAtt=Math.max(1,Math.round(rem/sm));
+  const parts=wantAtt<=6?1:wantAtt<=12?2:3;
+  const maxPerPart=Math.max(2,Math.floor((maxS||wantAtt)/parts));
+  state.shortParts=parts;
+  const baseAtt=Math.floor(wantAtt/parts),extra=wantAtt-baseAtt*parts;
+  const atts=[0,1,2,3].map(i=>i<parts?clamp(baseAtt+(i<extra?1:0),1,maxPerPart):1);
+  const maxNeed=Math.max(...atts.slice(0,parts));
+  state.shortPrinted=clamp(maxNeed+(maxNeed+1<=maxPerPart?1:0),2,Math.max(2,maxPerPart));
+  state.shortAttempts=atts.map(a=>clamp(a,1,state.shortPrinted));
+ }
+ markDirty();render();
+ toast(`Updated counts — total is now ${plan.marks.total} marks`+(plan.marks.total!==target?` (closest to ${target})`:''),'ok');
+}
+function applyQuickTime(total){
+ const onM=secM(),onS=secS()||secL();
+ if(onM&&onS){
+  const obj=total<=45?10:total<=90?15:total<=150?20:Math.min(30,Math.round(total*0.16/5)*5);
+  state.timeObj=obj;state.timeSubj=Math.max(1,total-obj);
+ }else if(onM){state.timeObj=total;state.timeSubj=0;}
+ else{state.timeObj=0;state.timeSubj=total;}
+ markDirty();paintTimeControls();repaint();
+ toast('Exam time set to '+formatDuration(total),'ok');
+}
+function paintQuickChips(){
+ const mc=$('marksChips');
+ if(mc){
+  const targets=totalMarksChipTargets(),cur=plan&&plan.marks?plan.marks.total:0;
+  const sig=targets.join(',');
+  if(mc.dataset.sig!==sig){
+   mc.dataset.sig=sig;
+   mc.innerHTML=targets.map(v=>`<button type="button" class="qchip" data-marks-target="${v}" aria-pressed="${cur===v}">${v}</button>`).join('');
+  }
+  mc.querySelectorAll('[data-marks-target]').forEach(b=>{const on=+b.dataset.marksTarget===cur;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});
+  if($('vMarksChip'))$('vMarksChip').textContent=cur+' marks';
+ }
+ const tc=$('timeChips');
+ if(tc){const tot=effectiveTimes().total;tc.querySelectorAll('[data-time-total]').forEach(b=>{const on=+b.dataset.timeTotal===tot;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
+ const tit=$('titleChips');
+ if(tit){const v=String(state.title||'').trim().toLowerCase();tit.querySelectorAll('[data-title-val]').forEach(b=>{const on=b.dataset.titleVal.toLowerCase()===v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
+ const dc=$('dateChips');
+ if(dc){const cur=String(state.date||'').trim(),today=formatQuickDate(0),tom=formatQuickDate(1);
+  dc.querySelectorAll('[data-date-mode]').forEach(b=>{const m=b.dataset.dateMode,on=(m==='blank'&&!cur)||(m==='today'&&cur===today)||(m==='tomorrow'&&cur===tom);b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
+ const sc=$('sectionChips');
+ if(sc){const cur=String(state.sectionVal||'').trim().toUpperCase();
+  sc.querySelectorAll('[data-section-val]').forEach(b=>{const on=b.dataset.sectionVal===cur;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
+ const mq=$('marginQuick');
+ if(mq){mq.querySelectorAll('[data-margin]').forEach(b=>{const on=+b.dataset.margin===Number(state.margin);b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
+ if($('vMgQuick'))$('vMgQuick').textContent=state.margin+' pt';
+}
+function paintRepeatCheck(){
+ const card=$('repeatCheckCard');if(!card)return;
+ const reps=typeof findPaperRepeats==='function'?findPaperRepeats():[];
+ card.classList.toggle('ok',!reps.length);card.classList.toggle('warn',reps.length>0);
+ if(!built||!activeCh().length){card.innerHTML='<b><span class="rc-dot"></span>Repeat check</b><span>Select chapters to scan the paper for repeats.</span>';return;}
+ if(!reps.length){card.innerHTML='<b><span class="rc-dot"></span>No repeated questions found</b><span>Every question on this paper has a distinct ID and wording.</span>';return;}
+ card.innerHTML=`<b><span class="rc-dot"></span>${reps.length} possible repeat${reps.length>1?'s':''} found</b><div class="rc-list">${reps.slice(0,4).map(r=>`<div class="rc-item"><span>${esc(r.labels.join(' & '))} · ${r.kind==='id'?'same question':'matching wording'}</span><button type="button" class="ready-link" data-jump-slot="${esc(r.slots[1])}">View →</button></div>`).join('')}</div>${reps.length>4?`<small>+${reps.length-4} more repeat${reps.length-4>1?'s':''}</small>`:''}`;
+}
 function paperChecks(){
  const out=[];if(!built)return out;
  if(!activeCh().length)out.push({lvl:'bad',t:'No chapters selected',d:'Choose at least one chapter before building or exporting a paper.',actionLabel:'Choose chapters',pane:'content'});
@@ -2166,6 +2364,8 @@ function paperChecks(){
  if(headerIssues.length)out.push({lvl:'warn',t:'Check the paper header before export',d:headerIssues.join('; ')+'.',pane:'header',actionLabel:'Open Header'});
  if(state.showUrdu!==false&&typeof bilingual!=='undefined'&&bilingual){const miss=real.filter(x=>!String(x.q.ur||'').trim());if(miss.length)out.push({lvl:'warn',t:`${miss.length} question${miss.length>1?'s have':' has'} no Urdu text`,d:'They will print with an empty Urdu cell.'});}
  if(state.noDup===false)out.push({lvl:'info',t:'Duplicate questions are allowed',d:'The same question can appear twice.'});
+ const repeats=typeof findPaperRepeats==='function'?findPaperRepeats():[];
+ if(repeats.length)out.push({lvl:'warn',t:`${repeats.length} possible repeat${repeats.length>1?'s':''} on this paper`,d:repeats.slice(0,3).map(x=>`${x.labels.join(' & ')} (${x.kind==='id'?'same question':'matching wording'})`).join('; ')+(repeats.length>3?' …':'')+'.',slot:repeats[0].slots[1],actionLabel:'Go to repeated question'});
  return out;}
 function paintReady(){const el=$('readyList');if(!el)return;const r=paperChecks(),worst=r.some(x=>x.lvl==='bad')?'bad':r.some(x=>x.lvl==='warn')?'warn':'ok';
  const icon={ok:'✓',info:'i',warn:'!',bad:'✕'};
@@ -2179,7 +2379,7 @@ function paintNav(){const set2=(id,t)=>{const e=$(id);if(e)e.textContent=t;};
  try{const b=B();const pc=PP_COURSES.find(x=>x.courseId===cid())||{};set2('navCourse',((pc.classLabel||'')+' '+(pc.subject||'')).trim());
  const n=state.chapters.filter(c=>!(state.alp&&b.alpEx.includes(c))).length;set2('navChapters',n+' chapter'+(n===1?'':'s'));
  set2('navMarks',plan&&plan.marks?plan.marks.total+' marks':'');}catch(e){}}
-function syncUI(){paintLooks();paintReady();paintNav();
+function syncUI(){paintLooks();paintReady();paintNav();paintQuickChips();paintRepeatCheck();
  {const none=!activeCh().length,ep=$('emptyPaper'),sw=$('sheetwrap');if(ep)ep.hidden=!none;if(sw)sw.classList.toggle('is-empty',none);}
  const b=B(),sch=activeScheme(),t=schemeTotals(sch);buildContentSelection();
  paintCourseUI();
@@ -2193,6 +2393,7 @@ function syncUI(){paintLooks();paintReady();paintNav();
  const applyNeeded=schemeApplyNeeded(sch);$('schApply').disabled=!applyNeeded;$('schApply').textContent=applyNeeded?'Apply scheme counts':'Counts already match';$('schApply').classList.toggle('grn',applyNeeded);
  $('schDel').disabled=sch.factory;$('schEdit').textContent=sch.factory?'View / copy':'Edit';
  $('schDelReason').textContent=sch.factory?'Official schemes are built in and cannot be deleted. Duplicate one to make an editable copy.':'Delete permanently removes this custom scheme; your current paper counts stay as they are until changed.';
+ $('schPairing').checked=state.pairing!==false;
  $('schHint').innerHTML=`<b>${t.mcq}</b> MCQ · <b>${t.parts}</b> short parts × <b>${Math.max(...t.printed)}</b> printed · <b>${sch.longGroups&&sch.longGroups.length?sch.longGroups.reduce((n,g)=>n+g.questions.length,0):sch.long.length}</b> long → <b>${t.total}</b> marks.<br>Long: ${sch.longGroups&&sch.longGroups.length?sch.longGroups.map(g=>`${esc(g.name)}: ${g.questions.length} printed, attempt ${g.attempt}; parts ${g.questions[0].parts.map(p=>`(${p.label}) ${p.marks} marks`).join(' + ')}`).join(' · '):sch.long.map((a,i)=>'Q'+(2+t.parts+i)+' <u>Ch '+a.join(' or ')+'</u>').join(' · ')}`;
  buildContentSelection();
  $('chGrid').querySelectorAll('.chip').forEach(el=>{const c=+el.dataset.ch,has=b.chapters.includes(c),k=has?caps(c):{m:0,s:0,l:0};
@@ -2255,7 +2456,7 @@ function syncUI(){paintLooks();paintReady();paintNav();
  document.querySelectorAll('#segHdr button').forEach(x=>x.classList.toggle('on',x.dataset.v===(state.hdrStyle||'classic')));document.querySelectorAll('#segInfoStyle button').forEach(x=>x.classList.toggle('on',x.dataset.v===(state.infoStyle||'table')));
  $('bwWrap').classList.toggle('hidden',state.hideLines);
  $('lineEm').textContent=state.hideLines?'lines hidden':'lines visible';
- $('rMg').value=state.margin;$('vMg').textContent=state.margin+' pt';
+ $('rMg').value=state.margin;$('vMg').textContent=state.margin+' pt';if($('vMgQuick'))$('vMgQuick').textContent=state.margin+' pt';
  $('rZm').value=state.zoom;$('vZm').textContent=state.zoom+'%';
  document.querySelectorAll('#segOpt button').forEach(x=>x.classList.toggle('on',x.dataset.v===state.optMode));
  document.querySelectorAll('#segPage button').forEach(x=>x.classList.toggle('on',x.dataset.v===state.page));
@@ -2294,6 +2495,7 @@ $('alpCard').addEventListener('click',()=>{
  if(state.alp){const cc=(state.contentSelection||{})[cid()]||{};Object.keys(cc).forEach(ch=>{const cat=contentConfig(+ch),sel=cc[ch];sel.topics=(sel.topics||[]).filter(id=>!cat.topics.some(x=>x.id===id&&x.alpExcluded));sel.exercises=(sel.exercises||[]).filter(id=>!cat.exercises.some(x=>x.id===id&&x.alpExcluded));});}
  clearDroppedPins(pinChange);markDirty();buildChips();render();notifyDroppedPins(pinChange);
  toast(state.alp?'ALP on — excluded chapters and topics withheld.':'ALP off — full textbook bank unlocked.',state.alp?'ok':'warn');});
+$('schPairing').addEventListener('change',e=>{state.pairing=e.target.checked;markDirty();render();toast(state.pairing?'Pairing scheme on: chapters follow the scheme.':'Pairing scheme off: questions are spread over your selected chapters.','ok');});
 $('schSel').addEventListener('change',e=>useScheme(e.target.value));
 $('schApply').addEventListener('click',()=>applySchemeCounts(false));
 $('schEdit').addEventListener('click',()=>openSchemeEditor(state.schemeId));
@@ -2323,7 +2525,7 @@ $('schFile').addEventListener('change',e=>{const f=e.target.files&&e.target.file
  r.onerror=()=>toast('Could not read that file.','err');r.readAsText(f);e.target.value='';});
 document.querySelectorAll('.qb[data-q]').forEach(b=>b.addEventListener('click',()=>{
  const q=b.dataset.q,bk=B();let next;
- if(q==='none'){next=[];Object.keys(state.contentSelection||{}).forEach(k=>{state.contentSelection[k]={};});window.__topicSome={};}
+ if(q==='none'){next=[];Object.keys(state.contentSelection||{}).forEach(k=>{state.contentSelection[k]={};});}
  else if(q==='all')next=(state.alp?bk.alpCh:bk.chapters).slice();
  else if(q==='alp')next=bk.alpCh.slice();
  else next=schemeChapters(activeScheme()).filter(c=>bk.chapters.includes(c)&&!(state.alp&&B().alpEx.includes(c)));
@@ -2389,7 +2591,7 @@ document.querySelectorAll('#segOmrCols button').forEach(b=>b.addEventListener('c
  ['rLogo','logoH','vLogo',v=>v+' pt'],['rEn','enSize','vEn',v=>v+' pt'],['rUr','urSize','vUr',v=>v+' pt'],
  ['rLh','lineH','vLh',v=>v.toFixed(2)],['rPad','pad','vPad',v=>v+' pt'],['rBw','borderW','vBw',v=>v+' pt'],
  ['rNumW','numW','vNumW',v=>v+'%'],['rInsSplit','insSplit','vInsSplit',v=>v+'%'],['rMg','margin','vMg',v=>v+' pt']]
-.forEach(([id,k,vid,f])=>{$(id).addEventListener('input',e=>{state[k]=parseFloat(e.target.value);$(vid).textContent=f(state[k]);bump($(vid));markDirty();repaintSoon();if(state.autoFit&&k==='margin'){_post.add(fitZoom);}});});
+.forEach(([id,k,vid,f])=>{$(id).addEventListener('input',e=>{state[k]=parseFloat(e.target.value);$(vid).textContent=f(state[k]);bump($(vid));markDirty();repaintSoon();if(k==='margin')paintQuickChips();if(state.autoFit&&k==='margin'){_post.add(fitZoom);}});});
 $('rZm').addEventListener('input',e=>{state.zoom=+e.target.value;state.autoFit=false;$('vZm').textContent=state.zoom+'%';bump($('vZm'));applyZoom();});
 document.querySelectorAll('.rail .tg[data-tg]').forEach(t=>t.addEventListener('click',()=>{
  const k=t.dataset.tg;state[k]=!state[k];markDirty();
@@ -2402,6 +2604,14 @@ document.querySelectorAll('.rail .tg[data-tg]').forEach(t=>t.addEventListener('c
  $(id).addEventListener('change',e=>{if(e.target.value===''){state[k]=0;paintTimeControls();markDirty();repaint();}});
 });
 $('btnTimeReset').addEventListener('click',()=>{state.timeObj=0;state.timeSubj=0;markDirty();render();toast('Objective and Subjective timings reset to ALP defaults','ok');});
+const _mcEl=$('marksChips');if(_mcEl)_mcEl.addEventListener('click',e=>{const b=e.target.closest('[data-marks-target]');if(b)applyTotalMarksPreset(+b.dataset.marksTarget);});
+const _tcEl=$('timeChips');if(_tcEl)_tcEl.addEventListener('click',e=>{const b=e.target.closest('[data-time-total]');if(b)applyQuickTime(+b.dataset.timeTotal);});
+const _titEl=$('titleChips');if(_titEl)_titEl.addEventListener('click',e=>{const b=e.target.closest('[data-title-val]');if(!b)return;state.title=b.dataset.titleVal;$('iTitle').value=state.title;markDirty();paintQuickChips();repaint();});
+const _dcEl=$('dateChips');if(_dcEl)_dcEl.addEventListener('click',e=>{const b=e.target.closest('[data-date-mode]');if(!b)return;const m=b.dataset.dateMode;state.date=m==='today'?formatQuickDate(0):m==='tomorrow'?formatQuickDate(1):'';if(m!=='blank')state.showDate=true;$('iDate').value=state.date;markDirty();paintQuickChips();repaint();syncUI();});
+const _scEl=$('sectionChips');if(_scEl)_scEl.addEventListener('click',e=>{const b=e.target.closest('[data-section-val]');if(!b)return;state.sectionVal=b.dataset.sectionVal;if(state.sectionVal)state.showSection=true;$('iSection').value=state.sectionVal;markDirty();paintQuickChips();repaint();syncUI();});
+const _mqEl=$('marginQuick');if(_mqEl)_mqEl.addEventListener('click',e=>{const b=e.target.closest('[data-margin]');if(!b)return;state.margin=+b.dataset.margin;$('rMg').value=state.margin;$('vMg').textContent=state.margin+' pt';if($('vMgQuick'))$('vMgQuick').textContent=state.margin+' pt';markDirty();paintQuickChips();repaint();if(state.autoFit)fitZoom();toast('Margin set to '+state.margin+' pt','info');});
+const _rcEl=$('repeatCheckCard');if(_rcEl)_rcEl.addEventListener('click',e=>{const b=e.target.closest('[data-jump-slot]');if(!b)return;const slot=b.dataset.jumpSlot;if(window.innerWidth<=860){const stageTab=document.querySelector('#tabbar [data-tab="stage"]');if(stageTab)stageTab.click();}activeSlot=slot;highlight();requestAnimationFrame(()=>{const target=sheet.querySelector(`[data-slot="${CSS.escape(slot)}"]`);if(target)target.scrollIntoView({behavior:'smooth',block:'center'});});});
+['iTitle','iDate','iSection'].forEach(id=>{const el=$(id);if(el)el.addEventListener('input',paintQuickChips);});
 $('selVersions').addEventListener('change',e=>{state.versions=+e.target.value||1;markDirty();toast(state.versions>1?'Word download will contain Sets '+'ABCD'.slice(0,state.versions).split('').join(', ')+' with a key for each.':'One version per download.','ok');});
 $('selSheetMode').addEventListener('change',e=>{state.sheetMode=e.target.value==='two'?'two':'single';previewSheet='both';markDirty();render();if(state.autoFit)fitZoom();toast(state.sheetMode==='two'?'Objective and Subjective sheets enabled in one file':'Single-paper mode enabled','ok');});
 document.querySelectorAll('#sheetTabs button').forEach(b=>b.addEventListener('click',()=>{previewSheet=b.dataset.sheet;render();}));
@@ -2436,7 +2646,7 @@ $('btnShuffle').addEventListener('click',doShuffle);$('miniShuffle').addEventLis
 $('miniKey').addEventListener('click',()=>{state.showKey=!state.showKey;render();});
 $('btnExp').addEventListener('click',doDocx);$('topExp').addEventListener('click',doDocx);
 $('btnDoc').addEventListener('click',doDoc);
-$('btnPrint').addEventListener('click',()=>{recordHistory();setTimeout(()=>window.print(),120);});
+$('btnPrint').addEventListener('click',()=>{recordHistory();if(typeof recordExportCount==='function')recordExportCount();if(typeof requestPersistStorage==='function')requestPersistStorage();setTimeout(()=>window.print(),120);if(typeof maybeRemindBackup==='function')setTimeout(maybeRemindBackup,1200);});
 $('btnFit').addEventListener('click',fitZoom);
 $('btn100').addEventListener('click',()=>{state.zoom=100;state.autoFit=false;syncUI();applyZoom();});
 $('btnReset').addEventListener('click',()=>{
@@ -2574,7 +2784,7 @@ function bugReport(){
 (function(){
  const MAGIC='paper-press-backup',info=$('backupInfo'),stamp=()=>{const t=LS.get('pp.lastBackup',null);info.textContent=t?'Last backup from this device: '+new Date(t).toLocaleString():'No backup made from this device yet.';};
  async function collect(){flushState();const data={};
-  try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('pp.')&&!['pp.lastBackup','pp.autobackup','pp.build'].includes(k)){try{data[k]=JSON.parse(localStorage.getItem(k));}catch(e){data[k]=localStorage.getItem(k);}}}}catch(e){}
+  try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('pp.')&&!['pp.lastBackup','pp.autobackup','pp.build','pp.exportCount','pp.backupRemindAt'].includes(k)){try{data[k]=JSON.parse(localStorage.getItem(k));}catch(e){data[k]=localStorage.getItem(k);}}}}catch(e){}
   return{app:MAGIC,version:1,created:new Date().toISOString(),data,logo:state.logo||await idbGet('logo')||''};}
  $('btnBackup').addEventListener('click',async()=>{const j=await collect(),n=Object.keys(j.data).length;
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(j)],{type:'application/json'}));a.download='paper-press-backup-'+new Date().toISOString().slice(0,10)+'.json';
@@ -2584,7 +2794,7 @@ function bugReport(){
   if(f.size>8e6)return toast('That file is too large to be a Paper Press backup.','err');
   let j;try{j=JSON.parse(await f.text());}catch(x){return toast('That file is not valid JSON.','err');}
   if(!j||j.app!==MAGIC||!j.data||typeof j.data!=='object')return toast('This is not a Paper Press backup file.','err');
-  const keys=Object.keys(j.data).filter(k=>/^pp\.[\w.\-]+$/.test(k)&&!['pp.lastBackup','pp.autobackup','pp.build'].includes(k));
+  const keys=Object.keys(j.data).filter(k=>/^pp\.[\w.\-]+$/.test(k)&&!['pp.lastBackup','pp.autobackup','pp.build','pp.exportCount','pp.backupRemindAt'].includes(k));
   if(!keys.length)return toast('The backup contains no data.','warn');
   if(!confirm('Restore '+keys.length+' saved items from this backup'+(j.created?' (made '+new Date(j.created).toLocaleString()+')':'')+'?\n\nThis replaces the current paper, presets and schemes on this device.'))return;
   window.__ppRestoring=true;
@@ -2828,6 +3038,43 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
 })();
 initHistory();
 esLoad();esWire();esPaint();
+/* Storage protection, install prompt & Safari home-screen guidance */
+(function(){
+ let installEvt=null;
+ const btnProtect=$('btnProtectStorage'),btnInstall=$('btnInstallApp'),installHint=$('installHint');
+ const isStandalone=()=>!!(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true);
+ const isIOS=()=>{const ua=navigator.userAgent||'';return /iPad|iPhone|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);};
+ const isSafari=()=>{const ua=navigator.userAgent||'';return /Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|Chrome|Chromium|Android/.test(ua);};
+ const paintInstall=()=>{
+  if(!btnInstall&&!installHint)return;
+  if(isStandalone()){
+   if(btnInstall)btnInstall.hidden=true;
+   if(installHint){installHint.textContent='Installed on this device — works offline and avoids 7-day browser cleanup.';installHint.classList.remove('hidden');}
+   return;
+  }
+  if(btnInstall)btnInstall.hidden=!installEvt;
+  if(installHint){
+   if(installEvt){installHint.textContent='Install Paper Press for faster offline access and better storage protection.';installHint.classList.remove('hidden');}
+   else if(isIOS()||isSafari()){installHint.textContent='On Safari, browser storage can be cleared after 7 days without use. Add Paper Press to your Home Screen (Share → Add to Home Screen) to protect saved work.';installHint.classList.remove('hidden');}
+   else{installHint.classList.add('hidden');}
+  }
+ };
+ if(btnProtect)btnProtect.addEventListener('click',async()=>{
+  const ok=await requestPersistStorage(true);
+  toast(ok?'Browser storage is now protected from automatic cleanup.':'The browser did not grant persistent storage. Install the app or keep a backup file.','info');
+ });
+ if(btnInstall)btnInstall.addEventListener('click',async()=>{
+  if(!installEvt)return;const ev=installEvt;installEvt=null;paintInstall();
+  try{ev.prompt();await ev.userChoice;}catch(e){}
+ });
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;paintInstall();});
+ window.addEventListener('appinstalled',()=>{installEvt=null;paintInstall();toast('Paper Press installed — offline copy and saved work are better protected.','ok');});
+ if(navigator.storage&&typeof navigator.storage.persisted==='function'){
+  navigator.storage.persisted().then(ok=>{_persistStatus=ok?'granted':'unknown';updatePersistUI();}).catch(()=>{_persistStatus='unknown';updatePersistUI();});
+ }else{_persistStatus='unsupported';updatePersistUI();}
+ paintInstall();
+ setTimeout(()=>{if(typeof maybeRemindBackup==='function')maybeRemindBackup();},3500);
+})();
 /* Offline support: sw.js?v=<build> gives each release its own cache names. Needs https or localhost; failures are harmless. */
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){const hadController=!!navigator.serviceWorker.controller;let announced=false;
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadController||announced)return;announced=true;toast('Paper Press was updated to '+APP_BUILD.split(' ')[0]+'. Reload to use it.','ok',{label:'Reload',fn:()=>location.reload()});});

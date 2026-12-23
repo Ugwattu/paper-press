@@ -36,15 +36,15 @@ const SUBJECT_LABELS=Object.fromEntries([...new Set(PP_COURSES.map(c=>c.subjectI
 /* ══════════ STATE ══════════ */
 const SCOPES={
  syllabus:{label:'Class, subject, ALP, chapters & content',keys:['grade','sid','alp','chapters','contentSelection']},
- scheme:{label:'Pairing scheme & long sources',keys:['schemeId','longPick']},
+ scheme:{label:'Pairing scheme & long sources',keys:['schemeId','longPick','pairing']},
  counts:{label:'Question counts & marks',keys:['incMcq','incShort','incLong','mcqCount','mcqMark','shortParts','shortPrinted','shortMark','shortAttempts','longPrinted','longAttempt','longMark']},
  header:{label:'Header, student fields & logo',keys:['institute','title','klass','subject','subjectUr','timeObj','timeSubj','sheetMode','date','sectionVal','showName','showRoll','showSection','showDate','infoPos','hdrStyle','infoStyle','footer','logo','logoName','logoH','logoPos']},
  type:{label:'Fonts, sizes & bold',keys:['enFont','enSize','urFont','urSize','lineH','pad','bHeader','bBar','bInstr','bNum','bStem','bShort','bLong']},
  omr:{label:'OMR layout & position',keys:['omr','omrRule','omrUrdu','omrPos','omrCols','bubSize','omrPad','omrAlign','omrWidth','omrGapT','omrGapB','omrNewPage','answerKey']},
- page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu']}
+ page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu','shuffleOpts']}
 };
 const ALLSC=Object.keys(SCOPES);
-const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
+const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:true,pairing:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
  mcqCount:10,mcqMark:1,incMcq:true,incShort:true,incLong:true,shortParts:3,shortPrinted:6,shortMark:2,shortAttempts:[4,4,4,4],longPrinted:3,longAttempt:2,longMark:8,
  logo:'',logoName:'',logoH:54,logoPos:'center',
  institute:'Government High School, Lahore',title:'Model Question Paper',klass:FIRST_BOOK.name,subject:FIRST_BOOK.subject,subjectUr:FIRST_BOOK.subjectUr,timeObj:0,timeSubj:0,sheetMode:'single',versions:1,longOverride:null,date:'',sectionVal:'',
@@ -54,7 +54,7 @@ const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[
  omr:true,omrRule:true,omrUrdu:true,omrPos:'front',omrCols:4,bubSize:13,omrPad:4,omrAlign:'center',omrWidth:100,omrGapT:6,omrGapB:8,omrNewPage:false,
  hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,
  showUrdu:true,showKey:false,answerKey:false,showTags:false,
- qTools:true,noDup:true,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
+ qTools:true,noDup:true,shuffleOpts:true,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
 const CFG_KEYS=new Set([].concat(...Object.values(SCOPES).map(s=>s.keys)));
 /* Values that are interpolated into style/attribute context must be plain tokens: strip quote/angle/brace/semicolon characters from font names and validate enums. */
 const CFG_ENUMS={omrAlign:['left','center','right'],logoPos:['left','center','right'],omrPos:['front','end'],sheetMode:['single','two']};
@@ -204,6 +204,39 @@ const uid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}catch(e){warnStorage();return false;}}};
 let _stW=false;function warnStorage(){if(_stW)return;_stW=true;try{toast('Browser storage is full or blocked — your changes will not be remembered. Export your presets to keep them.','warn');}catch(e){}}
+let _persistStatus='unknown',_persistAsked=false,_persistPromise=null;
+function updatePersistUI(){
+ const info=document.getElementById('persistInfo'),btn=document.getElementById('btnProtectStorage');
+ if(info){const row=info.closest('.persist-row');if(row){row.classList.remove('ok','warn');}
+  if(_persistStatus==='granted'){info.textContent='Browser storage is protected from automatic cleanup.';if(row)row.classList.add('ok');}
+  else if(_persistStatus==='denied'){info.textContent='Storage not guaranteed — the browser may clear saved work. Install the app or keep a backup.';if(row)row.classList.add('warn');}
+  else if(_persistStatus==='unsupported'){info.textContent='Persistent storage is unavailable here. Back up regularly to keep your work safe.';}
+  else{info.textContent='Browser storage protection is not requested yet.';}}
+ if(btn)btn.hidden=!(_persistStatus==='denied'||_persistStatus==='unknown')||!(navigator.storage&&typeof navigator.storage.persist==='function');
+}
+function requestPersistStorage(force){
+ if(!navigator.storage||typeof navigator.storage.persist!=='function'){_persistStatus='unsupported';updatePersistUI();return Promise.resolve(false);}
+ if(_persistStatus==='granted')return Promise.resolve(true);
+ if(_persistAsked&&!force)return _persistPromise||Promise.resolve(false);
+ _persistAsked=true;
+ const check=(typeof navigator.storage.persisted==='function'?navigator.storage.persisted().catch(()=>false):Promise.resolve(false));
+ _persistPromise=check.then(already=>already?true:navigator.storage.persist().catch(()=>false)).then(ok=>{_persistStatus=ok?'granted':'denied';updatePersistUI();return ok;}).catch(()=>{_persistStatus='denied';updatePersistUI();return false;});
+ return _persistPromise;
+}
+function recordExportCount(){const n=(Number(LS.get('pp.exportCount',0))||0)+1;LS.set('pp.exportCount',n);return n;}
+function maybeRemindBackup(){
+ const last=Number(LS.get('pp.lastBackup',0))||0,rem=Number(LS.get('pp.backupRemindAt',0))||0,now=Date.now();
+ const day=86400000;if(rem&&now-rem<7*day)return false;
+ const savedPresets=(Array.isArray(presets)?presets.length:0),savedSchemes=(Array.isArray(customSchemes)?customSchemes.length:0),exports=Number(LS.get('pp.exportCount',0))||0;
+ const hasWork=savedPresets>0||savedSchemes>0||exports>=3;
+ if(!hasWork)return false;
+ const stale=last>0?(now-last>=14*day):(exports>=3||savedPresets>=2||savedSchemes>=1);
+ if(!stale)return false;
+ LS.set('pp.backupRemindAt',now);
+ const msg=last>0?'It has been over 2 weeks since your last backup. Save a copy so your presets and papers stay safe.':'Keep your saved work safe — browsers can clear site data. Download a backup copy.';
+ toast(msg,'info',{label:'Back up',fn:()=>{const b=document.getElementById('btnBackup');if(b)b.click();}});
+ return true;
+}
 const IDBN='paper-press',IDBS='kv';
 function idbOpen(){return new Promise((res,rej)=>{if(!window.indexedDB)return rej();const r=indexedDB.open(IDBN,1);r.onupgradeneeded=()=>r.result.createObjectStore(IDBS);r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error);});}
 function idbGet(k){return idbOpen().then(db=>new Promise(res=>{const q=db.transaction(IDBS).objectStore(IDBS).get(k);q.onsuccess=()=>res(q.result||'');q.onerror=()=>res('');})).catch(()=>'');}
@@ -212,8 +245,9 @@ let _saveT=null,_logoLoaded=false,_lastLogo=null,_hT=null,_rest=false;
 function saveState(){clearTimeout(_saveT);_saveT=setTimeout(flushState,400);if(!_rest){clearTimeout(_hT);_hT=setTimeout(()=>histPush(),600);}}
 function flushState(){clearTimeout(_saveT);_saveT=null;if(window.__ppRestoring)return;const rest=Object.assign({},state),logo=rest.logo||'';
  /* a logo that IndexedDB has not confirmed yet stays inside the saved state, so a reload or a closed tab can never lose it */
- if(logo&&logo!==_lastLogo){LS.set('pp.state.v7',rest);idbSet('logo',logo).then(ok=>{if(ok&&state.logo===logo){_lastLogo=logo;saveState();}});return;}
+ if(logo&&logo!==_lastLogo){LS.set('pp.state.v7',rest);idbSet('logo',logo).then(ok=>{if(ok&&state.logo===logo){_lastLogo=logo;saveState();}});requestPersistStorage();return;}
  rest.logo='';LS.set('pp.state.v7',rest);
+ if(state.dirty||state.chapters.length)requestPersistStorage();
  if(!logo&&_logoLoaded&&_lastLogo){_lastLogo='';idbSet('logo','');}}
 window.addEventListener('pagehide',flushState);document.addEventListener('visibilitychange',()=>{if(document.hidden)flushState();});
 function downscaleLogo(url,max){return new Promise(res=>{const im=new Image();im.onload=()=>{if(!im.width||!im.height)return res(url);const k=Math.min(1,max/Math.max(im.width,im.height));if(k>=1&&url.length<300000)return res(url);

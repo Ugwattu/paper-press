@@ -131,12 +131,17 @@
         <div class="tg" data-tg="incLong"><div class="tg-label"><span class="tg-title"><svg class="section-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-long"></use></svg>Long questions</span><small id="secL"></small></div><div class="sw"></div></div>
       </div>
       <div class="hint">Switch a section off to print a paper without it. Part numbers, question numbers, marks, the OMR sheet and the Blueprint adjust automatically. At least one section stays on.</div>
+      <div class="ctl qchip-ctl"><div class="lab"><span>Quick total marks</span><b id="vMarksChip"></b></div>
+        <div class="qchips" id="marksChips" role="group" aria-label="Quick total marks"></div>
+        <div class="hint">Sets question counts to reach the chosen total (uses the official scheme when it matches).</div></div>
     </div>
   </div>
     <div class="grp g-g">
     <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-pairing"></use></svg>Pairing Scheme</h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>Choose pairing scheme</span></div><select id="schSel" aria-label="Active pairing scheme"></select></div>
+      <label class="untagged-opt"><input type="checkbox" id="schPairing" checked><span>Follow pairing scheme chapters</span></label>
+      <div class="hint">Turn off to spread questions evenly over your selected chapters. Question counts and marks stay the same.</div>
       <div class="scheme-active"><span>Currently active</span><b id="schActiveName"></b><em id="schEm">official</em></div>
       <button type="button" class="qb grn scheme-apply" id="schApply" disabled>Counts already match</button>
       <details class="scheme-tools"><summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-scheme"></use></svg>Scheme tools</summary>
@@ -199,6 +204,14 @@
           <div class="ctl"><div class="lab"><span>Objective</span></div><input type="number" id="iTimeObj" min=1 max=600 step=1 inputmode="numeric"></div>
           <div class="ctl"><div class="lab"><span>Subjective</span></div><input type="number" id="iTimeSubj" min=1 max=600 step=1 inputmode="numeric"></div>
         </div>
+        <div class="qchips" id="timeChips" role="group" aria-label="Quick exam durations">
+          <button type="button" class="qchip" data-time-total="30" aria-pressed="false">30 min</button>
+          <button type="button" class="qchip" data-time-total="45" aria-pressed="false">45 min</button>
+          <button type="button" class="qchip" data-time-total="60" aria-pressed="false">1 hr</button>
+          <button type="button" class="qchip" data-time-total="90" aria-pressed="false">1½ hr</button>
+          <button type="button" class="qchip" data-time-total="120" aria-pressed="false">2 hr</button>
+          <button type="button" class="qchip" data-time-total="180" aria-pressed="false">3 hr</button>
+        </div>
         <div class="row2 time-actions"><button class="qb" type="button" id="btnTimeReset">Reset to ALP default</button><div class="hint" id="timeSummary">Single-paper duration: 2 Hours</div></div>
         <div class="hint">Each paper section has its own duration. These minute values are saved with presets; the single-paper header prints their combined time.</div>
       </div>
@@ -211,13 +224,34 @@
     <h3><svg class="grp-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-header"></use></svg>Header text</h3>
     <div class="bd">
       <div class="ctl"><div class="lab"><span>Institute</span></div><input type="text" id="iInst"></div>
-      <div class="ctl"><div class="lab"><span>Test title</span></div><input type="text" id="iTitle"></div>
+      <div class="ctl"><div class="lab"><span>Test title</span></div><input type="text" id="iTitle">
+        <div class="qchips" id="titleChips" role="group" aria-label="Test type presets">
+          <button type="button" class="qchip" data-title-val="Class Test" aria-pressed="false">Class Test</button>
+          <button type="button" class="qchip" data-title-val="Monthly Test" aria-pressed="false">Monthly Test</button>
+          <button type="button" class="qchip" data-title-val="Unit Test" aria-pressed="false">Unit Test</button>
+          <button type="button" class="qchip" data-title-val="Mid-Term" aria-pressed="false">Mid-Term</button>
+          <button type="button" class="qchip" data-title-val="Send-Up" aria-pressed="false">Send-Up</button>
+          <button type="button" class="qchip" data-title-val="Pre-Board" aria-pressed="false">Pre-Board</button>
+          <button type="button" class="qchip" data-title-val="Final Exam" aria-pressed="false">Final Exam</button>
+        </div></div>
       <div class="ctl"><div class="lab"><span>Class (printed)</span></div><input type="text" id="iClass"></div>
       <div class="ctl"><div class="lab"><span>Subject</span></div><input type="text" id="iSubject"></div>
       <div class="ctl" id="subjectUrWrap"><div class="lab"><span>Subject (Urdu)</span></div><input type="text" id="iSubjectUr" dir="rtl" lang="ur"></div>
       <div class="row2">
-        <div class="ctl"><div class="lab"><span>Date (prefilled)</span></div><input type="text" id="iDate" placeholder="empty = fill-in line"></div>
-        <div class="ctl"><div class="lab"><span>Section (prefilled)</span></div><input type="text" id="iSection" placeholder="empty = fill-in line"></div>
+        <div class="ctl"><div class="lab"><span>Date (prefilled)</span></div><input type="text" id="iDate" placeholder="empty = fill-in line">
+          <div class="qchips" id="dateChips" role="group" aria-label="Quick dates">
+            <button type="button" class="qchip" data-date-mode="blank" aria-pressed="false">Blank</button>
+            <button type="button" class="qchip" data-date-mode="today" aria-pressed="false">Today</button>
+            <button type="button" class="qchip" data-date-mode="tomorrow" aria-pressed="false">Tomorrow</button>
+          </div></div>
+        <div class="ctl"><div class="lab"><span>Section (prefilled)</span></div><input type="text" id="iSection" placeholder="empty = fill-in line">
+          <div class="qchips" id="sectionChips" role="group" aria-label="Quick sections">
+            <button type="button" class="qchip" data-section-val="" aria-pressed="false">Blank</button>
+            <button type="button" class="qchip" data-section-val="A" aria-pressed="false">A</button>
+            <button type="button" class="qchip" data-section-val="B" aria-pressed="false">B</button>
+            <button type="button" class="qchip" data-section-val="C" aria-pressed="false">C</button>
+            <button type="button" class="qchip" data-section-val="D" aria-pressed="false">D</button>
+          </div></div>
       </div>
     </div>
   </div>
@@ -279,6 +313,13 @@
     <div class="bd">
       <div class="hint">Pick a starting look. Everything can still be fine-tuned under <b>Advanced layout settings</b> below.</div>
       <div class="look-grid" id="lookGrid"></div>
+      <div class="ctl qchip-ctl"><div class="lab"><span>Page margin</span><b id="vMgQuick">24 pt</b></div>
+        <div class="qchips margin-chips" id="marginQuick" role="group" aria-label="Page margin presets">
+          <button type="button" class="qchip" data-margin="14" aria-pressed="false">Narrow<small>14 pt</small></button>
+          <button type="button" class="qchip" data-margin="24" aria-pressed="false">Normal<small>24 pt</small></button>
+          <button type="button" class="qchip" data-margin="36" aria-pressed="false">Wide<small>36 pt</small></button>
+          <button type="button" class="qchip" data-margin="48" aria-pressed="false">Extra wide<small>48 pt</small></button>
+        </div></div>
     </div>
   </div>
   <details class="adv" id="layoutAdv"><summary><svg class="sum-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-advanced"></use></svg>Advanced layout settings <small>sizes, bold, table, OMR</small></summary>
@@ -397,9 +438,11 @@
       <div class="pinbar"><svg class="ind-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg><div class="n" id="pinN">0</div><div class="t"><b>Pinned questions</b><span id="pinT">Nothing pinned — every slot re-draws on shuffle.</span></div></div>
       <div class="tgs">
         <div class="tg" data-tg="qTools"><div><span>Click a question to edit it</span><small>replace · choose · pin</small></div><div class="sw"></div></div>
+        <div class="tg" data-tg="shuffleOpts"><div><span>Shuffle MCQ options</span><small>keeps “all / none of these” last</small></div><div class="sw"></div></div>
         <div class="tg" data-tg="noDup"><div><span>Never repeat a question</span></div><div class="sw"></div></div>
         <div class="tg" data-tg="showPins"><div><span>Pin badges</span><small>preview only</small></div><div class="sw"></div></div>
       </div>
+      <div class="repeat-card" id="repeatCheckCard" role="status" aria-live="polite"></div>
       <div class="quick"><button type="button" class="qb mag" id="btnUnpinAll"><svg class="action-icon" aria-hidden="true"><use href="#i-pin-off"></use></svg><span>Release all pins</span></button></div>
       <div class="hint"><u>Click any question</u> → 🎲 replace from your selected chapters/topics · ☰ <s>browse every chapter</s> · 📌 pin to keep it through shuffles.</div>
     </div>
@@ -558,6 +601,14 @@
       <button type="button" class="act wide hidden" id="btnAutoBackup"></button>
       <input type="file" id="backupFile" aria-label="Choose backup file to restore" accept="application/json,.json" hidden>
       <div class="hint" id="backupInfo"></div>
+      <div class="persist-box" id="persistBox">
+        <div class="persist-row"><span id="persistInfo" role="status" aria-live="polite">Checking browser storage protection…</span></div>
+        <div class="actg">
+          <button type="button" class="act" id="btnProtectStorage" hidden>Protect storage</button>
+          <button type="button" class="act sav" id="btnInstallApp" hidden>Install app</button>
+        </div>
+        <div class="hint hidden" id="installHint"></div>
+      </div>
     </div>
   </div>
   <div class="grp g-a reset-paper" id="grpResetPaper">

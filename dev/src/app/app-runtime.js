@@ -19,7 +19,7 @@ function bugReport(){
 (function(){
  const MAGIC='paper-press-backup',info=$('backupInfo'),stamp=()=>{const t=LS.get('pp.lastBackup',null);info.textContent=t?'Last backup from this device: '+new Date(t).toLocaleString():'No backup made from this device yet.';};
  async function collect(){flushState();const data={};
-  try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('pp.')&&!['pp.lastBackup','pp.autobackup','pp.build'].includes(k)){try{data[k]=JSON.parse(localStorage.getItem(k));}catch(e){data[k]=localStorage.getItem(k);}}}}catch(e){}
+  try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.startsWith('pp.')&&!['pp.lastBackup','pp.autobackup','pp.build','pp.exportCount','pp.backupRemindAt'].includes(k)){try{data[k]=JSON.parse(localStorage.getItem(k));}catch(e){data[k]=localStorage.getItem(k);}}}}catch(e){}
   return{app:MAGIC,version:1,created:new Date().toISOString(),data,logo:state.logo||await idbGet('logo')||''};}
  $('btnBackup').addEventListener('click',async()=>{const j=await collect(),n=Object.keys(j.data).length;
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(j)],{type:'application/json'}));a.download='paper-press-backup-'+new Date().toISOString().slice(0,10)+'.json';
@@ -29,7 +29,7 @@ function bugReport(){
   if(f.size>8e6)return toast('That file is too large to be a Paper Press backup.','err');
   let j;try{j=JSON.parse(await f.text());}catch(x){return toast('That file is not valid JSON.','err');}
   if(!j||j.app!==MAGIC||!j.data||typeof j.data!=='object')return toast('This is not a Paper Press backup file.','err');
-  const keys=Object.keys(j.data).filter(k=>/^pp\.[\w.\-]+$/.test(k)&&!['pp.lastBackup','pp.autobackup','pp.build'].includes(k));
+  const keys=Object.keys(j.data).filter(k=>/^pp\.[\w.\-]+$/.test(k)&&!['pp.lastBackup','pp.autobackup','pp.build','pp.exportCount','pp.backupRemindAt'].includes(k));
   if(!keys.length)return toast('The backup contains no data.','warn');
   if(!confirm('Restore '+keys.length+' saved items from this backup'+(j.created?' (made '+new Date(j.created).toLocaleString()+')':'')+'?\n\nThis replaces the current paper, presets and schemes on this device.'))return;
   window.__ppRestoring=true;
@@ -273,6 +273,43 @@ requestAnimationFrame(()=>{if(state.autoFit!==false)fitZoom();else applyZoom();p
 })();
 initHistory();
 esLoad();esWire();esPaint();
+/* Storage protection, install prompt & Safari home-screen guidance */
+(function(){
+ let installEvt=null;
+ const btnProtect=$('btnProtectStorage'),btnInstall=$('btnInstallApp'),installHint=$('installHint');
+ const isStandalone=()=>!!(window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true);
+ const isIOS=()=>{const ua=navigator.userAgent||'';return /iPad|iPhone|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);};
+ const isSafari=()=>{const ua=navigator.userAgent||'';return /Safari/.test(ua)&&!/CriOS|FxiOS|EdgiOS|Chrome|Chromium|Android/.test(ua);};
+ const paintInstall=()=>{
+  if(!btnInstall&&!installHint)return;
+  if(isStandalone()){
+   if(btnInstall)btnInstall.hidden=true;
+   if(installHint){installHint.textContent='Installed on this device — works offline and avoids 7-day browser cleanup.';installHint.classList.remove('hidden');}
+   return;
+  }
+  if(btnInstall)btnInstall.hidden=!installEvt;
+  if(installHint){
+   if(installEvt){installHint.textContent='Install Paper Press for faster offline access and better storage protection.';installHint.classList.remove('hidden');}
+   else if(isIOS()||isSafari()){installHint.textContent='On Safari, browser storage can be cleared after 7 days without use. Add Paper Press to your Home Screen (Share → Add to Home Screen) to protect saved work.';installHint.classList.remove('hidden');}
+   else{installHint.classList.add('hidden');}
+  }
+ };
+ if(btnProtect)btnProtect.addEventListener('click',async()=>{
+  const ok=await requestPersistStorage(true);
+  toast(ok?'Browser storage is now protected from automatic cleanup.':'The browser did not grant persistent storage. Install the app or keep a backup file.','info');
+ });
+ if(btnInstall)btnInstall.addEventListener('click',async()=>{
+  if(!installEvt)return;const ev=installEvt;installEvt=null;paintInstall();
+  try{ev.prompt();await ev.userChoice;}catch(e){}
+ });
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installEvt=e;paintInstall();});
+ window.addEventListener('appinstalled',()=>{installEvt=null;paintInstall();toast('Paper Press installed — offline copy and saved work are better protected.','ok');});
+ if(navigator.storage&&typeof navigator.storage.persisted==='function'){
+  navigator.storage.persisted().then(ok=>{_persistStatus=ok?'granted':'unknown';updatePersistUI();}).catch(()=>{_persistStatus='unknown';updatePersistUI();});
+ }else{_persistStatus='unsupported';updatePersistUI();}
+ paintInstall();
+ setTimeout(()=>{if(typeof maybeRemindBackup==='function')maybeRemindBackup();},3500);
+})();
 /* Offline support: sw.js?v=<build> gives each release its own cache names. Needs https or localhost; failures are harmless. */
 if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol)){const hadController=!!navigator.serviceWorker.controller;let announced=false;
  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!hadController||announced)return;announced=true;toast('Paper Press was updated to '+APP_BUILD.split(' ')[0]+'. Reload to use it.','ok',{label:'Reload',fn:()=>location.reload()});});

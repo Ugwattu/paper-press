@@ -11,7 +11,7 @@ function schemeTotals(s){
  const sh=s.short.reduce((a,p)=>a+p.attempt*s.shortMark,0),groups=s.longGroups||[],long=groups.length?groups.reduce((n,g)=>n+(g.totalMarks!=null?g.totalMarks:g.attempt*(g.questions[0]||{parts:[]}).parts.reduce((m,p)=>m+p.marks,0)),0):s.longAttempt*s.longMark;
  return{mcq,parts,printed,short:sh,long,longGroups:groups,total:mcq*s.mcqMark+sh+long};
 }
-function saveSchemes(){LS.set('pp.schemes.v7',customSchemes);}
+function saveSchemes(){LS.set('pp.schemes.v7',customSchemes);if(typeof requestPersistStorage==='function')requestPersistStorage();}
 function applySchemeCounts(silent){
  const s=activeScheme(),t=schemeTotals(s);
  state.mcqCount=t.mcq;state.mcqMark=s.mcqMark;
