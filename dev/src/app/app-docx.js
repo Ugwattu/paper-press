@@ -223,9 +223,24 @@ function buildDocxNup(raw,nUp){
  }finally{state=savedState;_nupScale=savedScale;_keepMedia=savedKeep;}
  return docxPackage(pagesXml.join(pageBreak()),savedState,W,H,0,raw);
 }
+/* Full-size copies one under another, separated by a dashed cut line; each sheet starts on a new page. */
+function buildDocxStack(raw,n){
+ const saved=state,savedKeep=_keepMedia,pg=PAGES[saved.page];
+ if(!savedKeep){media=[];rid=2;mediaMap=new Map();}
+ const cut='<w:p><w:pPr><w:pBdr><w:bottom w:val="dashed" w:sz="6" w:space="1" w:color="808080"/></w:pBdr><w:spacing w:before="0" w:after="160" w:line="160" w:lineRule="exact"/></w:pPr></w:p>';
+ const pages=[];
+ try{
+  for(const kind of saved.sheetMode==='two'?['objective','subjective']:['single']){
+   const copies=[];
+   for(let i=0;i<n;i++){state=Object.assign({},saved,{omrNewPage:false});_keepMedia=true;_drawingSeq+=10000;copies.push(bodyParts(buildDocxSheet(true,kind,true)).inner);}
+   pages.push(copies.join(cut));
+  }
+ }finally{state=saved;_keepMedia=savedKeep;}
+ return docxPackage(pages.join(pageBreak()),saved,tw(pg.w),tw(pg.h),tw(saved.margin),raw);
+}
 function buildDocxCore(raw){
  const nUp=[2,4].includes(+state.nUp)?+state.nUp:1;
- if(nUp>1)return buildDocxNup(raw,nUp);
+ if(nUp>1)return state.copyStyle==='stack'?buildDocxStack(raw,nUp):buildDocxNup(raw,nUp);
  if(state.sheetMode!=='two')return buildDocxSheet(raw,'single');
  const objective=buildDocxSheet(true,'objective'),subjective=buildDocxSheet(true,'subjective',true);
  const get=f=>objective.find(x=>x.name===f).data,doc=get('word/document.xml');
@@ -267,35 +282,36 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false,overrideCW=0){
   r+=para(run(s.title+(s._set?' — Set '+s._set:''),{b:s.bHeader,sz:s.enSize+1*sc}),{align:'center',after:1*sc,lh:1.1});
   if(bi)r+=para(run((s.subjectUr?s.subjectUr+' — ':'')+(B().classUr||''),{ur:true,b:s.bHeader,sz:s.urSize+1*sc}),{bidi:true,align:'center',after:2*sc,lh:1.5});
   return r;};
- const logoTitleX=(()=>{
+ const logoTitle=W=>{
   if(s.logo&&logoPNG){const m=addMedia(logoPNG.bytes,'png'),cy=emu(s.logoH),cx=Math.round(cy*(logoPNG.ratio||1));
    const ip=para(imgXml(m,cx,cy,900+_drawingSeq,'Institute logo'),{align:'center',after:3*sc,lh:1});
    if(s.logoPos==='center')return ip+titleRuns();
-   const lw=Math.round(cx/635)+Math.round(240*sc),tw2=CW-lw,lc=tc(ip,{w:lw,valign:'center',noBorder:true}),tcell=tc(titleRuns(),{w:tw2,valign:'center',noBorder:true});
+   const lw=Math.round(cx/635)+Math.round(240*sc),tw2=W-lw;if(tw2<W*.45)return ip+titleRuns();
+   const lc=tc(ip,{w:lw,valign:'center',noBorder:true}),tcell=tc(titleRuns(),{w:tw2,valign:'center',noBorder:true});
    return tbl([lw,tw2],[tr(s.logoPos==='left'?[lc,tcell]:[tcell,lc])],{borders:false,pad:0});}
-  return titleRuns();})();
+  return titleRuns();};
  const HS=s.hdrStyle||'classic',metaT=['Class: '+s.klass,'Subject: '+s.subject,'Total Marks: '+mk.total,'Time: '+paperDuration(s,sheetKind)];
  {const a=Math.round(CW*.22),b2=Math.round(CW*.38),c=Math.round(CW*.20),d=CW-a-b2-c,g=[a,b2,c,d],ruleZ=Math.max(1.5,s.borderW*2);
   if(HS==='banner'){
-   push(tbl(g,[tr([tc(logoTitleX,{w:CW,span:4,shd:shd})]),tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
+   push(tbl(g,[tr([tc(logoTitle(CW-Math.round((s.pad+4)*40)),{w:CW,span:4,shd:shd})]),tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
   }else if(HS==='ruled'){
-   push(logoTitleX);spacer(4);
+   push(logoTitle(CW));spacer(4);
    push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:['left','center','center','right'][i]}),{w:g[i],valign:VA,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},bdz:ruleZ})))],{borders:false,pad:s.pad+1}));
   }else if(HS==='split'){
    const w1=Math.round(CW*.28),w3=w1,w2=CW-w1-w3,bdc={t:false,b:!s.hideLines,l:false,r:false},z={bdz:ruleZ,valign:VA};
-   push(tbl([w1,w2,w3],[tr([tc(txtP(metaT[0],{b:s.bHeader})+txtP(metaT[1],{b:s.bHeader}),Object.assign({w:w1,bd:bdc},z)),tc(logoTitleX,Object.assign({w:w2,bd:bdc},z)),tc(txtP(metaT[3],{b:s.bHeader,align:'right'})+txtP(metaT[2],{b:s.bHeader,align:'right'}),Object.assign({w:w3,bd:bdc},z))])],{borders:false,pad:s.pad+1}));
+   push(tbl([w1,w2,w3],[tr([tc(txtP(metaT[0],{b:s.bHeader})+txtP(metaT[1],{b:s.bHeader}),Object.assign({w:w1,bd:bdc},z)),tc(logoTitle(w2-Math.round((s.pad+4)*40)),Object.assign({w:w2,bd:bdc},z)),tc(txtP(metaT[3],{b:s.bHeader,align:'right'})+txtP(metaT[2],{b:s.bHeader,align:'right'}),Object.assign({w:w3,bd:bdc},z))])],{borders:false,pad:s.pad+1}));
   }else if(HS==='centered'){
-   push(logoTitleX);spacer(3);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:!s.hideLines,r:!s.hideLines},valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
+   push(logoTitle(CW));spacer(3);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:!s.hideLines,r:!s.hideLines},valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
   }else if(HS==='minimal'){
-   push(logoTitleX);spacer(2);push(txtP(metaT.join('   ·   '),{align:'center',sz:s.enSize-1}));spacer(4);
+   push(logoTitle(CW));spacer(2);push(txtP(metaT.join('   ·   '),{align:'center',sz:s.enSize-1}));spacer(4);
   }else if(HS==='boxed'){
-   push(tbl([CW],[tr([tc(logoTitleX,{w:CW,bd:{t:!s.hideLines,l:!s.hideLines,b:!s.hideLines,r:!s.hideLines},pad:s.pad+4})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(3);push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
+   push(tbl([CW],[tr([tc(logoTitle(CW-Math.round((s.pad+4)*40)),{w:CW,bd:{t:!s.hideLines,l:!s.hideLines,b:!s.hideLines,r:!s.hideLines},pad:s.pad+4})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(3);push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
   }else if(HS==='academy'){
-   push(tbl([CW],[tr([tc(logoTitleX,{w:CW,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},pad:s.pad+2})])],{borders:false,pad:s.pad+2}));spacer(2);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map(t=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},valign:VA})))],{borders:false,pad:s.pad+1}));
+   push(tbl([CW],[tr([tc(logoTitle(CW-Math.round((s.pad+4)*40)),{w:CW,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},pad:s.pad+2})])],{borders:false,pad:s.pad+2}));spacer(2);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map(t=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},valign:VA})))],{borders:false,pad:s.pad+1}));
   }else if(HS==='compact'){
-   const w1=Math.round(CW*.64),w2=CW-w1;push(tbl([w1,w2],[tr([tc(logoTitleX,{w:w1,valign:VA,noBorder:true}),tc(metaT.map(t=>txtP(t,{b:s.bHeader,align:'right'})).join(''),{w:w2,valign:VA,noBorder:true})])],{borders:false,pad:s.pad+1}));
+   const w1=Math.round(CW*.64),w2=CW-w1;push(tbl([w1,w2],[tr([tc(logoTitle(w1-Math.round((s.pad+4)*40)),{w:w1,valign:VA,noBorder:true}),tc(metaT.map(t=>txtP(t,{b:s.bHeader,align:'right'})).join(''),{w:w2,valign:VA,noBorder:true})])],{borders:false,pad:s.pad+1}));
   }else{
-   push(logoTitleX);spacer(4);
+   push(logoTitle(CW));spacer(4);
    push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines}));}}
  const infoSpecDocx=rows=>{
   const edges=[0,100];rows.forEach(r=>{if(r!=='spacer')r.forEach(c=>edges.push(c.a,c.b));});const G=mkGrid(edges,CW,true),none={t:false,l:false,b:false,r:false},all={t:true,l:true,b:true,r:true};
@@ -319,16 +335,16 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false,overrideCW=0){
  const infoTbl=()=>{if(s.infoStyle&&s.infoStyle!=='table'){const r=infoSpec(s);return r.length?infoSpecDocx(r):'';}return infoTblTable();};
  if(s.infoPos==='top'){spacer(4);push(infoTbl());}
  spacer(5);
- if(hasM&&sheetKind==='objective'){let note=txtP('Note: Four possible answers A, B, C and D are given for each question. Choose the correct answer and fill the corresponding circle on the OMR answer sheet.',{b:true,sz:s.enSize-1});if(bi)note+=txtP('ہر سوال کے چار ممکنہ جوابات A، B، C اور D دیے گئے ہیں۔ درست جواب منتخب کریں اور جوابی شیٹ پر متعلقہ دائرے کو پُر کریں۔',{ur:true,b:true});push(tbl([CW],[tr([tc(note,{w:CW,shd:shd})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(4);}
- const bar=(en,ur)=>{let c=txtP(en,{b:s.bBar,align:'center',sz:s.enSize+1.5*sc});
-  if(bi)c+=txtP(ur,{ur:true,b:s.bBar,align:'center'});
+ if(s.omr&&hasM&&sheetKind==='objective'){let note=txtP('Note: Four possible answers A, B, C and D are given for each question. Choose the correct answer and fill the corresponding circle on the OMR answer sheet.',{b:true,sz:s.enSize-1});if(bi)note+=txtP('ہر سوال کے چار ممکنہ جوابات A، B، C اور D دیے گئے ہیں۔ درست جواب منتخب کریں اور جوابی شیٹ پر متعلقہ دائرے کو پُر کریں۔',{ur:true,b:true});push(tbl([CW],[tr([tc(note,{w:CW,shd:shd})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(4);}
+ const bar=(en,ur)=>{if(s.showBars===false)return;const one=bi&&s.barOneLine!==false;let c=one?para(run(en+'    ',{b:s.bBar,sz:s.enSize+1.5*sc})+run(ur,{ur:true,b:s.bBar}),{align:'center'}):txtP(en,{b:s.bBar,align:'center',sz:s.enSize+1.5*sc});
+  if(bi&&!one)c+=txtP(ur,{ur:true,b:s.bBar,align:'center'});
   push(tbl([CW],[tr([tc(c,{w:CW,shd:shd})])],{borders:!s.hideLines,pad:s.pad+2*sc}));spacer(4);};
  const insRow=(G,en,ur)=>{const sd={shd:shd};
   if(!bi)return tr([tc(txtP(en,{b:s.bInstr}),Object.assign(CWX(G,0,100),sd))]);
   return tr([tc(txtP(en,{b:s.bInstr}),Object.assign(CWX(G,0,QE.H),sd)),tc(txtP(ur,{ur:true,b:s.bInstr}),Object.assign(CWX(G,QE.H,100),sd))]);};
    function omrBlock(){
    const n=built.mcq.length;if(!n)return;
-   const cols=clamp(parseInt(s.omrCols,10)||4,1,4),rows=Math.ceil(n/cols),innerW=Math.round(CW*s.omrWidth/100),AR='Arial',nSz=Math.max(2.5,s.enSize-4.5*sc);
+   const cols=clamp(parseInt(s.omrCols,10)||4,1,4),rows=Math.ceil(n/cols),innerW=Math.round(CW*s.omrWidth/100),AR='Arial',nSz=Math.max(7*sc,s.enSize-sc);
    if(s.omrNewPage)push(pageBreak());
    if(s.omrGapT)spacer(s.omrGapT);
    let t=para(run('MCQs RESPONSE PART',{b:true,sz:s.enSize+3*sc,font:AR})+run(' (TO BE FILLED BY THE STUDENT)',{sz:Math.max(11*sc,s.enSize),font:AR})+(s.omrUrdu&&bi?run('  (اُمیدوار خود پُر کرے)',{ur:true,sz:s.urSize+1*sc}):''),{align:'center',after:6*sc,lh:1.25});
@@ -388,8 +404,8 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
    qs.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
     const enBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{b:s.bLong})+richTxtP(pt.en,{b:s.bLong})+figureParagraph(pt.figure,pt.figureAlt,185)+txtP(`Chapter ${pt.ch} · ${pt.marks} marks`,{sz:s.enSize-2})).join('');
     const urBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{ur:true,b:s.bLong})+richTxtP(pt.ur,{ur:true,b:s.bLong})+txtP(`باب ${pt.ch} · ${pt.marks} نمبر`,{ur:true,sz:s.enSize-2})).join('');
-    const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,enBody)];
-    if(bi){c.push(cell(QE.rb[i],QE.R,urBody));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+    const c=[cell(0,bi?QE.rb[i]:100,txtP(S.no+':',{b:s.bNum})+enBody)];
+    if(bi)c.push(cell(QE.rb[i],100,txtP(S.ur+'۔',{ur:true,b:s.bNum})+urBody));
     rows.push(tr(c));
     if(s.ansLines){const pc=q.parts.map(pt=>({label:pt.label,n:answerLineCount(pt.marks)}));rows.push(ansLinesDocx(pc.reduce((a,x)=>a+x.n,0),grid,pc.length>1?pc:null));}
    });
@@ -400,10 +416,10 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
   const en=allL?`Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
    :`Attempt any ${NE[s.longAttempt]} (${s.longAttempt}) detailed questions.  (${s.longAttempt} × ${s.longMark} = ${mk.long})`;
   const ur=allL?`تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`کوئی سے ${NU[s.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,en,built.long.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
+  QE=qEdges(s,bi,en,[]);QE.rb=built.long.map(q=>bi?rowFit(s,'Q. No. 00: '+q.en,'سوال نمبر 00۔ '+q.ur,0,100,53):100);QE.two.push(...QE.rb);GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
   built.long.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
-   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,richTxtP(q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
-   if(bi){c.push(cell(QE.rb[i],QE.R,richTxtP(q.ur,{ur:true,b:s.bLong})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   const c=[cell(0,bi?QE.rb[i]:100,richTxtP(S.no+': '+q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
+   if(bi)c.push(cell(QE.rb[i],100,richTxtP(S.ur+'۔ '+q.ur,{ur:true,b:s.bLong})));
    rows.push(tr(c));
    if(s.ansLines)rows.push(ansLinesDocx(answerLineCount(s.longMark),g));});
   push(tbl(g,rows,{borders:!s.hideLines}));

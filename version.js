@@ -1,1 +1,1 @@
-self.PP_VERSION = { "version": "1.2.0", "date": "2026-12-23" };
+self.PP_VERSION = { "version": "1.2.1", "date": "2026-12-24" };

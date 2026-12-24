@@ -247,11 +247,15 @@
           <button type="button" class="qchip" data-margin="36" aria-pressed="false">Wide<small>36 pt</small></button>
           <button type="button" class="qchip" data-margin="48" aria-pressed="false">Extra wide<small>48 pt</small></button>
         </div></div>
-      <div class="ctl qchip-ctl"><div class="lab"><span>Copies per A4</span></div>
-        <div class="qchips nup-chips" id="nUpChips" role="group" aria-label="Copies per A4 sheet">
+      <div class="ctl qchip-ctl"><div class="lab"><span>Copies per page</span></div>
+        <div class="qchips nup-chips" id="nUpChips" role="group" aria-label="Copies per page">
           <button type="button" class="qchip" data-nup="1" aria-pressed="true">1 per page<small>Full A4</small></button>
-          <button type="button" class="qchip" data-nup="2" aria-pressed="false">2 per A4<small>Two A5</small></button>
-          <button type="button" class="qchip" data-nup="4" aria-pressed="false">4 per A4<small>Four A6</small></button>
+          <button type="button" class="qchip" data-nup="2" aria-pressed="false">2 per page<small>2 copies</small></button>
+          <button type="button" class="qchip" data-nup="4" aria-pressed="false">4 per page<small>4 copies</small></button>
+        </div>
+        <div class="qchips" id="copyStyleChips" role="group" aria-label="Copy arrangement">
+          <button type="button" class="qchip" data-cs="grid" aria-pressed="true">Small grid<small>Shrunk to fit</small></button>
+          <button type="button" class="qchip" data-cs="stack" aria-pressed="false">Stacked<small>Full width</small></button>
         </div>
         <div class="hint" id="nUpHint">Includes dashed cut lines in preview, Print / PDF, and Word .docx.</div></div>
       <div class="tgs" style="margin-top:8px">
@@ -410,6 +414,8 @@
       <div class="ctl" id="bwWrap"><div class="lab"><span>Border weight</span><b id="vBw">0.75 pt</b></div><input type="range" id="rBw" min="0.25" max="2.5" step="0.25"></div>
       <div class="ctl"><div class="lab"><span>Serial column width</span><b id="vNumW">10%</b></div><input type="range" id="rNumW" min="6" max="18" step="0.5">
         <div class="hint" id="numWidthHint">The English and Urdu serial columns are always the same width. No marks column.</div></div>
+      <div class="tg" data-tg="showBars"><div><span>Part bars</span><small>PART-I, II, III headings</small></div><div class="sw"></div></div>
+      <div class="tg" data-tg="barOneLine"><div><span>Part titles on one line</span><small>English and Urdu part heading side by side</small></div><div class="sw"></div></div>
       <div class="tg" data-tg="qAuto"><div><span>Auto-fit questions</span><small>English and Urdu share each row so both stay on one line where possible</small></div><div class="sw"></div></div>
       <div class="ctl"><div class="lab"><span>Instruction row split</span><b id="vInsSplit">Auto</b></div><input type="range" id="rInsSplit" min="45" max="76" step="1">
         <div class="hint">English column width when auto-fit is off.</div></div>

@@ -202,7 +202,10 @@ function qById(sl){const k=sl.key;
 function usedElsewhere(key){const s=new Set();built.slots.forEach(sl=>{if(sl.key===key)return;const q=qById(sl);if(q)s.add(q.id);});return s;}
 const wordsOf=s=>plainRichText(s).trim().split(/\s+/).filter(Boolean).length;
 function layoutFor(m){if(state.optMode!=='auto')return parseInt(state.optMode,10);
- const mx=Math.max.apply(null,m.o.map(o=>wordsOf(o[0])));return mx<=1?4:(mx===2?2:1);}
+ const s=state,bi=s.showUrdu!==false&&m.o.some(o=>o[1]),W=s._cwPt||(PAGES[s.page].w-2*s.margin),mid=100-2*s.numW,pad=2*(s.pad+1.5)+4;
+ const need=Math.max(...m.o.map((o,k)=>{const en=textPt(plainQ('ABCD'[k]+'. '+o[0]),false,s.enSize,s.enFont);return en*1.04+(bi&&o[1]&&!sameNumericOption(o[0],o[1])?textPt('  '+plainQ(o[1]),false,s.urSize,s.urFont)*1.12:0);}));
+ if(!need){const mx=Math.max(...m.o.map(o=>wordsOf(o[0])));return mx<=1?4:(mx===2?2:1);}
+ return need+pad<=W*mid/400?4:(need+pad<=W*mid/200?2:1);}
 function serials(){const map={};
  built.mcq.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)});
  built.short.forEach(p=>p.items.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)}));
@@ -244,10 +247,10 @@ function rowFit(s,en,ur,nw,R,def){
  const wid=(t,f,sz)=>Math.max(0,...plainQ(t).split('\n').map(l=>textPt(l,false,sz,f)));
  const a=wid(en,s.enFont,s.enSize),b=wid(ur,s.urFont,s.urSize);
  if(!a||!b)return def;
- const nE=(a+pad)/W*100,nU=(b+pad)/W*100;
- let e=nE+nU<=mid?nw+nE+(mid-nE-nU)/2:nw+mid*nE/(nE+nU);
- e=clamp(e,nw+mid*.3,nw+mid*.7);
- return Math.round(e);}
+ const nE=(a*1.04+pad)/W*100,nU=(b*1.12+pad)/W*100;
+ /* both fit: share only the spare room. Otherwise keep the shorter side on one line. */
+ let e=nE+nU<=mid?nw+nE+(mid-nE-nU)/2:nU<mid/2?R-nU:nE<mid/2?nw+nE:nw+clamp(mid*nE/(nE+nU),mid*.3,mid*.7);
+ return +e.toFixed(1);}
 function qEdges(s,bi,enText,rows,kind){
  const nw=s.numW,mid=100-2*nw,q4=mid/4,H=enText?fitSplit(s,enText):clamp(+s.insSplit||58,45,76),R=100-nw,B1=nw+mid/2,B2=nw+mid*.53;
  const def=kind==='mcq'?B1:B2,rb=(rows||[]).map(r=>bi?rowFit(s,r[0],r[1],nw,R,def):def),ex=bi?rb:[];

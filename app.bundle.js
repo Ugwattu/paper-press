@@ -42,7 +42,7 @@ const SCOPES={
  header:{label:'Header, student fields & logo',keys:['institute','title','klass','subject','subjectUr','timeObj','timeSubj','sheetMode','date','sectionVal','showName','showRoll','showSection','showDate','infoPos','hdrStyle','infoStyle','footer','logo','logoName','logoH','logoPos']},
  type:{label:'Fonts, sizes & bold',keys:['enFont','enSize','urFont','urSize','lineH','pad','bHeader','bBar','bInstr','bNum','bStem','bShort','bLong']},
  omr:{label:'OMR layout & position',keys:['omr','omrRule','omrUrdu','omrPos','omrCols','bubSize','omrPad','omrAlign','omrWidth','omrGapT','omrGapB','omrNewPage','answerKey']},
- page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','optMode','page','margin','shade','zebra','showUrdu','shuffleOpts','avoidPast','nUp','ansLines']}
+ page:{label:'Page, table & layers',keys:['hideLines','borderW','numW','insSplit','qAuto','barOneLine','showBars','copyStyle','optMode','page','margin','shade','zebra','showUrdu','shuffleOpts','avoidPast','nUp','ansLines']}
 };
 const ALLSC=Object.keys(SCOPES);
 const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[0];const DEF={grade:FIRST_BOOK.grade,sid:FIRST_BOOK.sid,alp:false,pairing:true,chapters:[],contentSelection:{},contentCatalogCustom:{},contentExcludedOverrides:{},questionTags:{},schemeId:(offFor(FIRST_BOOK.courseId)||{}).id||'',longPick:{},
@@ -53,7 +53,7 @@ const FIRST_BOOK=Object.values(BOOKS).find(b=>!b.loading)||Object.values(BOOKS)[
  enFont:'Times New Roman',enSize:11,urFont:'Jameel Noori Nastaleeq',urSize:11,lineH:1.35,pad:4,
  bHeader:true,bBar:true,bInstr:true,bNum:true,bStem:true,bShort:false,bLong:false,
  omr:true,omrRule:true,omrUrdu:true,omrPos:'front',omrCols:4,bubSize:13,omrPad:4,omrAlign:'center',omrWidth:100,omrGapT:6,omrGapB:8,omrNewPage:false,
- hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,nUp:1,ansLines:false,
+ hideLines:false,borderW:.75,numW:10,insSplit:58,qAuto:true,barOneLine:true,showBars:true,copyStyle:'grid',optMode:'auto',page:'a4',margin:24,shade:true,zebra:false,nUp:1,ansLines:false,
  showUrdu:true,showKey:false,answerKey:false,showTags:false,
  qTools:true,noDup:true,shuffleOpts:true,avoidPast:false,showPins:true,zoom:100,autoFit:true,seed:7,presetId:'',dirty:false};
 const CFG_KEYS=new Set([].concat(...Object.values(SCOPES).map(s=>s.keys)));
@@ -576,7 +576,10 @@ function qById(sl){const k=sl.key;
 function usedElsewhere(key){const s=new Set();built.slots.forEach(sl=>{if(sl.key===key)return;const q=qById(sl);if(q)s.add(q.id);});return s;}
 const wordsOf=s=>plainRichText(s).trim().split(/\s+/).filter(Boolean).length;
 function layoutFor(m){if(state.optMode!=='auto')return parseInt(state.optMode,10);
- const mx=Math.max.apply(null,m.o.map(o=>wordsOf(o[0])));return mx<=1?4:(mx===2?2:1);}
+ const s=state,bi=s.showUrdu!==false&&m.o.some(o=>o[1]),W=s._cwPt||(PAGES[s.page].w-2*s.margin),mid=100-2*s.numW,pad=2*(s.pad+1.5)+4;
+ const need=Math.max(...m.o.map((o,k)=>{const en=textPt(plainQ('ABCD'[k]+'. '+o[0]),false,s.enSize,s.enFont);return en*1.04+(bi&&o[1]&&!sameNumericOption(o[0],o[1])?textPt('  '+plainQ(o[1]),false,s.urSize,s.urFont)*1.12:0);}));
+ if(!need){const mx=Math.max(...m.o.map(o=>wordsOf(o[0])));return mx<=1?4:(mx===2?2:1);}
+ return need+pad<=W*mid/400?4:(need+pad<=W*mid/200?2:1);}
 function serials(){const map={};
  built.mcq.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)});
  built.short.forEach(p=>p.items.forEach((q,i)=>map[q._key]={no:String(i+1),ur:String(i+1)}));
@@ -618,10 +621,10 @@ function rowFit(s,en,ur,nw,R,def){
  const wid=(t,f,sz)=>Math.max(0,...plainQ(t).split('\n').map(l=>textPt(l,false,sz,f)));
  const a=wid(en,s.enFont,s.enSize),b=wid(ur,s.urFont,s.urSize);
  if(!a||!b)return def;
- const nE=(a+pad)/W*100,nU=(b+pad)/W*100;
- let e=nE+nU<=mid?nw+nE+(mid-nE-nU)/2:nw+mid*nE/(nE+nU);
- e=clamp(e,nw+mid*.3,nw+mid*.7);
- return Math.round(e);}
+ const nE=(a*1.04+pad)/W*100,nU=(b*1.12+pad)/W*100;
+ /* both fit: share only the spare room. Otherwise keep the shorter side on one line. */
+ let e=nE+nU<=mid?nw+nE+(mid-nE-nU)/2:nU<mid/2?R-nU:nE<mid/2?nw+nE:nw+clamp(mid*nE/(nE+nU),mid*.3,mid*.7);
+ return +e.toFixed(1);}
 function qEdges(s,bi,enText,rows,kind){
  const nw=s.numW,mid=100-2*nw,q4=mid/4,H=enText?fitSplit(s,enText):clamp(+s.insSplit||58,45,76),R=100-nw,B1=nw+mid/2,B2=nw+mid*.53;
  const def=kind==='mcq'?B1:B2,rb=(rows||[]).map(r=>bi?rowFit(s,r[0],r[1],nw,R,def):def),ex=bi?rb:[];
@@ -758,11 +761,11 @@ function paperInnerSheet(s,mode){
   return x+'</table>';};
  const infoRowAny=()=>{if(s.infoStyle&&s.infoStyle!=='table'){const r=infoSpec(s);return r.length?infoSpecHTML(r):'';}return infoRow();};
  if(s.infoPos==='top')h+=infoRowAny();
- const bar=(en,ur)=>{let x=T('margin-bottom:5pt;')+`<tr><td style="${cb}padding:${s.pad+2}pt;background:${sh};text-align:center;${base}font-size:${FS+1.5}pt;font-weight:${wB};letter-spacing:.5pt;">${esc(en)}`;
-  if(bi)x+=`<div dir="rtl" lang="ur" style="font-family:'${UF}','PP Urdu Fallback','Noto Nastaliq Urdu',serif;font-size:${US}pt;font-weight:${wB};letter-spacing:0;margin-top:2pt;">${esc(ur)}</div>`;
+ const bar=(en,ur)=>{if(s.showBars===false)return'';let x=T('margin-bottom:5pt;')+`<tr><td style="${cb}padding:${s.pad+2}pt;background:${sh};text-align:center;${base}font-size:${FS+1.5}pt;font-weight:${wB};letter-spacing:.5pt;">${esc(en)}`;
+  const one=s.barOneLine!==false;if(bi)x+=`<${one?'span':'div'} dir="rtl" lang="ur" style="font-family:'${UF}','PP Urdu Fallback','Noto Nastaliq Urdu',serif;font-size:${US}pt;font-weight:${wB};letter-spacing:0;${one?'unicode-bidi:isolate;margin-left:14pt;':'margin-top:2pt;'}">${esc(ur)}</${one?'span':'div'}>`;
   return x+`</td></tr></table>`;};
  h+=dz('front');
- if(hasM&&sheetKind==='objective'){const noteEn='Four possible answers A, B, C and D are given for each question. Choose the correct answer and fill the corresponding circle on the OMR answer sheet.';
+ if(s.omr&&hasM&&sheetKind==='objective'){const noteEn='Four possible answers A, B, C and D are given for each question. Choose the correct answer and fill the corresponding circle on the OMR answer sheet.';
   const noteUr='ہر سوال کے چار ممکنہ جوابات A، B، C اور D دیے گئے ہیں۔ درست جواب منتخب کریں اور جوابی شیٹ پر متعلقہ دائرے کو پُر کریں۔';
   h+=`<div style="${base}${cb}padding:${s.pad+2}pt;margin:0 0 6pt;background:${sh};font-size:${FS-1}pt;"><b>Note:</b> ${noteEn}${bi?`<div dir="rtl" lang="ur" style="${uc}">${noteUr}</div>`:''}</div>`;
  }
@@ -815,8 +818,8 @@ function paperInnerSheet(s,mode){
    qs.forEach((q,qi)=>{
     const S=SN[q._key],z=zb(q.no),partHTML=(pt)=>`<div class="pp-long-part" ${screen?`data-slot="${pt._key}"`:''} style="margin:0 0 4pt;">${pin(pt)}${cross(pt)}<b>(${esc(pt.label)})</b> ${richHtml(pt.en)}${figureHtml(pt.figure,pt.figureAlt)}${tg('Ch '+pt.ch)} <span style="white-space:nowrap;">(${pt.marks} marks)</span></div>`;
     const partUr=(pt)=>`<div style="margin:0 0 4pt;"><b>(${esc(pt.label)})</b> ${richHtml(pt.ur)} (${pt.marks} نمبر)</div>`;
-    h+=`<tr style="${z}"><td style="${cc}font-weight:${wN};">${S.no}</td><td${cs(GT,QE.nw,bi?QE.rb[qi]:100)} style="${cell}font-weight:${wL};">${q.parts.map(partHTML).join('')}</td>`;
-    if(bi)h+=`<td${cs(GT,QE.rb[qi],QE.R)} style="${uc}font-weight:${wL};">${q.parts.map(partUr).join('')}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
+    h+=`<tr style="${z}"><td${cs(GT,0,bi?QE.rb[qi]:100)} style="${cell}font-weight:${wL};"><div>${S.no}:</div>${q.parts.map(partHTML).join('')}</td>`;
+    if(bi)h+=`<td${cs(GT,QE.rb[qi],100)} style="${uc}font-weight:${wL};"><div>${S.ur}۔</div>${q.parts.map(partUr).join('')}</td>`;
     h+='</tr>';
     if(s.ansLines){const pc=q.parts.map(pt=>({label:pt.label,n:answerLineCount(pt.marks)}));h+=ansLinesRow(pc.reduce((a,x)=>a+x.n,0),GT.sp(0,100),pc);}
    });
@@ -827,11 +830,11 @@ function paperInnerSheet(s,mode){
   const len=allL?`Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
    :`Attempt any ${NE[state.longAttempt]} (${state.longAttempt}) detailed questions.  (${state.longAttempt} × ${s.longMark} = ${mk.long})`;
   const lur=allL?`تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`کوئی سے ${NU[state.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,len,built.long.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,100);g4=GT.cols;
+  QE=qEdges(s,bi,len,[]);QE.rb=built.long.map(q=>bi?rowFit(s,'Q. No. 00: '+q.en,'سوال نمبر 00۔ '+q.ur,0,100,53):100);QE.two.push(...QE.rb);GT=mkGrid(QE.two,100);g4=GT.cols;
   h+=T('margin-bottom:5pt;')+cg(g4)+ins(len,lur,GT);
   built.long.forEach((q,i)=>{const sk=screen?` data-slot="${q._key}"`:'',S=SN[q._key];
-   h+=`<tr${sk} style="${zb(i)}"><td style="${cc}font-weight:${wN};">${S.no}${pin(q)}${cross(q)}</td><td${cs(GT,QE.nw,bi?QE.rb[i]:100)} style="${cell}font-weight:${wL};">${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
-   if(bi)h+=`<td${cs(GT,QE.rb[i],QE.R)} style="${uc}font-weight:${wL};">${richHtml(q.ur)}</td><td style="${uNum}font-weight:${wN};">${S.ur}</td>`;
+   h+=`<tr${sk} style="${zb(i)}"><td${cs(GT,0,bi?QE.rb[i]:100)} style="${cell}font-weight:${wL};">${pin(q)}${cross(q)}${S.no}: ${richHtml(q.en)}${figureHtml(q.figure,q.figureAlt)}${tg('Ch '+q.ch)}</td>`;
+   if(bi)h+=`<td${cs(GT,QE.rb[i],100)} style="${uc}font-weight:${wL};">${S.ur}۔ ${richHtml(q.ur)}</td>`;
    h+='</tr>';
    if(s.ansLines)h+=ansLinesRow(answerLineCount(s.longMark),GT.sp(0,100));});
   h+='</table>';
@@ -850,7 +853,7 @@ function answerKeyHTML(s,mode){
  const brk=mode==='screen'?'':'page-break-before:always;break-before:page;';
  return `<div class="pp-answer-key" style="${brk}width:100%;box-sizing:border-box;background:#fff;${mode==='screen'?`min-height:${pg.h}pt;padding:${s.margin}pt;margin:0 0 16pt;`:''}font-family:'${esc(s.enFont)}',serif;font-size:${s.enSize}pt;color:#000;"><div style="text-align:center;font-weight:bold;font-size:${s.enSize+3}pt;margin-bottom:8pt;">Answer Key — MCQs (${esc(s.subject)}, ${esc(s.klass)}) · Paper ${esc(B().code)} / V-${String(s.seed).padStart(2,'0')}</div><table style="border-collapse:collapse;margin:0 auto;">${trs.join('')}</table></div>`;}
 function paperInner(s,mode,forceBoth=false){
- const nUp=mode==='screen'&&!forceBoth&&([2,4].includes(+s.nUp)?+s.nUp:1);
+ const nUp=mode==='screen'&&!forceBoth&&s.copyStyle!=='stack'&&([2,4].includes(+s.nUp)?+s.nUp:1);
  if(nUp>1){
   const a4=PAGES.a4,scale=nUp===2?(a4.h/2)/a4.w:0.5,ns=Object.assign({},s,{page:'a4'});
   const mainCopy=paperInnerBody(ns,'screen',false);
@@ -859,7 +862,10 @@ function paperInner(s,mode,forceBoth=false){
   const cells=Array.from({length:nUp},(_,i)=>wrapCell(i===0?mainCopy:cloneCopy,i)).join('');
   return `<div class="pp-nup-grid nup-${nUp}">${cells}</div>`+answerKeyHTML(ns,mode);
  }
- return paperInnerBody(s,mode,forceBoth)+answerKeyHTML(s,mode);}
+ const n=s.copyStyle==='stack'&&[2,4].includes(+s.nUp)?+s.nUp:1,body=paperInnerBody(s,mode,forceBoth);
+ /* stacked style: repeat the full-width paper under a dashed cut line (clones carry no edit hooks) */
+ const clone=n>1?paperInnerBody(s,'export',forceBoth):'';
+ return body+('<div style="border-top:1pt dashed #888;margin:10pt 0;"></div>'+clone).repeat(n-1)+answerKeyHTML(s,mode);}
 function paperInnerBody(s,mode,forceBoth=false){
  if(s.sheetMode!=='two')return paperInnerSheet(s,mode);
  const pg=PAGES[s.page],chosen=forceBoth||previewSheet==='both'?['objective','subjective']:previewSheet==='objective'?['objective']:['subjective'];
@@ -878,7 +884,7 @@ function omrHTML(s,showKey,screen){
  if(s.omrNewPage)h+='<br clear="all" style="mso-special-character:line-break;page-break-before:always">';
  h+=`<div class="omrwrap" ${screen?'data-omr="1"':''} style="margin:${s.omrGapT}pt 0 ${s.omrGapB}pt 0;text-align:${esc(s.omrAlign)};">`;
  if(screen)h+='<div class="omrhandle" id="omrHandle" title="Drag to another position"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 9h14M5 15h14"/></svg>Drag OMR</div>';
-   const AR="font-family:Arial,Helvetica,sans-serif;color:#000;",tSz=FS+3,sSz=Math.max(11,FS),nSz=Math.max(5,FS-4.5),NUMP=18;
+   const AR="font-family:Arial,Helvetica,sans-serif;color:#000;",tSz=FS+3,sSz=Math.max(11,FS),nSz=Math.max(9,FS-1),NUMP=18;
   h+=`<div style="display:inline-block;width:${s.omrWidth}%;text-align:left;">`;
   h+=`<div style="text-align:center;margin:0 0 9pt 0;${AR}line-height:1.25;"><span style="font-size:${tSz}pt;font-weight:bold;">MCQs RESPONSE PART</span><span style="font-size:${sSz}pt;"> (TO BE FILLED BY THE STUDENT)</span>`;
   if(s.omrUrdu&&urduOn(s))h+=`<span dir="rtl" lang="ur" style="font-family:'${esc(s.urFont)}','PP Urdu Fallback','Noto Nastaliq Urdu',serif;font-size:${s.urSize+1}pt;"> &nbsp;(اُمیدوار خود پُر کرے)</span>`;
@@ -1134,9 +1140,24 @@ function buildDocxNup(raw,nUp){
  }finally{state=savedState;_nupScale=savedScale;_keepMedia=savedKeep;}
  return docxPackage(pagesXml.join(pageBreak()),savedState,W,H,0,raw);
 }
+/* Full-size copies one under another, separated by a dashed cut line; each sheet starts on a new page. */
+function buildDocxStack(raw,n){
+ const saved=state,savedKeep=_keepMedia,pg=PAGES[saved.page];
+ if(!savedKeep){media=[];rid=2;mediaMap=new Map();}
+ const cut='<w:p><w:pPr><w:pBdr><w:bottom w:val="dashed" w:sz="6" w:space="1" w:color="808080"/></w:pBdr><w:spacing w:before="0" w:after="160" w:line="160" w:lineRule="exact"/></w:pPr></w:p>';
+ const pages=[];
+ try{
+  for(const kind of saved.sheetMode==='two'?['objective','subjective']:['single']){
+   const copies=[];
+   for(let i=0;i<n;i++){state=Object.assign({},saved,{omrNewPage:false});_keepMedia=true;_drawingSeq+=10000;copies.push(bodyParts(buildDocxSheet(true,kind,true)).inner);}
+   pages.push(copies.join(cut));
+  }
+ }finally{state=saved;_keepMedia=savedKeep;}
+ return docxPackage(pages.join(pageBreak()),saved,tw(pg.w),tw(pg.h),tw(saved.margin),raw);
+}
 function buildDocxCore(raw){
  const nUp=[2,4].includes(+state.nUp)?+state.nUp:1;
- if(nUp>1)return buildDocxNup(raw,nUp);
+ if(nUp>1)return state.copyStyle==='stack'?buildDocxStack(raw,nUp):buildDocxNup(raw,nUp);
  if(state.sheetMode!=='two')return buildDocxSheet(raw,'single');
  const objective=buildDocxSheet(true,'objective'),subjective=buildDocxSheet(true,'subjective',true);
  const get=f=>objective.find(x=>x.name===f).data,doc=get('word/document.xml');
@@ -1178,35 +1199,36 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false,overrideCW=0){
   r+=para(run(s.title+(s._set?' — Set '+s._set:''),{b:s.bHeader,sz:s.enSize+1*sc}),{align:'center',after:1*sc,lh:1.1});
   if(bi)r+=para(run((s.subjectUr?s.subjectUr+' — ':'')+(B().classUr||''),{ur:true,b:s.bHeader,sz:s.urSize+1*sc}),{bidi:true,align:'center',after:2*sc,lh:1.5});
   return r;};
- const logoTitleX=(()=>{
+ const logoTitle=W=>{
   if(s.logo&&logoPNG){const m=addMedia(logoPNG.bytes,'png'),cy=emu(s.logoH),cx=Math.round(cy*(logoPNG.ratio||1));
    const ip=para(imgXml(m,cx,cy,900+_drawingSeq,'Institute logo'),{align:'center',after:3*sc,lh:1});
    if(s.logoPos==='center')return ip+titleRuns();
-   const lw=Math.round(cx/635)+Math.round(240*sc),tw2=CW-lw,lc=tc(ip,{w:lw,valign:'center',noBorder:true}),tcell=tc(titleRuns(),{w:tw2,valign:'center',noBorder:true});
+   const lw=Math.round(cx/635)+Math.round(240*sc),tw2=W-lw;if(tw2<W*.45)return ip+titleRuns();
+   const lc=tc(ip,{w:lw,valign:'center',noBorder:true}),tcell=tc(titleRuns(),{w:tw2,valign:'center',noBorder:true});
    return tbl([lw,tw2],[tr(s.logoPos==='left'?[lc,tcell]:[tcell,lc])],{borders:false,pad:0});}
-  return titleRuns();})();
+  return titleRuns();};
  const HS=s.hdrStyle||'classic',metaT=['Class: '+s.klass,'Subject: '+s.subject,'Total Marks: '+mk.total,'Time: '+paperDuration(s,sheetKind)];
  {const a=Math.round(CW*.22),b2=Math.round(CW*.38),c=Math.round(CW*.20),d=CW-a-b2-c,g=[a,b2,c,d],ruleZ=Math.max(1.5,s.borderW*2);
   if(HS==='banner'){
-   push(tbl(g,[tr([tc(logoTitleX,{w:CW,span:4,shd:shd})]),tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
+   push(tbl(g,[tr([tc(logoTitle(CW-Math.round((s.pad+4)*40)),{w:CW,span:4,shd:shd})]),tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
   }else if(HS==='ruled'){
-   push(logoTitleX);spacer(4);
+   push(logoTitle(CW));spacer(4);
    push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:['left','center','center','right'][i]}),{w:g[i],valign:VA,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},bdz:ruleZ})))],{borders:false,pad:s.pad+1}));
   }else if(HS==='split'){
    const w1=Math.round(CW*.28),w3=w1,w2=CW-w1-w3,bdc={t:false,b:!s.hideLines,l:false,r:false},z={bdz:ruleZ,valign:VA};
-   push(tbl([w1,w2,w3],[tr([tc(txtP(metaT[0],{b:s.bHeader})+txtP(metaT[1],{b:s.bHeader}),Object.assign({w:w1,bd:bdc},z)),tc(logoTitleX,Object.assign({w:w2,bd:bdc},z)),tc(txtP(metaT[3],{b:s.bHeader,align:'right'})+txtP(metaT[2],{b:s.bHeader,align:'right'}),Object.assign({w:w3,bd:bdc},z))])],{borders:false,pad:s.pad+1}));
+   push(tbl([w1,w2,w3],[tr([tc(txtP(metaT[0],{b:s.bHeader})+txtP(metaT[1],{b:s.bHeader}),Object.assign({w:w1,bd:bdc},z)),tc(logoTitle(w2-Math.round((s.pad+4)*40)),Object.assign({w:w2,bd:bdc},z)),tc(txtP(metaT[3],{b:s.bHeader,align:'right'})+txtP(metaT[2],{b:s.bHeader,align:'right'}),Object.assign({w:w3,bd:bdc},z))])],{borders:false,pad:s.pad+1}));
   }else if(HS==='centered'){
-   push(logoTitleX);spacer(3);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:!s.hideLines,r:!s.hideLines},valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
+   push(logoTitle(CW));spacer(3);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:!s.hideLines,r:!s.hideLines},valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
   }else if(HS==='minimal'){
-   push(logoTitleX);spacer(2);push(txtP(metaT.join('   ·   '),{align:'center',sz:s.enSize-1}));spacer(4);
+   push(logoTitle(CW));spacer(2);push(txtP(metaT.join('   ·   '),{align:'center',sz:s.enSize-1}));spacer(4);
   }else if(HS==='boxed'){
-   push(tbl([CW],[tr([tc(logoTitleX,{w:CW,bd:{t:!s.hideLines,l:!s.hideLines,b:!s.hideLines,r:!s.hideLines},pad:s.pad+4})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(3);push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
+   push(tbl([CW],[tr([tc(logoTitle(CW-Math.round((s.pad+4)*40)),{w:CW,bd:{t:!s.hideLines,l:!s.hideLines,b:!s.hideLines,r:!s.hideLines},pad:s.pad+4})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(3);push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines,pad:s.pad+1}));
   }else if(HS==='academy'){
-   push(tbl([CW],[tr([tc(logoTitleX,{w:CW,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},pad:s.pad+2})])],{borders:false,pad:s.pad+2}));spacer(2);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map(t=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},valign:VA})))],{borders:false,pad:s.pad+1}));
+   push(tbl([CW],[tr([tc(logoTitle(CW-Math.round((s.pad+4)*40)),{w:CW,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},pad:s.pad+2})])],{borders:false,pad:s.pad+2}));spacer(2);push(tbl([CW/4,CW/4,CW/4,CW-CW*3/4],[tr(metaT.map(t=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:CW/4,bd:{t:!s.hideLines,b:!s.hideLines,l:false,r:false},valign:VA})))],{borders:false,pad:s.pad+1}));
   }else if(HS==='compact'){
-   const w1=Math.round(CW*.64),w2=CW-w1;push(tbl([w1,w2],[tr([tc(logoTitleX,{w:w1,valign:VA,noBorder:true}),tc(metaT.map(t=>txtP(t,{b:s.bHeader,align:'right'})).join(''),{w:w2,valign:VA,noBorder:true})])],{borders:false,pad:s.pad+1}));
+   const w1=Math.round(CW*.64),w2=CW-w1;push(tbl([w1,w2],[tr([tc(logoTitle(w1-Math.round((s.pad+4)*40)),{w:w1,valign:VA,noBorder:true}),tc(metaT.map(t=>txtP(t,{b:s.bHeader,align:'right'})).join(''),{w:w2,valign:VA,noBorder:true})])],{borders:false,pad:s.pad+1}));
   }else{
-   push(logoTitleX);spacer(4);
+   push(logoTitle(CW));spacer(4);
    push(tbl(g,[tr(metaT.map((t,i)=>tc(txtP(t,{b:s.bHeader,align:'center'}),{w:g[i],valign:VA})))],{borders:!s.hideLines}));}}
  const infoSpecDocx=rows=>{
   const edges=[0,100];rows.forEach(r=>{if(r!=='spacer')r.forEach(c=>edges.push(c.a,c.b));});const G=mkGrid(edges,CW,true),none={t:false,l:false,b:false,r:false},all={t:true,l:true,b:true,r:true};
@@ -1230,16 +1252,16 @@ function buildDocxSheet(raw,sheetKind,keepMedia=false,overrideCW=0){
  const infoTbl=()=>{if(s.infoStyle&&s.infoStyle!=='table'){const r=infoSpec(s);return r.length?infoSpecDocx(r):'';}return infoTblTable();};
  if(s.infoPos==='top'){spacer(4);push(infoTbl());}
  spacer(5);
- if(hasM&&sheetKind==='objective'){let note=txtP('Note: Four possible answers A, B, C and D are given for each question. Choose the correct answer and fill the corresponding circle on the OMR answer sheet.',{b:true,sz:s.enSize-1});if(bi)note+=txtP('ہر سوال کے چار ممکنہ جوابات A، B، C اور D دیے گئے ہیں۔ درست جواب منتخب کریں اور جوابی شیٹ پر متعلقہ دائرے کو پُر کریں۔',{ur:true,b:true});push(tbl([CW],[tr([tc(note,{w:CW,shd:shd})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(4);}
- const bar=(en,ur)=>{let c=txtP(en,{b:s.bBar,align:'center',sz:s.enSize+1.5*sc});
-  if(bi)c+=txtP(ur,{ur:true,b:s.bBar,align:'center'});
+ if(s.omr&&hasM&&sheetKind==='objective'){let note=txtP('Note: Four possible answers A, B, C and D are given for each question. Choose the correct answer and fill the corresponding circle on the OMR answer sheet.',{b:true,sz:s.enSize-1});if(bi)note+=txtP('ہر سوال کے چار ممکنہ جوابات A، B، C اور D دیے گئے ہیں۔ درست جواب منتخب کریں اور جوابی شیٹ پر متعلقہ دائرے کو پُر کریں۔',{ur:true,b:true});push(tbl([CW],[tr([tc(note,{w:CW,shd:shd})])],{borders:!s.hideLines,pad:s.pad+2}));spacer(4);}
+ const bar=(en,ur)=>{if(s.showBars===false)return;const one=bi&&s.barOneLine!==false;let c=one?para(run(en+'    ',{b:s.bBar,sz:s.enSize+1.5*sc})+run(ur,{ur:true,b:s.bBar}),{align:'center'}):txtP(en,{b:s.bBar,align:'center',sz:s.enSize+1.5*sc});
+  if(bi&&!one)c+=txtP(ur,{ur:true,b:s.bBar,align:'center'});
   push(tbl([CW],[tr([tc(c,{w:CW,shd:shd})])],{borders:!s.hideLines,pad:s.pad+2*sc}));spacer(4);};
  const insRow=(G,en,ur)=>{const sd={shd:shd};
   if(!bi)return tr([tc(txtP(en,{b:s.bInstr}),Object.assign(CWX(G,0,100),sd))]);
   return tr([tc(txtP(en,{b:s.bInstr}),Object.assign(CWX(G,0,QE.H),sd)),tc(txtP(ur,{ur:true,b:s.bInstr}),Object.assign(CWX(G,QE.H,100),sd))]);};
    function omrBlock(){
    const n=built.mcq.length;if(!n)return;
-   const cols=clamp(parseInt(s.omrCols,10)||4,1,4),rows=Math.ceil(n/cols),innerW=Math.round(CW*s.omrWidth/100),AR='Arial',nSz=Math.max(2.5,s.enSize-4.5*sc);
+   const cols=clamp(parseInt(s.omrCols,10)||4,1,4),rows=Math.ceil(n/cols),innerW=Math.round(CW*s.omrWidth/100),AR='Arial',nSz=Math.max(7*sc,s.enSize-sc);
    if(s.omrNewPage)push(pageBreak());
    if(s.omrGapT)spacer(s.omrGapT);
    let t=para(run('MCQs RESPONSE PART',{b:true,sz:s.enSize+3*sc,font:AR})+run(' (TO BE FILLED BY THE STUDENT)',{sz:Math.max(11*sc,s.enSize),font:AR})+(s.omrUrdu&&bi?run('  (اُمیدوار خود پُر کرے)',{ur:true,sz:s.urSize+1*sc}):''),{align:'center',after:6*sc,lh:1.25});
@@ -1299,8 +1321,8 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
    qs.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
     const enBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{b:s.bLong})+richTxtP(pt.en,{b:s.bLong})+figureParagraph(pt.figure,pt.figureAlt,185)+txtP(`Chapter ${pt.ch} · ${pt.marks} marks`,{sz:s.enSize-2})).join('');
     const urBody=q.parts.map(pt=>richTxtP(`(${pt.label}) `,{ur:true,b:s.bLong})+richTxtP(pt.ur,{ur:true,b:s.bLong})+txtP(`باب ${pt.ch} · ${pt.marks} نمبر`,{ur:true,sz:s.enSize-2})).join('');
-    const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,enBody)];
-    if(bi){c.push(cell(QE.rb[i],QE.R,urBody));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+    const c=[cell(0,bi?QE.rb[i]:100,txtP(S.no+':',{b:s.bNum})+enBody)];
+    if(bi)c.push(cell(QE.rb[i],100,txtP(S.ur+'۔',{ur:true,b:s.bNum})+urBody));
     rows.push(tr(c));
     if(s.ansLines){const pc=q.parts.map(pt=>({label:pt.label,n:answerLineCount(pt.marks)}));rows.push(ansLinesDocx(pc.reduce((a,x)=>a+x.n,0),grid,pc.length>1?pc:null));}
    });
@@ -1311,10 +1333,10 @@ if(s.omr&&hasM&&omrPos==='front'){omrBlock();spacer(5);}
   const en=allL?`Attempt ALL ${NE[built.long.length]} (${built.long.length}) detailed questions.  (${built.long.length} × ${s.longMark} = ${mk.long})`
    :`Attempt any ${NE[s.longAttempt]} (${s.longAttempt}) detailed questions.  (${s.longAttempt} × ${s.longMark} = ${mk.long})`;
   const ur=allL?`تمام ${NU[built.long.length]} تفصیلی سوالات کے جوابات دیں۔`:`کوئی سے ${NU[s.longAttempt]} تفصیلی سوالات کے جوابات دیں۔`;
-  QE=qEdges(s,bi,en,built.long.map(q=>[q.en,q.ur]));GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
+  QE=qEdges(s,bi,en,[]);QE.rb=built.long.map(q=>bi?rowFit(s,'Q. No. 00: '+q.en,'سوال نمبر 00۔ '+q.ur,0,100,53):100);QE.two.push(...QE.rb);GT=mkGrid(QE.two,CW,true);const g=GT.cols,rows=[insRow(GT,en,ur)];
   built.long.forEach((q,i)=>{const S=SN[q._key],z=zeb(i),cell=(a,b,body,o)=>tc(body,Object.assign(CWX(GT,a,b),{shd:z},o||{}));
-   const c=[cell(0,QE.nw,txtP(S.no,{b:s.bNum,align:'center'}),{valign:SA}),cell(QE.nw,bi?QE.rb[i]:100,richTxtP(q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
-   if(bi){c.push(cell(QE.rb[i],QE.R,richTxtP(q.ur,{ur:true,b:s.bLong})));c.push(cell(QE.R,100,txtP(S.ur,{ur:true,b:s.bNum,align:'center'}),{valign:SA}));}
+   const c=[cell(0,bi?QE.rb[i]:100,richTxtP(S.no+': '+q.en,{b:s.bLong})+figureParagraph(q.figure,q.figureAlt,190))];
+   if(bi)c.push(cell(QE.rb[i],100,richTxtP(S.ur+'۔ '+q.ur,{ur:true,b:s.bLong})));
    rows.push(tr(c));
    if(s.ansLines)rows.push(ansLinesDocx(answerLineCount(s.longMark),g));});
   push(tbl(g,rows,{borders:!s.hideLines}));
@@ -1712,7 +1734,7 @@ function paintLedger(){paintSections();
  $('exEm').textContent=state.alp?(th===0?'clean':th+' hits'):(th+' allowed');
  $('exEm').style.color=state.alp?(th===0?'var(--green)':'var(--red)'):'var(--amber)';
  $('exList').innerHTML=a.hits.map(x=>`<div class="ex ${x.n>0?'hit':''}">${x.n>0?WRN:CHK}<div><b>Unit ${esc(x.e.u)} — ${esc(x.e.name)}</b><span>${esc(x.e.pp)} · ${x.n} ${state.alp?'match':'in play'}</span></div></div>`).join('');
- const nUp=[2,4].includes(+state.nUp)?+state.nUp:1;
+ const nUp=state.copyStyle!=='stack'&&[2,4].includes(+state.nUp)?+state.nUp:1;
  const pg=nUp>1?PAGES.a4:PAGES[state.page],usable=pg.h*96/72-state.margin*2*96/72;
  const nupEl=nUp>1?$('nupMeasure'):null,sheetEl=nupEl||$('sheet');
  const measured=sheetEl?Math.max(sheetEl.offsetHeight||0,sheetEl.scrollHeight||0):0;
@@ -1720,10 +1742,10 @@ function paintLedger(){paintSections();
  let est=lastMeasuredSheetHeight>0?Math.max(1,Math.ceil(lastMeasuredSheetHeight/usable)):null;
  if(est&&state.omr&&built.mcq.length&&state.omrNewPage)est++;
  const smallFont=state.enSize<11||(urduOn()&&state.urSize<11);
- const pgTxt=`${pg.label} · ${est?`${est} page${est>1?'s':''}`:'Measuring…'}${nUp>1?` · ${nUp}/A4`:''}${smallFont?` · ${state.enSize}pt!`:''}`;
+ const pgTxt=`${pg.label} · ${est?`${est} page${est>1?'s':''}`:'Measuring…'}${nUp>1?` · ${nUp}/page`:''}${smallFont?` · ${state.enSize}pt!`:''}`;
  const tagEl=$('tagPages');tagEl.textContent=pgTxt;
  const pill=tagEl.closest('.tl');if(pill){pill.classList.remove('ok','am','warn','bad');pill.classList.add(smallFont?'warn':est===1?'ok':'am');}
- const lb=$('layoutPageBadge');if(lb)lb.textContent=est?`${pg.label} · ${est} page${est>1?'s':''}${nUp>1?` (${nUp} per A4 sheet)`:''}`:'Measuring page count…';
+ const lb=$('layoutPageBadge');if(lb)lb.textContent=est?`${pg.label} · ${est} page${est>1?'s':''}${nUp>1?` (${nUp} per page)`:''}`:'Measuring page count…';
  const ls=$('layoutPageHint');if(ls)ls.textContent=est===1?(smallFont?`Fits 1 page, but font is ${state.enSize} pt (below 11 pt).`:'Fits comfortably on 1 page.'):est>1?`Currently ${est} pages — Fit to one page tightens margins & gaps first, font last (min 10 pt).`:'Live estimate updates as you change layout.';
  $('tagSeed').textContent='Set V-'+String(state.seed).padStart(2,'0');
  $('tagStruct').textContent=`${built.mcq.length} MCQ · ${ts} Short · ${built.long.length} Long`;
@@ -1893,7 +1915,7 @@ function initHistory(){
 /* === dev/src/app/app-render.js === */
 "use strict";
 function syncSheetFrame(pg){
- const nUp=[2,4].includes(+state.nUp)?+state.nUp:1;
+ const nUp=state.copyStyle!=='stack'&&[2,4].includes(+state.nUp)?+state.nUp:1;
  if(nUp===2){sheet.style.width=(PAGES.a4.h*96/72)+'px';sheet.style.padding='0';sheet.style.background='#fff';sheet.style.boxShadow='';return;}
  if(nUp===4){sheet.style.width=(PAGES.a4.w*96/72)+'px';sheet.style.padding='0';sheet.style.background='#fff';sheet.style.boxShadow='';return;}
  sheet.style.width=(pg.w*96/72)+'px';if(state.sheetMode==='two'){sheet.style.padding='0';sheet.style.background='transparent';sheet.style.boxShadow='none';}else{sheet.style.padding=(state.margin*96/72)+'px';sheet.style.background='';sheet.style.boxShadow='';}}
@@ -1913,7 +1935,7 @@ function fitZoom(){if(stage.clientWidth<50)return;const pad=window.innerWidth<=7
  state.zoom=z;state.autoFit=true;$('rZm').value=z;$('vZm').textContent=z+'%';applyZoom();}
 const pStyle=document.createElement('style');document.head.appendChild(pStyle);
 function updatePrint(){
- const nUp=[2,4].includes(+state.nUp)?+state.nUp:1;
+ const nUp=state.copyStyle!=='stack'&&[2,4].includes(+state.nUp)?+state.nUp:1;
  if(nUp===2){pStyle.textContent='@media print{@page{size:841.9pt 595.3pt;margin:0;}}';return;}
  if(nUp===4){pStyle.textContent='@media print{@page{size:595.3pt 841.9pt;margin:0;}}';return;}
  const pg=PAGES[state.page];pStyle.textContent=`@media print{@page{size:${pg.w}pt ${pg.h}pt;margin:${state.margin}pt;}}`;}
@@ -2464,7 +2486,7 @@ function applyQuickTime(total){
  toast('Exam time set to '+formatDuration(total),'ok');
 }
 function measurePageCount(){
- const nUp=[2,4].includes(+state.nUp)?+state.nUp:1,pg=nUp>1?PAGES.a4:PAGES[state.page];
+ const nUp=state.copyStyle!=='stack'&&[2,4].includes(+state.nUp)?+state.nUp:1,pg=nUp>1?PAGES.a4:PAGES[state.page];
  const usable=Math.max(100,pg.h*96/72-state.margin*2*96/72);
  const el=nUp>1?$('nupMeasure'):$('sheet');
  const h=el?Math.max(el.offsetHeight||0,el.scrollHeight||0):0;
@@ -2540,6 +2562,7 @@ function paintQuickChips(){
  const mq=$('marginQuick');
  if(mq){mq.querySelectorAll('[data-margin]').forEach(b=>{const on=+b.dataset.margin===Number(state.margin);b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
  if($('vMgQuick'))$('vMgQuick').textContent=state.margin+' pt';
+ document.querySelectorAll('#copyStyleChips [data-cs]').forEach(b=>{const on=b.dataset.cs===(state.copyStyle||'grid');b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});
  const nup=$('nUpChips');
  if(nup){const cur=[2,4].includes(+state.nUp)?+state.nUp:1;nup.querySelectorAll('[data-nup]').forEach(b=>{const on=+b.dataset.nup===cur;b.classList.toggle('on',on);b.setAttribute('aria-pressed',String(on));});}
  paintReadabilityWarn();
@@ -2821,6 +2844,7 @@ const _titEl=$('titleChips');if(_titEl)_titEl.addEventListener('click',e=>{const
 const _dcEl=$('dateChips');if(_dcEl)_dcEl.addEventListener('click',e=>{const b=e.target.closest('[data-date-mode]');if(!b)return;const m=b.dataset.dateMode;state.date=m==='today'?formatQuickDate(0):m==='tomorrow'?formatQuickDate(1):'';if(m!=='blank')state.showDate=true;$('iDate').value=state.date;markDirty();paintQuickChips();repaint();syncUI();});
 const _scEl=$('sectionChips');if(_scEl)_scEl.addEventListener('click',e=>{const b=e.target.closest('[data-section-val]');if(!b)return;state.sectionVal=b.dataset.sectionVal;if(state.sectionVal)state.showSection=true;$('iSection').value=state.sectionVal;markDirty();paintQuickChips();repaint();syncUI();});
 const _mqEl=$('marginQuick');if(_mqEl)_mqEl.addEventListener('click',e=>{const b=e.target.closest('[data-margin]');if(!b)return;state.margin=+b.dataset.margin;$('rMg').value=state.margin;$('vMg').textContent=state.margin+' pt';if($('vMgQuick'))$('vMgQuick').textContent=state.margin+' pt';markDirty();paintQuickChips();repaint();if(state.autoFit)fitZoom();toast('Margin set to '+state.margin+' pt','info');});
+const _csEl=$('copyStyleChips');if(_csEl)_csEl.addEventListener('click',e=>{const b=e.target.closest('[data-cs]');if(!b)return;state.copyStyle=b.dataset.cs;markDirty();paintQuickChips();repaint();});
 const _nupEl=$('nUpChips');if(_nupEl)_nupEl.addEventListener('click',e=>{const b=e.target.closest('[data-nup]');if(!b)return;state.nUp=+b.dataset.nup;markDirty();paintQuickChips();repaint();if(state.autoFit)fitZoom();toast(state.nUp>1?`${state.nUp} copies per A4 ready for preview, Print / PDF, and Word .docx`:'Single copy per page','ok');});
 const _fit1=$('btnFitOnePage');if(_fit1)_fit1.addEventListener('click',fitToOnePage);
 const _mFit1=$('miniFitOne');if(_mFit1)_mFit1.addEventListener('click',fitToOnePage);
@@ -2952,6 +2976,7 @@ document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)ret
  const all=on=>{const keys=GROUP_PANES[document.body.dataset.pane]||[document.body.dataset.pane];const targets=keys.flatMap(k=>{const p=document.querySelector('.pane[data-pane="'+k+'"]');return p?[...p.querySelectorAll('.grp')]:[];});targets.forEach(g=>apply(g,on));LS.set(GK,open);};
  $('grpAll').addEventListener('click',()=>all(true));$('grpNone').addEventListener('click',()=>all(false));})();
 /* ══════════ SETTINGS SECTIONS (5-step prototype architecture) & BLUEPRINT PANEL ══════════ */
+window.ppTop=()=>{const go=()=>{window.scrollTo(0,0);document.querySelectorAll('body,body *').forEach(e=>{if(e.scrollTop)e.scrollTop=0;});};go();requestAnimationFrame(go);};
 (function(){const nav=$('nav');
  const T={course:'1. Content',content:'1. Content',structure:'2. Marks & Time',header:'3. Look & Header',layout:'3. Look & Header',edit:'4. Review',library:'5. Export'};
  const CANON={course:'course',content:'course',structure:'structure',header:'header',layout:'header',edit:'edit',library:'library'};
@@ -2971,7 +2996,7 @@ document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)ret
   const pane=document.querySelector('.pane[data-pane="'+tabKey+'"]');
   const stepSource=pane&&pane.querySelector('.stepnav');
   if(stepTop){stepTop.innerHTML=stepSource?stepSource.innerHTML:'';stepTop.hidden=!stepSource;stepTop.setAttribute('aria-label',T[p]+' step navigation');}
-  LS.set('pp.pane',tabKey);
+  LS.set('pp.pane',tabKey);window.ppTop();
   const ps=document.querySelector('#rail .panes');if(ps)ps.scrollTop=0;
  };
  tabs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.pane)));
@@ -2983,7 +3008,7 @@ document.addEventListener('keydown',e=>{if(!(e.ctrlKey||e.metaKey)||e.altKey)ret
 /* ══════════ MOBILE TAB BAR ══════════ */
 (function(){const tb=$('tabbar');
  const setTab=t=>{document.body.dataset.tab=t;tb.querySelectorAll('[data-tab]').forEach(b=>{const on=b.dataset.tab===t;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false');});
-  window.scrollTo(0,0);if(t==='stage')setTimeout(()=>{if(state.autoFit)fitZoom();else applyZoom();},40);if(t==='ledger')setTimeout(paintLedger,40);};
+  window.ppTop();if(t==='stage')setTimeout(()=>{if(state.autoFit)fitZoom();else applyZoom();},40);if(t==='ledger')setTimeout(paintLedger,40);};
  tb.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
  $('tabSave').addEventListener('click',doDocx);setTab('stage');})();
 
